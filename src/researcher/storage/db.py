@@ -11,7 +11,7 @@ from typing import Any
 
 from researcher import config
 from researcher.sources.higgsfield import SEED_URL, canonical_url
-from researcher.storage.parser import parse_cases
+from researcher.storage.parser import PARSER_VERSION, parse_cases
 
 SCHEMA_SQL = """
 CREATE TABLE IF NOT EXISTS feed(
@@ -123,10 +123,12 @@ def archive_article(
             prev_cases = conn.execute(
                 "SELECT count(*) FROM cases WHERE version=?", (prev["id"],)
             ).fetchone()[0]
-            prev_blocks = len(
-                config.read_json(dest_root / prev["folder"] / "source.json")["blocks"]
-            )
-            if len(items) < prev_cases or len(article_data["blocks"]) < prev_blocks * 0.65:
+            previous_blocks = config.read_json(dest_root / prev["folder"] / "source.json")["blocks"]
+            prev_blocks = len(previous_blocks)
+            prev_chars = sum(len(b["t"]) for b in previous_blocks)
+            new_chars = sum(len(b["t"]) for b in article_data["blocks"])
+            if (len(items) < prev_cases or len(article_data["blocks"]) < prev_blocks * 0.65
+                    or new_chars < prev_chars * 0.65):
                 config.write_atomic(dest_root / "review" / f"{digest}.json", article_data)
                 raise ValueError("正文或提示词减少，已隔离待复核")
 
@@ -143,6 +145,7 @@ def archive_article(
         dest = dest_root / folder
         config.write_atomic(dest / "source.json", article_data)
         config.write_atomic(dest / "cases.json", items)
+        config.write_atomic(dest / "parser.json", {"version": PARSER_VERSION})
 
         md_lines = ["# " + article_data["title"], url]
         prompt_idx = 0

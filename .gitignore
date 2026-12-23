@@ -7,3 +7,7 @@ __pycache__/
 *.egg-info/
 dist/
 build/
+
+library/monitor/.writer.lock
+library/monitor/runs.jsonl
+.pytest_cache/

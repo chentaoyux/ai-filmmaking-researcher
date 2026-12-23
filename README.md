@@ -65,8 +65,11 @@ AI-Filmmaking-Researcher/
 首次拉取或在换机后初始化环境：
 
 ```bash
-uv sync
-uv run playwright install chromium
+uv sync --locked --python 3.12
+# Linux/macOS：和后续 scripts/run.sh 使用同一浏览器目录
+PLAYWRIGHT_BROWSERS_PATH="$PWD/.deps/playwright" uv run --locked playwright install chromium
+# Windows PowerShell：$env:PLAYWRIGHT_BROWSERS_PATH = Join-Path $PWD '.deps/playwright'
+# uv run --locked playwright install chromium
 ```
 
 日常统一通过 `uv run ai-research <subcommand>` 执行（Windows 也可继续用 `./scripts/run.ps1 <subcommand>`）：
@@ -81,8 +84,8 @@ uv run ai-research verify
 # 技能台账与安装到本机/其他项目
 uv run ai-research skills list
 uv run ai-research skills validate
-uv run ai-research skills install kling-4-5-animation-studio
-uv run ai-research skills install --all --target ~/.agents/skills
+uv run --locked ai-research skills install kling-4-5-animation-studio --dry-run
+uv run --locked ai-research skills install --all --target ~/.agents/skills --dry-run
 
 # 在线采集与维护（需要 Chromium）
 uv run ai-research fetch 'https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-animation'
@@ -97,3 +100,32 @@ uv run ai-research recover-media --workers 3
 ```bash
 uv run python -m unittest discover -s tests -v
 ```
+
+## 四、V2.1 P0 安全与可靠性（开发分支）
+
+### 环境自检
+
+- 使用 `uv sync --locked --python 3.12`，锁文件随代码版本管理。
+- `bash scripts/run.sh doctor` 或 `./scripts/run.ps1 doctor` 检查数据库、依赖与实际 Chromium 启动。在线采集前添加 `--require-browser`，缺少浏览器则返回非零。
+- 若安装浏览器失败，离线检索和技能管理仍可运行；不将下载失败误报为采集成功。脚本默认使用仓库内 `.uv-cache/` 和 `.deps/playwright/`；Linux 初始化用 `UV_CACHE_DIR="$PWD/.uv-cache" PLAYWRIGHT_BROWSERS_PATH="$PWD/.deps/playwright" uv run --locked playwright install chromium`，Windows 可先在 PowerShell 设置 `$env:PLAYWRIGHT_BROWSERS_PATH = Join-Path $PWD '.deps/playwright'`。
+
+### 技能升级（默认保留用户修改）
+
+```bash
+uv run --locked ai-research skills install kling-4-5-animation-studio --dry-run
+uv run --locked ai-research skills install kling-4-5-animation-studio
+# 仅当确认差异需要替换后：
+uv run --locked ai-research skills install kling-4-5-animation-studio --replace
+```
+
+相同文件跳过，有差异默认拒绝覆盖；明确替换时在目标的 `.skill-backups/<run-id>/` 留存原目录，失败自动恢复。回滚时将当前版本另行备份后，把指定备份目录移动回原名；不删除用户资料。禁止源和目标重叠，不自动安装主技能。
+
+### 全库质检与采集可靠性
+
+- `audit` 动态包含历史清单、feed 与 latest 全部记录；旧版本解析器按原规则验证，新归档记录 `parser.json`。新版识别中文镜号、秒单位与常用区间符号，旧资料仅提示差异，不覆盖 `source.json` 或历史 `cases.json`。
+- `daily` 限制任务数，优先新文章和异常；仅暂时性网络错误做有限指数退避，权限或内容审查问题不反复请求。异常分类保存在 feed，未归档条目下次仍可回填。
+- 写入命令由 `library/monitor/.writer.lock` 防止多进程重叠，运行状态记录到 `runs.jsonl`（本地忽略）。异常退出残留锁只在确认原进程已结束后手动清理。
+- `recover-media` 从最新归档动态发现缺口，只在文字、参数、块结构完全对应时补充媒体，不按块序号盲目合并。尚未解决的缺口返回非零。
+- 公共仓库仅归档有合法公开/再分发依据的内容；私有原片、访问凭证、授权受限素材及生成记录不得提交公共仓库。
+
+当前 P0 的在线浏览器验收仍受运行环境限制，不能宣称采集已实测通过。CI 仅运行离线检查；不会自动推送资料或收费生成视频。

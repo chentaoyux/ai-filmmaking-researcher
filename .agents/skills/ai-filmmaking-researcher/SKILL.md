@@ -13,8 +13,9 @@ description: "AI 影视创作研究员 V2.0（主技能）。用于监测 Higgsf
 
 ## 命令速查（基于 `uv`）
 
-所有命令统一通过 `uv run ai-research <command>` 执行（或 `./scripts/run.ps1` / `./scripts/run.sh`）：
+所有命令统一通过 `uv run --locked ai-research <command>` 执行（或 `./scripts/run.ps1` / `./scripts/run.sh`）：
 
+- `uv run --locked ai-research doctor --require-browser`：在线采集前检查环境，失败时仅离线研究
 - `uv run ai-research search '关键词'`：检索归档原文、笔记与中文研读
 - `uv run ai-research fetch '完整 URL'`：定向抓取并归档单篇公开文章
 - `uv run ai-research scan --pages 5`：仅扫描公开文章列表，不抓正文
@@ -22,7 +23,7 @@ description: "AI 影视创作研究员 V2.0（主技能）。用于监测 Higgsf
 - `uv run ai-research report`：刷新 `library/index.md`、`library/weekly.md` 与单篇 `notes.md`
 - `uv run ai-research audit` / `backfill` / `recover-media` / `verify`：批量回填、完整性审计、媒体缺口修复与样本验收
 - `uv run ai-research skills list` / `skills validate`：查看并校验主技能与产出技能台账
-- `uv run ai-research skills install <name> [--target <dir>] [--symlink]`：将产出技能安装到本机全局 `~/.agents/skills` 或其他项目目录
+- `uv run ai-research skills install <name> [--target <dir>] [--symlink] [--dry-run] [--replace]`：默认拒绝覆盖有差异的技能；先预览，只有明确同意替换才用 `--replace`，旧版本保留备份。
 
 ## 研究与技能蒸馏四阶段流程
 

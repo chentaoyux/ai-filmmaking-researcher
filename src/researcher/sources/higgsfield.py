@@ -75,7 +75,8 @@ def fetch_article(page: Any, url: str) -> dict[str, Any]:
                 pass
         page.wait_for_timeout(650)
 
-    canonical_url(page.url)
+    if canonical_url(page.url) != url:
+        raise ValueError("article redirect does not match requested source")
     blocks = container.evaluate(
         r"""d=>Array.from(d.children,x=>{
       let extra={},k=x.tagName,t=x.innerText||x.textContent,links=Array.from(x.querySelectorAll('a'),a=>a.href)

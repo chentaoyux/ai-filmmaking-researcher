@@ -2,8 +2,12 @@
 
 from __future__ import annotations
 
+import hashlib
+import os
 import re
 import shutil
+import tempfile
+import uuid
 from pathlib import Path
 from typing import Any
 
@@ -78,6 +82,8 @@ def validate_registry() -> list[str]:
             errors.append(f"Invalid role '{role}' for skill '{name}'")
             continue
         key = (role, name)
+        if key in seen_keys:
+            errors.append(f"Duplicate registry entry: {role}/{name}")
         seen_keys.add(key)
         expected = expected_rel_path(role, name)
         if rel_path != expected:
@@ -137,6 +143,8 @@ def install_skills(
     install_all: bool = False,
     include_core: bool = False,
     symlink: bool = False,
+    dry_run: bool = False,
+    replace: bool = False,
 ) -> list[Path]:
     """Install distilled (and optionally core) skills into a target Agent skills directory."""
     registry = config.read_json(config.SKILLS_REGISTRY_PATH)
@@ -156,25 +164,86 @@ def install_skills(
         selected = [by_name[n] for n in names or []]
 
     dest_root = (target_dir or (Path.home() / ".agents" / "skills")).expanduser().resolve()
-    dest_root.mkdir(parents=True, exist_ok=True)
-    installed: list[Path] = []
-
+    errors = validate_registry()
+    if errors:
+        raise ValueError("Invalid skill registry: " + "; ".join(errors))
+    plans = []
+    planned_names = set()
     for entry in selected:
+        if entry.get("role") not in allowed_roles:
+            raise ValueError(f"Core skill requires --include-core: {entry['name']}")
         src = (config.ROOT / entry["path"]).resolve()
-        if not (src / "SKILL.md").is_file():
-            raise FileNotFoundError(f"Skill source not found: {src}")
-        dest = dest_root / entry["name"]
-        if dest.is_symlink() or dest.is_file():
-            dest.unlink()
-        elif dest.exists():
-            shutil.rmtree(dest)
+        name = entry["name"]
+        if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", name):
+            raise ValueError(f"Invalid skill name: {name}")
+        if name in planned_names:
+            raise ValueError(f"Duplicate destination skill: {name}")
+        planned_names.add(name)
+        dest = dest_root / name
+        if (not dest.is_symlink() and src == dest.resolve()) or src.is_relative_to(dest) or dest.is_relative_to(src):
+            raise ValueError(f"Source and target overlap: {dest}")
+        exists = dest.exists() or dest.is_symlink()
+        same = (dest.is_symlink() and dest.resolve() == src) if symlink else (
+            dest.is_dir() and not dest.is_symlink() and _tree_digest(dest) == _tree_digest(src)
+        )
+        action = "unchanged" if same else "replace" if exists else "install"
+        plans.append((src, dest, action))
+        print(f"{action}: {name} -> {dest}")
+    if dry_run:
+        return [dest for _, dest, _ in plans]
+    conflicts = [str(dest) for _, dest, action in plans if action == "replace"]
+    if conflicts and not replace:
+        raise FileExistsError("Different existing skills preserved; use --dry-run then --replace: " + ", ".join(conflicts))
+    dest_root.mkdir(parents=True, exist_ok=True)
+    # Stage before touching any existing files; rollback every completed move on error.
+    staging = Path(tempfile.mkdtemp(prefix=".skill-stage-", dir=dest_root))
+    backups = dest_root / ".skill-backups" / uuid.uuid4().hex
+    moved = []
+    try:
+        for src, dest, action in plans:
+            if action != "unchanged":
+                stage = staging / dest.name
+                if symlink:
+                    stage.symlink_to(src, target_is_directory=True)
+                else:
+                    shutil.copytree(src, stage, symlinks=True)
+        for src, dest, action in plans:
+            if action == "unchanged":
+                continue
+            backup = None
+            if action == "replace":
+                backups.mkdir(parents=True, exist_ok=True)
+                backup = backups / dest.name
+                os.replace(dest, backup)
+            elif dest.exists() or dest.is_symlink():
+                raise FileExistsError(f"Destination changed after planning: {dest}")
+            moved.append((dest, backup, False))
+            os.replace(staging / dest.name, dest)
+            moved[-1] = (dest, backup, True)
+            if backup is not None:
+                print(f"backup: {backup}")
+    except BaseException:
+        for dest, backup, installed in reversed(moved):
+            if installed:
+                os.replace(dest, staging / dest.name)
+            if backup is not None:
+                os.replace(backup, dest)
+        raise
+    finally:
+        shutil.rmtree(staging, ignore_errors=True)
+    return [dest for _, dest, _ in plans]
 
-        if symlink:
-            dest.symlink_to(src, target_is_directory=True)
-        else:
-            shutil.copytree(src, dest)
-        installed.append(dest)
-        mode = "linked" if symlink else "copied"
-        print(f"{mode}: {entry['name']} ({entry['role']}) -> {dest}")
 
-    return installed
+def _tree_digest(root: Path) -> str:
+    digest = hashlib.sha256()
+    for item in sorted(root.rglob("*")):
+        relative = item.relative_to(root).as_posix()
+        digest.update(relative.encode() + b"\0")
+        if item.is_symlink():
+            digest.update(b"L" + os.readlink(item).encode())
+        elif item.is_file():
+            digest.update(b"F" + item.read_bytes())
+        elif item.is_dir():
+            digest.update(b"D")
+        digest.update(b"\0")
+    return digest.hexdigest()
