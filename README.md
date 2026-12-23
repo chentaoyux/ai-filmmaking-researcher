@@ -129,3 +129,11 @@ uv run --locked ai-research skills install kling-4-5-animation-studio --replace
 - 公共仓库仅归档有合法公开/再分发依据的内容；私有原片、访问凭证、授权受限素材及生成记录不得提交公共仓库。
 
 当前 P0 的在线浏览器验收仍受运行环境限制，不能宣称采集已实测通过。CI 仅运行离线检查；不会自动推送资料或收费生成视频。
+
+## 五、P1 · 精选研究与实验（纸面准备）
+
+详见 [P1 研究入口](research/p1/README.md)：20 张研究卡、历史模型参数台账、3 项原创 A/B 实验。只提炼研究假设，未生成新视频、未升级产出技能。
+
+```bash
+uv run --locked ai-research research validate
+```

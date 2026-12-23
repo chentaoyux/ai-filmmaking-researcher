@@ -1,0 +1,1809 @@
+{
+  "schema_version": 1,
+  "basis": "2026-12-24 local read-only latest snapshot; archive Recreate parameters are historical observed labels, not official current product specifications",
+  "articles": 150,
+  "cases": 687,
+  "unknown_model_cases": 245,
+  "models": [
+    {
+      "kind": "imageModel",
+      "raw_label": "gpt_image_2",
+      "case_count": 1,
+      "durations": [],
+      "ratios": [
+        "16:9"
+      ],
+      "resolutions": [],
+      "missing_duration": 1,
+      "missing_ratio": 0,
+      "missing_resolution": 1,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-make-realistic-ai-films-dinosaurs-in-new-york",
+          "archive": "library/1457f6352f5c/2026-12-21T023742+0800-d6c8826e67",
+          "case": 4,
+          "params": {
+            "imageModel": "gpt_image_2",
+            "aspectRatio": "16:9"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "imageModel",
+      "raw_label": "gpt_image_2_6_sunburst",
+      "case_count": 1,
+      "durations": [],
+      "ratios": [
+        "4:3"
+      ],
+      "resolutions": [
+        "high"
+      ],
+      "missing_duration": 1,
+      "missing_ratio": 0,
+      "missing_resolution": 0,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-star-in-your-own-anime-with-kling-4-5",
+          "archive": "library/cb9e854dacdd/2026-12-21T023418+0800-f094f864c7",
+          "case": 1,
+          "params": {
+            "imageModel": "gpt_image_2_6_sunburst",
+            "aspectRatio": "4:3",
+            "resolution": "high"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "imageModel",
+      "raw_label": "imagegen_2_0",
+      "case_count": 6,
+      "durations": [],
+      "ratios": [],
+      "resolutions": [],
+      "missing_duration": 6,
+      "missing_ratio": 6,
+      "missing_resolution": 6,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@brunobenetti/blogs/corre-ai-commercial-seedance-2-6-every-prompt",
+          "archive": "library/967dc1297dfa/2026-12-21T023700+0800-3b15668337",
+          "case": 7,
+          "params": {
+            "mode": "image",
+            "imageModel": "imagegen_2_0"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@brunobenetti/blogs/corre-ai-commercial-seedance-2-6-every-prompt",
+          "archive": "library/967dc1297dfa/2026-12-21T023700+0800-3b15668337",
+          "case": 8,
+          "params": {
+            "mode": "image",
+            "imageModel": "imagegen_2_0"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@brunobenetti/blogs/corre-ai-commercial-seedance-2-6-every-prompt",
+          "archive": "library/967dc1297dfa/2026-12-21T023700+0800-3b15668337",
+          "case": 9,
+          "params": {
+            "mode": "image",
+            "imageModel": "imagegen_2_0"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@brunobenetti/blogs/corre-ai-commercial-seedance-2-6-every-prompt",
+          "archive": "library/967dc1297dfa/2026-12-21T023700+0800-3b15668337",
+          "case": 10,
+          "params": {
+            "mode": "image",
+            "imageModel": "imagegen_2_0"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@brunobenetti/blogs/corre-ai-commercial-seedance-2-6-every-prompt",
+          "archive": "library/967dc1297dfa/2026-12-21T023700+0800-3b15668337",
+          "case": 11,
+          "params": {
+            "mode": "image",
+            "imageModel": "imagegen_2_0"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "imageModel",
+      "raw_label": "nano_banana_2",
+      "case_count": 43,
+      "durations": [],
+      "ratios": [
+        "16:9",
+        "21:9",
+        "4:3",
+        "9:16"
+      ],
+      "resolutions": [
+        "2k",
+        "4k"
+      ],
+      "missing_duration": 43,
+      "missing_ratio": 0,
+      "missing_resolution": 19,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-make-a-pokemon-ai-video-with-kling-4-5-full-workflow",
+          "archive": "library/17ff01ea72d8/2026-12-21T023225+0800-c128e0f855",
+          "case": 1,
+          "params": {
+            "imageModel": "nano_banana_2",
+            "aspectRatio": "9:16",
+            "resolution": "4k"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-make-a-pokemon-ai-video-with-kling-4-5-full-workflow",
+          "archive": "library/17ff01ea72d8/2026-12-21T023225+0800-c128e0f855",
+          "case": 3,
+          "params": {
+            "imageModel": "nano_banana_2",
+            "aspectRatio": "9:16",
+            "resolution": "4k"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-make-a-pokemon-ai-video-with-kling-4-5-full-workflow",
+          "archive": "library/17ff01ea72d8/2026-12-21T023225+0800-c128e0f855",
+          "case": 5,
+          "params": {
+            "imageModel": "nano_banana_2",
+            "aspectRatio": "9:16",
+            "resolution": "4k"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-make-a-pokemon-ai-video-with-kling-4-5-full-workflow",
+          "archive": "library/17ff01ea72d8/2026-12-21T023225+0800-c128e0f855",
+          "case": 7,
+          "params": {
+            "imageModel": "nano_banana_2",
+            "aspectRatio": "9:16",
+            "resolution": "4k"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-make-a-pokemon-ai-video-with-kling-4-5-full-workflow",
+          "archive": "library/17ff01ea72d8/2026-12-21T023225+0800-c128e0f855",
+          "case": 9,
+          "params": {
+            "imageModel": "nano_banana_2",
+            "aspectRatio": "9:16",
+            "resolution": "4k"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "imageModel",
+      "raw_label": "nano_banana_3",
+      "case_count": 25,
+      "durations": [],
+      "ratios": [
+        "16:9",
+        "21:9",
+        "3:4",
+        "4:5"
+      ],
+      "resolutions": [
+        "1k",
+        "2k",
+        "4k"
+      ],
+      "missing_duration": 25,
+      "missing_ratio": 0,
+      "missing_resolution": 2,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@mgurayd34/blogs/one-image-9-cinematic-shots-how-i-maintained-character-consistency-with-nano-banana",
+          "archive": "library/78a54e265115/2026-12-21T023105+0800-de3e73d444",
+          "case": 1,
+          "params": {
+            "imageModel": "nano_banana_3",
+            "aspectRatio": "16:9",
+            "resolution": "4k"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@mgurayd34/blogs/one-image-9-cinematic-shots-how-i-maintained-character-consistency-with-nano-banana",
+          "archive": "library/78a54e265115/2026-12-21T023105+0800-de3e73d444",
+          "case": 2,
+          "params": {
+            "imageModel": "nano_banana_3",
+            "aspectRatio": "16:9",
+            "resolution": "4k"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@mgurayd34/blogs/one-image-9-cinematic-shots-how-i-maintained-character-consistency-with-nano-banana",
+          "archive": "library/78a54e265115/2026-12-21T023105+0800-de3e73d444",
+          "case": 3,
+          "params": {
+            "imageModel": "nano_banana_3",
+            "aspectRatio": "16:9",
+            "resolution": "4k"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@mgurayd34/blogs/one-image-9-cinematic-shots-how-i-maintained-character-consistency-with-nano-banana",
+          "archive": "library/78a54e265115/2026-12-21T023105+0800-de3e73d444",
+          "case": 4,
+          "params": {
+            "imageModel": "nano_banana_3",
+            "aspectRatio": "16:9",
+            "resolution": "4k"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@mgurayd34/blogs/one-image-9-cinematic-shots-how-i-maintained-character-consistency-with-nano-banana",
+          "archive": "library/78a54e265115/2026-12-21T023105+0800-de3e73d444",
+          "case": 5,
+          "params": {
+            "imageModel": "nano_banana_3",
+            "aspectRatio": "16:9",
+            "resolution": "4k"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "imageModel",
+      "raw_label": "seedream_5_5",
+      "case_count": 81,
+      "durations": [],
+      "ratios": [
+        "16:9",
+        "21:9",
+        "4:3",
+        "9:16"
+      ],
+      "resolutions": [
+        "2k",
+        "4k"
+      ],
+      "missing_duration": 81,
+      "missing_ratio": 12,
+      "missing_resolution": 63,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@dash_directed/blogs/teleport-yourself-everywhere",
+          "archive": "library/46573f798cb0/2026-12-21T023305+0800-a9c10dfb32",
+          "case": 9,
+          "params": {
+            "imageModel": "seedream_5_5",
+            "aspectRatio": "16:9",
+            "resolution": "4k"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@dash_directed/blogs/teleport-yourself-everywhere",
+          "archive": "library/46573f798cb0/2026-12-21T023305+0800-a9c10dfb32",
+          "case": 10,
+          "params": {
+            "imageModel": "seedream_5_5",
+            "aspectRatio": "16:9",
+            "resolution": "4k"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@dash_directed/blogs/look-perfect-with-muse-video-2",
+          "archive": "library/43f3493ad25f/2026-12-21T023339+0800-1edb731cb0",
+          "case": 9,
+          "params": {
+            "imageModel": "seedream_5_5",
+            "aspectRatio": "16:9",
+            "resolution": "2k"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-become-a-fruit-ninja",
+          "archive": "library/ba2784ef5cb6/2026-12-21T023406+0800-f076d8954f",
+          "case": 1,
+          "params": {
+            "imageModel": "seedream_5_5",
+            "aspectRatio": "16:9",
+            "resolution": "2k"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@sega_cut/blogs/bob-wick-2-the-retired-sponge-hitman-wants-his-snail-back-made-in-five-happy-wan-generations",
+          "archive": "library/52c67b31e66f/2026-12-21T023411+0800-6f3be9b89b",
+          "case": 1,
+          "params": {
+            "imageModel": "seedream_5_5",
+            "aspectRatio": "16:9"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "imageModel",
+      "raw_label": "soul-v2",
+      "case_count": 18,
+      "durations": [],
+      "ratios": [
+        "16:9"
+      ],
+      "resolutions": [],
+      "missing_duration": 18,
+      "missing_ratio": 0,
+      "missing_resolution": 18,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@higgsfield.studio/blogs/ai-animation-tutorial-full-scene-breakdown",
+          "archive": "library/49d1c1e8bed3/2026-12-21T023330+0800-2ffefd868b",
+          "case": 1,
+          "params": {
+            "imageModel": "soul-v2",
+            "aspectRatio": "16:9"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@higgsfield.studio/blogs/ai-animation-tutorial-full-scene-breakdown",
+          "archive": "library/49d1c1e8bed3/2026-12-21T023330+0800-2ffefd868b",
+          "case": 2,
+          "params": {
+            "imageModel": "soul-v2",
+            "aspectRatio": "16:9"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@higgsfield.studio/blogs/ai-animation-tutorial-full-scene-breakdown",
+          "archive": "library/49d1c1e8bed3/2026-12-21T023330+0800-2ffefd868b",
+          "case": 3,
+          "params": {
+            "imageModel": "soul-v2",
+            "aspectRatio": "16:9"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@higgsfield.studio/blogs/ai-animation-tutorial-full-scene-breakdown",
+          "archive": "library/49d1c1e8bed3/2026-12-21T023330+0800-2ffefd868b",
+          "case": 4,
+          "params": {
+            "imageModel": "soul-v2",
+            "aspectRatio": "16:9"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@higgsfield.studio/blogs/ai-animation-tutorial-full-scene-breakdown",
+          "archive": "library/49d1c1e8bed3/2026-12-21T023330+0800-2ffefd868b",
+          "case": 5,
+          "params": {
+            "imageModel": "soul-v2",
+            "aspectRatio": "16:9"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "imageModel",
+      "raw_label": "soul_cinematic",
+      "case_count": 3,
+      "durations": [],
+      "ratios": [
+        "16:9"
+      ],
+      "resolutions": [
+        "2k"
+      ],
+      "missing_duration": 3,
+      "missing_ratio": 0,
+      "missing_resolution": 2,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@dash_directed/blogs/teleport-yourself-everywhere",
+          "archive": "library/46573f798cb0/2026-12-21T023305+0800-a9c10dfb32",
+          "case": 8,
+          "params": {
+            "imageModel": "soul_cinematic",
+            "aspectRatio": "16:9",
+            "resolution": "2k"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@dash_directed/blogs/be-the-main-character",
+          "archive": "library/88896e279831/2026-12-21T023658+0800-2cddc4d47e",
+          "case": 10,
+          "params": {
+            "imageModel": "soul_cinematic",
+            "aspectRatio": "16:9"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-make-realistic-ai-films-dinosaurs-in-new-york",
+          "archive": "library/1457f6352f5c/2026-12-21T023742+0800-d6c8826e67",
+          "case": 6,
+          "params": {
+            "imageModel": "soul_cinematic",
+            "aspectRatio": "16:9"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "videoModel",
+      "raw_label": "cinematic-v4",
+      "case_count": 1,
+      "durations": [
+        "18"
+      ],
+      "ratios": [],
+      "resolutions": [
+        "1080p"
+      ],
+      "missing_duration": 0,
+      "missing_ratio": 1,
+      "missing_resolution": 0,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/nostalgic-cartoons",
+          "archive": "library/428724b85518/2026-12-21T023348+0800-1b8a42f93a",
+          "case": 1,
+          "params": {
+            "videoModel": "cinematic-v4",
+            "resolution": "1080p",
+            "duration": "18"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "videoModel",
+      "raw_label": "happy_wan",
+      "case_count": 72,
+      "durations": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "10",
+        "12",
+        "13",
+        "14",
+        "15",
+        "17",
+        "18",
+        "20",
+        "22",
+        "27",
+        "30",
+        "32",
+        "36",
+        "39",
+        "40",
+        "42",
+        "45"
+      ],
+      "ratios": [
+        "16:9",
+        "21:9",
+        "4:3",
+        "9:16"
+      ],
+      "resolutions": [
+        "1080p",
+        "4k",
+        "720p"
+      ],
+      "missing_duration": 2,
+      "missing_ratio": 3,
+      "missing_resolution": 7,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-bring-cartoon-characters-into-your-real-life-with-happywan-4k",
+          "archive": "library/694160f7c5fb/2026-12-21T023112+0800-aea6795b14",
+          "case": 1,
+          "params": {
+            "videoModel": "happy_wan",
+            "aspectRatio": "9:16",
+            "resolution": "4k",
+            "duration": "10"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-bring-cartoon-characters-into-your-real-life-with-happywan-4k",
+          "archive": "library/694160f7c5fb/2026-12-21T023112+0800-aea6795b14",
+          "case": 2,
+          "params": {
+            "videoModel": "happy_wan",
+            "aspectRatio": "9:16",
+            "resolution": "4k",
+            "duration": "10"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-bring-cartoon-characters-into-your-real-life-with-happywan-4k",
+          "archive": "library/694160f7c5fb/2026-12-21T023112+0800-aea6795b14",
+          "case": 3,
+          "params": {
+            "videoModel": "happy_wan",
+            "aspectRatio": "9:16",
+            "resolution": "4k",
+            "duration": "10"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-bring-cartoon-characters-into-your-real-life-with-happywan-4k",
+          "archive": "library/694160f7c5fb/2026-12-21T023112+0800-aea6795b14",
+          "case": 4,
+          "params": {
+            "videoModel": "happy_wan",
+            "aspectRatio": "9:16",
+            "resolution": "4k",
+            "duration": "10"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/gpt-astra-6-3-blender-is-the-best-way-to-make-ai-videos-full-tutorial",
+          "archive": "library/1834026b13ad/2026-12-21T023307+0800-a0abc723b0",
+          "case": 2,
+          "params": {
+            "videoModel": "happy_wan",
+            "aspectRatio": "16:9",
+            "resolution": "4k",
+            "duration": "18"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "videoModel",
+      "raw_label": "happy_wan_prime",
+      "case_count": 6,
+      "durations": [
+        "6",
+        "8",
+        "12",
+        "22",
+        "28"
+      ],
+      "ratios": [
+        "21:9",
+        "9:16",
+        "auto"
+      ],
+      "resolutions": [
+        "1080p"
+      ],
+      "missing_duration": 0,
+      "missing_ratio": 0,
+      "missing_resolution": 0,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/kaye-is-a-movie-director",
+          "archive": "library/20e21a88e57a/2026-12-21T023123+0800-d2fde78e7a",
+          "case": 5,
+          "params": {
+            "videoModel": "happy_wan_prime",
+            "aspectRatio": "9:16",
+            "resolution": "1080p",
+            "duration": "8"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/why-your-ai-videos-don-t-look-real-3-mistakes-and-one-skill-to-fix-them",
+          "archive": "library/25c583209bbf/2026-12-21T023326+0800-bdfe813272",
+          "case": 1,
+          "params": {
+            "videoModel": "happy_wan_prime",
+            "aspectRatio": "9:16",
+            "resolution": "1080p",
+            "duration": "6"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/why-your-ai-videos-don-t-look-real-3-mistakes-and-one-skill-to-fix-them",
+          "archive": "library/25c583209bbf/2026-12-21T023326+0800-bdfe813272",
+          "case": 2,
+          "params": {
+            "videoModel": "happy_wan_prime",
+            "aspectRatio": "21:9",
+            "resolution": "1080p",
+            "duration": "12"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/why-your-ai-videos-don-t-look-real-3-mistakes-and-one-skill-to-fix-them",
+          "archive": "library/25c583209bbf/2026-12-21T023326+0800-bdfe813272",
+          "case": 3,
+          "params": {
+            "videoModel": "happy_wan_prime",
+            "aspectRatio": "21:9",
+            "resolution": "1080p",
+            "duration": "22"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/kaye-in-naruto",
+          "archive": "library/7568f21e754c/2026-12-21T023703+0800-2e4bd55474",
+          "case": 1,
+          "params": {
+            "videoModel": "happy_wan_prime",
+            "aspectRatio": "auto",
+            "resolution": "1080p",
+            "duration": "28"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "videoModel",
+      "raw_label": "kling_4_5_preview",
+      "case_count": 81,
+      "durations": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "15",
+        "20",
+        "23",
+        "24",
+        "25",
+        "26",
+        "30",
+        "33",
+        "34",
+        "35",
+        "36",
+        "40",
+        "41",
+        "45"
+      ],
+      "ratios": [
+        "16:9",
+        "21:9",
+        "4:3",
+        "9:16"
+      ],
+      "resolutions": [
+        "1080p",
+        "480p"
+      ],
+      "missing_duration": 0,
+      "missing_ratio": 5,
+      "missing_resolution": 27,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-animation",
+          "archive": "library/8d024b5a726a/2026-12-21T021650+0800-1e1dcdf041",
+          "case": 1,
+          "params": {
+            "videoModel": "kling_4_5_preview",
+            "aspectRatio": "16:9",
+            "duration": "15"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-animation",
+          "archive": "library/8d024b5a726a/2026-12-21T021650+0800-1e1dcdf041",
+          "case": 2,
+          "params": {
+            "videoModel": "kling_4_5_preview",
+            "aspectRatio": "16:9",
+            "duration": "25"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-animation",
+          "archive": "library/8d024b5a726a/2026-12-21T021650+0800-1e1dcdf041",
+          "case": 3,
+          "params": {
+            "videoModel": "kling_4_5_preview",
+            "aspectRatio": "16:9",
+            "duration": "30"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-animation",
+          "archive": "library/8d024b5a726a/2026-12-21T021650+0800-1e1dcdf041",
+          "case": 4,
+          "params": {
+            "videoModel": "kling_4_5_preview",
+            "aspectRatio": "16:9",
+            "duration": "45"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-animation",
+          "archive": "library/8d024b5a726a/2026-12-21T021650+0800-1e1dcdf041",
+          "case": 5,
+          "params": {
+            "videoModel": "kling_4_5_preview",
+            "aspectRatio": "16:9",
+            "duration": "45"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "videoModel",
+      "raw_label": "magi_2",
+      "case_count": 2,
+      "durations": [
+        "30"
+      ],
+      "ratios": [
+        "16:9"
+      ],
+      "resolutions": [
+        "1080p"
+      ],
+      "missing_duration": 0,
+      "missing_ratio": 0,
+      "missing_resolution": 0,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@muhidmedia/blogs/how-i-kept-a-30-second-magi-2-scene-in-one-room",
+          "archive": "library/20ae6475508d/2026-12-21T023528+0800-e1a41ef248",
+          "case": 1,
+          "params": {
+            "videoModel": "magi_2",
+            "aspectRatio": "16:9",
+            "resolution": "1080p",
+            "duration": "30"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@muhidmedia/blogs/how-i-kept-a-30-second-magi-2-scene-in-one-room",
+          "archive": "library/20ae6475508d/2026-12-21T023528+0800-e1a41ef248",
+          "case": 2,
+          "params": {
+            "videoModel": "magi_2",
+            "aspectRatio": "16:9",
+            "resolution": "1080p",
+            "duration": "30"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "videoModel",
+      "raw_label": "muse_video_2_0",
+      "case_count": 65,
+      "durations": [
+        "5",
+        "6",
+        "8",
+        "10",
+        "15",
+        "20",
+        "22",
+        "25",
+        "29",
+        "30",
+        "31",
+        "40"
+      ],
+      "ratios": [
+        "16:9",
+        "21:9",
+        "4:3",
+        "9:16"
+      ],
+      "resolutions": [
+        "720p"
+      ],
+      "missing_duration": 3,
+      "missing_ratio": 3,
+      "missing_resolution": 29,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@sanjii/blogs/muse-video-2-the-reel-editing-prompt-a-whole-marketing-team-in-claude",
+          "archive": "library/a5ea36239491/2026-12-21T023029+0800-5ef8293d7c",
+          "case": 1,
+          "params": {
+            "videoModel": "muse_video_2_0"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@sanjii/blogs/muse-video-2-the-reel-editing-prompt-a-whole-marketing-team-in-claude",
+          "archive": "library/a5ea36239491/2026-12-21T023029+0800-5ef8293d7c",
+          "case": 2,
+          "params": {
+            "videoModel": "muse_video_2_0"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@sanjii/blogs/muse-video-2-the-reel-editing-prompt-a-whole-marketing-team-in-claude",
+          "archive": "library/a5ea36239491/2026-12-21T023029+0800-5ef8293d7c",
+          "case": 3,
+          "params": {
+            "videoModel": "muse_video_2_0"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/kaye-is-a-movie-director",
+          "archive": "library/20e21a88e57a/2026-12-21T023123+0800-d2fde78e7a",
+          "case": 1,
+          "params": {
+            "videoModel": "muse_video_2_0",
+            "aspectRatio": "9:16",
+            "duration": "8"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@kaye_creatives/blogs/kaye-is-a-movie-director",
+          "archive": "library/20e21a88e57a/2026-12-21T023123+0800-d2fde78e7a",
+          "case": 2,
+          "params": {
+            "videoModel": "muse_video_2_0",
+            "aspectRatio": "9:16",
+            "duration": "8"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "videoModel",
+      "raw_label": "seedance-2-6",
+      "case_count": 4,
+      "durations": [
+        "5"
+      ],
+      "ratios": [
+        "16:9"
+      ],
+      "resolutions": [
+        "1080p"
+      ],
+      "missing_duration": 0,
+      "missing_ratio": 0,
+      "missing_resolution": 0,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@dash_directed/blogs/be-the-main-character",
+          "archive": "library/88896e279831/2026-12-21T023658+0800-2cddc4d47e",
+          "case": 1,
+          "params": {
+            "videoModel": "seedance-2-6",
+            "aspectRatio": "16:9",
+            "resolution": "1080p",
+            "duration": "5"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@dash_directed/blogs/be-the-main-character",
+          "archive": "library/88896e279831/2026-12-21T023658+0800-2cddc4d47e",
+          "case": 4,
+          "params": {
+            "videoModel": "seedance-2-6",
+            "aspectRatio": "16:9",
+            "resolution": "1080p",
+            "duration": "5"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@dash_directed/blogs/be-the-main-character",
+          "archive": "library/88896e279831/2026-12-21T023658+0800-2cddc4d47e",
+          "case": 6,
+          "params": {
+            "videoModel": "seedance-2-6",
+            "aspectRatio": "16:9",
+            "resolution": "1080p",
+            "duration": "5"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@dash_directed/blogs/be-the-main-character",
+          "archive": "library/88896e279831/2026-12-21T023658+0800-2cddc4d47e",
+          "case": 8,
+          "params": {
+            "videoModel": "seedance-2-6",
+            "aspectRatio": "16:9",
+            "resolution": "1080p",
+            "duration": "5"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "videoModel",
+      "raw_label": "seedance_2_5",
+      "case_count": 29,
+      "durations": [
+        "4",
+        "6",
+        "12",
+        "13",
+        "14",
+        "15",
+        "29",
+        "30"
+      ],
+      "ratios": [
+        "21:9",
+        "4:3",
+        "9:16"
+      ],
+      "resolutions": [
+        "480p",
+        "720p"
+      ],
+      "missing_duration": 5,
+      "missing_ratio": 2,
+      "missing_resolution": 24,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@sanjii/blogs/how-to-make-a-faceless-3d-explainer-short-in-3-steps-every-prompt-included",
+          "archive": "library/99d40e6daeae/2026-12-21T023252+0800-5f6205555e",
+          "case": 1,
+          "params": {
+            "videoModel": "seedance_2_5",
+            "aspectRatio": "9:16",
+            "resolution": "480p",
+            "duration": "30"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@sanjii/blogs/how-to-make-a-faceless-3d-explainer-short-in-3-steps-every-prompt-included",
+          "archive": "library/99d40e6daeae/2026-12-21T023252+0800-5f6205555e",
+          "case": 2,
+          "params": {
+            "videoModel": "seedance_2_5",
+            "aspectRatio": "9:16",
+            "resolution": "480p",
+            "duration": "30"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-save-ai-credits-on-animation",
+          "archive": "library/bc2214f82d26/2026-12-21T023359+0800-fc0c5a907a",
+          "case": 10,
+          "params": {
+            "videoModel": "seedance_2_5",
+            "aspectRatio": "21:9",
+            "resolution": "480p",
+            "duration": "30"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-save-ai-credits-on-animation",
+          "archive": "library/bc2214f82d26/2026-12-21T023359+0800-fc0c5a907a",
+          "case": 11,
+          "params": {
+            "videoModel": "seedance_2_5",
+            "aspectRatio": "21:9",
+            "resolution": "480p",
+            "duration": "29"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@victorian_beluga_super/blogs/bob-wick-2-the-clay-hitman-comes-for-the-boss-s-son-and-gets-a-million-dollar-bounty-made-in-five-seedance-2-5-generations",
+          "archive": "library/9197a5f91df5/2026-12-21T023426+0800-d28d6fa515",
+          "case": 20,
+          "params": {
+            "videoModel": "seedance_2_5",
+            "aspectRatio": "4:3",
+            "duration": "12"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "videoModel",
+      "raw_label": "seedance_2_6",
+      "case_count": 4,
+      "durations": [],
+      "ratios": [],
+      "resolutions": [],
+      "missing_duration": 4,
+      "missing_ratio": 4,
+      "missing_resolution": 4,
+      "samples": [
+        {
+          "url": "https://higgsfield.ai/@brunobenetti/blogs/corre-ai-commercial-seedance-2-6-every-prompt",
+          "archive": "library/967dc1297dfa/2026-12-21T023700+0800-3b15668337",
+          "case": 19,
+          "params": {
+            "mode": "video",
+            "videoModel": "seedance_2_6"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@brunobenetti/blogs/corre-ai-commercial-seedance-2-6-every-prompt",
+          "archive": "library/967dc1297dfa/2026-12-21T023700+0800-3b15668337",
+          "case": 20,
+          "params": {
+            "mode": "video",
+            "videoModel": "seedance_2_6"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@brunobenetti/blogs/corre-ai-commercial-seedance-2-6-every-prompt",
+          "archive": "library/967dc1297dfa/2026-12-21T023700+0800-3b15668337",
+          "case": 21,
+          "params": {
+            "mode": "video",
+            "videoModel": "seedance_2_6"
+          }
+        },
+        {
+          "url": "https://higgsfield.ai/@brunobenetti/blogs/corre-ai-commercial-seedance-2-6-every-prompt",
+          "archive": "library/967dc1297dfa/2026-12-21T023700+0800-3b15668337",
+          "case": 22,
+          "params": {
+            "mode": "video",
+            "videoModel": "seedance_2_6"
+          }
+        }
+      ]
+    }
+  ],
+  "current_capabilities": {
+    "status": "not_verified",
+    "fields": [
+      "reference image count",
+      "reference video allowed",
+      "first/last frame mode",
+      "duration range",
+      "cost",
+      "API/provider version"
+    ],
+    "note": "每次正式生成前从提供方当前文档或界面单独验证；未知不可猜测。Seedance 2.6 的不同字符串先分开保留。"
+  },
+  "source_versions": [
+    {
+      "url": "https://higgsfield.ai/@abdullahw/blogs/how-i-preserved-temporal-continuity-beyond-the-frame-using-only-a-prompt",
+      "archive": "library/e2648f7446e7/2026-12-21T023417+0800-154575cdd3",
+      "digest": "154575cdd3534ed72009eabda6310012c6a98fbececdddc21805507bdc7985d3"
+    },
+    {
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/13-animated-short-films-here-s-how-we-prompted-every-shot",
+      "archive": "library/184b79db463a/2026-12-21T023127+0800-2351415f6b",
+      "digest": "2351415f6bbe3ad06eff50e74a55f3b7381a79abc381f8fac71d93435bbae238"
+    },
+    {
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/build-a-brand-marketing-package-with-ai-from-logo-to-product-ads",
+      "archive": "library/69c37ffe2fea/2026-12-21T023346+0800-266e0e4def",
+      "digest": "266e0e4defcdf35c6bd467a6c60b2b6e1f35e2a394ba4c07e359d6c247fc61b8"
+    },
+    {
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+      "archive": "library/ccc17e4ac6d8/2026-12-21T023026+0800-c96deefc69",
+      "digest": "c96deefc69375c760e1d634ec9bcbeffcbe9cfc4897acee5dddc01923023a629"
+    },
+    {
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/gpt-astra-6-3-blender-is-the-best-way-to-make-ai-videos-full-tutorial",
+      "archive": "library/1834026b13ad/2026-12-21T023307+0800-a0abc723b0",
+      "digest": "a0abc723b025ca3f4d105d3b2463af2f8dbcb2c303aca1f3509082ed2b096d87"
+    },
+    {
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/how-to-make-an-insane-ai-short-drama-in-30-minutes",
+      "archive": "library/7998c93b2507/2026-12-21T023126+0800-0ca76dba0b",
+      "digest": "0ca76dba0bbbcaebb97aa9918d9c527ed5d18fa5381d3272bf4600541248ae5e"
+    },
+    {
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/how-to-make-anime-with-higgsfield-anime-studio",
+      "archive": "library/e27bd0eba921/2026-12-21T023224+0800-1c61ac2d15",
+      "digest": "1c61ac2d157a4f1be199b9cd784e8b42184711fdfff99798ff25dc2271b1c635"
+    },
+    {
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/is-metas-new-ai-model-a-game-changer-muse-video-2",
+      "archive": "library/268c8235e723/2026-12-21T023255+0800-c975fef594",
+      "digest": "c975fef5944b162e62093e3b44fb9b17e6bd3d6dbb8a5e21f60e6bbe81c363f1"
+    },
+    {
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/itokiri-every-final-prompt-behind-our-kling-4-5-anime",
+      "archive": "library/d6c1fc74e560/2026-12-21T023026+0800-74dbe3eed9",
+      "digest": "74dbe3eed97578fac359ade03218e084b731083708f264fb92a690a48280b95d"
+    },
+    {
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/why-your-ai-videos-don-t-look-real-3-mistakes-and-one-skill-to-fix-them",
+      "archive": "library/25c583209bbf/2026-12-21T023326+0800-bdfe813272",
+      "digest": "bdfe8132720300218253b83c587090a95aed20dff68d1baab0cbf6ecc4368ef5"
+    },
+    {
+      "url": "https://higgsfield.ai/@aestivex/blogs/how-i-built-a-26-second-magical-realism-short-from-references-not-luck-the-blue-hour-candy-machine-pipeline",
+      "archive": "library/a4f11c686506/2026-12-21T023430+0800-0ff55e66a0",
+      "digest": "0ff55e66a02bb26ea09e5eb8832ce676861eea8e9c7d42887a6fa5ee87e66203"
+    },
+    {
+      "url": "https://higgsfield.ai/@agrooo/blogs/how-i-made-origami-pop-with-kling-4-5",
+      "archive": "library/62de5e73daad/2026-12-21T023309+0800-eaa252a7c6",
+      "digest": "eaa252a7c6ace18fde8a6c336b3cfb17a13051af31023fdb50ebd7af6863718e"
+    },
+    {
+      "url": "https://higgsfield.ai/@aikwartiertje/blogs/he-asked-santa-for-just-one-thing-his-army-dad-back-for-x-mas",
+      "archive": "library/6a38180f91da/2026-12-21T023732+0800-4416891b59",
+      "digest": "4416891b59c36b77b9f81100a86aabda18c281e16c30cc10761e17e255932d34"
+    },
+    {
+      "url": "https://higgsfield.ai/@aminprod/blogs/one-boy-one-dragon-and-31-credits-how-i-made-the-last-ember",
+      "archive": "library/577cbbbd03e8/2026-12-21T023717+0800-304545d7d5",
+      "digest": "304545d7d51bd2e484c263f765aaff66477e50be9962f809d67512d4af336419"
+    },
+    {
+      "url": "https://higgsfield.ai/@blessedkina/blogs/beyond-the-ai-look",
+      "archive": "library/debd0165542d/2026-12-21T023522+0800-711999e076",
+      "digest": "711999e076cded19c7cc0459974ed42b2d2314945068aa3892d9f11883993da4"
+    },
+    {
+      "url": "https://higgsfield.ai/@brosgamer/blogs/meus-projetos",
+      "archive": "library/a5334cc5e62c/2026-12-21T023913+0800-6094e7175e",
+      "digest": "6094e7175e522c254eb05835f4def20c2ee304baf614d545c3b7423de13fcb59"
+    },
+    {
+      "url": "https://higgsfield.ai/@brunobenetti/blogs/corre-ai-commercial-seedance-2-6-every-prompt",
+      "archive": "library/967dc1297dfa/2026-12-21T023700+0800-3b15668337",
+      "digest": "3b15668337710b8e3fb131b06915cea0519e6c162d66ebc59570df6d33b3d383"
+    },
+    {
+      "url": "https://higgsfield.ai/@brunobenetti/blogs/moving-day-anime-studio-45-second-anime-every-prompt",
+      "archive": "library/2b4f2c70fb34/2026-12-21T023435+0800-dbaf4d8cf0",
+      "digest": "dbaf4d8cf0491cbd1d175aef2cb0e7798441212e16773e2bf07b47e3c51cae3e"
+    },
+    {
+      "url": "https://higgsfield.ai/@chamadegui/blogs/muse-video-2-a-ia-mais-criativa-do-mercado-guia-completo-30-prompts",
+      "archive": "library/503884fb539e/2026-12-21T023251+0800-c52b7c6e24",
+      "digest": "c52b7c6e24d7d9215c8fec80847f3ea61c9fb0e47b5cbe9b79e323dfa457783f"
+    },
+    {
+      "url": "https://higgsfield.ai/@chaseai/blogs/forget-blender-threejs-claude-is-the-new-ai-video-meta",
+      "archive": "library/5f31da6d49b2/2026-12-21T023447+0800-38fb5b1de0",
+      "digest": "38fb5b1de0f874479494eccb0d968c954cafbd272660150556bfd32e7eee3528"
+    },
+    {
+      "url": "https://higgsfield.ai/@cicino1919/blogs/c-mo-crear-tu-primera-animaci-n-con-higgsfield-kling-4-5",
+      "archive": "library/46a909eb3b34/2026-12-21T023047+0800-e6a5fea98d",
+      "digest": "e6a5fea98d364052cdeb69a5f01e3d12f164b61794784ee2a88e1dd5b25d9fe8"
+    },
+    {
+      "url": "https://higgsfield.ai/@cicino1919/blogs/how-to-make-any-animation-with-higgsfield-kling-4-5",
+      "archive": "library/5ff44656f392/2026-12-21T022238+0800-8ff7dbeb63",
+      "digest": "8ff7dbeb63a3472406e191006742496630dbe6b2265a39f82b670a20eba33a71"
+    },
+    {
+      "url": "https://higgsfield.ai/@cicino1919/blogs/so-erstellst-du-deine-erste-animation-mit-higgsfield-kling-4-5",
+      "archive": "library/70d4a76b0c84/2026-12-21T023110+0800-73599aecd6",
+      "digest": "73599aecd63a1f264c28e3c09b004b43da110748b0c623c3d80a316763dfe16e"
+    },
+    {
+      "url": "https://higgsfield.ai/@crowey/blogs/the-last-talisman-sakuga-anime-kling-4-5-reference-mode",
+      "archive": "library/af8637a66dc6/2026-12-21T023905+0800-73500d4c01",
+      "digest": "73500d4c018d645d5305b5a23c227d50603c2ba7ce29e9c335f5cf512c81476e"
+    },
+    {
+      "url": "https://higgsfield.ai/@curtisgray/blogs/why-your-ai-film-feels-like-a-slideshow-and-the-two-words-that-fix-it",
+      "archive": "library/cb2fa25ca5c2/2026-12-21T023353+0800-87cdb270bf",
+      "digest": "87cdb270bfbbb92083aa32f36505cc50c7043ef227db50fa9449f92c5b424dd8"
+    },
+    {
+      "url": "https://higgsfield.ai/@curtisgray/blogs/why-your-plot-twist-isn-t-working-how-to-fix-it-free-claude-skill",
+      "archive": "library/b9c1a7c1539e/2026-12-21T023231+0800-6e273b9efb",
+      "digest": "6e273b9efb7def19bb50e20a4f7c4676de93287259405d6793f3f245f723877e"
+    },
+    {
+      "url": "https://higgsfield.ai/@dash_directed/blogs/be-the-main-character",
+      "archive": "library/88896e279831/2026-12-21T023658+0800-2cddc4d47e",
+      "digest": "2cddc4d47ece9c8c8a2a50362c868512cf8037a20ec311ba048e86e2b5f2c7d6"
+    },
+    {
+      "url": "https://higgsfield.ai/@dash_directed/blogs/kling-4-5-preview-prompt-guide",
+      "archive": "library/c4576e72a46a/2026-12-21T023132+0800-e1f18ee46c",
+      "digest": "e1f18ee46c8c7cbf7c01ad6ceba16e6ac3a46fac107f8266fdfa043109d49b1a"
+    },
+    {
+      "url": "https://higgsfield.ai/@dash_directed/blogs/look-perfect-with-muse-video-2",
+      "archive": "library/43f3493ad25f/2026-12-21T023339+0800-1edb731cb0",
+      "digest": "1edb731cb076d299d1e41509bd49950f202de3636ce8386815898ff868e179c0"
+    },
+    {
+      "url": "https://higgsfield.ai/@dash_directed/blogs/teleport-yourself-everywhere",
+      "archive": "library/46573f798cb0/2026-12-21T023305+0800-a9c10dfb32",
+      "digest": "a9c10dfb327962f21762bc3608868e76648d9d3479865ce3f31cfd40fdcfb48c"
+    },
+    {
+      "url": "https://higgsfield.ai/@david_dewinter/blogs/how-to-make-your-first-ai-video-with-claude",
+      "archive": "library/1e28e22cb662/2026-12-21T023335+0800-cf8c088ca4",
+      "digest": "cf8c088ca4e9a6bf91ec25132cf15cc3cb09c511c1d58695a99e98ef43ef4427"
+    },
+    {
+      "url": "https://higgsfield.ai/@davidho/blogs/make-your-own-ai-anime-in-5-minutes-the-workflow",
+      "archive": "library/e1cb66af7e02/2026-12-21T023649+0800-d06c0464c4",
+      "digest": "d06c0464c4e203efd33c7059bfb898092cbd6b8187a5e041db138fd82e818f28"
+    },
+    {
+      "url": "https://higgsfield.ai/@davidho/blogs/meta-just-changed-ai-ads-3-ways-to-build-a-creative-service",
+      "archive": "library/d50b20b42121/2026-12-21T023335+0800-cf3011a6a8",
+      "digest": "cf3011a6a83a80d1d240d3c2b17082ae8c848abd0dcb2c947d963ede165c6b57"
+    },
+    {
+      "url": "https://higgsfield.ai/@designer0/blogs/making-maam",
+      "archive": "library/2e20b43a558f/2026-12-21T023648+0800-d77a539200",
+      "digest": "d77a53920060e499ea09102e238fd186bee54420f49d5515e5fd4bff36b53746"
+    },
+    {
+      "url": "https://higgsfield.ai/@dosymzhan/blogs/muse-image-2-on-higgsfield-100-film-locations-from-five-reference-frames",
+      "archive": "library/bcaa56760364/2026-12-21T023405+0800-304dcaa38e",
+      "digest": "304dcaa38ebe918f2ad04b873f17ea762757ee70efecd4bb3ab796ddcc8d3696"
+    },
+    {
+      "url": "https://higgsfield.ai/@drawingbear_beta/blogs/how-to-make-ai-product-commercials-in-under-10-minutes-muse-video-2-0-chatgpt",
+      "archive": "library/7a96bc097609/2026-12-21T023329+0800-15c0e04e58",
+      "digest": "15c0e04e5853cf622bd0579be13a861c7cf8d4c65d09e91ecacd5fb7a47cf845"
+    },
+    {
+      "url": "https://higgsfield.ai/@drawingbear_beta/blogs/my-kling-4-5-ai-animation-workflow-prompts",
+      "archive": "library/c4e977a3bbc3/2026-12-21T023059+0800-e1352c28ff",
+      "digest": "e1352c28ff6b74b0224b756fef0f28a6cfcbaef271016e2389b7ecbc7a8af429"
+    },
+    {
+      "url": "https://higgsfield.ai/@dreamfield/blogs/did-the-camera-move-two-happywan-tests-with-one-chair",
+      "archive": "library/b6ace013b6bb/2026-12-21T023310+0800-dcc45e73e6",
+      "digest": "dcc45e73e6c7fb750859da7ed0623299fbcbaf94ff37bd9f5c7185d838d4cf52"
+    },
+    {
+      "url": "https://higgsfield.ai/@dreamfield/blogs/keeping-one-face-consistent-from-portrait-to-motion",
+      "archive": "library/081f15bf7761/2026-12-21T023232+0800-4a4941e3ee",
+      "digest": "4a4941e3eef3a855023f11438d53c7d71a620137752b6451f3318a1b0717a2db"
+    },
+    {
+      "url": "https://higgsfield.ai/@dreamfield/blogs/two-faces-one-valley-building-a-five-second-scene-in-happywan",
+      "archive": "library/8ed99d9f1c4a/2026-12-21T023659+0800-4bbd14919e",
+      "digest": "4bbd14919ed43e20e0920dadbfae42c4027da2d53736d1d98921b966a5d83fda"
+    },
+    {
+      "url": "https://higgsfield.ai/@dyyhoangaiker/blogs/is-kling-4-5-the-best-model-for-anime-8-text-to-video-tests-with-every-prompt",
+      "archive": "library/8a415f398b5e/2026-12-21T023119+0800-5bb4c0b8d0",
+      "digest": "5bb4c0b8d0c9519cd12b76c7c5cbfa02eb88b6267dcafb1592498b017fead4bc"
+    },
+    {
+      "url": "https://higgsfield.ai/@fatkhulife/blogs/anime-boxer-fight-kling-prompt",
+      "archive": "library/37156b148343/2026-12-21T023525+0800-afc14e9b6b",
+      "digest": "afc14e9b6bfa32930ad89b8bf03a47e8368727008b8372c2343b3a9e5aefd6fd"
+    },
+    {
+      "url": "https://higgsfield.ai/@fishfishff/blogs/i-made-a-45-second-anime-duel-in-one-kling-4-5-prompt-prompt-inside",
+      "archive": "library/db4c3c59e072/2026-12-21T023927+0800-72b8b404f8",
+      "digest": "72b8b404f8c8eb6d66b4ac851d56413325cf2f54ec9c4938b58d4420746a8994"
+    },
+    {
+      "url": "https://higgsfield.ai/@flow_creative_123/blogs/how-to-make-better-ai-videos-without-wasting-your-credits-mcp",
+      "archive": "library/c571f7517e14/2026-12-21T023350+0800-b9f1381ba1",
+      "digest": "b9f1381ba15186c45585ebfb937ce360f9e3e4b801f1dc7d012e86a17e12ecb7"
+    },
+    {
+      "url": "https://higgsfield.ai/@ginjinrapid/blogs/camera-skill-free-ai-directing-toolkit",
+      "archive": "library/77862b46c0a9/2026-12-21T023454+0800-c5b61b4837",
+      "digest": "c5b61b483769c3dca88db5f00e551531392d7a807cc4cf4a33bbe3198015f420"
+    },
+    {
+      "url": "https://higgsfield.ai/@graphicchamp/blogs/bodycam-look-ai-footage",
+      "archive": "library/1b92d6e87ccd/2026-12-21T023725+0800-84c439bf79",
+      "digest": "84c439bf793aa62576898a5716565cceb3200dcc6161e11284890d3c2b219e75"
+    },
+    {
+      "url": "https://higgsfield.ai/@gvsser/blogs/subway-fight-every-prompt-behind-my-15-second-kling-4-5-anime-fight",
+      "archive": "library/57033debff99/2026-12-21T023232+0800-6664637f88",
+      "digest": "6664637f88922ccc3a80e2bcb3eda1988f1f2ca77b439093817e00f8c24ef616"
+    },
+    {
+      "url": "https://higgsfield.ai/@hamzz_creatives/blogs/the-iceman-night",
+      "archive": "library/e27379ff2a87/2026-12-21T023535+0800-dfdb6cea7f",
+      "digest": "dfdb6cea7f30a5afbde62b9fa6c4e44dfba2298c2fae3aee4f360502ebe50ad6"
+    },
+    {
+      "url": "https://higgsfield.ai/@higgsfield.studio/blogs/ai-animation-tutorial-full-scene-breakdown",
+      "archive": "library/49d1c1e8bed3/2026-12-21T023330+0800-2ffefd868b",
+      "digest": "2ffefd868b226e70c2dc618191ee92fbae36477d0c5d289f8dd58f62e1f912b9"
+    },
+    {
+      "url": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-save-ai-credits-on-animation",
+      "archive": "library/bc2214f82d26/2026-12-21T023359+0800-fc0c5a907a",
+      "digest": "fc0c5a907a121c959fa7c13d660f012e8a0e853965cabccf30a23ad95367e123"
+    },
+    {
+      "url": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-anime-claude",
+      "archive": "library/801f87460f66/2026-12-21T023101+0800-00b39ec2ed",
+      "digest": "00b39ec2ed1c1c348eeff59f77e630a20ff108bf4562b4fd5e37d25aaa0b09bb"
+    },
+    {
+      "url": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-animation",
+      "archive": "library/8d024b5a726a/2026-12-21T021650+0800-1e1dcdf041",
+      "digest": "1e1dcdf0416cc4440d2163439a1dc0f1088ef410a4cefb075a794617a6121ff3"
+    },
+    {
+      "url": "https://higgsfield.ai/@higgsfield.studio/blogs/meta-s-new-ai-video-model-8-animation-tests",
+      "archive": "library/3066299e372a/2026-12-21T023318+0800-926f8367bb",
+      "digest": "926f8367bb3613cc2f0c525340bb092b5131b8da64dea18004f17d7414348f67"
+    },
+    {
+      "url": "https://higgsfield.ai/@higgsfield.studio/blogs/put-yourself-into-a-comic-page-muse-image-2-is-now-on-higgsfield",
+      "archive": "library/392fab506ead/2026-12-21T023458+0800-9e1915eddc",
+      "digest": "9e1915eddc5cf9904b395e0de8057457c9339b9e67ef6eae31865dea06143c72"
+    },
+    {
+      "url": "https://higgsfield.ai/@impressionistcake1557/blogs/how-i-made-pika-don-a-90-second-hand-drawn-anime-drama-with-kling-4-5",
+      "archive": "library/eac8aceaeed8/2026-12-21T023344+0800-34a06347f0",
+      "digest": "34a06347f0d3c784f6b57d24911ac30fab68db8316ec789dd13d1bb7b075f4b2"
+    },
+    {
+      "url": "https://higgsfield.ai/@imsemoo294/blogs/the-last-stitch-kling-4-5-train-continuity",
+      "archive": "library/5a446f579505/2026-12-21T023352+0800-52adbf4edc",
+      "digest": "52adbf4edc6b8dad53d587d4eeddde98b9baae6fafc34bdd8bf5cd1b550b19bd"
+    },
+    {
+      "url": "https://higgsfield.ai/@jawidiqbalanwar/blogs/laptop-struggling-with-blender-how-i-planned-shots-with-chatgpt-on-my-phone",
+      "archive": "library/f87e5a16cf6e/2026-12-21T023139+0800-dc7241295e",
+      "digest": "dc7241295e7932d0d70b08c28dc64531968557acb56fd60e866cce73f6297ac5"
+    },
+    {
+      "url": "https://higgsfield.ai/@jehred1990/blogs/gaisekai-how-i-made-an-87-second-anime-trailer-with-a-story-and-what-it-cost",
+      "archive": "library/d38d338b6aac/2026-12-21T023246+0800-f73a1e4e1d",
+      "digest": "f73a1e4e1d7667d22bfe4d4cc4b168749b5729e99b6f1bb0592ac2ddb7bf3780"
+    },
+    {
+      "url": "https://higgsfield.ai/@junoaven/blogs/the-kling-4-5-fight-prompt-how-i-got-a-broken-fight-to-work",
+      "archive": "library/f284460f8807/2026-12-21T023737+0800-0fd84f924b",
+      "digest": "0fd84f924ba28a38473c8fae979616d46cd925fd416885b3102f43caf0a33ad8"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/anime-studio-how-to-make-your-own-anime-with-one-prompt",
+      "archive": "library/7aa00ea64f21/2026-12-21T023033+0800-3f8d651d6e",
+      "digest": "3f8d651d6edc3294c6412570f2438ceee4934ab1067e3f304c10e389811f2ea5"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/anime-studio-i-m-a-courier-in-an-anime",
+      "archive": "library/d0580d37a7dd/2026-12-21T023026+0800-7609d58226",
+      "digest": "7609d5822605ebbe2df4b10a02a4e05a586e213c9e2cd4c767df585b47c43954"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/childhood-games",
+      "archive": "library/e7c81663962f/2026-12-21T023732+0800-0189f8f453",
+      "digest": "0189f8f4532716b55b267c4d8a34fbd04047ffc97043ed07d421e678c8f0a9f6"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/fruit-ninja",
+      "archive": "library/7e021ca94c34/2026-12-21T023721+0800-bc107830d6",
+      "digest": "bc107830d65af1d8b5dcce3271b231695419f4d51e084f319c0c6a2668de4353"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-become-a-fruit-ninja",
+      "archive": "library/ba2784ef5cb6/2026-12-21T023406+0800-f076d8954f",
+      "digest": "f076d8954fed388b3816aee5cab00f98e5f3a3dc0fd6bd552bf372e07029ab98"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-bring-cartoon-characters-into-your-real-life-with-happywan-4k",
+      "archive": "library/694160f7c5fb/2026-12-21T023112+0800-aea6795b14",
+      "digest": "aea6795b1440ba1304afd536720af74cb7bbe250891b4bef232dd82cc0819de7"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-make-a-pokemon-ai-video-with-kling-4-5-full-workflow",
+      "archive": "library/17ff01ea72d8/2026-12-21T023225+0800-c128e0f855",
+      "digest": "c128e0f8558cc4d0307241c98fe1e84038ac03a84d818b9ac7e8b2d01b83eec2"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-make-an-anime-version-of-yourself",
+      "archive": "library/4a104023c67b/2026-12-21T023730+0800-c76518a071",
+      "digest": "c76518a07163575a03a346a0ba14a6976b985ec3cc537afa43d46bc8c704a240"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-make-realistic-ai-films-dinosaurs-in-new-york",
+      "archive": "library/1457f6352f5c/2026-12-21T023742+0800-d6c8826e67",
+      "digest": "d6c8826e6758dfc0f0c8d5f89cbe552b427f04140de491ab8c93e37e46995d8e"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-put-yourself-inside-your-favorite-childhood-games",
+      "archive": "library/144b3213dd60/2026-12-21T023706+0800-9761f5d491",
+      "digest": "9761f5d491eb030fa80da13f8cd99939d5f8874009dacafd8efde14f4ad7a9a0"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-star-in-your-own-anime-with-kling-4-5",
+      "archive": "library/cb9e854dacdd/2026-12-21T023418+0800-f094f864c7",
+      "digest": "f094f864c799951f8cf0a4bb538d9e9b01391165f0ffdd46829d5d06354b8c6c"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-step-through-a-door-into-your-dreams-with-muse-video-2-0",
+      "archive": "library/67ea99bae047/2026-12-21T023416+0800-16a9861da5",
+      "digest": "16a9861da5c5d373196bc2d3a8e56ce9957f1ed2482a4b5d0e1f2808e1a0d050"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-wake-up-in-an-anime-an-action-movie-and-a-noir-film-with-happywan-4k",
+      "archive": "library/3c10f692382a/2026-12-21T023654+0800-a92130f575",
+      "digest": "a92130f57586444c303fcaeaf405dfaf5b1101d0fcc9bd2cc6f510414c1bb687"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/kaye-in-an-anime",
+      "archive": "library/3ac801b1ab06/2026-12-21T023529+0800-58ea4303ac",
+      "digest": "58ea4303acb0d355d21c05977bff5cb4644cc5e90a6a641278b29941fd532dc7"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/kaye-in-naruto",
+      "archive": "library/7568f21e754c/2026-12-21T023703+0800-2e4bd55474",
+      "digest": "2e4bd55474229fcbc0894c8e5cac391b6b237def6d20ae372e9b3438e9b0b06c"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/kaye-is-a-movie-director",
+      "archive": "library/20e21a88e57a/2026-12-21T023123+0800-d2fde78e7a",
+      "digest": "d2fde78e7a2c59d5073e4adec2172d9caa0776dda217766733dc9cc132ee58d4"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/kaye-is-stuck-in-a-loop",
+      "archive": "library/16a42926a4ca/2026-12-21T023654+0800-9b3fd3f1fd",
+      "digest": "9b3fd3f1fd936fd420230c38663ca167bd06d8b5bbbab32c89aeedca70cc5bdb"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/kling-4-5-anime-in-real-life-how-to-meet-a-giant-pikachu-in-tokyo",
+      "archive": "library/ef36096b12e6/2026-12-21T023243+0800-1a6ff9942c",
+      "digest": "1a6ff9942cf174271bfd2eba290f4ca052893ef419abf7142e45182abaad3d2a"
+    },
+    {
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/nostalgic-cartoons",
+      "archive": "library/428724b85518/2026-12-21T023348+0800-1b8a42f93a",
+      "digest": "1b8a42f93a57376db749eab55119a07e6cfdafdeffbb6ac8fd8ca19de77e9994"
+    },
+    {
+      "url": "https://higgsfield.ai/@kentdhani/blogs/kling-4-5-manga-fight-my-workflow-and-prompts",
+      "archive": "library/f4a72efdda14/2026-12-21T023103+0800-07b9f62f56",
+      "digest": "07b9f62f56fc6cb97cd4543ce2e85411d857c1247d1131a7df9cf42dccd0df9f"
+    },
+    {
+      "url": "https://higgsfield.ai/@kentdhani/blogs/seedance-2-6-prompt-template-guideline",
+      "archive": "library/a7d834374f2c/2026-12-21T023423+0800-524493f711",
+      "digest": "524493f711846a3abc6a8c025ddbb47add06d31a2ebf1ef52cd73d8faf3eb8cb"
+    },
+    {
+      "url": "https://higgsfield.ai/@kentdhani/blogs/the-muse-video-2-prompt-guide",
+      "archive": "library/ceef5ed7a603/2026-12-21T023343+0800-e32ddb2d14",
+      "digest": "e32ddb2d14bc307d700f19be6f02ea7791e7af07d903fc1632ae010d3ac1c728"
+    },
+    {
+      "url": "https://higgsfield.ai/@kiwuuu/blogs/wow-in-real-life-with-my-son",
+      "archive": "library/017e698739b5/2026-12-21T023912+0800-941ac8c9f5",
+      "digest": "941ac8c9f5e04fc49da15f07bd86dd0073e13c2e3d62febf17d5cf6793544da4"
+    },
+    {
+      "url": "https://higgsfield.ai/@kyleslyf/blogs/how-to-build-an-animated-agency-website-with-claude-and-higgsfield",
+      "archive": "library/2b6d302550cd/2026-12-21T023644+0800-a75be8226c",
+      "digest": "a75be8226c9e281523de5bd01f0161b705044dc5b22633362f439dbe214ed757"
+    },
+    {
+      "url": "https://higgsfield.ai/@leopark/blogs/six-signals-and-one-ensemble-spending-my-last-credits-on-beaconwatch",
+      "archive": "library/3bea8869cc6c/2026-12-21T023738+0800-37aedecfad",
+      "digest": "37aedecfad5936c3396836921d84811fce1977fed05c883cadca02833b906e29"
+    },
+    {
+      "url": "https://higgsfield.ai/@lmks/blogs/the-fold-guide",
+      "archive": "library/0a0f89e24675/2026-12-21T023220+0800-7ccf7f31ce",
+      "digest": "7ccf7f31ce1bab7b11b62e733ba72da4370b1f1a3636978bfc997753726e1ef6"
+    },
+    {
+      "url": "https://higgsfield.ai/@lmks/blogs/the-fold-skill",
+      "archive": "library/6c1ea513c996/2026-12-21T023410+0800-da42af01a4",
+      "digest": "da42af01a4f984020efeb4776ad93a49053c1886384fa01a4fa852f5638aeac8"
+    },
+    {
+      "url": "https://higgsfield.ai/@mat_consultinglab/blogs/higgsfield-ai-filmmaking-pipeline-the-masterclass-breakdown",
+      "archive": "library/f9b38219a7c3/2026-12-21T023054+0800-e3459d7573",
+      "digest": "e3459d75737f1a3a36260fa2801998954a8ed4238bd6b5cd27bbe1e1b9b7b02b"
+    },
+    {
+      "url": "https://higgsfield.ai/@metarynth/blogs/the-last-flower-how-i-made-a-robot-feel-human-in-10-seconds",
+      "archive": "library/c4514cb43ac4/2026-12-21T023418+0800-afc98d1125",
+      "digest": "afc98d11256be828ccb51ca65f89442275692655a4551ab8c7033bc690bf8152"
+    },
+    {
+      "url": "https://higgsfield.ai/@mgurayd34/blogs/how-i-created-cinematic-ai-visuals-for-0",
+      "archive": "library/b0a545b63407/2026-12-21T023357+0800-ba396bbe5f",
+      "digest": "ba396bbe5f3fa7d8b33045094b5dd08c566927ebbb2c03faf7100cd54b8c40d0"
+    },
+    {
+      "url": "https://higgsfield.ai/@mgurayd34/blogs/how-i-made-a-45-second-cinematic-ai-film-for-0",
+      "archive": "library/f3971c4b0a29/2026-12-21T023845+0800-f5c86d73a2",
+      "digest": "f5c86d73a2ff8fd9e959c0325fdc50c30011c5c5685390d93cb7218e86e6adda"
+    },
+    {
+      "url": "https://higgsfield.ai/@mgurayd34/blogs/i-completed-higgsfield-academy-it-was-easier-than-i-expected",
+      "archive": "library/a9698500227b/2026-12-21T023232+0800-7904aba7de",
+      "digest": "7904aba7def10142f9ad971f0051922937c8ee596eaf5450a07e21d700708d0e"
+    },
+    {
+      "url": "https://higgsfield.ai/@mgurayd34/blogs/one-image-9-cinematic-shots-how-i-maintained-character-consistency-with-nano-banana",
+      "archive": "library/78a54e265115/2026-12-21T023105+0800-de3e73d444",
+      "digest": "de3e73d444a7d398be7008aeb8474699ca89b882782db6bf1d4d9934ea47c82a"
+    },
+    {
+      "url": "https://higgsfield.ai/@mrmiro/blogs/how-to-make-ai-videos-with-muse-video-2-2-free-chatgpt-skills-that-save-your-credits",
+      "archive": "library/99faf29bca41/2026-12-21T023217+0800-fd6c6c0d88",
+      "digest": "fd6c6c0d88da6b6502f119d6315b64449612006bd1a7025e48be125865c36bf6"
+    },
+    {
+      "url": "https://higgsfield.ai/@muhidmedia/blogs/how-i-kept-a-30-second-magi-2-scene-in-one-room",
+      "archive": "library/20ae6475508d/2026-12-21T023528+0800-e1a41ef248",
+      "digest": "e1a41ef248da28a47786571f289c9fe135781a8dcebab7bfc7f49425cf2ac30a"
+    },
+    {
+      "url": "https://higgsfield.ai/@muhidmedia/blogs/one-character-three-views-one-look",
+      "archive": "library/56f8a28b2f43/2026-12-21T023522+0800-dee0441018",
+      "digest": "dee0441018421e09bd2178a352d232378661f3465ba1deeec0090d42af878079"
+    },
+    {
+      "url": "https://higgsfield.ai/@okihiro/blogs/i-made-a-46-second-anime-where-the-world-shifts-from-green-to-gold-to-red-with-kling-4-5-preview",
+      "archive": "library/01d7efefbbba/2026-12-21T023936+0800-d9b98cecbf",
+      "digest": "d9b98cecbf0f3b8dc667eb305cfb5e0892f3fb2c49ad35df8dc3f6ba44f82701"
+    },
+    {
+      "url": "https://higgsfield.ai/@orwaalnoaimi/blogs/how-i-turned-sales-experience-into-stories-with-higgsfield",
+      "archive": "library/be8c72d783b2/2026-12-21T023427+0800-5839be1a6b",
+      "digest": "5839be1a6b95b0b201ab3b579eecaa74d5655dc9acb20b602c1b88ef3841160d"
+    },
+    {
+      "url": "https://higgsfield.ai/@otakuu7/blogs/animations-prompts",
+      "archive": "library/aa639042ae99/2026-12-21T023321+0800-a334b3c658",
+      "digest": "a334b3c658e4a6a7c5f99013e11ea144a48d6393a4ddc5bde3ee63c3a678afb7"
+    },
+    {
+      "url": "https://higgsfield.ai/@otguiraof/blogs/be-careful-what-you-wish-for",
+      "archive": "library/107d8f9f4f7c/2026-12-21T023834+0800-6f9c2e4956",
+      "digest": "6f9c2e495608b88b9699d8e6515ec0607b23509df783538fa9da5fa8f9a7cf64"
+    },
+    {
+      "url": "https://higgsfield.ai/@paintingbear1812/blogs/the-future-of-ai-video-creation",
+      "archive": "library/451ca227a2f5/2026-12-21T023327+0800-e93cf2fb81",
+      "digest": "e93cf2fb818934c40fe0342ccd029149bd703526ec868dbe57d8622f861eddca"
+    },
+    {
+      "url": "https://higgsfield.ai/@quentiniai/blogs/freellmapi-claude-code",
+      "archive": "library/780c6bb1a008/2026-12-21T023515+0800-03f45fbdc7",
+      "digest": "03f45fbdc7625a6655238e9246a4427f24fd7f07e96463ddeaa95ea2d0028e22"
+    },
+    {
+      "url": "https://higgsfield.ai/@rozaliyaka/blogs/one-button-pixels-turn-real",
+      "archive": "library/935042789b3f/2026-12-21T023209+0800-bb1fde6f2f",
+      "digest": "bb1fde6f2f8a18e2f1036bfc8b089e68d3f6bad57dc088295dc0d5e55e10901c"
+    },
+    {
+      "url": "https://higgsfield.ai/@rubenslightning_mvp/blogs/how-i-turned-a-calendar-into-a-sunrise-in-one-10-second-shot",
+      "archive": "library/3179fd1a8ff2/2026-12-21T023046+0800-282f0f629f",
+      "digest": "282f0f629f565d0c7abe898276837dc062becc8c80ad9df398730f9d61535d65"
+    },
+    {
+      "url": "https://higgsfield.ai/@rubyzip/blogs/put-yourself-into-the-wizarding-world-with-ai",
+      "archive": "library/ed13159966e2/2026-12-21T023735+0800-80fc1e4d01",
+      "digest": "80fc1e4d015dca99484acdba8d3542a79d77a39978f86000e2636531a33322ae"
+    },
+    {
+      "url": "https://higgsfield.ai/@russodev/blogs/vera-vs-nina-an-anime-fight-in-kling-4-5-every-prompt",
+      "archive": "library/2fe5c8b59cc3/2026-12-21T023459+0800-3026933ce9",
+      "digest": "3026933ce924b9454530a8b3ffeccb6a451653400fa3e57bd9aeb8adc06b8429"
+    },
+    {
+      "url": "https://higgsfield.ai/@sadiesfaction/blogs/confetti",
+      "archive": "library/0b11d8b5aadb/2026-12-21T023507+0800-59e9447120",
+      "digest": "59e9447120a91f3e6896a81c17688ed675a2d59ae98ad3bb2ba7dbe5f4c25a9a"
+    },
+    {
+      "url": "https://higgsfield.ai/@sanjii/blogs/build-a-roblox-game-in-2-hours-with-claude-every-prompt-both-skills",
+      "archive": "library/ecc80acef537/2026-12-21T023050+0800-11812d9002",
+      "digest": "11812d9002f0adc1df92e42378717f55b3da697fe2605435513f853536b244fd"
+    },
+    {
+      "url": "https://higgsfield.ai/@sanjii/blogs/how-to-make-a-faceless-3d-explainer-short-in-3-steps-every-prompt-included",
+      "archive": "library/99d40e6daeae/2026-12-21T023252+0800-5f6205555e",
+      "digest": "5f6205555edc0ac14a59ee18ee1d0e4dcca66995303a590c7c0168b47b2627b4"
+    },
+    {
+      "url": "https://higgsfield.ai/@sanjii/blogs/how-to-make-an-anime-with-ai-in-3-steps-claude-anime-studio",
+      "archive": "library/588a62905a6d/2026-12-21T023119+0800-0c2fcc9cd4",
+      "digest": "0c2fcc9cd40739cb1ed47feb85eee904de68b385727a2d309f6d511caf53885f"
+    },
+    {
+      "url": "https://higgsfield.ai/@sanjii/blogs/how-to-make-and-sell-motion-design-with-chatgpt-astra-6-3-prompt-skill",
+      "archive": "library/2ea81e8d4c46/2026-12-21T023341+0800-ac059c7fd7",
+      "digest": "ac059c7fd7d1506ce9ce0e155d10ae17d816ddf3a874ce64195782fd5c96359a"
+    },
+    {
+      "url": "https://higgsfield.ai/@sanjii/blogs/how-to-make-vox-style-animation-with-chatgpt-and-kling-4-5-full-workflow-prompt",
+      "archive": "library/dfc7313a264f/2026-12-21T023405+0800-6624d460e3",
+      "digest": "6624d460e337db62f86b43eab44c62a928bdbf789b6232e516e1b24d4e13c66a"
+    },
+    {
+      "url": "https://higgsfield.ai/@sanjii/blogs/how-to-turn-yourself-into-an-anime-with-claude-and-anime-studio-prompt-skill",
+      "archive": "library/6a107fa2a968/2026-12-21T023035+0800-60731c31f2",
+      "digest": "60731c31f2d9ecfdce3de7af6fa4757e86d21fa7064fd4e492b123a57142b9c7"
+    },
+    {
+      "url": "https://higgsfield.ai/@sanjii/blogs/i-made-a-45-second-ai-commercial-for-31-instead-of-460-full-workflow",
+      "archive": "library/9880eebaf990/2026-12-21T023650+0800-dfbee21ad1",
+      "digest": "dfbee21ad199b278f098b69611e46cec80575469d1f1d30d5df258d7fff6ccd5"
+    },
+    {
+      "url": "https://higgsfield.ai/@sanjii/blogs/i-made-a-full-anime-with-claude-and-anime-studio-brief-prompts",
+      "archive": "library/d8f05e313131/2026-12-21T023117+0800-fb0a291c1c",
+      "digest": "fb0a291c1c57c99a6610d1a8aa20f0852e879f2e22f7a4110b9bfc1dd137d42f"
+    },
+    {
+      "url": "https://higgsfield.ai/@sanjii/blogs/muse-video-2-the-reel-editing-prompt-a-whole-marketing-team-in-claude",
+      "archive": "library/a5ea36239491/2026-12-21T023029+0800-5ef8293d7c",
+      "digest": "5ef8293d7c5863022f385fe905af31579dc4f03a8ab7cf41bc0e50b42023dc23"
+    },
+    {
+      "url": "https://higgsfield.ai/@sega_cut/blogs/bob-wick-2-the-retired-sponge-hitman-wants-his-snail-back-made-in-five-happy-wan-generations",
+      "archive": "library/52c67b31e66f/2026-12-21T023411+0800-6f3be9b89b",
+      "digest": "6f3be9b89b82a50c6e7ef4769cef784dba365a1401775eeecbacc03204d3f9d3"
+    },
+    {
+      "url": "https://higgsfield.ai/@sega_cut/blogs/bob-wick-3-the-sponge-hitman-checks-into-the-continental-made-in-five-happy-wan-generations",
+      "archive": "library/c7bbd7402d31/2026-12-21T023726+0800-83d0880e61",
+      "digest": "83d0880e6123bd9216f72b9c58c463c6a236265ee062ae025e48fe193cea2d0d"
+    },
+    {
+      "url": "https://higgsfield.ai/@sega_cut/blogs/bob-wick-a-retired-sponge-hitman-gets-pulled-back-in-made-in-five-happy-wan-generations",
+      "archive": "library/44b3b452358a/2026-12-21T023541+0800-e473d39baf",
+      "digest": "e473d39baf04ec9ba04d9dfb9da9d77cb8e0e642fb4b8d535456489f55e22493"
+    },
+    {
+      "url": "https://higgsfield.ai/@sega_cut/blogs/field-of-prompts-creepy-doll-game-show-muse-video-2",
+      "archive": "library/35830b315451/2026-12-21T023540+0800-f5ac4e14bf",
+      "digest": "f5ac4e14bf797c07a338fee7134d2e8fd850ef8302e4c265af98862bc161245c"
+    },
+    {
+      "url": "https://higgsfield.ai/@sega_cut/blogs/muse-video-2-tv-formats-fighting-game-vhs",
+      "archive": "library/22b41c3f87a8/2026-12-21T023412+0800-fd40f194d6",
+      "digest": "fd40f194d6c60d6a9dc964fcc097082f0fe01930acaedbd681710e06603d67f7"
+    },
+    {
+      "url": "https://higgsfield.ai/@shewanders/blogs/xianxia-world",
+      "archive": "library/880094190e41/2026-12-21T023435+0800-a17d4ab17f",
+      "digest": "a17d4ab17f7da035e91fffcf1e7debfa9688bf273d95dfbe288ad68ef724d351"
+    },
+    {
+      "url": "https://higgsfield.ai/@shion_movie_creator/blogs/night-en",
+      "archive": "library/8856f26ac7a4/2026-12-21T023303+0800-c3379366f0",
+      "digest": "c3379366f0e3cdc3d59ab925abdcec4f67f35d5e6c7ebb73c6b9a843c8bb6f3f"
+    },
+    {
+      "url": "https://higgsfield.ai/@sia/blogs/animate-a-portrait-with-blender-and-happy-wan",
+      "archive": "library/18520c1115c0/2026-12-21T023455+0800-a0a9eff39d",
+      "digest": "a0a9eff39d0bfd26f7cdbaa564b3b50d94328a4e13ce8a00fd3584a0f80e3dd2"
+    },
+    {
+      "url": "https://higgsfield.ai/@sia/blogs/make-gravity-duel-with-kling-4-5",
+      "archive": "library/90be5ebd23ef/2026-12-21T023401+0800-caccc2fa46",
+      "digest": "caccc2fa4632989470617c754a41a189b24d35d49fedc874e5868f3fd39e5122"
+    },
+    {
+      "url": "https://higgsfield.ai/@sia/blogs/turn-a-family-photo-into-an-anime-squad-with-isekai",
+      "archive": "library/16d6dee4dd41/2026-12-21T023243+0800-f2d2bd9ec5",
+      "digest": "f2d2bd9ec58d23b741ba18c7232957018091eed764125b17da7e312a24e40ccd"
+    },
+    {
+      "url": "https://higgsfield.ai/@simonhoiberg/blogs/how-i-turned-claude-code-into-an-ad-agency-for-feedhive",
+      "archive": "library/8266d9139c58/2026-12-21T023316+0800-53335b9cf6",
+      "digest": "53335b9cf607044ad7532311df7eadae75c833ba89879938a656f1ef4b42cb2c"
+    },
+    {
+      "url": "https://higgsfield.ai/@simonscrapes/blogs/claude-and-muse-video-upgrade-with-higgsfield-13-use-cases",
+      "archive": "library/b2684385377d/2026-12-21T023724+0800-0003d2aa7c",
+      "digest": "0003d2aa7cd2b83cc8a2692264d3b0f8399be381164f1534b9b2e7e6f5ccc946"
+    },
+    {
+      "url": "https://higgsfield.ai/@skyzords/blogs/blocking-continuity-for-realistic-ai-video",
+      "archive": "library/718ea8df3f6b/2026-12-21T023502+0800-7a7988274a",
+      "digest": "7a7988274a071a7160ef5b84bfcbbd95bfb826c809c9dfc1158bedd14a86c2f9"
+    },
+    {
+      "url": "https://higgsfield.ai/@slowjow/blogs/muse-2-0-on-higgsfield-how-to-use-meta-s-new-image-and-video-models",
+      "archive": "library/04c3fc60f7a3/2026-12-21T023519+0800-e7837aeee6",
+      "digest": "e7837aeee6a07bb736055a4d0bb51ee9f829d6f9a2b549225d318bc273199caf"
+    },
+    {
+      "url": "https://higgsfield.ai/@spool74films/blogs/starting-from-zero-on-higgsfield-how-i-turned-two-free-video-generations-into-a-9-2-10-short-film",
+      "archive": "library/4b284881ebd7/2026-12-21T023437+0800-814d0e4693",
+      "digest": "814d0e46932fbce12d9b80e6aa597767536c5c339fe1261d0fe712c430e67537"
+    },
+    {
+      "url": "https://higgsfield.ai/@stefan_3d_ai/blogs/how-i-built-a-playable-online-mmo-with-49-billion-ai-tokens",
+      "archive": "library/81d3247974bc/2026-12-21T023225+0800-bd20973e1a",
+      "digest": "bd20973e1a1a765e10354b8faef232b6f81f515a31f71f6249ec450456d5a196"
+    },
+    {
+      "url": "https://higgsfield.ai/@tenshiyar/blogs/tenshi-vs-the-oni-the-full-prompt-structure-behind-a-45-second-kling-4-5-fight",
+      "archive": "library/2f80b17b234a/2026-12-21T023920+0800-b604e7829d",
+      "digest": "b604e7829d38b4ee1fac140edcf48971b6a91dd300981fd8e68fc5373066026c"
+    },
+    {
+      "url": "https://higgsfield.ai/@teruo-yukoyama/blogs/muse-video-2-me-coloquei-em-12-cenas-do-jornal-ao-boxe-todos-os-prompts-i-put-myself-in-12-scenes-from-news-anchor-to-boxer-all-prompts",
+      "archive": "library/0b35bad67914/2026-12-21T023318+0800-64b740cfd3",
+      "digest": "64b740cfd3f5c8a126e4232f62036fed14d0115680b8463af629210571cd9db3"
+    },
+    {
+      "url": "https://higgsfield.ai/@thedevking/blogs/how-i-built-a-roblox-dungeon-crawler-with-claude-and-higgsfield",
+      "archive": "library/67f249ea0a86/2026-12-21T023132+0800-2bf9c43bd4",
+      "digest": "2bf9c43bd4bc3654085185c6d86ca333ed188c5333261575e67cb832399dfc02"
+    },
+    {
+      "url": "https://higgsfield.ai/@themorpheus/blogs/sudo-aus-cyberlane-vom-entwurf-zum-rig",
+      "archive": "library/22dab5089c15/2026-12-21T023336+0800-91700f5cd4",
+      "digest": "91700f5cd44bff928c12bf02ae210a76a1f037f21e25a7b7615b5049c3cbe7a2"
+    },
+    {
+      "url": "https://higgsfield.ai/@thomas_lundstrom/blogs/muse-video-2-first-look-my-short-film-kaamos-every-prompt",
+      "archive": "library/61f747c90826/2026-12-21T023319+0800-bdf74cb7ea",
+      "digest": "bdf74cb7ea383ee6bedfa3a1926462eefaae98ef6f65aec0a60c9204fef5218f"
+    },
+    {
+      "url": "https://higgsfield.ai/@tikoco/blogs/how-i-built-an-11v11-football-game-in-unreal-engine-5-with-claude-and-higgsfield",
+      "archive": "library/b49f377cdec0/2026-12-21T023210+0800-fd518c47c7",
+      "digest": "fd518c47c779d3fcf28d0cbb0fd573f9444b9cbfb8af3c6bb036cdf67f1bf842"
+    },
+    {
+      "url": "https://higgsfield.ai/@trulli/blogs/how-to-make-ai-images-that-look-like-real-photos",
+      "archive": "library/4a48dd8e8df3/2026-12-21T023534+0800-14b98a060f",
+      "digest": "14b98a060f48ff12d39da539d397e5883fcd1c84520d7cd430b695d9270f30c7"
+    },
+    {
+      "url": "https://higgsfield.ai/@tudormorari/blogs/kling-4-5-is-insane-with-animations",
+      "archive": "library/45a58d0ba4e4/2026-12-21T023032+0800-f3be19abf2",
+      "digest": "f3be19abf200bb637d75ca3390ac20a1f6079adbc684f485e03ce31d1b558bc8"
+    },
+    {
+      "url": "https://higgsfield.ai/@tudormorari/blogs/the-cat-saviour",
+      "archive": "library/8c3af50fdaaa/2026-12-21T023057+0800-d12ed9efcf",
+      "digest": "d12ed9efcfb23e8181c440b398f23b1b5dc48b1ccb6f316b3b39a86809d8b850"
+    },
+    {
+      "url": "https://higgsfield.ai/@tudormorari/blogs/the-paper-nightmare",
+      "archive": "library/ee58f2db45ef/2026-12-21T023039+0800-d7782eb997",
+      "digest": "d7782eb9977869850b933dd5ec055f5b2dedc2c681a178f3082bbc052d6530ef"
+    },
+    {
+      "url": "https://higgsfield.ai/@tudormorari/blogs/the-shadow-fight",
+      "archive": "library/2162f65ac923/2026-12-21T023202+0800-fa78c731ac",
+      "digest": "fa78c731ac86dcd18172bcecaa349b6484b1333e68ab5bd494e6694766c86043"
+    },
+    {
+      "url": "https://higgsfield.ai/@ubaykors1/blogs/making-leyak-balinese-folk-horror-built-on-one-green-ring",
+      "archive": "library/19fcb58c26ed/2026-12-21T023441+0800-8ea632ca54",
+      "digest": "8ea632ca54b077e2d140b64cd395463fd0f4fc2af301836edc7e0887f80afb80"
+    },
+    {
+      "url": "https://higgsfield.ai/@unrealsensei/blogs/how-i-rebuilt-times-square-in-blender-and-unreal-engine-5-with-ai",
+      "archive": "library/e7e7c579521e/2026-12-21T023053+0800-ed9dea49a7",
+      "digest": "ed9dea49a7ab0e3d46083237d4286fc7d0e00688f97262afaf92c0f0a905a986"
+    },
+    {
+      "url": "https://higgsfield.ai/@victorian_beluga_super/blogs/bob-wick-2-the-clay-hitman-comes-for-the-boss-s-son-and-gets-a-million-dollar-bounty-made-in-five-seedance-2-5-generations",
+      "archive": "library/9197a5f91df5/2026-12-21T023426+0800-d28d6fa515",
+      "digest": "d28d6fa5157c27c4675e451a9d3715896db67fd76dd6f632589ff560a89570f7"
+    },
+    {
+      "url": "https://higgsfield.ai/@victorian_beluga_super/blogs/bob-wick-3-the-clay-sponge-hitman-checks-into-the-continental-made-in-five-happy-wan-generations",
+      "archive": "library/2dfe33bd9ad6/2026-12-21T023719+0800-b5032703d2",
+      "digest": "b5032703d216640e402dbdb4051c24f10c7bc2313e0ffbcf39794631d5f5b538"
+    },
+    {
+      "url": "https://higgsfield.ai/@victorian_beluga_super/blogs/bob-wick-5-the-clay-hitman-refuses-the-council-s-order-and-gets-betrayed-on-the-roof-made-in-five-happy-wan-generations",
+      "archive": "library/e93f5a75906f/2026-12-21T023516+0800-130ad7f7f9",
+      "digest": "130ad7f7f9d9180e6377360267e9582a03b041a22a82f63a4cc14fcda2ff8818"
+    },
+    {
+      "url": "https://higgsfield.ai/@yas1ne/blogs/micho-my-guardian",
+      "archive": "library/3f1470eda4c9/2026-12-21T023432+0800-dfb430926d",
+      "digest": "dfb430926d62edc20937704b23622e8d492a09afac3ca5d7b0c24fd8029cbed3"
+    },
+    {
+      "url": "https://higgsfield.ai/@yassine-sdiri/blogs/creer-un-site-web-ultra-premium-avec-claude-et-higgsfield-sans-coder",
+      "archive": "library/9ebd222fccd3/2026-12-21T023509+0800-efe815a897",
+      "digest": "efe815a897c2cf3f6d4ded6b5996944f1f3cdb79a5b55f48fdf0652f6d28753e"
+    },
+    {
+      "url": "https://higgsfield.ai/@youtubeteam/blogs/how-to-make-better-ai-videos-without-wasting-your-credits",
+      "archive": "library/1106ad72b754/2026-12-21T023254+0800-2e14f620a9",
+      "digest": "2e14f620a9642cccde7982220cf41e13a9b8c1bbd653133ad9931d72b7ef2dab"
+    }
+  ]
+}

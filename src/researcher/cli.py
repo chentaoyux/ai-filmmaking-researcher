@@ -13,6 +13,7 @@ from researcher.ops.backfill import run_backfill
 from researcher.ops.recover import run_recover_media
 from researcher.ops.verify import verify_seed
 from researcher.ops.runtime import doctor, writer_run, retry_transient, error_kind
+from researcher.ops.research_validate import validate_research
 from researcher.reporting.generator import generate_reports
 from researcher.skills_manager import (
     install_skills,
@@ -49,6 +50,8 @@ def build_parser() -> argparse.ArgumentParser:
     p_daily.add_argument("--pages", type=int, default=3, help="滚动观察轮数")
     p_daily.add_argument("--limit", type=int, default=4, help="本次最多抓取篇数")
 
+    p_research = sub.add_parser("research", help="验证 P1 研究卡片、参数快照和实验协议")
+    p_research.add_argument("action", choices=["validate"])
     p_doctor = sub.add_parser("doctor", help="检查运行环境与浏览器")
     p_doctor.add_argument("--require-browser", action="store_true", help="浏览器不可用时返回失败")
     sub.add_parser("report", help="刷新 library/index.md、weekly.md 与单篇 notes.md")
@@ -99,6 +102,14 @@ def main(argv: list[str] | None = None) -> int:
             stream.reconfigure(encoding="utf-8", errors="backslashreplace")
     parser = build_parser()
     args = parser.parse_args(argv)
+    if args.command == "research":
+        errors = validate_research()
+        if errors:
+            for err in errors:
+                print("ERROR:", err)
+            return 1
+        print("PASS: 20 cards, model evidence snapshot, 3 planned A/B experiments")
+        return 0
     if args.command == "doctor":
         return doctor(args.require_browser)
     if args.command in {"fetch", "scan", "daily", "seed", "report", "audit", "backfill", "recover-media"}:

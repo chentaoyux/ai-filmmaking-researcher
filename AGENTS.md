@@ -8,3 +8,5 @@
 - 技能安装默认禁止覆盖，先 `--dry-run`，用户确认后 `--replace` 保留备份；不擅自改用户级其他技能。
 - 提交前运行 `uv run --locked python -m unittest discover -s tests -v`、`uv run --locked ai-research skills validate`、`uv run --locked ai-research verify`。全库 `audit` 会写报告，代码测试应在独立资料副本运行；不得借测试改用户真实归档。
 - 仓库公开：不提交密钥、私有制作素材或未经许可的可再分发资源。引用作者、原文与证据等级，明确区分作者陈述、提示词意图、亲自审片与推断。
+
+- P1 研究成果入口 `research/p1/README.md`。新增研究卡须绑定确切来源版本、块号和证据等级；实验优先独立原创提示词，不把原视频或原片截图送进生成。保存真实生成记录后才可升级结论。
