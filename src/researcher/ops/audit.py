@@ -17,13 +17,16 @@ def run_audit() -> None:
     assert conn.execute("PRAGMA integrity_check").fetchone()[0] == "ok"
 
     batch_path = config.LIBRARY_DIR / "monitor" / "backfill.json"
-    if not batch_path.exists():
-        raise FileNotFoundError(f"Missing backfill manifest: {batch_path}")
+    # Preserve the historic order, include pending rows and every new/latest URL.
+    historic = config.read_json(batch_path) if batch_path.exists() else []
+    urls = list(dict.fromkeys(historic + [r[0] for r in conn.execute(
+        "SELECT url FROM feed UNION SELECT url FROM latest ORDER BY url"
+    )]))
 
     rows: list[dict] = []
     counts: Counter = Counter()
 
-    for idx, url in enumerate(config.read_json(batch_path), 1):
+    for idx, url in enumerate(urls, 1):
         row = conn.execute("SELECT * FROM latest WHERE url=?", (url,)).fetchone()
         if not row:
             print("pending", idx)
@@ -39,7 +42,11 @@ def run_audit() -> None:
             json.dumps(article, sort_keys=True, ensure_ascii=False).encode()
         ).hexdigest()
         assert digest == row["digest"]
-        assert cases == parse_cases(article)
+        parser_path = folder / "parser.json"
+        version = config.read_json(parser_path)["version"] if parser_path.exists() else 1
+        assert cases == parse_cases(article, version)
+        reparsed = parse_cases(article)
+        parser_delta = sum(a["timeline"] != b["timeline"] for a, b in zip(cases, reparsed, strict=True))
         assert (
             len(cases)
             == conn.execute(
@@ -78,6 +85,8 @@ def run_audit() -> None:
         title = row["title"].replace("|", "／").replace("\n", " ")
 
         flags: list[str] = []
+        if parser_delta:
+            flags.append(f"新版解析差异 {parser_delta}")
         if warn:
             flags.append("媒体缺口 " + ",".join(warn))
         if diff:
@@ -144,6 +153,13 @@ def run_audit() -> None:
             else:
                 ref += " · 未提取到复用参数"
             if v["timeline"]:
+                intervals = v["timeline"]
+                if intervals[0]["start"] != 0:
+                    flags.append(f"非零起点 {n}")
+                if any(a["end"] != b["start"] for a,b in zip(intervals, intervals[1:])):
+                    flags.append(f"时间轴间隔/重叠 {n}")
+                if any(a["start"] >= a["end"] for a in intervals):
+                    flags.append(f"时间轴非法区间 {n}")
                 end = v["timeline"][-1]["end"]
                 ref += f" · {len(v['timeline'])} 段，止于 {end:g} 秒"
                 if str(v["params"].get("duration", "")).isdigit() and end != int(
@@ -185,6 +201,7 @@ def run_audit() -> None:
             warning_articles=int(bool(warn)),
             candidates=len(other),
             characters=body_chars,
+            parser_delta=parser_delta,
         )
 
     config.write_atomic(
@@ -192,8 +209,8 @@ def run_audit() -> None:
         {"counts": counts, "items": rows},
     )
     summary_lines = [
-        "# Higgsfield · 首批增量采集清单",
-        f"本批归档 {len(rows)} / {len(config.read_json(batch_path))} 篇。{counts['with_prompts']} 篇含标准提示词，共 {counts['prompts']} 组。视频与图片按正文引用计数，保留在线地址。",
+        "# Higgsfield · 全库采集清单",
+        f"本批归档 {len(rows)} / {len(urls)} 篇。{counts['with_prompts']} 篇含标准提示词，共 {counts['prompts']} 组。视频与图片按正文引用计数，保留在线地址。",
         "双版本保留页面显示文本和复用文本。正文候选含代码块和行内提示标记，未计入标准提示词。媒体缺口后的数字指正文块序号。",
         "|序号|原文归档|提示词|视频|图片|核对记录|",
         "|---:|---|---:|---:|---:|---|",

@@ -22,7 +22,7 @@ CAMERA_DIRECTION_RULES: list[tuple[str, str]] = [
 ]
 
 _TIME_TOKEN = r"((?:\d+:)?\d+(?:\.\d+)?)"
-_TIMELINE_RE = re.compile(
+_LEGACY_TIMELINE_RE = re.compile(
     r"(?im)^[ \t]*(?:\[?shot\s+\d+\s*[\(—:-]\s*|\d+\s*\|\s*|\[)?"
     + _TIME_TOKEN
     + r"\s*(?:–|-|—|to)\s*"
@@ -31,17 +31,27 @@ _TIMELINE_RE = re.compile(
 )
 
 
+# Version 2 supports suffixes on either endpoint and common Chinese shot markers.
+PARSER_VERSION = 2
+_TIMELINE_RE = re.compile(
+    r"(?im)^[ \t]*(?:\[?shot\s+\d+\s*[\(—:-]\s*|第\s*\d+\s*镜\s*[：:、]?\s*|镜头\s*\d+\s*[：:、]?\s*|\d+\s*\|\s*|\[)?"
+    + _TIME_TOKEN + r"\s*(?:s(?:ec)?|秒)?\s*(?:–|-|—|~|～|to|至)\s*"
+    + _TIME_TOKEN + r"(?:\s*(?:s(?:ec)?|秒))?(?=[\s\]\).,，|:：；;]|$)"
+)
+
+
 def parse_seconds(token: str) -> float:
     parts = token.split(":")
     return float(parts[-1]) + (60 * int(parts[0]) if len(parts) > 1 else 0)
 
 
-def extract_timeline(prompt_text: str) -> list[dict[str, Any]]:
-    hits = list(_TIMELINE_RE.finditer(prompt_text))
+def extract_timeline(prompt_text: str, parser_version: int = PARSER_VERSION) -> list[dict[str, Any]]:
+    pattern = _LEGACY_TIMELINE_RE if parser_version == 1 else _TIMELINE_RE
+    hits = list(pattern.finditer(prompt_text))
     segments: list[dict[str, Any]] = []
     for idx, match in enumerate(hits):
         end_pos = hits[idx + 1].start() if idx + 1 < len(hits) else None
-        raw_desc = prompt_text[match.end() : end_pos].strip(" \n.,:|)]\t")
+        raw_desc = prompt_text[match.end() : end_pos].strip(" \n.,:|)]\t" if parser_version == 1 else " \n.,，:：；;|)]\t")
         desc = re.split(
             r"\n(?:\n|PART |AUDIO:|SOUND:|KEEP:|\[Maintain)", raw_desc, 1
         )[0].strip()
@@ -61,7 +71,7 @@ def extract_timeline(prompt_text: str) -> list[dict[str, Any]]:
     return segments
 
 
-def parse_cases(article_data: dict[str, Any]) -> list[dict[str, Any]]:
+def parse_cases(article_data: dict[str, Any], parser_version: int = PARSER_VERSION) -> list[dict[str, Any]]:
     """Extract structured prompt cases from raw article blocks."""
     items: list[dict[str, Any]] = []
     section = ""
@@ -95,7 +105,7 @@ def parse_cases(article_data: dict[str, Any]) -> list[dict[str, Any]]:
                     "caption": caption,
                     "params": params,
                     "prompt": text,
-                    "timeline": extract_timeline(text),
+                    "timeline": extract_timeline(text, parser_version),
                 }
             )
             media = []

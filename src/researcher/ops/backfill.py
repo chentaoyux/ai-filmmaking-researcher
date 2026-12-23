@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from queue import Empty, Queue
 
 from researcher import config
+from researcher.ops.runtime import retry_transient, error_kind
 from researcher.reporting.generator import generate_reports
 from researcher.sources.browser import open_browser
 from researcher.sources.higgsfield import canonical_url, fetch_article
@@ -15,7 +16,8 @@ from researcher.storage.db import archive_article, connect_db
 BLOCKED_URLS = ["*.mp4*", "*.webm*", "*.woff*", "*images.higgs.ai/*", "*.m3u8*"]
 
 
-def _worker(queue: Queue[tuple[int, str]]) -> None:
+def _worker(queue: Queue[tuple[int, str]]) -> int:
+    failures = 0
     conn = connect_db()
     try:
         with open_browser(block_heavy_assets=False) as page:
@@ -28,7 +30,7 @@ def _worker(queue: Queue[tuple[int, str]]) -> None:
                 except Empty:
                     break
                 try:
-                    article = fetch_article(page, url)
+                    article = retry_transient(lambda: fetch_article(page, url))
                     if canonical_url(page.url) != url:
                         raise ValueError("redirect " + page.url)
                     archive_article(conn, article)
@@ -39,11 +41,12 @@ def _worker(queue: Queue[tuple[int, str]]) -> None:
                         sum(len(x["media"]) for x in article["blocks"]),
                     ]
                 except Exception as exc:
-                    msg = str(exc)[:240]
+                    failures += 1
+                    msg = error_kind(exc) + ":" + type(exc).__name__
                     with conn:
                         conn.execute(
-                            "UPDATE feed SET status='error', checked=?, error=? WHERE url=?",
-                            (config.now_iso(), msg, url),
+                            "INSERT INTO feed VALUES(?,?,?,NULL,'error',?,?) ON CONFLICT(url) DO UPDATE SET status='error', checked=excluded.checked, error=excluded.error",
+                            (url, url, config.now_iso(), config.now_iso(), msg),
                         )
                     log_entry = [num, "error", msg]
                 with (config.LIBRARY_DIR / "monitor" / "backfill.log").open(
@@ -52,9 +55,10 @@ def _worker(queue: Queue[tuple[int, str]]) -> None:
                     print(config.now_iso(), *log_entry, file=fh)
     finally:
         conn.close()
+    return failures
 
 
-def run_backfill(workers: int = 4, errors_only: bool = False) -> None:
+def run_backfill(workers: int = 4, errors_only: bool = False) -> int:
     conn = connect_db()
     batch_file = config.LIBRARY_DIR / "monitor" / "backfill.json"
     if not batch_file.exists():
@@ -67,14 +71,16 @@ def run_backfill(workers: int = 4, errors_only: bool = False) -> None:
         config.write_atomic(batch_file, pending_urls)
 
     queue: Queue[tuple[int, str]] = Queue()
-    for num, url in enumerate(config.read_json(batch_file), 1):
+    urls = list(dict.fromkeys(config.read_json(batch_file) + [r[0] for r in conn.execute("SELECT url FROM feed WHERE status != 'saved'")]))
+    for num, url in enumerate(urls, 1):
         if errors_only and not conn.execute(
             "SELECT 1 FROM feed WHERE url=? AND status='error'", (url,)
         ).fetchone():
             continue
-        if not conn.execute("SELECT 1 FROM latest WHERE url=?", (url,)).fetchone():
+        if errors_only or not conn.execute("SELECT 1 FROM latest WHERE url=?", (url,)).fetchone():
             queue.put((num, url))
 
+    failures = 0
     print("pending", queue.qsize())
     if not queue.empty():
         worker_count = min(queue.qsize(), max(1, workers))
@@ -84,7 +90,7 @@ def run_backfill(workers: int = 4, errors_only: bool = False) -> None:
                 futures.append(pool.submit(_worker, queue))
                 time.sleep(1)
             for fut in futures:
-                fut.result()
+                failures += fut.result()
 
     generate_reports(conn)
     print(
@@ -94,3 +100,4 @@ def run_backfill(workers: int = 4, errors_only: bool = False) -> None:
         ]
     )
     conn.close()
+    return int(bool(failures))

@@ -1,77 +1,77 @@
-"""Targeted media link recovery for archived articles with loading warnings."""
-
+"""Re-fetch media warnings without merging evidence from different article revisions."""
 from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor
+from copy import deepcopy
 
 from researcher import config
+from researcher.ops.runtime import retry_transient, error_kind
 from researcher.sources.browser import open_browser
+from researcher.sources.higgsfield import fetch_article
 from researcher.storage.db import archive_article, connect_db
 
 
-def _recover_batch(rows: list[dict]) -> None:
+def merge_media(original: dict, fresh: dict) -> tuple[dict, bool]:
+    """Only replace media for the same stable content blocks; never guess alignment."""
+    def identity(article):
+        return {**article, "blocks": [
+            {k: v for k, v in b.items() if k not in {"media", "warning"}}
+            for b in article["blocks"]
+        ]}
+    if identity(original) != identity(fresh):
+        raise ValueError("Article content changed; use fetch to archive a distinct revision")
+    result = deepcopy(original)
+    changed = False
+    for old, new in zip(result["blocks"], fresh["blocks"], strict=True):
+        if not old.get("warning"):
+            continue
+        before = {(m["type"], m["url"]) for m in old["media"]}
+        after = {(m["type"], m["url"]) for m in new["media"]}
+        # Do not replace known links or clear warnings just because some media loaded.
+        if before <= after and (before < after or (after and not new.get("warning"))):
+            old["media"] = new["media"]
+            if not new.get("warning"):
+                old.pop("warning", None)
+            changed = True
+    return result, changed
+
+
+def _recover_batch(rows: list[dict]) -> int:
+    failures = 0
     conn = connect_db()
     try:
         with open_browser(block_heavy_assets=False) as page:
             for row in rows:
-                folder = config.LIBRARY_DIR / row["folder"]
-                article = config.read_json(folder / "source.json")
-                targets = [
-                    j for j, block in enumerate(article["blocks"]) if "warning" in block
-                ]
                 try:
-                    page.goto(row["url"], wait_until="domcontentloaded", timeout=65000)
-                    nodes = (
-                        page.locator(".blog-post-reader .rde-content")
-                        .first.locator(":scope > *")
-                    )
-                    nodes.first.wait_for(state="attached", timeout=45000)
-                    page.wait_for_timeout(3500)
-                    assert nodes.count() == len(article["blocks"])
-                    changed = False
-                    for j in targets:
-                        node = nodes.nth(j)
-                        node.evaluate("x=>x.scrollIntoView({block:'center'})")
-                        page.wait_for_timeout(1100)
-                        media = node.evaluate(
-                            """x=>Array.from(x.querySelectorAll('img,video,iframe,audio'),v=>({type:v.tagName,url:(v.src||v.currentSrc||v.querySelector('source')?.src||'').split('#')[0],alt:v.alt||''})).filter(v=>v.url.startsWith('https://'))"""
-                        )
-                        block = article["blocks"][j]
-                        if media and len(media) > len(block["media"]):
-                            block["media"] = media
-                            if not node.locator(
-                                ".rde-asset-embed__skeleton,video:not([src]),img:not([src])"
-                            ).count():
-                                block.pop("warning", None)
-                            changed = True
-                        print(
-                            row["no"],
-                            j + 1,
-                            len(media),
-                            node.inner_text()[:40],
-                            flush=True,
-                        )
+                    current = conn.execute("SELECT * FROM latest WHERE url=?", (row["url"],)).fetchone()
+                    article = config.read_json(config.LIBRARY_DIR / current["folder"] / "source.json")
+                    fresh = retry_transient(lambda: fetch_article(page, row["url"]))
+                    merged, changed = merge_media(article, fresh)
                     if changed:
-                        archive_article(conn, article)
+                        archive_article(conn, merged)
+                    unresolved = any(b.get("warning") for b in merged["blocks"])
+                    failures += int(unresolved)
+                    print(row["url"], "unresolved" if unresolved else "recovered")
                 except Exception as exc:
-                    print(row["no"], str(exc)[:80])
+                    failures += 1
+                    print(row["url"], error_kind(exc), type(exc).__name__)
     finally:
         conn.close()
+    return failures
 
 
-def run_recover_media(workers: int = 3) -> None:
-    summary_path = config.LIBRARY_DIR / "backfill-summary.json"
-    if not summary_path.exists():
-        raise FileNotFoundError(f"Run `audit` first to generate {summary_path}")
-    rows = [
-        r
-        for r in config.read_json(summary_path)["items"]
-        if any("媒体缺口" in flag for flag in r["flags"])
-    ]
+def run_recover_media(workers: int = 3) -> int:
+    conn = connect_db()
+    try:
+        rows = [dict(r) for r in conn.execute("SELECT * FROM latest") if any(
+            b.get("warning") for b in config.read_json(config.LIBRARY_DIR / r["folder"] / "source.json")["blocks"]
+        )]
+    finally:
+        conn.close()
     if not rows:
         print("No articles with media gaps found.")
-        return
+        return 0
     worker_count = min(len(rows), max(1, workers))
-    batches = [rows[i::worker_count] for i in range(worker_count)]
     with ThreadPoolExecutor(max_workers=worker_count) as pool:
-        list(pool.map(_recover_batch, batches))
+        failures = sum(pool.map(_recover_batch, [rows[i::worker_count] for i in range(worker_count)]))
+    return int(bool(failures))

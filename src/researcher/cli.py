@@ -11,6 +11,7 @@ from researcher.ops.audit import run_audit
 from researcher.ops.backfill import run_backfill
 from researcher.ops.recover import run_recover_media
 from researcher.ops.verify import verify_seed
+from researcher.ops.runtime import doctor, writer_run, retry_transient, error_kind
 from researcher.reporting.generator import generate_reports
 from researcher.skills_manager import (
     install_skills,
@@ -47,6 +48,8 @@ def build_parser() -> argparse.ArgumentParser:
     p_daily.add_argument("--pages", type=int, default=3, help="滚动观察轮数")
     p_daily.add_argument("--limit", type=int, default=4, help="本次最多抓取篇数")
 
+    p_doctor = sub.add_parser("doctor", help="检查运行环境与浏览器")
+    p_doctor.add_argument("--require-browser", action="store_true", help="浏览器不可用时返回失败")
     sub.add_parser("report", help="刷新 library/index.md、weekly.md 与单篇 notes.md")
     sub.add_parser("seed", help="在空库导入基准列表与验收样本")
     sub.add_parser("verify", help="对照基准样本校验完整性")
@@ -78,6 +81,8 @@ def build_parser() -> argparse.ArgumentParser:
     p_install.add_argument(
         "--target", type=Path, default=None, help="目标目录（默认 ~/.agents/skills）"
     )
+    p_install.add_argument("--dry-run", action="store_true", help="仅显示安装计划，不写入")
+    p_install.add_argument("--replace", action="store_true", help="显式允许替换同名技能，保留备份")
     p_install.add_argument(
         "--symlink", action="store_true", help="使用软链接而非拷贝安装"
     )
@@ -88,7 +93,17 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
+    if args.command == "doctor":
+        return doctor(args.require_browser)
+    if args.command in {"fetch", "scan", "daily", "seed", "report", "audit", "backfill", "recover-media"}:
+        with writer_run(args.command) as run:
+            code = _execute(args)
+            run["exit_code"] = code
+            return code
+    return _execute(args)
 
+
+def _execute(args: argparse.Namespace) -> int:
     if args.command == "skills":
         action = args.skills_action or "list"
         if action == "list":
@@ -109,20 +124,20 @@ def main(argv: list[str] | None = None) -> int:
                 install_all=args.install_all,
                 include_core=args.include_core,
                 symlink=args.symlink,
+                dry_run=args.dry_run,
+                replace=args.replace,
             )
             return 0
 
     if args.command == "backfill":
-        run_backfill(workers=args.workers, errors_only=args.errors_only)
-        return 0
+        return run_backfill(workers=args.workers, errors_only=args.errors_only)
 
     if args.command == "audit":
         run_audit()
         return 0
 
     if args.command == "recover-media":
-        run_recover_media(workers=args.workers)
-        return 0
+        return run_recover_media(workers=args.workers)
 
     conn = connect_db()
     errors: list[str] = []
@@ -155,7 +170,7 @@ def main(argv: list[str] | None = None) -> int:
                 if args.command == "fetch":
                     jobs = [canonical_url(args.url)]
                 else:
-                    discover_articles(conn, fetch_feed(page, args.pages))
+                    discover_articles(conn, retry_transient(lambda: fetch_feed(page, args.pages)))
                     if args.command == "daily":
                         cutoff = (
                             datetime.now().astimezone() - timedelta(days=7)
@@ -165,11 +180,11 @@ def main(argv: list[str] | None = None) -> int:
                             for r in conn.execute(
                                 """
                                 SELECT url FROM feed
-                                WHERE status != 'saved' OR checked < ?
+                                WHERE status != 'saved' OR checked IS NULL OR julianday(checked) < julianday(?)
                                 ORDER BY
                                     CASE status
                                         WHEN 'new' THEN 0
-                                        WHEN 'saved' THEN 1
+                                        WHEN 'error' THEN 1
                                         WHEN 'baseline' THEN 2
                                         ELSE 3
                                     END,
@@ -180,17 +195,13 @@ def main(argv: list[str] | None = None) -> int:
                                 (cutoff, max(1, args.limit)),
                             )
                         ]
-                        retry = conn.execute(
-                            "SELECT url FROM feed WHERE status='error' ORDER BY checked LIMIT 1"
-                        ).fetchone()
-                        if retry and retry[0] not in jobs:
-                            jobs.append(retry[0])
+
 
                 for url in jobs:
                     try:
-                        archive_article(conn, fetch_article(page, url))
+                        archive_article(conn, retry_transient(lambda: fetch_article(page, url)))
                     except Exception as exc:
-                        print("FAILED", url, str(exc)[:250])
+                        print("FAILED", url, error_kind(exc), type(exc).__name__)
                         errors.append(url)
                         with conn:
                             conn.execute(
@@ -206,7 +217,7 @@ def main(argv: list[str] | None = None) -> int:
                                     url,
                                     config.now_iso(),
                                     config.now_iso(),
-                                    str(exc)[:500],
+                                    error_kind(exc) + ":" + type(exc).__name__,
                                 ),
                             )
 
