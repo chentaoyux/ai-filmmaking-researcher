@@ -1,0 +1,1 @@
+/scene-pass-check Run a scene check on the current screenplay / script / dialogue.

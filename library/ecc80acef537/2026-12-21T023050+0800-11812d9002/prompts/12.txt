@@ -1,0 +1,1 @@
+Create a monetization table for Capy Crew with Robux prices for Gamepasses (2x Cash, Auto-Collect) and Developer Products (Coin Packs, Luck Boost, Skip Rebirth), and write the MarketplaceService script to connect our Creator Hub Asset IDs.

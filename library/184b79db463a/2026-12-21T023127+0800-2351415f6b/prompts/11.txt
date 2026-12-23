@@ -1,0 +1,76 @@
+AUDIO RULE: Sound effects and ambience only. No background music, no subtitles, no speech.
+
+RULE #1 - BLACK PAINT ON CRUMPLED PAPER IS LAW: The whole film is painted by hand in black paint and charcoal on crumpled white paper and photographed drawing by drawing. Every frame contains only black, white and the rough greys that come from dry brush and scratching. THE BLACKSMITH and THE BEAR look exactly as described in SCENE CONTEXT in every shot.
+
+RULE #2 - ONE CONTINUOUS FIGHT, ONE PLACE: Everything happens in one clearing of a winter forest. Every shot starts exactly where the previous shot ended. THE BLACKSMITH is on the LEFT side of frame and THE BEAR on the RIGHT unless a shot says otherwise. DAMAGE STAYS: the hammer handle is broken after SHOT 7, the furrows ploughed in the snow and the snapped trunks stay where they were made. Only these two characters. No text, letters or signs.
+
+FORMAT MODE: Multi-shot sequence, 11 shots, hard cuts, total 30 seconds, 16:9, hand-painted 2D animation. Every frame is repainted and held for 1, 2 or 3 frames, so the brush texture inside every shape crawls and flickers all the time. Extreme close-ups alternate with very wide shots.
+
+SCENE CONTEXT: A clearing in a winter forest. The snow is the bare white paper; the trees are plain black trunks with short broken branch stubs. THE BLACKSMITH: a giant of a man with a tiny bald head sunk between enormous shoulders, a broad lumpy face with small pale eyes and a wide mouth of many small teeth, huge bare arms painted pale grey with scratchy brush strokes, a black leather apron over a black shirt, black trousers and boots; he carries a long-handled sledgehammer. THE BEAR: a colossal black bear, twice his height when it stands, a solid black mass with scratchy dry-brush fur, a long pale muzzle, small white eyes, rows of small sharp teeth and long pale claws.
+
+LIGHTING: There is no light source and no shading. White is the paper, black is the paint; form is shown only by brush strokes and by white lines scratched out of the black. The paper keeps its creases and faint grey stains.
+
+AUDIO: Sound effects only: wind in bare trees, snow creaking under heavy steps, deep animal breathing and growls, one long roar, the whoosh of a heavy hammer, a bass thump on every big hit, wood cracking and splintering, branches raining down, teeth clamping on wood, two bodies grinding through snow. One beat of near-silence before the throw.
+
+SHOT 1 (0.0-2.4) - THE BACK
+Camera: Locked low view from behind THE BLACKSMITH, close.
+Composition: White paper. His black back and enormous pale shoulders rise from the bottom edge and fill the lower half of the frame; the tiny head sits between them; the hammer handle stands in his right fist.
+Action: He rises slowly into frame, shoulders rolling. Far ahead, between black trunks, something black moves.
+
+SHOT 2 (2.4-4.6)
+Camera: Sideways tracking shot close to the trees.
+Composition: Black trunks slide across the frame from right to left; behind them the black bulk of THE BEAR passes, its fur texture crawling.
+Action: THE BEAR walks between the trunks, snapping a branch with its shoulder. It stops and turns its head towards the camera.
+
+SHOT 3 (4.6-7.0)
+Camera: Extreme close-up, locked.
+Composition: THE BLACKSMITH's face fills the whole frame, built from dense scratchy strokes: small pale eyes, a broad nose, a dark mouth.
+Action: His eyes narrow. The mouth opens slowly into a huge grin full of small teeth.
+
+SHOT 4 (7.0-9.4)
+Camera: Extreme close-up in profile, shaking slightly.
+Composition: THE BEAR's head fills the frame: the long pale muzzle pointing left, one round white eye with a thin black pupil, black fur streaming back.
+Action: The lips pull back from the teeth. It roars, and flecks of black paint spray from its jaws across the white.
+
+SHOT 5 (9.4-12.0)
+Camera: Very low angle looking up, wide lens.
+Composition: THE BLACKSMITH on the left, towering, the tiny head far above, both pale arms lifting the sledgehammer over his head. On the right THE BEAR rears up on its hind legs, even taller, claws spread.
+Action: Both rise to full height at the same time. A held beat with the hammer at the top and the claws at the top.
+
+SHOT 6 (12.0-14.6)
+Camera: Wide shot from the side, jolting on the impact.
+Composition: The two figures in profile in the middle of the clearing, black trunks behind them.
+Action: The hammer comes down as the paw swings across. Hammer head and paw meet in the middle. A burst of black spatter jumps outward, the trunks shake and broken branches fly across the white.
+
+SHOT 7 (14.6-17.4)
+Camera: Tight handheld shot between them.
+Composition: THE BEAR's jaws on the right, clamped on the hammer handle; THE BLACKSMITH's pale fists on the left, gripping the other end.
+Action: They wrench the handle back and forth. The wood splinters and snaps in two. THE BEAR tosses its head and THE BLACKSMITH is flung to the LEFT, lands on his back and ploughs a long black streak through the white snow.
+
+SHOT 8 (17.4-20.0)
+Camera: Ground-level view from beside THE BLACKSMITH's head, looking at the charge.
+Composition: His shoulder and the broken half of the handle in the left foreground; THE BEAR small in the distance on the right, growing fast.
+Action: He rolls to his knees and drops the broken handle. THE BEAR charges straight at the camera. On the last frames its open jaws fill the frame, smeared with motion like wet paint dragged sideways.
+
+SHOT 9 (20.0-23.0)
+Camera: Close side view, shaking.
+Composition: THE BLACKSMITH on the left holding the jaws open, one pale hand on the upper jaw and one on the lower; THE BEAR's head and shoulders fill the right half.
+Action: He catches the jaws and is driven backwards, his boots ploughing two black furrows in the snow. His arms tremble, then lock. They stop. One beat of stillness, breath steaming.
+
+SHOT 10 (23.0-26.4) - THE THROW
+Camera: Wide shot; the camera whips to follow the body.
+Composition: THE BLACKSMITH left of centre, the huge black mass of THE BEAR rising over his shoulder.
+Action: He twists under the jaws, heaves and throws THE BEAR over his shoulder. The black mass turns over in the air across the whole white frame and crashes into the black trunks on the right. Three trunks snap like matchsticks and branches rain down.
+
+SHOT 11 (26.4-30.0)
+Camera: Very wide locked shot from high above the clearing.
+Composition: A great field of white paper. THE BLACKSMITH, tiny, stands left of centre; fallen black trunks and THE BEAR lie on the right.
+Action: THE BEAR gets up slowly, shakes off the branches, looks at him for a long moment, then turns and walks away between the trees. THE BLACKSMITH picks up the broken hammer head and stands still. Snow begins to fall as small black flecks. Hold.
+
+PHYSICS: Enormous weight. Every step sinks, every hit has a wind-up, a contact and a consequence. THE BLACKSMITH is slow and immovable; THE BEAR is heavier still and fast in a straight line. Bodies are solid, wood splinters, snow is pushed aside in black furrows and stays that way.
+
+STYLE: Stark black-and-white hand painting on crumpled white paper: thick black paint and charcoal applied with a stiff dry brush, with white lines and hatching scratched back out of the black. Shapes are bold, heavy and simple, with rough bristly edges; inside every shape the texture is dense and scratchy - fur, skin and bark are all made of short directional strokes. Figures are grotesque and folk-like: tiny heads, giant torsos and arms, small pale eyes, mouths full of small teeth. Backgrounds are almost empty: white paper, black trunks. The paper is creased, with faint grey stains and specks. Fast movement smears like wet paint dragged across the sheet.
+
+QUALITY: A sharp reproduction of real paint on paper: deep matte black, clean white, visible brush and scratch texture, readable silhouettes in every pose. THE BLACKSMITH and THE BEAR keep the same proportions from the first frame to the last.
+
+POSITIVE CONSTRAINTS: Black paint, white paper and scratched greys only, in every frame. Exactly two characters: THE BLACKSMITH on the left, THE BEAR on the right. The hammer is whole until SHOT 7 and broken afterwards. Furrows in the snow and snapped trunks stay in place. The fight ends with THE BEAR walking away and THE BLACKSMITH standing alone in the white.

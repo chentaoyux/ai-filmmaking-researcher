@@ -1,0 +1,3 @@
+Crée un Whiteboard avec une ligne par section et ses 3 variantes côte à côte. À droite,
+assemble la page complète de haut en bas avec les variantes que je choisis, pour que je
+voie le site final avant de développer.

@@ -1,0 +1,1430 @@
+{
+  "url": "https://higgsfield.ai/@mgurayd34/blogs/one-image-9-cinematic-shots-how-i-maintained-character-consistency-with-nano-banana",
+  "title": "One Image, 9 Cinematic Shots: How I Maintained Character Consistency with Nano Banana",
+  "blocks": [
+    {
+      "k": "H3",
+      "t": "Can One Image Become an Entire Cinematic Sequence?",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "What if you could turn a single AI-generated image into nine different cinematic shots while maintaining the same character, wardrobe, lighting and atmosphere?",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "As a filmmaker and post-production artist, I wanted to explore one of the biggest challenges in AI filmmaking — character consistency across multiple camera angles.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "For this experiment, I used Nano Banana inside Higgsfield to create a cinematic sequence featuring a Japanese detective in a rainy Tokyo alley.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "My goal was to explore how traditional cinematography techniques could be applied to AI image generation.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "One character. One location. One reference image. Nine cinematic shots.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Here are the results.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2Fa94574a6-9ffe-4455-9591-f754c2f6df5a.jpg&w=1280&q=85",
+          "alt": "STORYBOARD_4K.jpg"
+        }
+      ]
+    },
+    {
+      "k": "H3",
+      "t": "What You Will Learn",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "In this step-by-step tutorial, I will share my complete workflow, including nine copy-ready prompts and a bonus character continuity prompt.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "You will learn how to:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Create a strong cinematic master reference.\n- Maintain character identity across multiple generations.\n- Control camera angles and framing through prompts.\n- Simulate different cinematic focal lengths.\n- Preserve environmental and lighting continuity.\n- Create a professional cinematic storyboard.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Tools & Settings",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Platform: Higgsfield\n- Model: Nano Banana\n- Aspect Ratio: 16:9\n- Output Resolution: 2720 × 1530\n- Master Reference: 1\n- Final Images: 9",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "STEP 1 — Creating the Master Reference",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Every cinematic sequence needs a strong visual foundation.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Before experimenting with different camera angles, I created a master reference image that established the character's identity, wardrobe, environment and lighting.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "I chose a rainy Tokyo alley because it contains several recognizable visual elements that make continuity easier to evaluate.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Warm red lanterns on the left.\n- A blue vending machine on the right.\n- Wet asphalt with neon reflections.\n- A distinctive black overcoat.\n- Wet hair and recognizable facial features.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "These details became my visual continuity checkpoints throughout the entire experiment.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2Fa3f8fb50-eb1e-4c6d-a09e-653396ad7f2d.jpg&w=1280&q=85",
+          "alt": "ANA_PLAN.jpg"
+        }
+      ]
+    },
+    {
+      "k": "PROMPT",
+      "t": "Create an ultra-photorealistic cinematic film still of a\n38-year-old male detective standing alone in a narrow\nTokyo alley at night after heavy rainfall.\n\nCHARACTER:\nA handsome but rugged Japanese male detective, angular\nfacial structure, defined jawline, slightly messy wet\nblack hair, subtle stubble, tired expressive dark brown\neyes, a small distinctive scar above his left eyebrow.\nNatural skin pores and realistic facial imperfections.\n\nWARDROBE:\nLong black wool trench coat, dark charcoal button-up\nshirt, black trousers, worn black leather shoes.\nNo hat, no glasses, no umbrella, no accessories.\n\nENVIRONMENT:\nA narrow atmospheric Tokyo alley with authentic\nJapanese storefronts, warm red neon signs on the left,\ncool cyan neon lights on the right, wet asphalt,\nrealistic puddle reflections, subtle atmospheric mist\nand light rainfall. No other people.\n\nCOMPOSITION:\nEye-level camera, medium full shot, framed from\nthe knees upward. The character stands facing the\ncamera, positioned centrally, both arms relaxed\nnaturally beside his body. His face is clearly visible\nand evenly readable. Neutral serious expression.\n\nCINEMATOGRAPHY:\nShot on ARRI Alexa 35, 50mm cinema lens, T2.8,\nrealistic cinematic lighting, subtle film grain,\nnatural highlight roll-off, rich contrast, physically\naccurate reflections, realistic depth of field.\n\nHigh-end live-action psychological thriller aesthetic.\nAuthentic photographic realism.\n\nNo CGI appearance, no illustration, no artificial\nplastic skin, no exaggerated neon, no excessive fog,\nno motion blur, no text overlays, no watermark,\nno split screen, no collage.\n\nSingle cinematic photograph. 16:9 aspect ratio.",
+      "links": [],
+      "media": [],
+      "params": {
+        "imageModel": "nano_banana_3",
+        "aspectRatio": "16:9",
+        "resolution": "4k"
+      }
+    },
+    {
+      "k": "H3",
+      "t": "The Most Important Rule in My Workflow",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "After generating this image, I saved it as my master reference.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "For every subsequent camera angle, I uploaded this original image again instead of using the previously generated result.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This technique helps reduce the accumulation of unwanted visual changes between generations.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "My rule was simple: Change the camera, preserve the character.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "STEP 2 — Wide Shot",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Lens Reference: 24mm | Camera Position: Eye Level",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The wide shot establishes the relationship between the character and the environment.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "For this composition, I wanted to communicate isolation and loneliness by making the detective appear smaller within the surrounding architecture.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2Fd1d26a24-9196-42ae-9b89-276c586cbcc6.jpg&w=1280&q=85",
+          "alt": "GENEL_PLAN.jpg"
+        }
+      ]
+    },
+    {
+      "k": "PROMPT",
+      "t": "Use the uploaded image as the absolute visual reference.\n\nRecreate the exact same cinematic moment from a\nsignificantly more distant camera position.\n\nCAMERA:\nExtreme wide establishing shot.\n24mm cinematic lens.\nEye-level camera positioned approximately 15 meters\naway from the character, looking straight down\nthe same alley.\n\nThe character must appear small within the environment,\noccupying approximately 18-22% of the total frame height.\n\nShow the entire body from head to shoes, with extensive\nvisible foreground, surrounding architecture,\nupper building floors and the depth of the alley.\n\nSTRICT CONTINUITY:\nPreserve the exact same man, facial identity,\nwet hairstyle, facial hair, age, body proportions,\nblack overcoat, black shirt and trousers.\n\nKeep the character standing in the exact same\nphysical position with the same neutral expression,\nsame posture and arms resting naturally.\n\nPreserve the original Japanese storefronts,\nred lanterns on the left, blue vending machine\non the right, overhead electrical cables,\nwet asphalt and existing neon reflections.\n\nNaturally extend the existing environment beyond\nthe original frame boundaries.\n\nMaintain the exact same time of night, weather,\nlighting direction, exposure and cinematic color grading.\n\nOnly the camera position and focal length change.\nThe character does not move.\n\nUltra-photorealistic live-action cinematic photography.\nRealistic spatial perspective and natural proportions.\n\nNo additional people, no vehicles, no costume changes,\nno environmental redesign, no artificial CGI appearance,\nno collage, no split screen, no text overlays.\n\nSingle cinematic frame, 16:9 aspect ratio.",
+      "links": [],
+      "media": [],
+      "params": {
+        "imageModel": "nano_banana_3",
+        "aspectRatio": "16:9",
+        "resolution": "4k"
+      }
+    },
+    {
+      "k": "H3",
+      "t": "What I Learned",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Although I requested an extreme wide shot, the character occupied approximately 40% of the final frame height.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "However, the model successfully preserved several important environmental landmarks, including the red lanterns, blue vending machine and wet street reflections.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "I decided to keep this result as a wide shot.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This demonstrates why evaluating the actual output is an essential part of AI filmmaking. Numerical camera instructions do not always translate into exact visual results.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "devame ey",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H4",
+      "t": "\n",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "STEP 3 — Medium Shot",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Lens Reference: 65mm | Camera Position: Eye Level",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The medium shot creates a stronger connection between the audience and the character while maintaining enough environmental context to establish the location.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This framing is particularly useful for dialogue scenes, character introductions and emotional storytelling.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "For this generation, I wanted to bring the camera closer without changing the detective's facial expression, posture or clothing.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2F083f70a4-a9e7-4d6a-a182-6f386a0a1e15.jpg&w=1280&q=85",
+          "alt": "BEL_PLAN.jpg"
+        }
+      ]
+    },
+    {
+      "k": "PROMPT",
+      "t": "Use the uploaded image as the absolute visual reference.\n\nRecreate the exact same cinematic moment using a\ncloser camera position.\n\nCAMERA AND FRAMING:\nMedium shot, strictly framed from the waist upward.\nEye-level camera, 65mm cinematic lens.\nThe character occupies approximately 80% of the\nvertical frame.\nCentered symmetrical composition.\nNatural cinematic headroom.\nBoth shoulders and upper torso clearly visible.\n\nCHARACTER CONTINUITY:\nPreserve the exact same facial identity, facial bone\nstructure, eyes, nose, jawline, wet black hairstyle,\nfacial hair, skin texture, age and expression.\n\nMaintain the identical black overcoat, black shirt,\nwet fabric texture and body proportions.\n\nENVIRONMENT CONTINUITY:\nPreserve the same Japanese alley, red illuminated\nlanterns on the left, blue vending machine on the right,\nexisting architecture and neon lighting.\n\nBackground naturally becomes slightly softer due\nto the closer camera position and optical depth of field.\n\nMaintain the original lighting direction, exposure,\ncolor grading, weather and time of night.\n\nThe character remains completely stationary.\nDo not change his pose or facial expression.\n\nOnly the camera distance and focal length change.\n\nUltra-photorealistic live-action cinema photography,\nARRI Alexa 35 aesthetic, realistic skin pores,\nsubtle film grain, physically accurate lighting.\n\nNo facial redesign, no new characters, no additional\nobjects, no artificial skin smoothing, no CGI,\nno collage, no split screen.\n\nSingle cinematic photograph, 16:9 aspect ratio.",
+      "links": [],
+      "media": [],
+      "params": {
+        "imageModel": "nano_banana_3",
+        "aspectRatio": "16:9",
+        "resolution": "4k"
+      }
+    },
+    {
+      "k": "H3",
+      "t": "Pro Tip",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "When generating medium shots, always specify where the frame should end. Instructions such as “waist upward” or “chest upward” help the model understand the intended composition more precisely.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "STEP 4 — Close-Up",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Lens Reference: 85mm | Camera Position: Eye Level",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This is where character consistency becomes particularly important.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "A close-up reveals subtle differences in facial anatomy, skin texture, hairstyle and expression that may go unnoticed in wider compositions.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "My goal was to preserve the detective's identity while creating a more intimate connection with the audience.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2Fbd3ac6a8-6ac3-4f7e-aac9-87793fe2c774.jpg&w=1280&q=85",
+          "alt": "YAKIN_PLAN.jpg"
+        }
+      ]
+    },
+    {
+      "k": "PROMPT",
+      "t": "Use the uploaded image as the absolute and primary\nidentity reference.\n\nRecreate the exact same cinematic moment as an\nintimate cinematic CLOSE-UP portrait.\n\nCAMERA AND FRAMING:\n85mm cinematic portrait lens, eye-level camera.\nFrame from the top of the head to just below\nthe collarbones.\nThe face occupies approximately 70-80% of\nthe vertical frame.\nMinimal headroom, centered composition.\nBoth eyes looking directly toward the camera.\n\nSTRICT FACIAL IDENTITY LOCK:\nPreserve the exact same man from the reference.\nIdentical facial bone structure, eye shape,\neyebrows, nose, lips, jawline, cheekbones,\nfacial hair, age and skin complexion.\n\nPreserve the exact wet hairstyle, including\nindividual strands falling across his forehead.\n\nMaintain his original serious expression.\nNo beautification, no facial reconstruction,\nno artificial skin smoothing.\n\nMICRO DETAILS:\nRealistic skin pores, subtle facial imperfections,\nnatural moisture on the skin, individual beard\nhairs and tiny rain droplets on his hair and coat.\n\nENVIRONMENT:\nThe exact same Japanese alley remains behind him.\nWarm red lantern bokeh on the left.\nCool cyan neon bokeh on the right.\nNaturally shallow optical depth of field.\n\nMaintain the original lighting direction,\nfacial shadows, exposure and cinematic color grading.\n\nOnly the camera distance and focal length change.\nThe character remains completely stationary.\n\nUltra-photorealistic live-action cinematography.\nARRI Alexa 35, 85mm lens, T2.8, subtle film grain.\n\nNo identity changes, no exaggerated expressions,\nno CGI, no additional people, no collage,\nno artificial background replacement.\n\nSingle cinematic frame, 16:9.",
+      "links": [],
+      "media": [],
+      "params": {
+        "imageModel": "nano_banana_3",
+        "aspectRatio": "16:9",
+        "resolution": "4k"
+      }
+    },
+    {
+      "k": "H3",
+      "t": "Pro Tip — Evaluating Facial Consistency",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "When comparing a close-up with your master reference, pay particular attention to:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Eye shape and spacing.\n- Eyebrow thickness and shape.\n- Nose structure.\n- Hairline and individual hair strands.\n- Facial hair distribution.\n- Natural skin imperfections.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "These small details play a significant role in maintaining a believable character identity.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "STEP 5 — Extreme Close-Up",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Lens Reference: 135mm Macro | Camera Position: Eye Level",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "An extreme close-up is one of the most powerful techniques for creating psychological tension.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "A character's eyes can communicate fear, determination, suspicion or uncertainty without a single word of dialogue.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "For this shot, I wanted to eliminate almost every environmental distraction and direct the audience's attention entirely toward the detective's eyes.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2F61b1268d-8b85-443c-9a9a-98ab19c3af5f.jpg&w=1280&q=85",
+          "alt": "COK_YAKIN_PLAN.jpg"
+        }
+      ]
+    },
+    {
+      "k": "PROMPT",
+      "t": "Use the uploaded image as the absolute facial\nidentity reference.\n\nCreate an EXTREME CLOSE-UP cinematic shot of\nthe exact same man's eyes.\n\nCAMERA AND FRAMING:\n135mm cinematic macro lens.\nEye-level camera, perfectly frontal composition.\nBoth eyes must be clearly visible and dominate\nthe entire widescreen frame.\n\nThe upper frame boundary cuts through the forehead.\nThe lower frame boundary cuts through the upper nose.\nThe eyebrows, eyes, surrounding skin and upper\nbridge of the nose fill the entire composition.\n\nThe mouth, chin, ears, neck, shoulders and clothing\nmust remain completely outside the frame.\n\nSTRICT IDENTITY PRESERVATION:\nPreserve the exact same eye shape, eye spacing,\ndark brown iris color, eyelids, eyebrows,\nfacial structure, age and skin complexion.\n\nMaintain the original serious and intense expression.\nThe character looks directly into the camera.\n\nMICRO DETAILS:\nExtremely realistic skin pores, individual eyebrow\nhairs, natural eyelashes, subtle wrinkles,\ntiny moisture droplets, realistic iris textures\nand physically accurate corneal reflections.\n\nPreserve the original warm red neon illumination\nfrom the left and subtle cyan illumination\nfrom the right, with delicate natural reflections\ninside the eyes.\n\nBoth eyes remain sharply focused.\nNatural optical depth of field.\n\nMaintain the exact original cinematic color grading,\nlighting direction, exposure and atmosphere.\n\nUltra-photorealistic live-action cinematography.\nARRI Alexa 35 aesthetic, subtle organic film grain,\nrealistic human skin and natural imperfections.\n\nNo face redesign, no beauty retouching,\nno artificial eye enhancement, no glowing eyes,\nno exaggerated emotions, no CGI, no visible\nbackground, no full face, no portrait framing.\n\nSingle cinematic frame, 16:9 aspect ratio.",
+      "links": [],
+      "media": [],
+      "params": {
+        "imageModel": "nano_banana_3",
+        "aspectRatio": "16:9",
+        "resolution": "4k"
+      }
+    },
+    {
+      "k": "H3",
+      "t": "What I Learned",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Specifying exactly which facial features should remain outside the frame is particularly useful when generating extreme close-ups.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The final result included slightly more of the nose than I originally intended, but it successfully isolated the character's gaze and created the psychological tension I was looking for.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "\nSTEP 6 — Low Angle Shot",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Lens Reference: 28mm | Camera Height: 35cm",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Camera placement can dramatically change how an audience perceives a character.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "By positioning the camera close to the ground and directing it upward, I wanted to create a stronger sense of authority, dominance and psychological pressure.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The challenge was maintaining the detective's original posture and gaze while changing the camera perspective.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2F8474d391-8b29-4e52-9892-5d46d06ccc99.jpg&w=1280&q=85",
+          "alt": "ALT_ACI.jpg"
+        }
+      ]
+    },
+    {
+      "k": "PROMPT",
+      "t": "Use the uploaded image as the absolute visual\nand character identity reference.\n\nRecreate the exact same cinematic moment from\na dramatically LOWER CAMERA POSITION.\n\nCAMERA AND FRAMING:\nStrong cinematic LOW ANGLE SHOT.\nCamera positioned approximately 35 centimeters\nabove the wet asphalt, looking upward toward\nthe character at a 25-degree angle.\n\n28mm cinematic wide-angle lens.\n\nFrame the character from approximately the knees\nupward, making him appear visually powerful\nand dominant within the composition.\n\nThe upper floors of the buildings, overhead\nelectrical cables, neon signs and dark night sky\nmust become more visible due to the low perspective.\n\nArchitectural vertical lines naturally converge\ntoward the top of the frame.\n\nSTRICT CHARACTER CONTINUITY:\nPreserve the exact same facial identity, age,\nwet black hairstyle, beard, black overcoat,\nblack shirt and body proportions.\n\nThe character remains standing in the exact\nsame physical position with his arms relaxed.\n\nKeep his head upright and his gaze directed\nstraight ahead at the original eye level.\nHe must NOT look down toward the camera.\n\nENVIRONMENT CONTINUITY:\nPreserve the exact same Japanese alley,\nred lanterns on the left, blue vending machine\non the right and original building architecture.\n\nMaintain the same wet surfaces, nighttime lighting,\nneon colors, exposure and cinematic color grading.\n\nOnly the camera position and perspective change.\nThe character and environment remain stationary.\n\nUltra-photorealistic live-action cinematography,\nARRI Alexa 35 aesthetic, realistic optical\nperspective, natural shadows and subtle film grain.\n\nNo eye-level perspective, no high angle,\nno fisheye distortion, no exaggerated anatomy,\nno facial redesign, no additional characters,\nno costume changes, no collage.\n\nSingle cinematic photograph, 16:9 aspect ratio.",
+      "links": [],
+      "media": [],
+      "params": {
+        "imageModel": "nano_banana_3",
+        "aspectRatio": "16:9",
+        "resolution": "4k"
+      }
+    },
+    {
+      "k": "H3",
+      "t": "Pro Tip — Control the Character's Gaze",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "When generating low-angle shots, AI models may interpret the camera position as a reason for the character to look downward.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "To prevent this, I included a specific instruction:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "BLOCKQUOTE",
+      "t": "Keep his head upright and his gaze directed straight ahead at the original eye level.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This helps preserve the character's performance while changing the camera perspective.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "STEP 7 — High Angle Shot",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Lens Reference: 35mm | Camera Height: 4 Meters",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "For this composition, I wanted to explore the opposite emotional effect.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "By elevating the camera and looking downward, the detective appears more isolated within his surroundings.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The wet pavement, reflections and surrounding architecture become more prominent, changing the visual relationship between the character and the environment.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2F7c6dc8f6-c80a-4c29-a6d1-55c265e219b0.jpg&w=1280&q=85",
+          "alt": "UST_ACI.jpg"
+        }
+      ]
+    },
+    {
+      "k": "PROMPT",
+      "t": "Use the uploaded image as the absolute visual\nand character identity reference.\n\nRecreate the exact same cinematic moment from\na significantly elevated camera position.\n\nCAMERA AND FRAMING:\nStrong cinematic HIGH ANGLE SHOT.\nCamera positioned approximately 4 meters above\nthe ground, looking downward at a 40-degree angle\ntoward the character.\n\n35mm cinematic lens.\n\nThe character is centered in the composition,\nwith his entire body visible from head to shoes.\n\nThe wet asphalt, puddles, pavement textures\nand colorful neon reflections dominate\nthe background and surrounding composition.\n\nThe tops of his head and shoulders are naturally\nvisible from the elevated perspective.\n\nSTRICT CHARACTER CONTINUITY:\nPreserve the exact same facial identity, age,\nwet black hairstyle, facial hair, black overcoat,\nblack shirt, trousers and body proportions.\n\nThe character remains completely stationary\nin his original physical position.\n\nHis head remains upright, looking straight ahead\nat the original horizontal eye level.\n\nHe must NOT look up toward the camera.\nBoth arms remain naturally relaxed.\n\nENVIRONMENT CONTINUITY:\nPreserve the exact same Japanese alley,\nred lanterns on the left, blue vending machine\non the right, storefronts and architecture.\n\nMaintain identical nighttime lighting,\nwet surfaces, atmospheric conditions,\nneon reflections and cinematic color grading.\n\nOnly the camera height and viewing angle change.\n\nUltra-photorealistic live-action cinematography,\nARRI Alexa 35 aesthetic, physically accurate\nperspective, realistic shadows and subtle film grain.\n\nNo eye-level perspective, no low angle,\nno vertical bird's-eye view, no fisheye distortion,\nno facial redesign, no additional characters,\nno costume changes, no collage.\n\nSingle cinematic photograph, 16:9 aspect ratio.",
+      "links": [],
+      "media": [],
+      "params": {
+        "imageModel": "nano_banana_3",
+        "aspectRatio": "16:9",
+        "resolution": "4k"
+      }
+    },
+    {
+      "k": "H3",
+      "t": "A Simple Cinematography Experiment",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Compare the low-angle and high-angle shots.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Same character.\n- Same wardrobe.\n- Same location.\n- Same lighting concept.\n- Same facial expression.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Yet the emotional interpretation changes significantly.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The low angle suggests power and authority, while the high angle creates a sense of vulnerability and isolation.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This demonstrates how camera placement alone can become a powerful storytelling tool in AI filmmaking.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "STEP 8 — Over-the-Shoulder Shot",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Lens Reference: 50mm | Camera Position: Behind the Character",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This was one of the most technically challenging shots in the experiment.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Until this point, the original reference image provided visual information about the environment behind the detective.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Moving the camera behind him introduced an entirely different challenge.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The AI had to reconstruct an area that was never visible in the original reference image.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2F77b12257-9f60-40f3-9204-f11719e32a91.jpg&w=1280&q=85",
+          "alt": "OMUZ_USTU.jpg"
+        }
+      ]
+    },
+    {
+      "k": "PROMPT",
+      "t": "Use the uploaded image as the absolute character\nand environment reference.\n\nRecreate the exact same cinematic moment from\nan OVER-THE-SHOULDER camera perspective.\n\nCAMERA AND FRAMING:\nPosition the camera behind the character,\nslightly above his right shoulder.\n\nEye-level cinematic perspective, 50mm lens.\n\nThe back of the character's head, neck and right\nshoulder occupy the left third of the foreground.\n\nThe camera looks forward over his right shoulder\ntoward the opposite end of the Japanese alley.\n\nThe character's face must NOT be visible.\n\nThe foreground shoulder is slightly out of focus,\nwhile the alley ahead remains sharply focused.\n\nSTRICT CHARACTER CONTINUITY:\nPreserve the identical wet black hairstyle,\nhair length, head shape, black wool overcoat,\ncollar design, wet fabric texture and proportions.\n\nThe character remains completely stationary.\nHe does not turn around or look back.\nHis original body orientation remains unchanged.\n\nENVIRONMENT CONTINUITY:\nNaturally reconstruct the previously unseen\nopposite end of the same Japanese alley.\n\nMaintain architectural consistency, authentic\nJapanese storefronts, neon signs, electrical cables,\nwet pavement and realistic puddle reflections.\n\nRespect the reversed camera perspective and\nthe established physical positions of light sources.\n\nMaintain the same nighttime atmosphere,\nweather, exposure and cinematic color grading.\n\nUltra-photorealistic live-action cinematography,\nARRI Alexa 35 aesthetic, realistic optical depth\nof field, subtle film grain.\n\nNo additional people, no visible face,\nno character rotation, no costume changes,\nno duplicated character, no split screen.\n\nSingle cinematic photograph, 16:9 aspect ratio.",
+      "links": [],
+      "media": [],
+      "params": {
+        "imageModel": "nano_banana_3",
+        "aspectRatio": "16:9",
+        "resolution": "4k"
+      }
+    },
+    {
+      "k": "H3",
+      "t": "What I Learned — The Limitations of a Single Reference",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The result successfully maintained the overall cinematic atmosphere, recognizable wardrobe and hairstyle.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "However, some architectural details appeared similar to a mirrored version of the original environment.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This revealed an important limitation of single-reference workflows.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "When a location requires precise spatial continuity, I recommend creating additional environment reference images.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "For professional productions, I would consider preparing:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- A front-facing environment reference.\n- A reverse-angle environment reference.\n- A side-angle environment reference.\n- A dedicated character reference sheet.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This additional preparation can provide more control when generating complex camera setups.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "STEP 9 — Dutch Angle",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Lens Reference: 35mm | Camera Roll: 25°",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The Dutch angle is one of my favorite cinematography techniques for psychological storytelling.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "By rotating the camera around its optical axis, filmmakers can introduce discomfort, instability and uncertainty into an otherwise ordinary composition.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "For the final image, I wanted to create psychological tension while preserving the detective's original performance.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2F45773941-aeb1-49e4-9891-b69d10fd36d1.jpg&w=1280&q=85",
+          "alt": "DUTCH_ANGLE.jpg"
+        }
+      ]
+    },
+    {
+      "k": "PROMPT",
+      "t": "Use the uploaded image as the absolute visual\nand character identity reference.\n\nRecreate the exact same cinematic moment using\na dramatic cinematic DUTCH ANGLE.\n\nCAMERA AND COMPOSITION:\nRotate the camera 25 degrees clockwise around\nits optical axis, creating a clearly tilted horizon.\n\nEye-level camera position.\n35mm cinematic lens.\nMedium full shot, framing the character from\nthe knees upward.\n\nThe entire environment must appear diagonally\ntilted, including buildings, storefronts, electrical\ncables, neon signs and the wet street.\n\nCreate a strong psychological thriller atmosphere\nthrough camera composition alone.\n\nThe character remains physically upright relative\nto the ground. He does not lean his body or head.\n\nOnly the camera rolls.\n\nSTRICT CHARACTER CONTINUITY:\nPreserve the exact same facial identity, age,\nwet hairstyle, facial hair, expression, black\novercoat, black shirt and body proportions.\n\nMaintain the original standing position,\nrelaxed arms and forward-facing gaze.\n\nENVIRONMENT CONTINUITY:\nPreserve the identical Japanese alley,\nred lanterns on the left, blue vending machine\non the right, wet asphalt and neon reflections.\n\nMaintain the original lighting direction,\nexposure, nighttime atmosphere and color grading.\n\nNaturally extend the image boundaries to fill\nthe rotated composition without black corners.\n\nUltra-photorealistic live-action cinematography,\nARRI Alexa 35 aesthetic, realistic optical\nperspective, subtle organic film grain.\n\nNo straight horizon, no character leaning,\nno head tilting, no architectural deformation,\nno facial redesign, no additional people,\nno fisheye distortion, no black borders.\n\nSingle cinematic photograph, 16:9 aspect ratio.",
+      "links": [],
+      "media": [],
+      "params": {
+        "imageModel": "nano_banana_3",
+        "aspectRatio": "16:9",
+        "resolution": "4k"
+      }
+    },
+    {
+      "k": "H3",
+      "t": "Pro Tip — Camera Rotation vs. Character Rotation",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "When generating a Dutch angle, explicitly describe which elements should rotate within the composition.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "One of the most important instructions in this prompt was:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "BLOCKQUOTE",
+      "t": "The character remains physically upright relative to the ground. Only the camera rolls.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Look at the buildings, doorframes and electrical cables in the final image. Their diagonal orientation helps establish a convincing tilted camera perspective.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Cinematic Camera Cheat Sheet",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Throughout this experiment, I used different focal length references and camera positions to explore how composition influences visual storytelling.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Here is a practical cinematography guide you can save and reuse in your own AI filmmaking projects.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "01 — Master Shot | 50mm",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Purpose: Establish character identity.\n- Emotional effect: Familiarity and balance.\n- Best for: Character introductions and establishing visual continuity.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "02 — Wide Shot | 24mm",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Purpose: Establish the relationship between character and environment.\n- Emotional effect: Isolation and scale.\n- Best for: Establishing locations and environmental storytelling.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "03 — Medium Shot | 65mm",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Purpose: Balance character and environment.\n- Emotional effect: Connection and engagement.\n- Best for: Dialogue scenes and character interactions.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "04 — Close-Up | 85mm",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Purpose: Reveal facial expressions.\n- Emotional effect: Intimacy and emotional connection.\n- Best for: Dramatic moments and reactions.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "05 — Extreme Close-Up | 135mm",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Purpose: Isolate subtle visual details.\n- Emotional effect: Suspense and psychological tension.\n- Best for: Eyes, emotional details and dramatic reveals.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "06 — Low Angle | 28mm",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Purpose: Emphasize character presence.\n- Emotional effect: Power and authority.\n- Best for: Hero introductions and intimidating characters.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "07 — High Angle | 35mm",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Purpose: Emphasize environmental scale.\n- Emotional effect: Vulnerability and loneliness.\n- Best for: Emotional isolation and dramatic storytelling.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "08 — Over-the-Shoulder | 50mm",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Purpose: Connect the audience with a character's perspective.\n- Emotional effect: Immersion and anticipation.\n- Best for: Conversations, exploration and suspense.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "09 — Dutch Angle | 35mm",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Purpose: Introduce visual imbalance.\n- Emotional effect: Anxiety and uncertainty.\n- Best for: Psychological thrillers and unsettling situations.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Technical Note: These focal lengths are creative references used in my prompts. AI-generated images may interpret optical characteristics differently from physical cinema cameras.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "5 Rules for Better Character Consistency",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "After completing this experiment, I developed five practical guidelines that I would recommend to anyone working with AI-generated cinematic images.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "1. Always Return to Your Master Reference",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Every new generation introduces the possibility of visual changes.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Using the original master reference for each camera setup helps reduce the accumulation of inconsistencies.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "2. Change One Variable at a Time",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "When experimenting with camera angles, try to preserve the following elements:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Character identity.\n- Facial expression.\n- Wardrobe.\n- Body position.\n- Environment.\n- Lighting direction.\n- Weather conditions.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This makes it much easier to identify which instruction caused an unexpected result.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "3. Separate Camera Movement From Character Movement",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "AI models can occasionally interpret camera instructions as character movement.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "One of the most useful instructions throughout this experiment was:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "BLOCKQUOTE",
+      "t": "Only the camera position changes. The character remains completely stationary.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "4. Define Your Frame Boundaries",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Instead of simply requesting a close-up, describe exactly where the composition begins and ends.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "For example:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Basic Prompt",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "BLOCKQUOTE",
+      "t": "Create a cinematic close-up.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "More Precise Prompt",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "BLOCKQUOTE",
+      "t": "Frame the character from the top of his head to just below his collarbones, with minimal headroom and both eyes sharply focused.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The second instruction provides considerably more information about the intended composition.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "5. Establish Visual Continuity Checkpoints",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Before generating additional images, identify recognizable details that should remain consistent throughout your project.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "In my experiment, these included:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- The detective's wet hairstyle.\n- His facial hair and bone structure.\n- The black overcoat.\n- The red Japanese lanterns.\n- The blue vending machine.\n- The wet pavement reflections.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "These details helped me evaluate the consistency of each generation.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Common Mistakes & How to Fix Them",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Here are some practical troubleshooting techniques you can apply to your own projects.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Problem 01 — The Character's Face Changes",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Solution: Reuse the original character reference and explicitly describe facial features that must remain consistent.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Problem 02 — The Character Looks Toward the Camera",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Solution: Specify the original gaze direction independently from the camera position.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Problem 03 — The Background Changes Completely",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Solution: Identify recognizable environmental landmarks and include them in your prompt.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Problem 04 — The Camera Angle Is Incorrect",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Solution: Describe the camera height, viewing direction, approximate angle and expected visible elements.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Problem 05 — The Character's Clothes Change",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Solution: Describe the clothing material, color, shape, texture and individual wardrobe details.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Problem 06 — Reverse Angles Create Inconsistent Environments",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Solution: Prepare additional location references showing previously unseen areas whenever precise spatial continuity is required.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "BONUS — My Reusable Character Continuity Prompt",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "I created this reusable prompt template specifically for maintaining visual continuity across different cinematic compositions.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "You can adapt it to your own characters, environments and storytelling projects.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Add it to your existing camera prompts and customize the details according to your needs.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "PROMPT",
+      "t": "Use the uploaded image as the primary character\nand environment reference.\n\nCHARACTER IDENTITY:\nPreserve the original facial identity,\nfacial bone structure, eye shape, nose,\nlips, jawline, skin complexion, age,\nhairstyle and distinctive physical features.\n\nMaintain natural skin texture, realistic\nhuman anatomy and original body proportions.\n\nWARDROBE CONTINUITY:\nPreserve the exact clothing design,\nfabric materials, textures, colors,\naccessories and existing clothing details.\n\nENVIRONMENT CONTINUITY:\nMaintain the established architectural layout,\nphysical object positions, environmental\nlandmarks and spatial relationships.\n\nPreserve the original time of day,\nweather conditions and atmospheric details.\n\nLIGHTING CONTINUITY:\nMaintain the original lighting direction,\ncolor temperature, exposure, shadow intensity,\nreflections and cinematic color grading.\n\nCAMERA CONTROL:\nOnly modify the camera position, viewing angle,\nfocal length and framing explicitly requested\nin the accompanying shot description.\n\nThe character remains in the original\nphysical position unless otherwise specified.\n\nMaintain the original facial expression,\nbody posture and direction of gaze.\n\nVISUAL QUALITY:\nUltra-photorealistic live-action cinematography,\nphysically believable perspective,\nnatural optical depth of field,\nrealistic skin details and subtle film grain.\n\nRESTRICTIONS:\nNo unnecessary character redesign.\nNo unwanted wardrobe modifications.\nNo unexpected environmental changes.\nNo additional characters.\nNo duplicated subjects.\nNo artificial facial smoothing.\nNo anatomical distortion.\nNo unwanted text or watermarks.\n\nDeliver a single cinematic image with\nconsistent visual identity.",
+      "links": [],
+      "media": [],
+      "params": {
+        "imageModel": "nano_banana_3",
+        "aspectRatio": "16:9",
+        "resolution": "4k"
+      }
+    },
+    {
+      "k": "P",
+      "t": "Final Results — One Image, Nine Cinematic Shots",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2Fc71af589-771f-46b0-a6c4-ee901ba7ef5c.jpg&w=1280&q=85",
+          "alt": "STORYBOARD_4K.jpg"
+        }
+      ]
+    },
+    {
+      "k": "P",
+      "t": "Starting with a single master reference image, I created eight additional cinematic compositions using Nano Banana inside Higgsfield.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The final storyboard demonstrates how different camera positions, framing techniques and focal length references can influence the emotional interpretation of a scene.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The experiment also revealed several important limitations, particularly when reconstructing environments that were never visible in the original reference.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "For me, understanding these limitations is just as valuable as achieving a successful generation.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "My Final Workflow",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Create a strong master reference.\n- Identify visual continuity checkpoints.\n- Plan the required camera shots.\n- Define camera placement and framing.\n- Generate each composition independently.\n- Compare every result with the original reference.\n- Correct inconsistencies before moving into video production.\n- Assemble the final storyboard.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This workflow can also serve as a pre-production method for planning AI-generated short films, commercials, music videos and cinematic sequences before spending credits on video generation.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Final Thoughts",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "As a filmmaker and post-production artist, I believe that traditional cinematography knowledge will become increasingly valuable as AI filmmaking tools continue to evolve.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Understanding composition, focal lengths, camera placement, lighting and visual storytelling gives creators greater control over their creative decisions.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This experiment started with a simple question.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "How much storytelling can we achieve by changing only the camera?",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Nine cinematic compositions later, I discovered how dramatically a single character's emotional presence can change through framing and perspective.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "My biggest takeaway from this experiment is simple:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Think like a director. Compose like a cinematographer. Create with AI.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "I hope this tutorial helps you develop your own cinematic workflow and achieve more consistent results inside Higgsfield.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Now It's Your Turn",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Try this workflow with your own character and experiment with different camera angles.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Which of these nine cinematic shots is your favorite?",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "And which filmmaking technique would you like me to explore in my next tutorial?",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Let me know in the comments. I'd love to see what you create.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Mahmut Güray Aydın\nFilmmaker & Post-Production Artist\n",
+      "links": [],
+      "media": []
+    }
+  ]
+}

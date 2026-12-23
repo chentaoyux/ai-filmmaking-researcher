@@ -1,0 +1,1 @@
+Take our imported Capy 3D mesh and procedurally generate 6 rarity tiers (Common, Uncommon, Rare, Epic, Mythic, Secret) inside Studio by varying materials, colors, small accessories, and ParticleEmitters.

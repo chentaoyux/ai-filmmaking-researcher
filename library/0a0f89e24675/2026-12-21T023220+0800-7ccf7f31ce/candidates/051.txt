@@ -1,0 +1,11 @@
+Rig the city so it can bend up like a sheet of paper, Inception style.
+
+1. The bend starts at the riverbank and runs parallel to it. Everything in front of that line, like the water and the foreground, stays flat.
+
+2. Behind the line, the ground curves upward along one smooth arc and carries every building with it. The buildings stay rigid and keep their shape. They only tilt with the ground under them.
+
+3. Control the whole bend with one value, the bend angle, so I can animate it.
+
+4. Animate it over the full length of my clip: almost invisible at first, then a slow ease-in that keeps accelerating. End at about 55 degrees.
+
+5. Show me a wide side view of the bend at 15, 35 and 55 degrees so I can check the shape.

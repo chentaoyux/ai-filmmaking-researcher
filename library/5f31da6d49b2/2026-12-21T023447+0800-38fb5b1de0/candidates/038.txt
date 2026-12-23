@@ -1,0 +1,16 @@
+Build a grey-box animatic of the shot list above in Three.js and render it to an MP4
+with HyperFrames (npx hyperframes). It is the motion reference for an AI video model,
+so it only has to carry camera position, lens, framing, timing, scale and motion.
+
+- Output: 1920x1080, 24 fps, exactly [LENGTH] seconds, silent.
+- Build the world in metres and make everything its true size.
+- Flat grey materials. No textures, no fancy lighting.
+- Give each thing that matters its own flat colour, and write me the colour key.
+  [E.G. MAIN CHARACTER ORANGE, VEHICLES YELLOW]
+- Mark what the blockout can't show with simple shapes: orange discs for fire, white puffs for spray.
+- Hard cuts at the shot list's times.
+
+Don't stop to ask questions: make sensible choices and note them.
+Render it, look at frames from the finished video yourself, and fix anything that reads wrong.
+When it's done, give me the MP4, a sheet with one frame from every shot,
+and a NOTES.md with what you built and the choices you made.

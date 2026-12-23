@@ -1,0 +1,17 @@
+STYLE (same in every shot): Vertical 9:16, 30 seconds, 6 shots. Premium stylized 3D explainer animation: clean CGI, not photoreal, not cartoon. Dark charcoal studio void, soft glossy floor reflection, faint haze. One hero object per shot, centered, soft studio lighting. Objects turn translucent like frosted glass to reveal the parts inside (x-ray cutaway). The invisible magnetic field is drawn as glowing electric-blue lines and rings; electric current is drawn as warm gold light. Thin white leader lines point to parts, with small clean white sans-serif labels. Slow, smooth camera moves only. No people, no faces, no logos, no brand names. Keep the top fifth of the frame empty.
+
+AUDIO: One calm, curious male narrator in English, natural pace, voiceover only. Subtle sound design: soft whooshes, a low electric hum, one gentle confirmation beep at the end. No music.
+
+SHOT 1 (0-4s): A plain matte black bank card with no text and no logos floats and slowly rotates. A leader line points to it with the label "NO BATTERY". Slow push-in. Narrator: "Your bank card has no battery. So how does it pay?"
+
+SHOT 2 (4-9s): The card turns translucent like frosted glass. Inside, a thin copper wire coil runs around the edge in several loops and connects to a tiny square chip. Labels "COIL" and "CHIP". Camera orbits a quarter turn. Narrator: "Hidden inside the plastic is a thin wire coil and a tiny chip."
+
+SHOT 3 (9-14s): A small generic payment terminal on a dark pedestal, side view. Electric-blue field rings pulse outward from its top like slow ripples. Narrator: "The payment terminal is always sending out an invisible magnetic field."
+
+SHOT 4 (14-20s): The glass card lowers toward the terminal. A thin dimension line between them reads "4 cm". As the blue field lines pass through the coil, the coil lights up gold and the glow races around the loops to the chip. Macro tracking shot. Narrator: "Bring the card within four centimeters, and that field pushes electricity through the coil."
+
+SHOT 5 (20-25s): Extreme macro on the chip as it lights up. Small gold pulses of light travel from the card back to the terminal. Label "ONE-TIME CODE". Narrator: "The chip wakes up and sends back a one-time code."
+
+SHOT 6 (25-30s): Wide shot. A simple green check mark appears on the terminal screen. The card lifts away and its glow fades. A large clean number "0.5 s" appears beside it. Narrator: "All in under half a second, powered entirely by the terminal."
+
+ON-SCREEN TEXT: only the labels in quotes above, spelled exactly. No subtitles, no captions, no watermarks, no other text.

@@ -1,0 +1,43 @@
+A handmade papercraft pop music video: at night an old pop-up book opens on a desk, a paper city rises into a concert stage, and an origami pop band led by a golden-yellow crane performs a high-energy dance number with signature moves and a big chorus drop.
+
+CHARACTERS AND OBJECTS, matching the supplied reference board in @Image 1:
+THE CRANE: the golden-yellow origami crane lead singer, top-left panels. Stands upright like a performer, dot eyes, NO mouth. The only yellow thing in the film.
+THE FOX: the red origami fox with a sharp folded tail. THE FROG: the teal origami frog. THE PLANE: the white-and-blue paper airplane character with dot eyes.
+THE CROWD: the tiny grey cut-out paper silhouettes with raised hands.
+THE BOOK: the old pop-up book on the dark wooden desk, closed and opening; the paper spotlights on truss stands; the red, teal, blue and white paper confetti.
+THE WORLDS: the pop-up PAPER CITY page; the room at night with the tall window and blue moonlight.
+Everything is real folded and cut paper: visible fibers, crisp folds, layered depth, stop-motion diorama feel.
+
+All dance moves hit hard on a steady pop beat at 120 BPM: a move every half second, a big accent every two seconds.
+
+0–0.5s: Display the complete reference board from @Image 1, held perfectly still. Hard cut into the animated story.
+
+0.5–6s: Slow crane shot descending from the moonlit window down to the closed pop-up book on the dark desk. The cover flips open by itself. The paper city pops up layer by layer on the beat, building after building, and four paper spotlights unfold and switch on one by one with a click on each beat.
+
+6–12s: In the center of the empty stage, a flat golden-yellow sheet of paper folds itself up into the crane in a fast sakuga-style origami transformation, crease by crease. The crane opens its wings in the spotlight. Slow 180-degree orbit around the crane as it "sings" with head and wing movements, no mouth.
+
+12–18s: Quick whip pans between entrances, one on each accent: the paper crowd pops up along the front edge of the page with hands raised; the fox slides in from the left riding a curling page corner; the frog lands from a huge jump on the right; the plane loops overhead leaving a dotted paper trail.
+
+18–24s: Build-up: the band lines up behind the crane in formation, stepping in sync, steps getting faster and faster. Low dolly push-in toward them. Paper confetti cannons fold out at the edges of the stage, ready. Tension rising.
+
+24–36s: THE DROP. The confetti cannons explode. The band performs the three signature moves together, perfectly on the beat: FOLD (all four fold in half and snap open), FLIP (they flip over like a turning page), POP (they drop flat into the page and pop up again). Camera: a top-down overhead shot of the band forming a star shape; a fast 360-degree orbit; the crane leaps high and spins with its wings out in a brief slow motion; then a POV shot riding on the paper plane, flying fast between the paper city buildings and swooping back over the cheering crowd to the stage.
+
+36–42s: Four hard freezes, one on each "pop" accent, each a different bold group pose with a camera snap-zoom on the crane; between the freezes, quick shuffles; the paper crowd jumps.
+
+42–45s: The crane points one wing up to the sky. The whole page under the band begins to turn like a giant page flip, lifting the stage into the air. Hard cut.
+
+VISUAL STYLE:
+High-end handmade papercraft stop-motion look: real folded and cut paper, visible paper fibers, crisp folds, layered cut-out depth, soft paper shadows, slight stop-motion texture. Bold music-video energy: snappy synchronized choreography, sakuga-style transformation and impact moments, confetti bursts, fast whip pans, orbits, crane shots, a POV fly-through and brief slow motion on the big moments. Characters have dot eyes and no mouths. No long static moments.
+
+STRICT COLOR CONTINUITY:
+Full color paper world: red fox, teal frog, white-and-blue plane, grey crowd, cream book pages, dark wood, cool white stage light and blue moonlight.
+Golden yellow ONLY on the crane. No yellow confetti, no yellow lights, no warm yellow lighting, no yellow moon, no yellow stars, no yellow paper anywhere else.
+
+SOUND:
+Paper sound effects only, synchronized with the action: page flips, paper folding and crinkling, spotlight clicks, confetti pops, paper whooshes, the crowd's paper rustle. No music, no singing, no voices, no narration, no subtitles.
+
+RULES:
+Use @Image 1 as the single visual reference. The board appears only for the first half-second; never show panels or split screens after that.
+Exactly one crane, one fox, one frog, one plane.
+Characters never have mouths. Everything stays paper. No humans, no hands, no text on the pages, no watermarks, no on-screen text.
+Total duration: 45 seconds. Cinematic 16:9.

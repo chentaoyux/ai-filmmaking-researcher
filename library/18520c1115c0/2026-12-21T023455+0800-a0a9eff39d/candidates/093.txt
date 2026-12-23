@@ -1,0 +1,1 @@
+ffmpeg -n -i "top.mp4" -i "bottom.mp4" -filter_complex "[0:v][1:v]vstack=inputs=2[v]" -map "[v]" -an -c:v libx264 -crf 14 -pix_fmt yuv420p -r 24 -frames:v 402 "split.mp4"

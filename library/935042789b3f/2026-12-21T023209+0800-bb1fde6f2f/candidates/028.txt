@@ -1,0 +1,22 @@
+<<<grandma>>> defines <GRANDMA>'s face one-to-one and wardrobe: cream headscarf below the chin, terracotta knitted cardigan, plum-and-cream ikat dress. Ignore background.
+<<<remote>>> defines <REMOTE>: grey voxel TV remote with one single round glowing green button. Exactly one remote.
+<<<pixel room>>> defines the room's geometry and its state at the start: pixel furniture, pixel tea set on the table, window at camera-left, doorway at camera-right. Ignore any people and the cat.
+<<<real room>>> defines how the room looks after the transformation, from Stage 3 on: real flowers and vines covering the walls and ceiling, real soft armchair and sofa, real porcelain tea set, the potted flower on the sill still pixel. Carry this geometry identically. Ignore any people.
+<<<audio_1>>> is <GRANDMA>'s spoken line: she whispers exactly this recording in English, lips in sync, at the end of Stage 3. Use this voice only.
+
+[Stages]
+Stage 1 | Camera: tight detail, static. Her thumb presses the green button again, impatiently.
+Stage 2 | Camera: medium shot, static. The green beam sweeps across the table, the armchair and the sofa; pixel cubes crumble and fall away, revealing a real white-and-blue porcelain tea set, a real soft upholstered armchair and sofa; steam bursts from the teapot spout.
+Stage 3 | Camera: wide shot from the corner opposite the window, slow push-in. The room is overgrown with real flowers and living green vines, leaves glowing in the sunbeams. <GRANDMA> stands in the middle, closes her eyes, inhales deeply, a slow smile spreading, and whispers her line in wonder.
+
+[Maintain consistency]
+Only one person: <GRANDMA>. The cat is gone: no cat anywhere in the room or on the windowsill. The dresser, door, remote and the potted flower on the sill stay voxel pixel art. Every shot is a different size and angle from the one before it. Faces never morph. No slow motion, no on-screen text.
+
+[Lighting]
+Warm late-afternoon sun from the window at camera-left, filtered through leaves into dappled green-gold patches on her face and the room.
+
+[Style]
+Photoreal live action, 35mm spherical lens, real cinema camera, shallow focus, natural motion blur, fine film grain. Pixel objects are crisp flat-colored voxel cubes. No CGI look.
+
+[Audio]
+Dialogue comes only from the attached recording; generate no other voice. No music. <A click as she presses>. <A bright chime as the beam fires>. <Tinkling pixel cubes falling and a porcelain clink as the tea set turns real>. <A steam hiss>. <Rustling leaves and real birds in the wide shot>. <A deep inhale before she whispers>.

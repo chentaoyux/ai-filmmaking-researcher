@@ -1,0 +1,1 @@
+/garment-sheet-prompts Generate a t-shirt, a long sleeve and a hoodie, using our brand book. Give them a vintage, slightly washed-out look. Use Seedream 5.5.

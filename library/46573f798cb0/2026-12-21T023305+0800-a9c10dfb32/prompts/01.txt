@@ -1,0 +1,35 @@
+SCENE CONTEXT
+One unbroken five-second shot. The person of @selfie walks toward the camera at a strolling pace along a stone pavement on a boulevard in Downtown Dubai, eyes on the lens, lips together in a small relaxed smile, arms swinging loosely. A matte black supercar rolls on the road beside the person. The camera travels backward ahead of the person at the same walking speed.
+
+ACTIVE REFERENCES
+@selfie: the person. Take only the face, the hair and the skin tone, exactly as they are in the photo.
+<<<image_2>>>: the place. Take its stone pavement, its road on the left, its palms, its buildings, the tall silver tower above the far end of the pavement, its sky and its light.
+<<<image_5>>>: a clothes board on a headless mannequin. Take only the clothes and the shoes, exactly as they are cut and as they hang. Do not take the mannequin, its grey background, its poses or its light.
+<<<image_7>>>: the car, a matte black supercar shown from three sides. One such car is in the shot. Take its shape, its matte black paint and its lights; do not take its grey studio.
+
+WARDROBE
+A fitted black leather racing jacket with a short stand collar, a centre zip, quilted shoulder panels and one thin red stripe down each sleeve, worn zipped halfway over a white crew-neck T-shirt; slim black trousers; black leather high-top driving sneakers with a thin white sole. The head is bare: the hair of @selfie stays as it is. The clothes fit the person, hang with real weight and move with the steps.
+
+LOCATION MAP
+The person walks on the sand-coloured stone pavement of <<<image_2>>>. The pavement runs straight away behind the person to the vanishing point. On screen-left a low granite kerb and the asphalt road with worn markings. On screen-right date palms in square tree pits and low sand-coloured arcaded buildings. Far behind the person the tall silver tower stands above the roofs, as in <<<image_2>>>. A few small pedestrians far away; nobody near the person. The only vehicle near the person is the car of <<<image_7>>>.
+
+THE CAR
+The matte black supercar of <<<image_7>>> rolls at the person's strolling pace on the asphalt road, in the lane beside the kerb on the person's right-hand side, which is the left of the frame: about eight metres behind the person, clear of the body with a strip of open road between them in the frame, whole from bumper to bumper inside the frame, its nose toward the lens. It is a real car in real daylight: its Y-shaped running lights are lit, a driver's dark shape sits behind the windscreen, the sky and the palms slide over its windscreen and its satin black paint, road dust greys its tyres, a plain white number plate with no characters sits on its nose, and its shadow lies on the asphalt under it. It keeps exactly that place behind the person from the first frame to the last: it never falls back, never comes nearer, never leaves the frame and never drives onto the pavement.
+
+CAMERA
+The camera moves straight backward along the pavement at exactly the person's walking speed, at chest height, level and steady as on a dolly track. The camera stays close, about three metres in front of the person, so the person stands tall in the frame from top to bottom. Because the camera travels, the whole place moves past it: the slabs, joints and shadows of the pavement flow toward the camera and pass under the bottom edge of the frame at walking speed; palms, tree pits and lamp posts come into view at the frame edges and recede behind the person; the near buildings slide away slowly; the far tower barely moves. Real parallax between near and far things. No zoom, no push-in, no cut.
+
+PHYSICS
+Each shoe lands on a slab and stays fixed to that slab while the slab travels away with the ground; the feet never slide over the stone. The body throws one soft long shadow on the pavement, joined to the shoes and pointing the same way as the palm shadows.
+
+LIGHTING
+Late afternoon, one hour before sunset, exactly as in <<<image_2>>>: low warm sun from screen-left behind the camera falls on the person's face, hands and clothes in every frame, the same light that lies on the facades and the pavement. The clothes are never brighter than the sunlit stone. Natural contrast, a clear deep blue sky.
+
+OPTICS
+A wide lens. Deep focus, far buildings softened only by real air, fine grain of an unprocessed camera original.
+
+AUDIO
+Only quiet open-air city sound, far traffic and the person's steps on stone. No music, no narration, no subtitles.
+
+POSITIVE LOCKS
+One person only, the person of @selfie, sharp in every frame. One car, on the road in the lane beside the kerb on the left of the frame. The person is large in the frame: the figure fills four fifths of the frame height on every frame, the top of the head one tenth of the frame height below the top edge and the soles of the shoes one tenth above the bottom edge. The whole figure stays inside the frame. One place from the first frame to the last, in one unbroken shot. The first frame already shows the person on the pavement in the place. No readable lettering anywhere.

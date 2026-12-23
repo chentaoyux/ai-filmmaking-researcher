@@ -1,0 +1,32 @@
+GLOBAL LOOK
+Location: the real home office from @Image1 (white L-shaped desk, white drawer units, big curved ultrawide monitor, purple space desk mat, white-and-black keyboard, black gaming chair, white walls, dark wood floor, small desk lamp). Evening: warm lamp light plus cool light from the monitor. The monitor shows a fantasy game: a red-rock orc city with spiked wooden towers, no interface text, no logos.
+The father from @Image2 (his face sheet: full dark beard, real build), in home clothes: dark t-shirt, jeans. The son from @Image3 (his face sheet: buzz cut, about 7), in home clothes: grey hoodie, joggers. Keep both faces exactly as in the references.
+Live-action family film, real faces, warm and playful. Shot on ARRI Alexa Mini LF, 35mm and 50mm lenses, Kodak Vision3 500T, fine grain. Vertical 9:16. Only the father speaks, one line, in the voice from <<<video_1>>>. The son never speaks. No music. No on-screen text.
+
+SHOT-BY-SHOT TIMELINE
+SHOT 1 (0:00-0:02): Dad playing
+- EFFECT: over-the-shoulder from behind the chair, 35mm, slow push in toward the monitor.
+- Action: the father plays the fantasy game at the desk, keyboard and mouse, the orc city glowing on the curved screen.
+- Sound: keyboard clicks, mouse clicks, soft game ambience from the speakers.
+- Exit: the son steps into frame.
+SHOT 2 (0:02-0:04): The son walks in
+- EFFECT: same angle, 35mm, hold.
+- Action: the son walks in behind the chair, leans on its back and stares at the screen, eyes wide.
+- Sound: small footsteps, chair creak.
+- Exit: cut to the father.
+SHOT 3 (0:04-0:07): The question
+- EFFECT: medium shot from the side of the desk, 50mm, monitor glow on their faces.
+- Action: the father swivels the chair to face his son, smiles and says the line. The son nods hard, grinning.
+- Dialogue (father, warm, playful): "I'm playing World of Warcraft. Do you want to play with me?"
+- Sound: chair swivel.
+- Exit: the monitor light grows.
+SHOT 4 (0:07-0:09): The portal opens
+- EFFECT: wide from the doorway like @Image1, 24mm.
+- Action: the monitor glow swells; a round violet portal swirls open out of the curved screen, the same violet as the Orgrimmar portal; loose papers flutter, violet light washes over the room and their faces.
+- Sound: rising magical hum, wind.
+- Exit: they look at each other.
+SHOT 5 (0:09-0:12): Into the game
+- EFFECT: from behind them, 24mm, follow them in.
+- Action: father and son grab hands, run two steps and jump into the violet portal; the frame fills with violet light.
+- Sound: a big portal whoosh.
+- Exit: full violet frame.

@@ -1,0 +1,75 @@
+SCENE CONTEXT
+A colossal blue-grey ogre brute fights a giant bear in a rocky valley and ends it with one hammer strike to the muzzle that sends the animal flying. Six-shot combat burst. 2D hand-drawn animation, French animation school short-film aesthetic with anime-grade staging.
+
+CHARACTERS AND SETTING
+The ogre: adult ogre brute warrior, massive top-heavy silhouette, gigantic shoulders and forearms, short thick legs, slate blue-grey skin, shaggy silver-white hair and angular beard, small yellow-amber eyes, two blunt lower tusks, scar through one eyebrow, torn dust-grey sleeveless tunic, crimson sash with gold shield clasp, plum-brown baggy trousers, black cloth-wrapped boots, leather wrist wraps with cream fur trim. Enraged, teeth bared, muscles locked.
+The hammer: two-handed war hammer, blocky ochre-gold head with a square striking face, brass collar, stamped triangle glyph, weathered wood shaft, crimson leather grip wrap, torn crimson cloth strip trailing from the pommel.
+The valley: rocky valley of fractured dark stone shelves and broken timber props, towering peaks, burning orange sky with floating square and rectangular molten-gold glyphs.
+The bear: an enormous shaggy bear, three times the ogre's height, matted dark brown fur with stone-grey growths along the spine and shoulders, small sunken eyes, broad heavy muzzle, long thick forelimbs with blunt claws. Designed in the same flat graphic 2D style.
+
+ANIMATION FORMAT
+2D hand-drawn cel animation. Bold graphic shape design, flat blocked color with hard-edged shadow planes, expressive gestural linework with slight line boil, paper grain and dry-brush texture. Character, bear, hammer and all effects animated STEPPED ON TWOS at 12 drawings per second with crisp pose-to-pose reads and clear holds; camera and background plate travel smoothly underneath. No 3D render, no CGI, no photorealism, no smooth interpolation on the characters.
+Full 12 principles pushed hard: extreme squash and stretch on impact, multi-drawing anticipation, overlapping action and drag in beard, hair, tunic hem, sash tail, pommel cloth and the bear's fur, follow-through settling several drawings late, aggressive slow-in slow-out, wide clean arcs, full smear frames on the swings, straight-ahead chaos in debris and fur, crushing weight in every contact. Secondary action continuous: beard clumps swinging on their own rhythm, dust shedding off the shoulders, the bear's fur rippling in waves one drawing behind its body, fingers re-gripping the shaft, a single-drawing eye twitch.
+
+FORMAT MODE
+Controlled six-segment sequence with HARD CUTS and one SMASH CUT. Real-time motion with one slow-motion contact beat. No subtitles, no dissolves, no fades.
+
+OPTICS
+SEGMENT 1 = 47° standard normal, camera 4 meters, whip-panning; widens toward 84° as the frame opens onto the bear.
+SEGMENT 2 = 84° classic wide, camera 1.2 meters, low on the ground looking steeply up.
+SEGMENT 3 = 29° short telephoto portrait, camera 5 meters, background dissolved into a soft flat bokeh wash.
+SEGMENT 4 = 47° normal pushing hard into 84° wide as the camera is driven in on the impact, then whipping right to follow the launched body.
+SEGMENT 5 = 84° classic wide, camera 1.5 meters, craning down with the tumbling animal.
+SEGMENT 6 = 29° short telephoto, camera 5 meters, slow physical dolly in.
+Each lens change is motivated by camera movement, never a digital zoom.
+
+CAMERA — ALWAYS ALIVE
+Handheld documentary language throughout, real operator weight: constant organic drift, breathing sway, delayed corrections, visible lag behind fast action then a catch-up, overshoot and settle after every whip. No locked-off frame, no gimbal glide, no digital jitter. The camera flinches on impacts, gets shoved back by the strike, staggers when the bear lands, and the operator re-finds the subject afterward. Camera moves smoothly while the drawn content stays stepped on twos.
+
+COMPOSITION
+Anime-grade staging on the golden ratio: fighters land on golden-section verticals, horizon on a golden-section horizontal. Rhythmic composition of heavy dark masses against open bright negative space, foreground rock blades framing the action, extreme scale contrast between the ogre and the bear. Four separated depth layers with atmospheric haze. Cut rhythm accelerates from Beat 1 to Beat 4, then decompresses across Beats 5 and 6.
+
+COLOR
+Locked 70 / 20 / 10 split in every segment: 70 percent deep charcoal violet-brown rock, dark brown fur and burnt sienna sky, 20 percent molten amber and burnt orange light, 10 percent screaming crimson accent on the sash and cloth strip plus pale gold-white on the impact sparks.
+
+FIRST FRAME AND SPATIAL BLOCKING
+The first visible frame already contains the ogre in medium-close framing at x 34 percent, y 55 percent, body angled screen-right, and the bear standing on a raised rock shelf in deep midground at x 70 percent, y 40 percent. No empty establishing beat. The ogre stays screen-left of the bear for the entire sequence; the screen direction never flips.
+
+ACTION TIMING
+
+BEAT 1 — Medium-close on the ogre, face twisted in rage, torso coiled. He hurls his left arm out in a huge sweeping throw, the crimson sash strip whipping after it. The camera whip-pans left to right with the swing and widens out, revealing the bear on the shelf in the background. Gold sparks trail the arc as flat drawn shapes; dust and torn earth kick up flat from under his boots.
+
+HARD CUT
+
+BEAT 2 — Low wide, camera on the ground looking steeply up. The bear rears up, roars and charges straight at camera on all fours, one forelimb winding back to swipe, muzzle wide open. The camera shudders with each footfall and tilts up to follow the mass rising over it. Thin strings of saliva swing from the open muzzle and stretch as it moves. Small stones and dust shed off the cliff edge above. Its fur drags a full drawing behind the body.
+
+HARD CUT
+
+BEAT 3 — Tight three-quarter close-up of the ogre's face, camera orbiting fast around his head. His yellow-amber eyes lock forward, jaw clenched, and he snaps his open hand out to the side; the hammer flies into frame from offscreen and slams into his palm, the fingers closing around the grip on one drawing. Molten-gold rune sparks concentrate around the hand before the hammer arrives. Background dissolved into flat soft shapes.
+
+SMASH CUT
+
+BEAT 4 — Medium shot, the ogre and the bear meet head-on. He leaps and drives the square face of the hammer flat into the side of the bear's MUZZLE — a clean blunt strike across the snout and cheek, not into the open mouth. One slow-motion drawing on contact: the muzzle deforms and folds sideways, the fur compresses in a ring around the hammer face, the whole head twists away. Then full speed — the bear is LAUNCHED off its feet, torn from the ground and sent flying backwards screen-right through the air, body arcing, limbs trailing loose. A few thick ropes of saliva fling from the muzzle as flat drawn strands and stretch out behind the head. Impact detonates gold and white sparks as hard-edged flat shapes, a hand-inked white flash at the frame edges, bold speed lines fanning outward. The camera is driven in hard, shaken, loses the frame for an instant, then whips right to chase the flying body. No blood, no wounds, no red spray — only saliva, dust and sparks.
+
+HARD CUT
+
+BEAT 5 — Wide. The bear crashes down full-length far screen-right, skids through the dirt and rolls once, throwing a thick flat cut-out cloud of dust, dirt and splintered timber that rolls toward camera; it comes to rest on its side, chest heaving, tongue slack, a last thread of saliva swinging from the muzzle. The ogre lands cleanly on one knee in the foreground at x 30 percent, y 68 percent, hammer head planted in the dirt, beard and sash still settling three drawings after his body stops. The camera cranes down with the tumbling animal and staggers on the ground impact.
+
+HARD CUT
+
+BEAT 6 — Short telephoto close-up on the ogre, slow dolly in. He breathes heavily, chest rising, the rage draining out of his face into flat calm. His eyes drift from the fallen bear back down to the hammer in his hand. A stray hair strand pops for a single drawing. Dust motes drift through the foreground as flat drawn specks in the orange light.
+
+PHYSICS
+Weight is the whole point. The bear's charge shakes the ground and displaces dust and stones. The hammer carries real mass — wrists react to it, the shaft accelerates and decelerates through the arc, shoulders counter-rotate, the follow-through drags the ogre's whole body forward. The launch obeys momentum: the bear leaves the ground along the exact vector of the swing, rotates slightly as it flies, limbs and fur trailing behind the torso, and loses height in a real arc before it lands, skids and settles in stages. Saliva behaves as a viscous fluid — it stretches into strands, snaps, clings to the fur and swings on its own delay. Fur, cloth and hair always lag the body and settle late.
+
+VFX
+All effects are 2D hand-drawn cel animation: sparks, dust, shockwave shapes, speed lines, impact flashes, saliva strands, debris and dust clouds as flat cut-out silhouettes. No particle simulation, no volumetric smoke, no lens flares, no glow post-processing, no motion blur simulation, no 3D debris.
+
+LIGHTING
+Hard directional key from the burning orange sky, raking across the valley from screen-right. Strong contre-jour halo separating both fighters from the background in Beat 4. The ogre reads as a near-black silhouette carved by a hot gold rim on shoulders, beard and hammer head; the bear's fur catches a bright edge along its spine and the flying saliva strands catch the light as pale gold flecks. The impact flash briefly becomes the only light source. In Beat 5 the settling dust catches the light as flat glowing bands. No flat frontal fill anywhere.
+
+AUDIO
+No dialogue, no music, no narration. Wind through the valley, the bear's roar, heavy footfalls shaking the ground, a held breath before contact, one deep sub-heavy impact, the whoosh of the launched body, then the crash, the skid and settling debris.
+
+POSITIVE LOCKS
+Exactly two figures are present: the ogre and the bear. No other characters. The strike lands on the outside of the muzzle, never inside the mouth. The bear is knocked flying and survives, unwounded — the sequence is completely bloodless, with only saliva as fluid. The hammer stays in the ogre's hand from Beat 3 onward and never changes design. The ogre remains screen-left of the bear throughout. Every segment contains visible camera movement.

@@ -1,0 +1,220 @@
+[
+  {
+    "title": "1. Make sure Claude can actually change your game",
+    "section": "1. Make sure Claude can actually change your game",
+    "review": "Open a new experience in Roblox Studio. In the Assistant panel, open the three dots, go to Settings → MCP Servers and copy the setup instructions for Claude Code.\n\nIn the Claude desktop app, click Code, choose a folder for this game and paste those instructions. Start a fresh session in that folder. Studio should show a connected client. Here’s my first test.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Check whether you can see my open Roblox Studio place. Tell me the place name and whether I’m in Edit or Play mode. If it’s my new test place in Edit mode, create one anchored part named ConnectionTest in front of my camera. Tell me where to look. Don’t change anything else.",
+    "timeline": []
+  },
+  {
+    "title": "2. Make two files before you build anything",
+    "section": "2. Make two files before you build anything",
+    "review": "I put the whole game idea into one message. The important part was what I asked for at the end. I wanted a plan I could read and a short set of instructions Claude would see the next time I opened the project.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Plan an original Roblox dungeon crawler. Start in a rustic green medieval lobby with a spawn circle, a portal, a blacksmith, an inventory and a physical leaderboard. The first dungeon is a volcano. Plan three rooms of magma golems, each with a lava gate that opens when the room is clear, then a separate boss arena.\n\nThe Magma Titan rises from a lava lake. The camera shakes, it roars, and its name and health bar appear. Give it a ground slam with a red warning circle, a rock throw and a golem summon at half health. For the player, use click for a basic attack, Q for a spin and E for a dash.\n\nStart at level 1, cap the first version at 10 and unlock Hard at 5. Plan XP, coins, loot, three gear rarities and blacksmith upgrades. Include a dark medieval HUD, sound cues, music and a return to the lobby after a run.\n\nWrite gameplan.md with the map, rules, asset list, build order and a test for each stage. Write a short CLAUDE.md telling future sessions to read that plan, record decisions, keep game progress on the server and ask before paid generations or publishing. Flag open decisions, including solo versus group play. Stop before building anything.",
+    "timeline": []
+  },
+  {
+    "title": "3. Pick the look of the dungeon",
+    "section": "3. Pick the look of the dungeon",
+    "review": "I wanted a peaceful place to come back to, so I kept the lava in the dungeon. Getting the look right here saved me from having to explain the same thing for every wall, enemy and menu.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Read gameplan.md. Use Higgsfield to plan four concept images in one stylized, low-poly fantasy style. Show the total cost and wait for my approval. I want a wide boss arena with a lava lake, a playable golem room with pillars and a glowing gate, a hero shot of the Magma Titan rising from the lake, and a clean front, side, back and three-quarter character sheet of that same Titan. Compare the head and silhouette across the last two images before we model it.",
+    "timeline": []
+  },
+  {
+    "title": "3. Pick the look of the dungeon",
+    "section": "3. Pick the look of the dungeon",
+    "review": "I wanted a peaceful place to come back to, so I kept the lava in the dungeon. Getting the look right here saved me from having to explain the same thing for every wall, enemy and menu.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use the approved concepts as references. Quote two map images in Higgsfield and wait for approval. Show the same layout from above and at an angle. Put the green lobby on a separate island. Make the route through three lava rooms and the final arena easy to follow. Show the results side by side before building anything.",
+    "timeline": []
+  },
+  {
+    "title": "3. Pick the look of the dungeon",
+    "section": "3. Pick the look of the dungeon",
+    "review": "I wanted a peaceful place to come back to, so I kept the lava in the dungeon. Getting the look right here saved me from having to explain the same thing for every wall, enemy and menu.\n\nI picked the angled map. I could see the route, but the portal was in the wrong spot.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3KHTWvPzKqgCP5cv7p2j3GMliIG%2F1479f25d-8e23-4d5e-94f6-f7484e3072d8.jpg&w=1280&q=85",
+        "alt": "Tap-Map.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "I like the angled layout best. Move the portal down to the steps and label every room. Keep the rest of the layout the same. Quote any image edit first, wait for approval and save the result as a new version.",
+    "timeline": []
+  },
+  {
+    "title": "4. Walk through a gray room first",
+    "section": "4. Walk through a gray room first",
+    "review": "My first room was way out in the distance and the doorway was off-center. You can find both problems in a few seconds by spawning in.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Read the plan and inspect the approved map. Block out Room 1 near the origin in Roblox Studio using simple gray parts. Add a temporary test spawn and center the exit in the far wall. Keep a clear path through the room. Let me walk it before you decorate. Make a list of reusable pieces we’ll need from the reference and save it as room1_kit_list.md. Don’t generate assets yet.",
+    "timeline": []
+  },
+  {
+    "title": "4. Walk through a gray room first",
+    "section": "4. Walk through a gray room first",
+    "review": "My first room was way out in the distance and the doorway was off-center. You can find both problems in a few seconds by spawning in.\n\nMy first kit had 13 pieces. That’s enough for one bad decision to get expensive. Try a single pillar before you approve the rest.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Review room1_kit_list.md with me. For each approved piece, plan one isolated Higgsfield reference image and then a 3D model. Start with a rock pillar. Show the available costs and flag any unknown costs before each paid step. After I approve the test, show me a contact sheet for the rest. Keep the arch separate from the glowing gate and keep the torches separate from the walls. Don’t convert rejected images.",
+    "timeline": []
+  },
+  {
+    "title": "4. Walk through a gray room first",
+    "section": "4. Walk through a gray room first",
+    "review": "My first room was way out in the distance and the doorway was off-center. You can find both problems in a few seconds by spawning in.\n\nMy first kit had 13 pieces. That’s enough for one bad decision to get expensive. Try a single pillar before you approve the rest.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "For the remaining approved references, quote the 3D conversions and wait for approval. Use the approved models to build Room 1 around the gray layout. Test one import in Studio first. Keep the original files. Check the doorway against the center of the wall, close visible gaps and snap floating torches onto their mounts. Show me the room from player height. Once I approve it, reuse the kit for the other rooms and the arena. Build the green lobby separately.",
+    "timeline": []
+  },
+  {
+    "title": "5. Try the gear on a dummy",
+    "section": "5. Try the gear on a dummy",
+    "review": "The first armor looked great in the pictures. Then I put it on my avatar and basically none of it fit.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Read gameplan.md and list the characters and gear we still need. Exclude the scenery we already made. Make a proposal for the golem, Titan and blacksmith, then organize the gear by common, rare and legendary. Start with one Higgsfield comparison sheet of the three helmets. Use gray iron, blue and silver, then gold and orange. Show the price before generating. Wait for me to pick the look before making the other gear or 3D models.",
+    "timeline": []
+  },
+  {
+    "title": "5. Try the gear on a dummy",
+    "section": "5. Try the gear on a dummy",
+    "review": "The first armor looked great in the pictures. Then I put it on my avatar and basically none of it fit.\n\nCover the labels. Can you still tell which one is legendary?",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3KHTWvPzKqgCP5cv7p2j3GMliIG%2F33592226-448a-4f2f-85c6-7c9568529050.jpg&w=1280&q=85",
+        "alt": "Tap-Helmets.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Use the approved gear art. Show me the cost and ask before converting a single set to 3D with Higgsfield. Use Blender in the background to clean up the meshes, then fit that set to an actual Roblox dummy in Studio. Show the front and side while idle and walking. If the armor floats or clips, fit each piece to the matching body part and test again. Wait until I approve the fit before processing the other sets.",
+    "timeline": []
+  },
+  {
+    "title": "6. Design one health bar before you make every menu",
+    "section": "6. Design one health bar before you make every menu",
+    "review": "I asked for three different looks. C was the closest, so I asked for more versions of C. Then I shortened the nameplate and had Claude match the angles on the health and XP bars.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Higgsfield to mock up three versions of just the player HUD over my lobby screenshot. Quote the cost first and wait. Include an avatar portrait, name, level, HP, XP and coins. Try A with dark panels and gold trim, B with wood and iron, and C with angled bars and fine gold details. Keep the middle of the screen clear and show me all three at gameplay size.",
+    "timeline": []
+  },
+  {
+    "title": "6. Design one health bar before you make every menu",
+    "section": "6. Design one health bar before you make every menu",
+    "review": "I asked for three different looks. C was the closest, so I asked for more versions of C. Then I shortened the nameplate and had Claude match the angles on the health and XP bars.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use my chosen HUD as the reference. End the nameplate just after the player name. Give the health and XP bars matching angled right edges and square left edges. Show me what half health looks like. Once approved, build it with actual Roblox UI elements. Carry the style through to the inventory, ability icons, loot pop-up and boss bar. Keep the values editable and show the result in Play mode.",
+    "timeline": []
+  },
+  {
+    "title": "7. Animate one move, then connect the game",
+    "section": "7. Animate one move, then connect the game",
+    "review": "I used Blender in the background for the animations. I started with just one, because if the first one looks off, I don’t want fourteen more like it.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Read gameplan.md and list the animations for the player, golem and Titan. Start with the player’s basic attack animation only. Use the existing R15 rig and headless Blender with inverse kinematics. Preview the motion on a dummy in Studio, check that the feet stay grounded and show me the timing. Wait for feedback before doing the spin, dash and enemy animations.",
+    "timeline": []
+  },
+  {
+    "title": "7. Animate one move, then connect the game",
+    "section": "7. Animate one move, then connect the game",
+    "review": "I used Blender in the background for the animations. I started with just one, because if the first one looks off, I don’t want fourteen more like it.\n\nBefore asking Claude to connect everything, I gave it a chance to ask me questions. I went with the whole server entering together, PC controls first, and placeholders for sound and visual effects.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Read gameplan.md and CLAUDE.md. Inspect what’s actually in Studio. Ask me any unresolved questions before scripting. Build one playable route from lobby to portal to Room 1, then back to the lobby with loot. Track room state, enemy count and rewards on the server. Connect the UI to real values. Make it work with one player and test that clearing the room opens the gate exactly once. Stop and show me that run before extending it to the other rooms, Titan, inventory, upgrades and leaderboard.",
+    "timeline": []
+  },
+  {
+    "title": "7. Animate one move, then connect the game",
+    "section": "7. Animate one move, then connect the game",
+    "review": "I used Blender in the background for the animations. I started with just one, because if the first one looks off, I don’t want fourteen more like it.\n\nBefore asking Claude to connect everything, I gave it a chance to ask me questions. I went with the whole server entering together, PC controls first, and placeholders for sound and visual effects.\n\nThen came the portal problem. If you get stuck, give Claude a screenshot and tell it exactly where the game stopped doing what you expected.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "In Play mode I walk up to the lobby portal, but I can’t start a dungeon. Use the screenshot and Studio Output to trace what happens from the interaction to the room transition. Identify the first step that fails. Make the smallest fix you can, then test starting a run, returning to the lobby and starting a second run. Tell me what changed and what you verified.",
+    "timeline": []
+  },
+  {
+    "title": "7. Animate one move, then connect the game",
+    "section": "7. Animate one move, then connect the game",
+    "review": "I used Blender in the background for the animations. I started with just one, because if the first one looks off, I don’t want fourteen more like it.\n\nBefore asking Claude to connect everything, I gave it a chance to ask me questions. I went with the whole server entering together, PC controls first, and placeholders for sound and visual effects.\n\nThen came the portal problem. If you get stuck, give Claude a screenshot and tell it exactly where the game stopped doing what you expected.\n\nWhen the last golem went down, the lava gate opened and I got a common Iron Chestplate.\n\nOnce the gate works, give Claude the go-ahead to build out the run.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3KHTWvPzKqgCP5cv7p2j3GMliIG%2F59f071b1-f120-4fe3-a94c-8fcfd00d425e.jpg&w=1280&q=85",
+        "alt": "Tap-Clear.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Extend the working room using our approved map. Start the group together, count surviving enemies in each of the three rooms and open only the next gate when the last golem goes down. Trigger the Titan cutscene once when we enter the arena. Give the Titan 3,000 HP as a first test and record how long the encounter lasts at normal player stats. Award loot once, return us to the lobby and let us equip a drop or upgrade at the blacksmith. Confirm inventory, XP and coins survive rejoining. Leave publishing to me.",
+    "timeline": []
+  },
+  {
+    "title": "8. Make the important moments easy to hear and see",
+    "section": "8. Make the important moments easy to hear and see",
+    "review": "Claude came back with 32 sounds on the list. Start with the ones that tell you something happened. Can you tell when a hit lands, when the gate opens and when you’ve picked up something rare?",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Read the game plan and make a table of sound cues, their triggers and any existing audio IDs. Group them into player, golem, Titan, UI, loot and music. Start with a hit, a gate opening and a rare drop. Quote the available Higgsfield audio options and wait for approval. Let me audition those cues before making the rest. Keep the calm lobby music and boss music on separate volume controls.",
+    "timeline": []
+  },
+  {
+    "title": "8. Make the important moments easy to hear and see",
+    "section": "8. Make the important moments easy to hear and see",
+    "review": "Claude came back with 32 sounds on the list. Start with the ones that tell you something happened. Can you tell when a hit lands, when the gate opens and when you’ve picked up something rare?",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "In Studio, add a brief flash, sparks and a floating damage number on a hit. Add a short trail to the spin and dash. For the Titan, show a warning circle before the slam, then trigger the shockwave on impact. Test the timing with the sound muted. I should be able to see where to move before the effect lands. Keep the boss bar readable.",
+    "timeline": []
+  },
+  {
+    "title": "9. Make the game page and play a real run",
+    "section": "9. Make the game page and play a real run",
+    "review": "For the Roblox listing, I used the same artwork I’d already picked for the game. If you make a thumbnail that promises a massive lava boss, players should actually get to see that boss.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use our approved Titan, gear, lobby and gameplay screenshots as references. Give me a cost estimate and wait for approval. Use Higgsfield to make one square Roblox experience icon and three 16:9 game thumbnails. Show the party facing the Titan, the blacksmith and glowing portal, and a simple loot reveal. Keep each image readable at small size, with one main action and no text. Show the four options together. Don’t upload or publish them.",
+    "timeline": []
+  },
+  {
+    "title": "9. Make the game page and play a real run",
+    "section": "9. Make the game page and play a real run",
+    "review": "For the Roblox listing, I used the same artwork I’d already picked for the game. If you make a thumbnail that promises a massive lava boss, players should actually get to see that boss.\n\nI published the game as My First Game and joined it from Roblox. Getting to the Titan and beating him were two very different problems. I ended up giving myself 10,000 HP and 20× damage just to see the ending.\n\nThe Titan fell back into the lava, I picked up Sapphire Leggings and I headed back to the blacksmith. It didn’t tell me whether a level-three player could win. For your own game, keep those boosts in a private test and do another run with normal stats.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Walk me through a final playtest on a private copy. Check a fresh spawn, the portal, all three room gates, the Titan intro, loot, return to the lobby, a blacksmith upgrade and a second run. Check that no temporary health, damage or movement boosts remain. Separate what you verified from what I need to test myself. Don’t publish or change audience settings.",
+    "timeline": []
+  }
+]

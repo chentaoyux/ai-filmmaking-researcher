@@ -1,0 +1,172 @@
+[
+  {
+    "file": "01.mp4",
+    "duration": 15.04,
+    "frames": [
+      0.5,
+      5,
+      7.9,
+      8.2,
+      12.4,
+      14.6
+    ],
+    "stream": "Stream #0:1[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1888x1072 [SAR 1:1 DAR 118:67], 11074 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  {
+    "file": "02.mp4",
+    "duration": 25.04,
+    "frames": [
+      1,
+      6,
+      12,
+      17,
+      20,
+      24
+    ],
+    "stream": "Stream #0:1[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1888x1072 [SAR 1:1 DAR 118:67], 6389 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  {
+    "file": "03.mp4",
+    "duration": 30.04,
+    "frames": [
+      2,
+      10,
+      18,
+      25,
+      28.5,
+      29.7
+    ],
+    "stream": "Stream #0:1[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1888x1072 [SAR 1:1 DAR 118:67], 12828 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  {
+    "file": "04.mp4",
+    "duration": 45.04,
+    "frames": [
+      1,
+      10,
+      18,
+      25,
+      32,
+      44
+    ],
+    "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1888x1072 [SAR 1:1 DAR 118:67], 6387 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  {
+    "file": "05.mp4",
+    "duration": 45.04,
+    "frames": [
+      1,
+      9,
+      18,
+      27,
+      34,
+      44
+    ],
+    "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1888x1072 [SAR 1:1 DAR 118:67], 7199 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  {
+    "file": "06.mp4",
+    "duration": 24.96,
+    "frames": [
+      1,
+      7,
+      14,
+      19.8,
+      22,
+      24.6
+    ],
+    "stream": "Stream #0:0[0x1](und): Video: hevc (Main) (hvc1 / 0x31637668), yuv420p(tv, bt709), 1920x818, 2992 kb/s, 24 fps, 24 tbr, 600 tbn (default)"
+  },
+  {
+    "file": "07.mp4",
+    "duration": 45.04,
+    "frames": [
+      1,
+      10,
+      20,
+      30,
+      42,
+      44
+    ],
+    "stream": "Stream #0:0[0x1](und): Video: hevc (Main) (hvc1 / 0x31637668), yuv420p(tv, bt709), 1920x818, 1818 kb/s, 24 fps, 24 tbr, 600 tbn (default)"
+  },
+  {
+    "file": "08.mp4",
+    "duration": 15.04,
+    "frames": [
+      1,
+      4,
+      7,
+      10,
+      13,
+      14.5
+    ],
+    "stream": "Stream #0:1[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1888x1072 [SAR 1:1 DAR 118:67], 13850 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  {
+    "file": "09.mp4",
+    "duration": 15.04,
+    "frames": [
+      1,
+      4,
+      7,
+      10,
+      13,
+      14.5
+    ],
+    "stream": "Stream #0:1[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 2176x928 [SAR 1:1 DAR 68:29], 25792 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  {
+    "file": "10.mp4",
+    "duration": 45.04,
+    "frames": [
+      1,
+      8,
+      15,
+      18,
+      29,
+      44
+    ],
+    "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 2176x928 [SAR 1:1 DAR 68:29], 7369 kb/s, 24 fps, 24 tbr, 12288 tbn (default)",
+    "detail": [
+      16.8,
+      17.4,
+      17.9,
+      18.1,
+      18.5,
+      19,
+      28.5,
+      28.9,
+      29.1,
+      29.5,
+      30,
+      30.5
+    ]
+  },
+  {
+    "file": "11.mp4",
+    "duration": 20.04,
+    "frames": [
+      1,
+      5,
+      10,
+      14.8,
+      15.2,
+      19
+    ],
+    "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1888x1072 [SAR 1:1 DAR 118:67], 7166 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  },
+  {
+    "file": "12.mp4",
+    "duration": 45.04,
+    "frames": [
+      1,
+      10,
+      19,
+      25,
+      33,
+      43
+    ],
+    "stream": "Stream #0:1[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1888x1072 [SAR 1:1 DAR 118:67], 5173 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+  }
+]

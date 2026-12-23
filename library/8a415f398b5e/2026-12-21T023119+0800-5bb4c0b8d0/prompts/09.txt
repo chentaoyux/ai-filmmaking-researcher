@@ -1,0 +1,26 @@
+[Generation Goal]
+Generate a 20-second 2D Japanese anime parkour sequence, 16:9, filmed as ONE CONTINUOUS TAKE: a single unbroken camera move from the first frame to the last, no cuts, no edits, no scene changes, no fades. Sunrise over a dense Tokyo neighbourhood: two friendly traceurs, both skilled athletes, race each other across the rooftops to the last roof facing the sun, and the camera flies with them the whole way like a handheld FPV drone operator running and jumping alongside. Hand-drawn anime, clean line art, flat colour, two-tone cel shading, painted backgrounds with morning haze, on ones for the fastest moves, smear frames on limbs.
+
+RUNNER A: a young woman, short silver hair, a yellow windbreaker, black joggers, grey shoes. Yellow belongs only to her.
+RUNNER B: a young man, curly black hair, a teal hoodie with the sleeves pushed up, loose black track pants. Teal belongs only to him.
+
+Location: low and mid-rise rooftops packed together: air-conditioner units, water tanks, laundry lines, satellite dishes, rusty railings, signboards with abstract pictograms only, narrow gaps between buildings, one sloped tiled roof, a train line far below. The sun rises at the far end, always ahead of them.
+
+ONE-TAKE LAW: the camera never cuts and never jumps; it travels continuously through space, always 1 to 3 metres from the runners, weaving around them, flying over gaps with them, dipping under obstacles and rising over them. The runners never leave the frame for more than half a second. Everything happens at real-time speed: no slow motion, no speed ramping, no pauses, the camera never stops moving.
+
+FIRST FRAME: camera 0.3 m above the rooftop, right behind Runner A's heels as she sprints toward the parapet, Runner B a step behind on the right, the gap and the orange sun ahead. Lit pocket: the sun.
+
+LIGHTING lock: warm low sunrise from the front, long shadows behind the runners, faces lit warm whenever the camera swings around to the front.
+
+[0 to 3 s] The camera chases low behind them; she pushes off the parapet and jumps the gap, he follows; the camera flies over the gap with them, the street far below sliding under the lens.
+[3 to 6 s] The camera continues without a cut, swinging out to their left side: both kong-vault over a row of air-conditioner units, hands slapping the metal, the camera skimming over the units right beside them.
+[6 to 9 s] The camera continues, rising as he wall-runs two steps up to a higher roof and pulls himself over; she climbs beside him; the camera crests the wall with them.
+[9 to 12 s] The camera continues, racing alongside as she leaps a wide gap and cat-leaps onto the far ledge, feet against the wall; the camera dips below the ledge to look up at her climbing, then rises again.
+[12 to 15 s] The camera continues, swinging ahead of them to face them: both slide down a sloped tiled roof side by side toward the lens, tiles rattling, the camera backing away just ahead of their feet, then ducking under a laundry line as they do.
+[15 to 18 s] The camera continues, whipping around behind them: both sprint and leap the last gap toward the sun, the camera flying through the air right behind them, and they land in forward rolls on the final rooftop.
+[18 to 20 s] The camera continues in one smooth orbit around them without stopping: they pop up from the roll, laughing and out of breath, and bump fists against the sun.
+
+[Maintain Consistency]
+Exactly two runners, no one else on the roofs; same outfits and colours throughout. One continuous take with no cuts. No on-screen text, no subtitles.
+
+Audio: no music. Shoes slapping concrete, hands on metal, wind rushing past the camera, breathing, tiles rattling, a distant train, the city waking up, crows, their laughter at the end.

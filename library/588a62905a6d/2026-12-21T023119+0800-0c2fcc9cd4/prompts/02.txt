@@ -1,0 +1,15 @@
+/anime-studio
+
+Before any video, design my cast, locations and props, and show me the sheets.
+
+Readability rule: every character gets one color, one silhouette and one detail that nobody else has.
+
+Characters:
+- [Name]: [color]. [Silhouette: body type and hair]. Detail: [one object or mark].
+- [Name]: [color]. [Silhouette: body type and hair]. Detail: [one object or mark].
+
+Locations, empty, no people: [place 1], [place 2].
+Props: [object 1], [object 2].
+Style: Modern TV Anime, heavy ink lines, film grain.
+
+Use Anime Cast for the characters, Anime Locations for the places and Anime Props for the objects. Show me the price first and wait for my yes. If two characters could be confused in a fast fight, tell me and suggest a fix.

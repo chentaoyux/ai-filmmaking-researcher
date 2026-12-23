@@ -1,0 +1,192 @@
+[
+  {
+    "title": "Recreate Everything",
+    "section": "Recreate Everything",
+    "review": "What it does: One prompt that runs this whole guide in Claude: the mascot, the game in three passes, the visuals, the shop and the first TikTok. Connect Higgsfield and Roblox Studio first (Step 1).",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use the roblox-game-builder and roblox-tiktok skills. You are connected to Roblox Studio through its MCP and to Higgsfield. Build a collector simulator called \"Capy Crew\" starring Capy, a chubby capybara with a tiny orange on his head. Work in this order and stop after every step so I can hit Play or approve:\n1. Mascot. Use Higgsfield to generate 4 concept variations of Capy: chunky stylized 3D proportions, clean studio background, front three-quarter view, 1:1. Wait for my pick and use it as the reference for everything after.\n2. Game, in three passes. First the world only: a bright low-poly island, a spawn, 6 player plots, an egg pedestal and a sell ring, every part named and grouped in folders. Then the core loop: units drop collectibles, the sell ring turns them into Coins, Coins buy eggs, eggs hatch units, a simple UI, saved data. Then progression: six rarities from Common to Secret, three identical units merge, Rebirth for a permanent multiplier.\n3. Visuals. Turn the Capy reference into a game-ready GLB with baked texture colors, import it without recoloring, and build the 6 rarity tiers from that one mesh with materials, accessories and ParticleEmitters.\n4. Art and sound. Generate the game icon (1:1), the thumbnail (16:9), 5 Daily Shop skin cards (Cyber, Galaxy, Lava, Diamond, Shadow) and a custom sound set.\n5. Monetization. Make a Robux price table for game passes (2x Cash, Auto-Collect) and developer products (Coin Packs, Luck Boost, Skip Rebirth), write the MarketplaceService script for my Creator Hub IDs, and make the first 5 minutes generous.\n6. TikTok. Write a 9:16 video of 25-30 seconds on five beats (hook, rising action, conflict, comeback, payoff) that uses the real game loop. Show me the script first, then generate and animate every shot with Capy on-model and end on the card \"Search Capy Crew on Roblox\".",
+    "timeline": []
+  },
+  {
+    "title": "Step 1: Set it up once",
+    "section": "Step 1: Set it up once",
+    "review": "Three connections, about five minutes. Higgsfield has a Free plan, so you can try the connector before you pay for anything. I built this game on Plus.\n\n- In Claude, open Customize → Connectors, click Add custom connector, name it Higgsfield, paste mcp.higgsfield.ai/mcp and log into your Higgsfield account.\n- In Roblox Studio, open a new Baseplate, then go to Assistant → Assistant Settings → MCP Servers and switch on Enable Studio as MCP server.\n- Under Quick connect, turn on Claude Desktop and restart the Claude app. Studio shows \"MCP Ready\" in the corner when the link is up.\n- Download both skills below and upload them in Claude under Customize → Skills: roblox-game-builder.skill and roblox-tiktok.skill.\n\nWhat it does: Confirms that Claude can change things inside Studio before you ask it for a whole world. If a red cube shows up, you're connected.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Create one red cube in the middle of the baseplate.",
+    "timeline": []
+  },
+  {
+    "title": "Step 3: Generate the mascot",
+    "section": "Step 3: Generate the mascot",
+    "review": "What it does: Generates four mascot options in one go. The clean studio background matters: it's what lets you turn the winner into a 3D model a few minutes later.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/ef02dc69-cdde-4263-9fa3-d9dc3153ee1d.jpg",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Higgsfield to generate 4 concept variations of a quirky, cute, expressive Roblox simulator mascot character: a chubby capybara with a tiny orange balanced on his head, chunky stylized 3D proportions, vibrant colors, clean studio background, front three-quarter view --ar 1:1",
+    "timeline": []
+  },
+  {
+    "title": "Pass 1: The world",
+    "section": "Step 4: Build the game in three passes",
+    "review": "What it does: Builds the island, six player plots, the spawn, the egg pedestal and the sell ring through the Studio connection, and groups everything into folders. No gameplay yet.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/e16b1176-4cda-4df4-a146-859f727c3d4b.jpg",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "You are connected to Roblox Studio through its MCP. We are building a simulator called \"Capy Crew\" starring Capy, a chubby capybara with an orange on his head. Pass 1 of 3: the world only, no gameplay scripts yet. Build a bright low-poly island: a central spawn, one plot per player (up to 6), an egg pedestal next to spawn, and a glowing sell ring. Add lighting, a skybox and simple terrain. Keep every part named and grouped in folders so later passes can find them. When you finish, list what you built and stop.",
+    "timeline": []
+  },
+  {
+    "title": "Pass 2: The core loop",
+    "section": "Step 4: Build the game in three passes",
+    "review": "What it does: Writes the gameplay scripts: one starter unit per plot, collectibles every few seconds, selling in the ring, buying eggs, a simple UI and saved progress.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Pass 2 of 3: the core loop. Each player starts with one Capy unit on their plot (max 6 active units per plot). Units drop a collectible every few seconds. Walking into the sell ring converts everything the player carries into Coins. Coins buy an egg at the pedestal; an egg hatches one new unit onto the plot. Add a simple UI: coin counter, carry counter, egg price. Save player data between sessions. Do not add rarities, merging or rebirth yet.",
+    "timeline": []
+  },
+  {
+    "title": "Pass 3: Progression",
+    "section": "Step 4: Build the game in three passes",
+    "review": "What it does: Adds the part that keeps players longer than a minute: six rarities with hatch odds, merging and Rebirth.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Pass 3 of 3: progression. Add six rarities from Common to Secret with hatch chances shown on the egg. Rarer units earn more. Three identical units merge into one stronger unit. Add Rebirth: reset coins and units for a permanent earnings multiplier, with a button that shows the price. Rebalance prices so a new player reaches a first rebirth in about 10 minutes.",
+    "timeline": []
+  },
+  {
+    "title": "The 3D mascot",
+    "section": "Step 6: Make it look like a real game",
+    "review": "What it does: Turns the 2D Capy into a game-ready GLB with the colors baked into the texture. The last sentence matters: without it, Claude tends to \"fix\" an imported mesh by painting over it, and you get a gray blob.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Take our selected Capy reference image and generate a game-ready stylized 3D model in GLB format with baked texture colors ready for Roblox Studio import. Do not overwrite or recolor the imported mesh textures.",
+    "timeline": []
+  },
+  {
+    "title": "The rarity army",
+    "section": "Step 6: Make it look like a real game",
+    "review": "What it does: Builds all six rarity tiers from that one mesh inside Studio, by changing materials, colors, small accessories and particle effects. You don't model anything.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/8f30f87f-44aa-4842-afa4-06297c2b26fc.jpg",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Take our imported Capy 3D mesh and procedurally generate 6 rarity tiers (Common, Uncommon, Rare, Epic, Mythic, Secret) inside Studio by varying materials, colors, small accessories, and ParticleEmitters.",
+    "timeline": []
+  },
+  {
+    "title": "Icon and thumbnail",
+    "section": "Step 6: Make it look like a real game",
+    "review": "What it does: Generates the square icon and the 16:9 thumbnail. Run it while Claude is still wiring the 3D units into the game: one chat builds, the other generates.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Higgsfield to generate a bright, high-contrast Roblox simulator game icon (1:1) and thumbnail (16:9) featuring Capy, glowing coins, rare pets, and bold 3D title \"Capy Crew\"",
+    "timeline": []
+  },
+  {
+    "title": "Sound",
+    "section": "Step 6: Make it look like a real game",
+    "review": "What it does: Replaces the rough default Roblox sound effects with a custom set, generated in the same chat.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Higgsfield to generate a custom sound set for Capy Crew and wire each sound to its event in Studio: a short cute pop for pickup, a bright coin cha-ching for sell, an egg crack with a sparkle chime for hatch, a whoosh that lands in a magical ding for merge, a short triumphant fanfare for rebirth, a soft click for buttons, and cheerful bouncy background music as a seamless loop (marimba, ukulele, 110 bpm, instrumental, no vocals).",
+    "timeline": []
+  },
+  {
+    "title": "Daily shop skins",
+    "section": "Step 7: Add the shop",
+    "review": "What it does: Generates five themed skin cards. Each one costs a few cents to make and goes into the shop at 49 Robux.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/0963c750-f177-4f8c-aee9-ca97249fb71f.jpg",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Generate 5 themed skin variants of Capy for our in-game Daily Shop: Cyber, Galaxy, Lava, Diamond, and Shadow, formatted as clean shop item cards --ar 1:1",
+    "timeline": []
+  },
+  {
+    "title": "Prices and products",
+    "section": "Step 7: Add the shop",
+    "review": "What it does: Maps out the Robux prices and writes the MarketplaceService script. You create the passes and products in Creator Hub, paste the IDs back into the chat, and Claude wires them in.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Create a monetization table for Capy Crew with Robux prices for Gamepasses (2x Cash, Auto-Collect) and Developer Products (Coin Packs, Luck Boost, Skip Rebirth), and write the MarketplaceService script to connect our Creator Hub Asset IDs.",
+    "timeline": []
+  },
+  {
+    "title": "The first five minutes",
+    "section": "Step 7: Add the shop",
+    "review": "What it does: Makes the start generous on purpose. In another creator's AI Roblox test, the very first player quit right after the tutorial because they couldn't afford a second egg.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Balance the first 5 minutes of gameplay to be generous: give new players enough starting coins for an immediate second purchase right after the tutorial.",
+    "timeline": []
+  },
+  {
+    "title": "Break down what already works",
+    "section": "Step 9: Build the TikTok machine",
+    "review": "What it does: Breaks three viral Roblox story TikToks down shot by shot and gives you the pattern they share as a checklist. Paste the three links into the same message.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Analyze these three viral Roblox story TikToks from the last 30 days on small accounts. Break each one down shot by shot: what is on screen in the first second, how long each shot lasts, where the conflict starts, how it ends. Then give me the pattern they share as a checklist I can reuse.",
+    "timeline": []
+  },
+  {
+    "title": "One chat, one TikTok",
+    "section": "Step 9: Build the TikTok machine",
+    "review": "What it does: Writes a 25-to-30-second vertical script on the five beats, generates a keyframe for every shot with Capy as the reference, animates each one, adds sound effects and ends on the search card. It stops once, after the script, so you can read it before any credits are spent.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/cbd5fae0-aee2-49b6-913e-b52d198132eb.jpg",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Use the Roblox TikTok skill and the Capy reference image. Write a 9:16 TikTok of 25–30 seconds on the five-beat pattern above. The story must use what the player actually does in Capy Crew: hatching eggs, rare units, rebirth. For each shot: generate a keyframe in Higgsfield with Capy on-model, animate it into a 1–3 second clip, add sound effects. Assemble the final video and end on a card: \"Search Capy Crew on Roblox\". Show me the script first and wait for my OK.",
+    "timeline": []
+  },
+  {
+    "title": "One chat, one TikTok",
+    "section": "Step 9: Build the TikTok machine",
+    "review": "What it does: Writes a 25-to-30-second vertical script on the five beats, generates a keyframe for every shot with Capy as the reference, animates each one, adds sound effects and ends on the search card. It stops once, after the script, so you can read it before any credits are spent.\n\nWhat it does: Makes three more videos with different stories, in the same style, from the same character.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Make three more, different stories.",
+    "timeline": []
+  }
+]

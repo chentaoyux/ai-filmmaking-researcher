@@ -1,0 +1,7 @@
+Plan an original Roblox dungeon crawler. Start in a rustic green medieval lobby with a spawn circle, a portal, a blacksmith, an inventory and a physical leaderboard. The first dungeon is a volcano. Plan three rooms of magma golems, each with a lava gate that opens when the room is clear, then a separate boss arena.
+
+The Magma Titan rises from a lava lake. The camera shakes, it roars, and its name and health bar appear. Give it a ground slam with a red warning circle, a rock throw and a golem summon at half health. For the player, use click for a basic attack, Q for a spin and E for a dash.
+
+Start at level 1, cap the first version at 10 and unlock Hard at 5. Plan XP, coins, loot, three gear rarities and blacksmith upgrades. Include a dark medieval HUD, sound cues, music and a return to the lobby after a run.
+
+Write gameplan.md with the map, rules, asset list, build order and a test for each stage. Write a short CLAUDE.md telling future sessions to read that plan, record decisions, keep game progress on the server and ask before paid generations or publishing. Flag open decisions, including solo versus group play. Stop before building anything.

@@ -1,0 +1,5 @@
+Same references as before. Make three versions, one each in English, Spanish and German:
+
+A casual laptop-webcam recording, like a quick Loom to a prospect, not a presenter piece. The man sits at his desk, webcam slightly below eye level, natural window light. Relaxed and low-key: his eyes flick between his screen and the camera as if he is looking at their website, natural pauses and small 'um's, small hand movements, no big gestures. A small plain lower third reads '[PROSPECT NAME] · [THEIR BUSINESS]'. He says, in [LANGUAGE]: 'Hey [PROSPECT NAME], just looking at your site here. We were checking if [THEIR BUSINESS] shows up when people ask ChatGPT for a [THEIR SERVICE] in [THEIR CITY]... and we couldn't find you. We've got a few [SIMILAR BUSINESSES] that were in the same spot three months ago. Happy to show you what we changed.'
+
+Translate the line naturally for each language.

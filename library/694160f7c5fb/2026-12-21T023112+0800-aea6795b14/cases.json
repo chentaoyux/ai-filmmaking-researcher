@@ -1,0 +1,182 @@
+[
+  {
+    "title": "Scene 1. The Office",
+    "section": "A Little Something for You 💌",
+    "review": "Here is this scene in my video ⤵️\n\n\n\n\nInput your selfie\n\nTap ✨recreate✨, then check that the model is Happy Wan, the mode is References, 9:16, 4K and 10s\n\nAdd your selfie with +, tag it with @ in the prompt where it is marked red, and generate",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KxpuvreazC6Nyt0vhqoPNpMc3V/5ee3fd87-19ad-453b-a86d-c6481bc6e667.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "9:16",
+      "resolution": "4k",
+      "duration": "10"
+    },
+    "prompt": "10 seconds, 3 shots with hard cuts. Vertical 9:16, real-time speed, no slow motion. Mixed media: real, true-to-life live-action film footage of a real person in a real place, with flat hand-drawn 2D cartoon characters inside the same shots. No music, no speech, no text.\n\nTHE HERO — the person from @selfie, filmed as a real person: their exact face, skin colour and hair, the same in every shot. From the photo take the person only, not the clothes and not the background. OUTFIT: a burgundy suit with wide trousers, a white shirt, a dark tie and black shoes.\n\nTHE CARTOON CHARACTERS — two of them: a cartoon hero with long red hair, a black top, olive-green cargo trousers and grey gloves, and a cartoon sidekick with short blond hair, a dark top, loose grey trousers and grey gloves. They are flat 2D cartoon drawings in every shot: bold black outlines, flat solid colours, no 3D. They stay drawn and the hero stays filmed.\n\nTHE PLACE — a corner office with glass walls from floor to ceiling, high above a city of towers under a blue sky, in daylight. A long wooden desk with an open laptop, a white coffee cup and a black desk lamp. A pale polished floor.\n\nSHOT 1 (0–3 s) — wide shot from in front of the desk, camera still. The hero sits behind the desk and types on the laptop, eyes on the screen. Outside the glass, behind the hero's back, the red-haired cartoon hero swings past on a rope from left to right and carries the blond sidekick under one arm.\n\nSHOT 2 (3–5 s) — hard cut, close-up of the hero's face. The hero looks down at the screen, then the eyes go to one side and the eyebrows come together.\n\nSHOT 3 (5–10 s) — hard cut, full-body wide shot in front of the desk, camera still. The hero stands in the middle, the red-haired cartoon hero on the left and the blond sidekick on the right. All three do the same easy dance in time: knees bent, one step to the left and one step to the right, both hands circling in front of the chest. The hero smiles. The cartoon characters cast soft shadows on the floor.\n\nSOUND — quiet office room sound, shoes on the floor. No music.\n\nNEGATIVE — no extra people, no slow motion, no extra or fused fingers, no morphing face, no changing outfit, no text, no logos.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [
+          "远景"
+        ],
+        "action": "— wide shot from in front of the desk, camera still. The hero sits behind the desk and types on the laptop, eyes on the screen. Outside the glass, behind the hero's back, the red-haired cartoon hero swings past on a rope from left to right and carries the blond sidekick under one arm"
+      },
+      {
+        "start": 3.0,
+        "end": 5.0,
+        "direction": [
+          "特写"
+        ],
+        "action": "— hard cut, close-up of the hero's face. The hero looks down at the screen, then the eyes go to one side and the eyebrows come together"
+      },
+      {
+        "start": 5.0,
+        "end": 10.0,
+        "direction": [
+          "低机位",
+          "远景",
+          "环绕"
+        ],
+        "action": "— hard cut, full-body wide shot in front of the desk, camera still. The hero stands in the middle, the red-haired cartoon hero on the left and the blond sidekick on the right. All three do the same easy dance in time: knees bent, one step to the left and one step to the right, both hands circling in front of the chest. The hero smiles. The cartoon characters cast soft shadows on the floor."
+      }
+    ]
+  },
+  {
+    "title": "Scene 2. The Bakery",
+    "section": "A Little Something for You 💌",
+    "review": "Here is this scene in my video ⤵️\n\n\n\n\nInput your selfie\n\nTap ✨recreate✨, then check that the model is Happy Wan, the mode is References, 9:16, 4K and 10s\n\nAdd your selfie with +, tag it with @ in the prompt where it is marked red, and generate",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KxpuvreazC6Nyt0vhqoPNpMc3V/4a69f02e-422c-4906-907a-67e118b62a55.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "9:16",
+      "resolution": "4k",
+      "duration": "10"
+    },
+    "prompt": "10 seconds, 3 shots with hard cuts. Vertical 9:16, real-time speed, no slow motion. Mixed media: real, true-to-life live-action film footage of a real person in a real place, with flat hand-drawn 2D cartoon characters inside the same shots. No music, no speech, no text.\n\nTHE HERO — the person from @selfie, filmed as a real person: their exact face, skin colour and hair, the same in every shot. From the photo take the person only, not the clothes and not the background. OUTFIT: a light blue shirt with rolled sleeves, a beige linen apron, loose khaki trousers and white shoes.\n\nTHE CARTOON CHARACTERS — three tiny flying cartoon heroes, each as tall as one tier of the cake, with big round heads, very big round eyes and small bodies. One has long orange hair with a big red bow and a pink dress, one has blonde pigtails and a light blue dress, one has short black hair and a light green dress. They are flat 2D cartoon drawings in every shot: bold black outlines, flat solid colours, no 3D. They stay drawn and the hero stays filmed.\n\nTHE PLACE — a bright bakery kitchen in pastel mint and pink: mint tiled walls, a window with a pink frame and soft daylight, open steel shelves with bowls and jars, a pale speckled floor. A steel work table stands in the middle, and on it stands a tall pink cake of five tiers with mint cream piping and red strawberries.\n\nSHOT 1 (0–3 s) — wide shot, camera still. The hero stands on a small white step stool beside the table and pipes cream on the top tier with a piping bag. The whole cake starts to lean away from the hero. The hero throws both arms out with an open mouth.\n\nSHOT 2 (3–6 s) — hard cut, close shot of the leaning cake. The three tiny cartoon heroes fly in, press their hands against the tiers and push the cake back until it stands straight. They smile.\n\nSHOT 3 (6–10 s) — hard cut, full-body wide shot, camera still. The hero stands on the floor in front of the table and dances: knees bent low, both hands circling in front of the chest, a happy smile. The three tiny cartoon heroes float above the hero's head and bounce in the same rhythm. The cake stands on the table behind them.\n\nSOUND — quiet kitchen room sound, a soft creak from the cake, shoes on the floor. No music.\n\nNEGATIVE — no extra people, no slow motion, no extra or fused fingers, no morphing face, no changing outfit, no text, no logos.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [
+          "远景"
+        ],
+        "action": "— wide shot, camera still. The hero stands on a small white step stool beside the table and pipes cream on the top tier with a piping bag. The whole cake starts to lean away from the hero. The hero throws both arms out with an open mouth"
+      },
+      {
+        "start": 3.0,
+        "end": 6.0,
+        "direction": [],
+        "action": "— hard cut, close shot of the leaning cake. The three tiny cartoon heroes fly in, press their hands against the tiers and push the cake back until it stands straight. They smile"
+      },
+      {
+        "start": 6.0,
+        "end": 10.0,
+        "direction": [
+          "低机位",
+          "远景",
+          "环绕",
+          "俯视线索"
+        ],
+        "action": "— hard cut, full-body wide shot, camera still. The hero stands on the floor in front of the table and dances: knees bent low, both hands circling in front of the chest, a happy smile. The three tiny cartoon heroes float above the hero's head and bounce in the same rhythm. The cake stands on the table behind them."
+      }
+    ]
+  },
+  {
+    "title": "Scene 3. The Bedroom",
+    "section": "A Little Something for You 💌",
+    "review": "Here is this scene in my video ⤵️\n\n\n\n\nInput your selfie\n\nTap ✨recreate✨, then check that the model is Happy Wan, the mode is References, 9:16, 4K and 10s\n\nAdd your selfie with +, tag it with @ in the prompt where it is marked red, and generate",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KxpuvreazC6Nyt0vhqoPNpMc3V/1428b096-e95e-4f47-a54d-379c24947ddb.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "9:16",
+      "resolution": "4k",
+      "duration": "10"
+    },
+    "prompt": "10 seconds, 2 shots with one hard cut. Vertical 9:16, real-time speed, no slow motion. Mixed media: real, true-to-life live-action film footage of a real person in a real place, with flat hand-drawn 2D cartoon characters inside the same shots. No music, no speech, no text.\n\nTHE HERO — the person from @selfie, filmed as a real person: their exact face, skin colour and hair, the same in every shot. From the photo take the person only, not the clothes and not the background. OUTFIT AT THE START: a dark grey oversized T-shirt and loose grey trousers. OUTFIT AFTER THE CHANGE: a soft pink knit cardigan, a long white tiered skirt and a white headband.\n\nTHE CARTOON CHARACTERS — two tiny cartoon fairies, each as tall as a perfume bottle, with small wings, a small gold crown floating above the head and a wand with a yellow star on its tip. One has a pink swirl of hair and a yellow top, the other has green hair, a white shirt and a black tie. They stand on a pink jewellery box on the dresser. They are flat 2D cartoon drawings in every shot: bold black outlines, flat solid colours, no 3D. They stay drawn and the hero stays filmed.\n\nTHE PLACE — a cosy bedroom in the evening with warm lamp light: a bed with pale bedding, a string of small warm lights on the wall, a tall floor mirror with a gold frame, a window with a dark blue evening sky, a wooden dresser with the pink jewellery box and perfume bottles, a fluffy cream rug.\n\nSHOT 1 (0–5 s) — medium shot from the knees up, camera still. The hero stands beside the dresser in the grey T-shirt and looks down at it with a sad face. The two fairies on the pink box wave their wands. A white cartoon cloud puffs over the hero's clothes with small yellow stars, then clears. Now the hero wears the pink cardigan, the white skirt and the white headband. The hero looks down at the new clothes, turns to one side and smiles.\n\nSHOT 2 (5–10 s) — hard cut, full-body wide shot, camera still. The hero dances on the rug in the new outfit: both arms wave above the head, one slow turn on the spot, a happy smile. The two fairies dance on the pink box.\n\nSOUND — quiet room sound, one soft puff, small sparkle chimes, feet on the rug. No music.\n\nNEGATIVE — no extra people, no slow motion, no extra or fused fingers, no morphing face, no second outfit change, no text, no logos.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 5.0,
+        "direction": [
+          "中景"
+        ],
+        "action": "— medium shot from the knees up, camera still. The hero stands beside the dresser in the grey T-shirt and looks down at it with a sad face. The two fairies on the pink box wave their wands. A white cartoon cloud puffs over the hero's clothes with small yellow stars, then clears. Now the hero wears the pink cardigan, the white skirt and the white headband. The hero looks down at the new clothes, turns to one side and smiles"
+      },
+      {
+        "start": 5.0,
+        "end": 10.0,
+        "direction": [
+          "远景",
+          "俯视线索"
+        ],
+        "action": "— hard cut, full-body wide shot, camera still. The hero dances on the rug in the new outfit: both arms wave above the head, one slow turn on the spot, a happy smile. The two fairies dance on the pink box."
+      }
+    ]
+  },
+  {
+    "title": "Scene 4. The Lawn",
+    "section": "A Little Something for You 💌",
+    "review": "Here is this scene in my video ⤵️\n\n\n\n\nInput your selfie\n\nTap ✨recreate✨, then check that the model is Happy Wan, the mode is References, 9:16, 4K and 10s\n\nAdd your selfie with +, tag it with @ in the prompt where it is marked red, and generate",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KxpuvreazC6Nyt0vhqoPNpMc3V/8e991ee6-554b-4ab8-b285-beda3972f2e1.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "9:16",
+      "resolution": "4k",
+      "duration": "10"
+    },
+    "prompt": "10 seconds, 3 shots with hard cuts. Vertical 9:16, real-time speed, no slow motion. Mixed media: real, true-to-life live-action film footage of a real person in a real place, with flat hand-drawn 2D cartoon characters inside the same shots. No music, no speech, no text.\n\nTHE HERO — the person from @selfie, filmed as a real person: their exact face, skin colour and hair, the same in every shot. From the photo take the person only, not the clothes and not the background. OUTFIT: a light blue cable-knit vest over a white shirt, wide light blue jeans and white sneakers.\n\nTHE CARTOON CHARACTERS — three tall cartoon women, each in a shiny one-piece suit with a belt and long gloves: one with short black hair in a yellow suit, one with a blonde bob in a red suit, one with long red hair in a green suit. They are flat 2D cartoon drawings in every shot: bold black outlines, flat solid colours, no 3D. They stay drawn and the hero stays filmed.\n\nTHE PLACE — a sunny college lawn in autumn: bright green grass, one big old tree, a red-brick building behind, a blue sky and a low warm sun.\n\nSHOT 1 (0–3 s) — close shot, camera still. The hero sits on the grass. A light blue jacket flies into the frame from above and lands in the hero's hands. The hero looks up to one side with wide eyes.\n\nSHOT 2 (3–5 s) — hard cut, low-angle shot with the sun behind them. The three cartoon women stand side by side with their hands on their hips and smile down.\n\nSHOT 3 (5–10 s) — hard cut, full-body wide shot, camera still. The hero stands in one line with the three cartoon women on the grass, second from the left. All four do the same dance in time: both arms up, one step to the side, one small kick. The hero laughs. Long shadows fall on the grass.\n\nSOUND — light wind, birds, feet on the grass. No music.\n\nNEGATIVE — no extra people, no slow motion, no extra or fused fingers, no morphing face, no changing outfit, no text, no logos.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "— close shot, camera still. The hero sits on the grass. A light blue jacket flies into the frame from above and lands in the hero's hands. The hero looks up to one side with wide eyes"
+      },
+      {
+        "start": 3.0,
+        "end": 5.0,
+        "direction": [
+          "低机位"
+        ],
+        "action": "— hard cut, low-angle shot with the sun behind them. The three cartoon women stand side by side with their hands on their hips and smile down"
+      },
+      {
+        "start": 5.0,
+        "end": 10.0,
+        "direction": [
+          "远景"
+        ],
+        "action": "— hard cut, full-body wide shot, camera still. The hero stands in one line with the three cartoon women on the grass, second from the left. All four do the same dance in time: both arms up, one step to the side, one small kick. The hero laughs. Long shadows fall on the grass."
+      }
+    ]
+  }
+]

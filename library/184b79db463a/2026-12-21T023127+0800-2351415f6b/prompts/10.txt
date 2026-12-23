@@ -1,0 +1,151 @@
+AUDIO RULE: Sound effects and ambience only. No music of any kind, no speech, no commentary.
+
+RULE #1 - THE DRAWING IS LAW: every frame is a frame of a hand-drawn Japanese theatrical anime feature film: flat cel-painted characters with thin dark outlines and one hard-edged shadow tone, over richly detailed painted background art. Never photographic, never 3D. THE INDIGO-BELTED WRESTLER and THE CRIMSON-BELTED WRESTLER keep exactly the same face, hair, belt and colours in every shot.
+
+RULE #2 - THE WAVE IS LAW: one continuous sumo bout in 26 shots joined by hard cuts, built as ONE WAVE: a slow, heavy approach; a near-motionless stare; a locked charge under growing pressure; one explosive release; then sudden stillness. Impact comes from contrast: a held pose before a snap, a tiny figure before a huge close-up, silence before the boom. Keep every shot the length given. Each shot starts where the previous one ended. THE INDIGO-BELTED WRESTLER is always on the LEFT and pushes to the RIGHT; THE CRIMSON-BELTED WRESTLER is always on the RIGHT and is driven to the RIGHT edge of the ring; the throw sends THE INDIGO-BELTED WRESTLER out of the ring on the RIGHT. Never the same camera angle twice in a row.
+
+FORMAT MODE: 16:9, 30 seconds, 26 shots joined by hard cuts; hand-drawn 2D feature anime, characters animated on ones and twos, effects on ones.
+
+SCENE CONTEXT: Evening inside an old wooden sumo hall: a raised square platform of packed pale clay with the ring marked by a circle of half-buried straw bales; above it a heavy wooden roof hangs from the rafters with a thick tassel at each corner; warm paper lanterns, dark old beams; all around, tiers of spectators sitting on square cushions, simply drawn; one referee in a long patterned robe and a tall black hat, holding a wooden paddle fan, stands at the edge of the ring. THE INDIGO-BELTED WRESTLER starts on the LEFT: a colossal wrestler of 30, enormously wide and heavy, with pale skin, a broad flat face, small eyes, thick lips and a glossy black topknot, wearing a thick dark indigo silk belt. THE CRIMSON-BELTED WRESTLER starts on the RIGHT: a much smaller, lean and muscular wrestler of 24 with tan skin, a square jaw, thick straight eyebrows, a small scar on his chin and a black topknot, wearing a thick crimson silk belt. Both are barefoot and bare-chested. One bout, from the first stomp to the bow, played with a straight face.
+
+LIGHTING: warm lantern light from above pooling on the pale clay ring; the hanging roof throws a soft shadow; the crowd sits in amber half-dark; dust and tossed salt hang glittering in the light. On the wrestlers, one hard-edged shadow tone in bold graphic shapes and a warm rim on shoulders and topknots.
+
+AUDIO: shaped as the same wave: the hush of a full hall, one deep stomp, lantern cords creaking, salt hissing down on clay; then near silence with slow breathing; knuckles on clay, a wooden clack, one enormous thud of bodies, a rush of air, feet scraping clay, straw cracking; total silence and one falling drop; a hand slapping onto silk, a grunt of effort, the boom of a huge body landing, cushions thumping; sudden quiet with only creaking cords; a wooden clack; then a slow swell of the crowd and cushions whooshing through the air.
+
+SHOT 1 (0.0-1.6)
+Camera: on the ground, fisheye lens, the clay curving away to a bent horizon.
+Composition: a colossal bare foot hangs above the lens; far across the ring, small on the curved horizon, THE CRIMSON-BELTED WRESTLER crouches beside the straw bales.
+Action: the foot holds for a beat, then slams down beside the lens: a ring of dust rolls outward across the clay and pebbles jump.
+
+SHOT 2 (1.6-3.2)
+Camera: straight top-down from just under the hanging roof.
+Composition: the ring as a pale circle of clay inside the straw bales: THE INDIGO-BELTED WRESTLER huge on the LEFT, THE CRIMSON-BELTED WRESTLER half his size on the RIGHT, the referee a small patterned shape at the top edge; four tassels sway at the corners of the frame.
+Action: the dust ring from the stomp spreads across the whole circle and fades.
+
+SHOT 3 (3.2-4.8)
+Camera: low angle, slow motion.
+Composition: THE CRIMSON-BELTED WRESTLER's arm flings a fistful of salt: a wide white arc of crystals hangs above the ring against the dark hall.
+Action: the arc spreads, glitters in the lantern light and rains down.
+
+SHOT 4 (4.8-6.3)
+Camera: low-angle close shot, locked.
+Composition: THE INDIGO-BELTED WRESTLER towering against the lanterns and the hanging roof.
+Action: he does not move at all: small unblinking eyes, one slow breath; only a tassel behind him sways and one drop of sweat slides down his temple.
+
+SHOT 5 (6.3-7.5)
+Camera: extreme close-up of the eyes only.
+Composition: THE CRIMSON-BELTED WRESTLER's eyes under thick straight brows, a bead of sweat between them.
+Action: the irises turn up toward THE INDIGO-BELTED WRESTLER and a point of lantern light catches in each pupil.
+
+SHOT 6 (7.5-9.3)
+Camera: clean side profile, long lens, locked.
+Composition: the two crouch facing each other at arm's length across two short white lines, fists hovering above the clay: THE INDIGO-BELTED WRESTLER a boulder on the LEFT, THE CRIMSON-BELTED WRESTLER on the RIGHT; behind and between them the referee stands motionless with his fan lowered.
+Action: nothing moves but salt dust drifting through the light; THE CRIMSON-BELTED WRESTLER's mouth pulls into a crooked smile while the rest of his face stays still.
+
+SHOT 7 (9.3-10.3)
+Camera: floor-level close shot.
+Composition: four fists above the clay: the huge pale ones on the LEFT, the tan ones on the RIGHT.
+Action: THE INDIGO-BELTED WRESTLER's knuckles touch down and thin cracks run out from them through the clay; THE CRIMSON-BELTED WRESTLER's fists tremble a finger above the clay, then touch.
+
+SHOT 8 (10.3-10.8)
+Camera: extreme close-up.
+Composition: the referee's wooden paddle fan and his patterned sleeve.
+Action: the fan snaps upright.
+
+SHOT 9 (10.8-11.3)
+Camera: side view, long lens. A SMEAR.
+Composition: both bodies launching: two long horizontal streaks, pale with dark indigo from the LEFT, tan with crimson from the RIGHT.
+Action: they close the gap in these few frames.
+
+SHOT 10 (11.3-11.6)
+Camera: FLASH FRAMES.
+Composition: three frames of rough brush ink: two silhouettes meeting head-on, black on paper-white, white on black, black on paper-white.
+Action: they flash one after another.
+
+SHOT 11 (11.6-12.8)
+Camera: straight top-down from just under the hanging roof.
+Composition: the two bodies locked together in the centre of the pale circle.
+Action: a ring of dust and salt bursts outward from them to the straw bales; the tassels whip; in the front row sleeves and hair blow back.
+
+SHOT 12 (12.8-14.0)
+Camera: low side tracking shot moving to the RIGHT.
+Composition: chest against chest: THE INDIGO-BELTED WRESTLER marches forward step by heavy step; THE CRIMSON-BELTED WRESTLER leans his whole body into him at a steep diagonal.
+Action: THE CRIMSON-BELTED WRESTLER is driven backward to the RIGHT, his feet ploughing two furrows through the clay; dust rolls behind his heels.
+
+SHOT 13 (14.0-15.3)
+Camera: low angle from just outside the ring, fisheye. THE QUIETEST MOMENT.
+Composition: THE CRIMSON-BELTED WRESTLER's heels jammed against a straw bale at the RIGHT edge; he is bent backward over it like a drawn bow, both palms against the huge chest; THE INDIGO-BELTED WRESTLER looms over him, leaning his whole weight.
+Action: they lock and hold; nothing moves and the sound drops away; one drop of sweat leaves THE INDIGO-BELTED WRESTLER's chin and falls in slow motion.
+
+SHOT 14 (15.3-15.9)
+Camera: extreme close-up of one eye.
+Composition: THE CRIMSON-BELTED WRESTLER's eye squeezed shut.
+Action: it snaps open; reflected in the iris: THE INDIGO-BELTED WRESTLER's leading foot planted far forward at the very edge of the ring.
+
+SHOT 15 (15.9-16.2)
+Camera: A SMEAR.
+Composition: THE CRIMSON-BELTED WRESTLER's arm redrawn as one long tan streak shooting around the huge waist.
+Action: it is there in these few frames.
+
+SHOT 16 (16.2-16.7)
+Camera: extreme close-up.
+Composition: his fingers locking into the dark indigo silk belt, knuckles white, the silk creasing.
+Action: the grip closes.
+
+SHOT 17 (16.7-17.1)
+Camera: floor-level.
+Composition: his bare foot on the straw bale.
+Action: it twists and pivots; straw and dust spray.
+
+SHOT 18 (17.1-19.1)
+Camera: THE PEAK: low fisheye from the clay, slow motion that snaps to full speed.
+Composition: THE CRIMSON-BELTED WRESTLER under THE INDIGO-BELTED WRESTLER's belly, hips dropped.
+Action: he heaves: the colossal body leaves the clay, tilts and rolls over his hip, belly rippling, arms windmilling, topknot flying; the lanterns and the hanging roof wheel behind them.
+
+SHOT 19 (19.1-19.4)
+Camera: FLASH FRAMES.
+Composition: three frames of rough brush ink: the silhouette of the throw, white on black, black on paper-white, white on black.
+Action: they flash one after another.
+
+SHOT 20 (19.4-20.0)
+Camera: low, locked. AN EMPTY FRAME.
+Composition: the RIGHT edge of the ring where the two stood: two deep furrows in the clay and one crushed straw bale.
+Action: nobody is there; dust and bits of straw are still falling.
+
+SHOT 21 (20.0-21.6)
+Camera: extreme wide shot from the back of the hall.
+Composition: the lit ring small in the dark hall; THE INDIGO-BELTED WRESTLER sailing out over the straw bales on the RIGHT.
+Action: he lands on his back among the empty front-row cushions: a ring of dust, cushions jump into the air, and every lantern in the hall swings.
+
+SHOT 22 (21.6-22.3)
+Camera: close shot.
+Composition: front-row spectators hugging their cushions, eyes popping, hair blown sideways.
+Action: one cushion drops between them.
+
+SHOT 23 (22.3-23.3)
+Camera: floor-level extreme close-up. SUDDEN STILLNESS.
+Composition: THE CRIMSON-BELTED WRESTLER's foot planted INSIDE the ring, the toes a finger from the straw bale.
+Action: dust settles on it; nothing else moves.
+
+SHOT 24 (23.3-25.6)
+Camera: fisheye close-up from below the chin.
+Composition: THE CRIMSON-BELTED WRESTLER standing perfectly still, chest heaving, the hanging roof above him.
+Action: he wipes his nose with the back of his thumb; salt dust still spins slowly in the lantern light around him.
+
+SHOT 25 (25.6-26.6)
+Camera: close shot.
+Composition: the referee's wooden fan held out level, pointing at THE CRIMSON-BELTED WRESTLER.
+Action: the patterned sleeve sways; the fan is steady.
+
+SHOT 26 (26.6-30.0)
+Camera: extreme wide shot from the highest tier, locked and held long.
+Composition: the lit ring small in the middle of the dark hall; THE CRIMSON-BELTED WRESTLER, a tiny figure alone in the ring; at the RIGHT, outside the bales, THE INDIGO-BELTED WRESTLER, a small pale shape sitting up among scattered cushions with his head lowered.
+Action: THE CRIMSON-BELTED WRESTLER bows his head once; the lanterns swing slower and slower; then square cushions begin to sail down from the tiers through the lantern light like a flock of birds.
+
+PHYSICS: sumo at superhuman intensity with readable weight: every stomp sends a ring of dust across the clay and makes the lanterns swing; when the two bodies collide a shock wave runs through flesh - bellies, chests and cheeks ripple - and sweat bursts off them; feet plough furrows in the clay; bodies squash, stretch and snap back like heavy rubber. Crouch, launch, impact, strain. Nobody is hurt.
+
+STYLE: hand-drawn Japanese theatrical anime feature film, traditional 2D cel animation with the soft look of film. Characters: thin, slightly uneven dark outlines, flat cel colours, one hard-edged shadow tone in bold graphic shapes; angular faces, sharp eyes under thick brows, big hands and feet; sweat and dust drawn as flat shapes. Acting pushed to the extreme and always readable. ELASTIC ANIMATION: at the fastest point of a move an arm or a body is redrawn for one or two frames as a long tapered streak with ragged dry-brush edges, then snaps back to a solid drawing; lunging bodies stretch, landing bodies squash; whatever is nearest the wide-angle lens balloons - a sole fills a third of the frame; flesh ripples, squashes flat on impact and wobbles back; on the fastest frames outlines turn rough and sketchy and the background dissolves into horizontal colour streaks; impact frames are two to four frames of rough brush ink, black on white and white on black. HOLD, THEN SNAP: key poses are held for half a second to a second with only secondary motion, then change in two to four frames. The air is always moving: lantern flames, tassels, loose hair and salt dust move in every shot. The environment reacts first: the clay, the straw, the lanterns and the crowd show the force before a body moves. Background art: richly detailed painted backgrounds - packed clay with footprints and furrows, straw bales, carved roof beams, tassels, paper lanterns, rows of cushions and spectators.
+
+QUALITY: clean confident drawings in every frame, stable faces and belts, hands with five fingers, flat 2D drawing only - no 3D, no photographic rendering, no depth-of-field blur. No fire, no sparks, no smoke, no glowing auras or energy effects. Plain silk belts, a plain patterned robe, no crests, no logos, no text, no letterbox bars.
+
+POSITIVE CONSTRAINTS: twenty-six shots in this order; warm lantern light in every shot; exactly two wrestlers and one referee in the ring; THE INDIGO-BELTED WRESTLER wears the dark indigo belt and is always on the LEFT; THE CRIMSON-BELTED WRESTLER wears the crimson belt and is always on the RIGHT; open hands only, never a closed-fist punch; exactly one throw; THE CRIMSON-BELTED WRESTLER never leaves the ring; after the throw THE INDIGO-BELTED WRESTLER's face is never shown in close-up and he never smiles; the film ends on the held extreme wide shot; all power is shown only by stretch, squash, smears, speed lines, ink flash frames, dust, salt and sweat.

@@ -1,0 +1,18 @@
+Write the HappyWan prompt for this film. The grey-box video goes in as @video1
+and the reference images as @image1, @image2 and so on.
+
+Put it in this order:
+1. What the film is, in three sentences.
+2. What each reference is for, one line each. The grey video gives the cuts, camera, timing,
+   position and size, and nothing about the look. Say what each coloured shape in it stands for.
+3. What stays the same in every shot: who is in it, the one light source, the weather, and real sizes.
+4. The shots, one paragraph each, with the same times as the grey box.
+   Camera first, then what physically happens.
+5. How it looks: [E.G. ORDINARY FOOTAGE SHOT BY PEOPLE WHO WERE THERE], the lenses,
+   how the camera is held, and how heavy things move.
+6. Sound: a plain list of what you would hear. No music.
+7. What must not appear: the grey shapes, the sheets' backdrops, a second light source, any text.
+
+Describe in words anything the grey box couldn't show.
+Save it as a text file. Then upload everything to Higgsfield and tell me what a 480p draft costs.
+Don't start the render until I say so.

@@ -1,0 +1,1 @@
+Compare my single-GPU estimate with a four-GPU option using the current rate. Show both totals and wait for my approval. If approved, split the frame list into non-overlapping jobs, one per GPU. Keep render settings identical. Check for missing or duplicate frames, retry only failures within budget and assemble the sequence in order.

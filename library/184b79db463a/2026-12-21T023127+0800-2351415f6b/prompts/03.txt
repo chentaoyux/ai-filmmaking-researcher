@@ -1,0 +1,99 @@
+AUDIO RULE: NO MUSIC at any point — no score, no songs. No speech, no narration. Only the sound effects listed in AUDIO.
+
+RULE #1 — THE LOOK IS LAW. 16:9 television digital cel frame; hand-drawn 2d animated feature film still staged like live-action cinema, realistic adult proportions, ordinary small-eyed faces, thin even ink outline, flat color fills with one hard-edged shadow tone, densely detailed believable environment, accurate lens-like perspective, sharp readable background, practical light sources only. An ordinary grey-beige city #7f7a6a and #9e9787 under flat overcast light, with a commuter crowd of realistic unglamorous faces. The location keeps these grey-beige colours in every frame from the first to the last: no colour change, no warm tint, no yellow. Signs and billboards are blank plates.
+THE PAPER CUTOUTS are the only thing drawn differently: the killers are flat paper cut-outs moving through the real street — warm brown paper #5b3b2a and #935e33 with a thick dark outline and paper grain, no shading, each with the same fixed smile and a flat paper knife. Only they are brown.
+All blood is black: black paper scraps that burst out of a cut and stream in the wind; on a real person one small black stain. No red anywhere in the film. Never: glow, haze, vignette, letters or digits.
+
+RULE #2 — TWO HUNTED, ONE BLADE — A RUNNING FIGHT. A woman and a man are hunted in broad daylight. They have one blade between them and throw it to each other as they fight; whoever holds it cuts. They never touch each other and never smile: the throw and the catch are their only contact. The fight never stands still: from the station crossing, up the stairs, along a footbridge over the railway. The camera travels with the two; low angles and hand-drawn wide-angle distortion in the action; every stroke is a wind-up held 3 frames, one stretched smear frame, then the result. Paper people that are cut come apart in clean flat pieces that whirl away. Exactly two hits (SHOT 1 and SHOT 9) are marked by one pure black frame then one pure white frame. Every shot starts where the previous one ended. The real commuters never look and never stop.
+
+FORMAT MODE: 30 seconds, 16:9, 14 shots, hard cuts, hand-drawn 2D television animation; fast cutting, sudden moves, short held poses.
+
+SCENE CONTEXT:
+Place: a railway station at midday: the pedestrian crossing in front of it — grey-beige asphalt with worn white stripes, railings, traffic lights, bicycles, vending machines; a wide stairway; and a long open footbridge over the tracks with steel railings and wire fences, overhead wires, trains running underneath, office blocks behind. Everything specific and worn.
+SHE — a woman of about thirty-five, ordinary build: black hair tied back, a tired face with a small mole under the left eye, a beige trench coat, dark trousers, flat shoes.
+HE — a man of about thirty-five, a little heavy: short untidy hair, stubble, a grey parka, a dark scarf, worn trainers.
+THE BLADE — one long straight single-edged blade; its handle wrapped in faded pink cord, the only pink thing in the film.
+THE COMMUTERS — real office workers of every age and build with bags, phones and umbrellas, drawn like SHE and HE.
+THE GIANT COLLAGE — the giant: hundreds of cut and whole paper cutouts pasted together in overlapping layers into one brown figure taller than the footbridge; its surface is a collage of smiling faces, hats, coats and briefcases; its hands are bundles of dozens of small paper arms.
+
+LIGHTING: flat overcast daylight, the same in every shot; one hard shadow tone on each real figure, none on the paper cutouts. No light effects.
+
+AUDIO: a dense city: the chirp of a crossing signal, hundreds of footsteps; running shoes; the blade whistling; scissors-sharp cuts and tearing sheets; a handle slapping into a palm; feet hammering on stairs; trains roaring under the bridge and their wind; a mass of paper sliding and sticking; his strained breath; one long ripping cut; a storm of fluttering paper; hands digging through paper; one short broken breath; then footsteps and the crossing signal again.
+
+SHOT 1 (0.0–1.5s)
+Camera: long lens, eye level, pulling back in front of them at their speed.
+Composition: the crossing; a compressed wall of COMMUTERS walking toward us; in the middle SHE and HE running toward us, he two steps behind her, not touching; the bare blade in her right hand; one PAPER CUTOUT stepping out of the crowd in front of her, paper knife raised, smiling.
+Action: she cuts him on the run: wind-up held 3 frames, one smear frame, one pure black frame, one pure white frame. He comes apart along a clean diagonal; the halves whirl away. Black scraps burst out. The commuters walk on.
+
+SHOT 2 (1.5–3.0s)
+Camera: locked, low angle, wide-angle distortion.
+Composition: HE in the centre, turning; two PAPER CUTOUTS running at his back between the commuters; her arm at the right edge.
+Action: without looking back she throws the blade over her shoulder: the pink handle slaps into his palm. He turns with it in one level stroke — one smear frame: both part at the waist and their upper halves spin away over the heads of the crowd. Black scraps.
+
+SHOT 3 (3.0–5.0s)
+Camera: climbing the stairway with them at their speed, low.
+Composition: the wide station stairs; the two sprinting up two steps at a time; PAPER CUTOUTS pouring up after them and sliding up the handrails like sheets in a wind; commuters coming down the middle.
+Action: he cuts one off the handrail without breaking stride and throws the blade forward; she catches it at the top step and cuts the one waiting there. Pieces tumble down the stairs behind them.
+
+SHOT 4 (5.0–8.0s)
+Camera: locked, low angle, medium, wide-angle distortion.
+Composition: the middle of the footbridge; the two back to back, large in the frame, SHE facing left, HE facing right; PAPER CUTOUTS lunging in from both ends; wire fences and overhead wires behind.
+Action: she cuts left and throws the blade back over her head; he catches it and cuts right; throws; she catches and cuts; throws; he catches and cuts. Four throws, four catches; every catch is already a stroke. Pieces fly over the railings. A train roars under the bridge: its wind lifts the black scraps into a spiral round the two.
+
+SHOT 5 (8.0–9.5s)
+Camera: locked close-up.
+Composition: the blade turning in the air between their two real hands; a flat paper arm reaching in between.
+Action: her hand gets there first. One stroke: the paper arm flies off as a flat strip.
+
+SHOT 6 (9.5–11.0s)
+Camera: side-on, travelling right along the bridge with them at full speed.
+Composition: the two running to the right along the railing; PAPER CUTOUTS in their way, one after another.
+Action: she cuts the first and throws; he cuts the second and throws; she cuts the third. They do not slow. Behind them the halves and the black scraps stream back along the bridge like a tail.
+
+SHOT 7 (11.0–13.0s)
+Camera: locked, wide, low.
+Composition: the far end of the footbridge; HE in front with the blade, SHE two steps behind, both slowing; the tracks below at left.
+Action: the wind of a passing train sucks every cut piece off the bridge and down to the tracks, where they paste themselves together, layer on layer, into THE GIANT COLLAGE, rising beside the bridge and above it. No warning: a hand made of dozens of paper arms comes over the railing and closes round him — in one drawing he is walking, in the next he is off the bridge. She is thrown against the fence.
+
+SHOT 8 (13.0–15.5s)
+Camera: locked, medium close, low, wide-angle distortion.
+Composition: HE pressed against the chest of THE GIANT COLLAGE among smiling paper faces, high above the tracks; small paper arms folding over him from all sides like flaps.
+Action: he fights. He slashes — smear after smear: strips of paper cutouts peel away and black scraps fly; more arms fold in. He braces both forearms and one knee against the flaps and holds them open, the blade arm free. His face strains.
+
+SHOT 9 (15.5–17.0s)
+Camera: locked, side-on wide; THE GIANT COLLAGE dark against the grey sky over the tracks.
+Composition: THE GIANT COLLAGE at left with HE on its chest; the footbridge and SHE at right, getting to her feet.
+Action: his arms give way. He throws the blade across to the bridge: it turns once in the air. The flaps close over him. One pure black frame, one pure white frame. Where he was there is a flat paper cut-out of a man in a grey parka, the only face without a smile. The pink handle slaps into her palm.
+
+SHOT 10 (17.0–21.0s)
+Camera: travelling with her, low, wide-angle distortion.
+Composition: SHE and THE GIANT COLLAGE, both large in the frame; trains below.
+Action: she runs, mouth shut, no cry. She vaults the railing onto its reaching arm and runs up it, over paper shoulders and heads, to the top. She drives the blade in at the crown and drops, riding the blade down: one long cut from crown to tracks. THE GIANT COLLAGE opens like a cut sheet and collapses across the footbridge as a heap of loose brown paper. An express train tears through underneath and its wind strips the top layers off the heap in a storm of paper and black scraps.
+
+SHOT 11 (21.0–23.0s)
+Camera: locked, medium, low.
+Composition: the footbridge buried in loose paper; SHE on her knees in it; the fence behind.
+Action: she lets the blade fall and digs with both hands, throwing sheets aside. A real hand in a grey sleeve shows among the paper. She grips it, hauls HIM out by the arm and drags him clear onto the bare floor of the bridge. He is real again, heavy and limp, a small black stain on his parka. He does not move.
+
+SHOT 12 (23.0–25.5s)
+Camera: locked close-up, level.
+Composition: her face; the wire fence behind.
+Action: she looks down at him and understands. Her hard face gives way: the brows draw together, the mouth tightens and trembles, the eyes close. No sound. Hold.
+
+SHOT 13 (25.5–27.0s)
+Camera: locked close-up, level.
+Composition: his chest in the grey parka, seen from the side; her hands above it with the blade.
+Action: she lays the blade lengthwise on his chest, the pink handle at his collar. Her hands leave the frame.
+
+SHOT 14 (27.0–30.0s)
+Camera: locked, long lens, eye level.
+Composition: the footbridge: HE on his back with the blade on his chest, SHE on her knees beside him, both small in the middle, loose paper round them; COMMUTERS crossing the bridge in both directions, stepping round them, eyes on their phones; a few last black scraps drifting down.
+Action: a train passes underneath. The crowd crosses in front of them and hides them, again and again. Nobody stops. Hold.
+
+PHYSICS: real people have weight: they run hard, breathe, slam into fences. The paper cutouts are weightless: they come apart cleanly and whirl away; every passing train sucks loose paper toward the tracks. THE GIANT COLLAGE is heavy only because there are so many of them. The thrown blade turns exactly once in the air and always lands handle-first in a palm.
+
+STYLE: a television animated thriller drawn like live-action cinema: plain realistic adults, thin even outlines, flat colours with one hard shadow tone, a dense and specific grey-beige city — and through it flat, smiling, brown paper cut-out killers. Fast and physical: running camera, low angles, stretched smear frames on every stroke, short dead holds before the big moments.
+
+QUALITY: sharp, detailed, stable backgrounds; every face in the real crowd different in age and build; the same two designs for SHE and HE in every shot; the paper cutouts identical in smile; no flicker, no blur except drawn smears.
+
+POSITIVE CONSTRAINTS: the city is grey-beige and overcast in every frame; only the paper cutouts and THE GIANT COLLAGE are brown. All blood is black; nothing in the film is red. One blade with a faded pink handle, always in the hand the text names. The two never touch until SHOT 11. THE GIANT COLLAGE takes him by surprise in SHOT 7; he fights it in SHOT 8 and throws her the blade in SHOT 9; she cuts it in two in SHOT 10 and digs him out of the paper in SHOT 11. After SHOT 9 he is never seen standing or falling. Nobody checks his pulse. Nothing covers him. The film ends on the footbridge with the blade on his chest and the real crowd walking past.

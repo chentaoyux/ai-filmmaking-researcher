@@ -1,0 +1,102 @@
+AUDIO RULE: NO MUSIC at any point. No speech, no narration. Only the single sound effects listed in AUDIO.
+
+RULE #1 — THE LOOK IS LAW: A HAND-PAINTED CEL CARTOON IN THE 1950s MODERNIST STYLE.
+CHARACTERS, and the things they hold: caricatured cartoon people with a thick, even, hand-inked black outline about one percent of the frame height; flat opaque cel colours with no shading and no highlights; each figure is built from two or three big simple shapes with a small head, tiny hands and tiny feet — but they are people, with faces, hair, clothes and shoes. A few thin black lines inside the shapes for a collar, a cuff, a crease.
+BACKGROUNDS are painted, never outlined: wall and floor are ONE flat pale lilac field #e4dce2 with no perspective and one thin grey line for the edge of the floor; furniture is flat orange-red #d76143 shapes in dry-brush gouache with rough chalky edges and a few thin darker-orange sketch lines — 1950s furniture on thin tapered legs; a rug is a patch of sandy beige stipple with ragged edges and a few grey dabs. No black outline on anything in the background. More than half of every frame is empty flat colour.
+THE HIDDEN LAB is painted the same way in the dark: one flat dark navy field #061019; machines as big flat teal #3e8c93 shapes in dry-brush gouache with thin lighter sketch lines and rows of flat round blue #2047a1 lights, no black outline; behind the figures lies one big flat blue circle of light, so that their outlines read.
+Staging is flat and side-on: figures in profile on one ground line, like a frieze. The picture has the slightly soft look of painted cels photographed on film. Never: vector graphics, geometric primitives instead of people, thin uniform digital lines, pure poster colours, gradients, shadows, glow, 3D.
+
+RULE #2 — ONE HUNGRY MACHINE, FAST AND SNAPPY. The girl's little vacuum robot steals the last cookie and then swallows everything — the kitchen, the family, the wall, her own laboratory — until she jumps inside it and throws it into reverse. It swells with every swallow: teapot, dog, car, mountain. Fast pose-to-pose animation with strong action in every shot; a pose is held only for 6 frames before a payoff. Whatever is sucked in stretches into a flat streak of its own colour and is gone with a pop. Every shot starts where the previous one ended. No motion blur, no morphing.
+
+FORMAT MODE: 30 seconds, 16:9, 14 shots, hard cuts, hand-drawn 2D television cartoon animation.
+
+SCENE CONTEXT:
+THE GIRL — eight years old, short and stocky: a big round head on a small trapezoid body; a black bowl haircut like a helmet, two round eyes with black dot pupils, a tiny nose, a small stubborn mouth; a mustard-yellow dress with a white collar, white socks, black shoes. She carries a small grey remote control with one red button.
+THE BROTHER — a teenager three times her height, very thin: one long narrow body that leans forward in a single straight diagonal from heels to head; a small head with a sharp black wedge of fringe over his eyes and a long chin; a dusty green sweater, narrow slate-blue trousers, brown shoes.
+THE GRANDMOTHER — a small round bundle: a grey bun, round spectacles, a big round nose, a grey-mauve cardigan, a long brown skirt, tiny white slippers; knitting needles and a ball of grey wool; she sits in an orange-red armchair.
+THE ROBOT — the girl's home-made vacuum cleaner, drawn like a character, with the thick black outline: a smooth teal dome on three small wheels, one round blue eye, a short ribbed hose ending in a flared nozzle like a snout. At first it is the size of a teapot.
+THE COOKIE — one round golden-brown cookie with dark chips, on a small white plate.
+HOME — a kitchen painted as RULE #1 says: the pale lilac field; an orange-red table on thin tapered legs with an orange-red toaster on it; two orange-red chairs; a tall rounded orange-red 1950s fridge; a beige stippled rug under the table.
+THE LAB — hidden behind the lilac wall: the dark navy field, rows of tall teal machines with round blue lights.
+
+LIGHTING: none — flat colour only. In THE LAB one or two big flat blue circles of light lie on the navy field behind the figures. No cast shadows.
+
+AUDIO: single dry cartoon sounds: one short "shlup"; a small motor whirr that rises in pitch with every swallow; pops; a long ribbon rip; a fridge rattling across the floor; one big gulp; a wet spaghetti slurp; needles clicking; wallpaper tearing in long strips; a deep roar of air; metal groaning; small quick footsteps on metal; a muffled whirl; one heavy lever clunk; one enormous burp; a long hissing deflation; things thudding into place; a "ting" of china; two palms slapping.
+
+SHOT 1 (0.0–1.5s)
+Camera: locked, flat side view, close.
+Composition: the orange-red table top as a band across the lower third; in the centre the white plate with THE COOKIE; above it empty pale lilac.
+Action: two hands reach for the cookie at the same instant — a small hand in a mustard sleeve from the left, a long thin hand in a green sleeve from the right. Between them a teal nozzle on a ribbed hose rises from behind the table and — shlup — the cookie is gone. Both hands freeze over the empty plate. Hold 6 frames.
+
+SHOT 2 (1.5–3.5s)
+Camera: locked, flat side view, wide.
+Composition: the kitchen: the table on the beige rug in the centre, the toaster on it, two chairs; THE GIRL at left, THE BROTHER at right, leaning over the table; under the table THE ROBOT, the size of a teapot.
+Action: it swallows the plate — pop — and swells. The toaster — pop — and it is the size of a dog. THE GIRL points her remote at it and presses the red button: the remote flies out of her hand into the nozzle.
+
+SHOT 3 (3.5–5.5s)
+Camera: locked, flat side view, extreme wide.
+Composition: THE ROBOT in the centre, its nozzle pointing right; THE GIRL small at left behind it; THE BROTHER at right.
+Action: the table and both chairs stretch into orange-red streaks and vanish into the nozzle; then the rug, slurped up like a ribbon. THE ROBOT is now the size of a car. THE BROTHER turns and runs to the right.
+
+SHOT 4 (5.5–7.5s)
+Camera: locked, flat side view, wide.
+Composition: the nozzle at the left edge; at right the tall orange-red fridge; THE BROTHER stretched out horizontally in the air between them, both hands on the fridge handle, his feet toward the nozzle.
+Action: his shoes fly off into the nozzle. The fridge slides across the floor. Fridge and BROTHER go in together with one big gulp.
+
+SHOT 5 (7.5–9.5s)
+Camera: locked, flat side view, medium.
+Composition: the nozzle at the left edge; THE GRANDMOTHER at right in her orange-red armchair, knitting, the ball of grey wool beside her.
+Action: the nozzle catches the end of her wool and slurps it up like spaghetti: the thread pulls tight, the ball flies in, then the armchair with THE GRANDMOTHER in it — still knitting, not looking up.
+
+SHOT 6 (9.5–11.5s)
+Camera: locked, flat side view, wide.
+Composition: THE GIRL alone at left, leaning against the wind, her hair blown toward the huge nozzle that fills the right edge of the frame; empty pale lilac all round.
+Action: now the pale lilac wall itself goes: it peels off in long strips like wallpaper and streams into the nozzle, and behind the strips the dark navy of THE LAB shows through. She turns and runs.
+
+SHOT 7 (11.5–14.0s)
+Camera: locked, flat side view, extreme wide.
+Composition: THE LAB: the dark navy field, rows of tall teal machines with blue lights at right; at left THE ROBOT, now a colossal teal dome as high as the frame, one blue eye, its nozzle pointing right.
+Action: it inhales. The tall machines bend toward the nozzle like grass, stretch and are pulled in one after another; round blue lights fly loose like bubbles.
+
+SHOT 8 (14.0–16.5s) — THE CHASE
+Camera: flat side view, panning right with her at constant speed.
+Composition: a staircase of machine tops rising to the right; THE GIRL running up it, large in the frame, against a blue circle of light; the nozzle close behind her at the left edge.
+Action: her short legs are a blur of tiny steps. Every step she leaves is sucked into the nozzle behind her. It gains on her: her hair and her dress stretch backward.
+
+SHOT 9 (16.5–18.5s)
+Camera: locked, flat side view, wide.
+Composition: the top of the last machine — a dead end; THE GIRL small on its edge; the giant round blue eye of THE ROBOT fills half the frame, the open nozzle below it.
+Action: she looks down: nothing. She looks at the nozzle. Hold 6 frames. She pinches her nose and jumps head first INTO the nozzle.
+
+SHOT 10 (18.5–21.0s) — INSIDE
+Camera: locked, looking straight down a round teal tunnel.
+Composition: everything it swallowed circles the walls in one whirl: the table, the chairs, the fridge, the toaster, THE BROTHER upside down, THE GRANDMOTHER in her armchair, still knitting, THE COOKIE; in the centre one lever between two flat arrows, one pointing left, one pointing right.
+Action: THE GIRL tumbles in among them, swims through the air past THE BROTHER and THE GRANDMOTHER and catches hold of the lever.
+
+SHOT 11 (21.0–22.5s)
+Camera: locked close-up, flat side view.
+Composition: THE GIRL with both hands on the lever; behind it the two arrows.
+Action: she braces her feet and throws the lever over to the other arrow. Clunk. Hold 6 frames.
+
+SHOT 12 (22.5–25.0s)
+Camera: locked, flat side view, extreme wide.
+Composition: THE LAB; the colossal dome in the centre.
+Action: THE ROBOT bulges; its eye becomes an X. One enormous burp — and everything blasts back out of the nozzle in a single stream: machines, furniture, people. The machines drop back into their rows. The dome shrinks like a punctured balloon, zigzagging through the air, smaller and smaller.
+
+SHOT 13 (25.0–27.5s)
+Camera: locked, flat side view, wide.
+Composition: the pale lilac kitchen again — put back wrong: the fridge lies on its side with the table standing on top of it; THE BROTHER is planted head-down in the rug, legs in the air; THE GRANDMOTHER sits in her armchair on the ceiling, upside down, still knitting; THE GIRL stands at left, black with soot, her hair on end.
+Action: nothing moves but THE GRANDMOTHER's needles. Hold 6 frames. THE ROBOT, teapot-sized again, rolls in at the right and stops.
+
+SHOT 14 (27.5–30.0s)
+Camera: locked, flat side view, close — the framing of SHOT 1.
+Composition: the white plate on the beige rug; empty pale lilac above.
+Action: THE COOKIE drops onto the plate with a "ting". Two hands slap down on it at the same instant — the small one in the mustard sleeve from the left, the long thin one in the green sleeve from the right. Between them the teal nozzle slides slowly into frame. Hold.
+
+PHYSICS: cartoon suction with clear cause and effect: whatever the nozzle points at stretches into a flat streak and is gone with a pop; THE ROBOT swells with every big swallow and never shrinks until the lever is thrown; then everything comes out at once — and lands in the wrong place. Squash and stretch on every swallow.
+
+STYLE: a 1950s modernist television cartoon painted by hand: thick black ink outlines on the characters, flat cel colours, angular caricatured people, and loose gouache backgrounds in dry brush with no outlines; mid-century furniture; flat frieze staging with big empty fields of colour. Muted colours: pale lilac, orange-red, sandy beige, mustard, dusty green, slate blue, brown, grey-mauve — and navy, teal and blue in the laboratory.
+
+QUALITY: confident hand-inked lines of one weight on the characters, visible dry-brush texture on the backgrounds, the same character designs and the same size difference between the two children in every shot, no flicker, no extra detail.
+
+POSITIVE CONSTRAINTS: black outline only on the characters, THE ROBOT and the things they hold; backgrounds painted in dry brush without outline. HOME is the pale lilac field with orange-red furniture and a beige rug; THE LAB is the dark navy field with teal machines and blue lights. Every figure is a cartoon person in clothes. THE ROBOT only grows from SHOT 1 to SHOT 12 and is teapot-sized again in SHOT 13. Everything it swallowed comes back in SHOT 12. One cookie: stolen in SHOT 1, seen inside in SHOT 10, back on the plate in SHOT 14. The film ends on two hands on the cookie and the nozzle between them.

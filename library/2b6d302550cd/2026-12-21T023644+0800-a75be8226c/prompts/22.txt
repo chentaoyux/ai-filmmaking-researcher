@@ -1,0 +1,1 @@
+Compress all assets so it's light and ready for web, then upload this to Higgsfield so we can get a live link.

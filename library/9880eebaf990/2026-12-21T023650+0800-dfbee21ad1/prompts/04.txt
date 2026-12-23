@@ -1,0 +1,1 @@
+Build my three environments: a desert highway, a forest road, and a tunnel. Block out a simple car driving through them, and place a separate camera for every shot, switching on the exact frame of each cut.

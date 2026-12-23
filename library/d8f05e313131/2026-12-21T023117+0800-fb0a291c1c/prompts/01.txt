@@ -1,0 +1,43 @@
+/anime-studio
+
+Make an original anime short film called "Aya". About 2 minutes, 16:9. If reference frames are attached, use them for the look only, not for the characters.
+
+STORY
+A daughter has to stop her father, who has turned into a demon. She cannot bring herself to kill him.
+
+5 BEATS
+1. Action from second one. Night, a snowstorm, a mountain shrine. Aya is already charging the demon with her blade drawn. No title card, no establishing shot.
+2. A gut punch by a cut. From the cold blue night, hard cut to a warm memory: her father's hands carve a small wooden swallow while Aya, a child, watches.
+3. A middle with momentum. Three clashes, and each one changes something: first she only defends, then she cuts him, then the shrine catches fire and he breaks her guard. Between the clashes, short memories show who he was: he teaches her the sword on a pier at sunset, and carries her home on his back.
+4. The twist. On her knees in the fire, Aya stops holding back. Her eyes light up, and her strike takes the shape of a giant swallow made of blue lightning.
+5. The loop. The demon skin cracks and falls away, and her father looks at her one last time. End on a quiet memory of the two of them at the lake at dawn.
+
+CHARACTERS: one color, one silhouette and one detail each
+- Aya, the daughter: white. High ponytail of black curls, white headband, white quilted jacket. Detail: a wooden swallow on a cord, tied to her katana.
+- The demon, her father: red. A huge horned silhouette, twice her size, with a jagged black blade full of glowing red cracks. Detail: an X-shaped scar across his chest.
+- The father, in memories: the same man before the demon. Red kimono, red headband, a wooden training sword.
+- Aya as a child, in memories: white kimono, white headband, the same curls.
+- Second sheets for the last act: Aya wounded and covered in soot, the demon wounded.
+
+LOCATIONS, empty, no people
+- A mountain shrine at night in a snowstorm, lit by stone lanterns. The same shrine on fire. The same shrine after the fire.
+- A wooden hut on a pier by a lake: in summer, at sunset and at dawn.
+
+PROPS
+- The wooden swallow on a cord. Aya's katana, and the same katana charged with blue lightning. The demon's sword. The wooden training sword.
+
+DIRECTION
+- Style: Modern TV Anime, with heavy ink lines and film grain like 90s cel animation.
+- Color: the fight is cold blue against red. Each blade floods the frame with its own color: blue lightning for Aya, red fire for the demon. Memories are warm gold and sunset pink.
+- Genre: Fight for the clashes, Family for the memories.
+- Tempo: One take for the stance before a strike, Rapid for the exchange of blows.
+- Frame rate: 12.
+- Language: Japanese. One line per scene at most, 2 to 4 words, always on a pause and never on impact.
+- Music: no music inside the scenes. Add one track over the whole film at the end.
+
+HOW TO RUN IT
+1. First generate the character, location and prop sheets, and show them to me.
+2. Split the story into 10 scenes of 6 to 12 seconds. Attach the sheets as references to every scene.
+3. Show me the full storyboard and the total cost in credits. Do not generate any video until I say yes.
+4. Generate every scene as a 480p draft. Check each one against the storyboard, then show me the cut.
+5. Finalize in 1080p only the takes I approve, and stitch them into one film.

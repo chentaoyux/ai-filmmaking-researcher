@@ -1,0 +1,16 @@
+[One sentence: who, where, what happens, the style and the main camera move.]
+
+REFERENCES
+Image 1: [Name]'s face, hair and outfit. Ignore the background.
+Image 2: [the place / creature / product]. Ignore anything else in it.
+
+SCENE: [place, time of day, weather]. [1-2 things around them]. Light: [where it comes from]. [The mood].
+CHARACTERS: [Name]: [outfit, attitude], [where they stand in the frame]. [Second character]: [look], [where they stand].
+
+SHOTS
+0-3 seconds: [shot size and camera move]. [The first action, already happening]. [Facial expression]. Sound: [effect].
+3-7 seconds: [shot size and camera move]. [The next action]. [Name]'s line ([emotion], [language]): {[exact line]}
+7-10 seconds: [At 7s, cut to … / the camera keeps moving …]. [How it ends]. Last frame: [what we see]. Sound: [effect].
+
+Background music: [style, or none].
+Keep [Name]'s face, hair and outfit and the place the same throughout. No duplicates, no subtitles, no on-screen text.

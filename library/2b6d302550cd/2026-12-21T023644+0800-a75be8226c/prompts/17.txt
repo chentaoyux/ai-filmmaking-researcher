@@ -1,0 +1,10 @@
+Seamless looping website hero animation. Locked-off static camera, fixed framing, no zoom, no pan. The same scene throughout: a fluffy blue monster stands centre stage on a night rooftop in front of a glowing purple billboard with faint MANIA lettering, two wooden brooms resting across his shoulders, held in both hands. Two floor spotlights at the far left and far right shine beams up through light purple haze.
+
+0-1.5s: calm idle. Gentle breathing, fur sways softly, eyes glance left then right.
+1.5-3.5s: he bends his knees and does one happy hop straight up in place, brooms stay on his shoulders, then lands back on exactly the same spot with a soft squash and a bounce of fur.
+3.5-6.5s: calm idle again, he looks around curiously, head turns slightly to his left, then slightly to his right, one happy blink.
+6.5-8s: he settles back into the exact starting pose, facing the camera with the same grin.
+
+Throughout: the two spotlights slowly tilt their beams up and down a little, subtle and occasional. The haze drifts slowly. All motion is subtle and smooth.
+
+Keep the billboard, lettering, lighting, colours and composition identical to the first frame. The final frame matches the first frame exactly for a perfect loop.

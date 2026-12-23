@@ -1,0 +1,1 @@
+Take our selected Capy reference image and generate a game-ready stylized 3D model in GLB format with baked texture colors ready for Roblox Studio import. Do not overwrite or recolor the imported mesh textures.

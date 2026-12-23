@@ -1,0 +1,1 @@
+npx freellmapi setup-claude --url http://localhost:3001 --api-key TA_CLÉ_UNIFIÉE

@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Step 3: The prompt behind each frame",
+    "section": "Step 3: The prompt behind each frame",
+    "review": "What it does: every prompt has the same parts in the same order, so 100 frames keep one look.\n\n- What to take from the references, named trait by trait: film stock, colour, shadows, corners.\n- One sentence that says the place and everything in it are new.\n- The world: the city, the weather or the hour.\n- One plain sentence about the place, with its light.\n- \"No people anywhere in the frame.\" when the place should be empty.\n\nThe day prompt for a motel courtyard:\n\nPrompt · Muse Image 2",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Take from the two reference images the way they are photographed and graded, and match it closely: the same grainy 35mm film stock, the same cross-processed colour with warm yellow-orange light and green-teal shadows, the same deep shadows, the same soft vignetted corners. The place and everything in it are new and come from this text. Las Vegas, Nevada, on a dry hot day. The courtyard of an old two-storey motel with a small kidney-shaped pool, turquoise doors and plastic loungers, in flat white midday sun. No people anywhere in the frame.",
+    "timeline": []
+  },
+  {
+    "title": "Step 3: The prompt behind each frame",
+    "section": "Step 3: The prompt behind each frame",
+    "review": "What it does: every prompt has the same parts in the same order, so 100 frames keep one look.\n\n- What to take from the references, named trait by trait: film stock, colour, shadows, corners.\n- One sentence that says the place and everything in it are new.\n- The world: the city, the weather or the hour.\n- One plain sentence about the place, with its light.\n- \"No people anywhere in the frame.\" when the place should be empty.\n\nThe day prompt for a motel courtyard:\n\nPrompt · Muse Image 2\n\nSettings: aspect ratio 21:9, resolution 2k, the two day reference frames attached.\n\nThe night set has its own look, written from the three night frames. The prompt for a wedding chapel:\n\nPrompt · Muse Image 2",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3HTcCo0RcKm5x9CBUVXE2gojNZi%2F0082c5d1-ea49-4a8a-80e6-d8597153becb.jpg&w=1280&q=85",
+        "alt": "The motel courtyard this prompt returned."
+      }
+    ],
+    "caption": "The motel courtyard this prompt returned.",
+    "params": {},
+    "prompt": "Take from the three reference images the way they are photographed and graded, and match it closely: the same grainy 35mm film stock, the same deep blacks with saturated coloured light from the lamps and signs in the frame, the same long-lens softness, with something dark or out of focus at the edge of the foreground. The place and everything in it are new and come from this text. Las Vegas, Nevada, on a dry night. Inside a 24-hour wedding chapel at night: white pews, plastic roses and an arch of pink neon. No people anywhere in the frame.",
+    "timeline": []
+  },
+  {
+    "title": "One reference frame, 50 more locations",
+    "section": "One reference frame, 50 more locations",
+    "review": "For a second set we used one frame, a pink-tiled room, and took only its lens, film and light. The colours came from the text of each prompt.\n\nThe result was 50 locations of a small Midwest town: 25 interiors and 25 exteriors. None of the 50 took the pink of the reference. The diner has turquoise booths and the bowling alley has orange seats, and both look shot through the same lens.\n\nPrompt · Muse Image 2",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Take from the reference image only the way it is photographed, and match it closely: the same wide anamorphic lens with clearly visible barrel distortion, straight lines curve toward the edges and the image reaches every corner of the frame; the same soft, slightly hazy 35mm film picture with visible grain, low contrast and a gentle glow around windows and lamps; the same soft diffused light without hard shadows. The place, the objects and the colours are new and come from this text. A small town in the American Midwest in a dry late summer. An empty small-town diner with turquoise vinyl booths, a chrome-edged counter and cream walls, lit by soft overcast daylight through the front windows. No people anywhere in the frame.",
+    "timeline": []
+  }
+]

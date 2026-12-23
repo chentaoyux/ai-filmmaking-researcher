@@ -1,0 +1,11 @@
+Two notes on the animatic:
+
+1. Tighten shots 2 and 11. Use longer lenses and move the cameras so the giant crowds the
+   frame and crosses its edges (it should not sit whole in the middle). Keep her in both shots.
+2. The frigates read as boxes. Rebuild them so they read as real warships: a long hull with
+   a flared bow, a deck, a stepped superstructure with bridge windows, a funnel, a mast with
+   yards and a radar, and the deck gun.
+
+Re-render out/rise-animatic.mp4 (keep the old one as out/rise-animatic-v1.mp4), look at
+frames from the new one yourself, fix anything that reads wrong, and add what you changed
+to NOTES.md. Do not stop to ask questions.

@@ -1,0 +1,25 @@
+[Generation Goal]
+Generate a 20-second 2D Japanese anime streetball sequence, 16:9, eight shots joined by hard cuts. Night at an outdoor basketball court under an elevated train line in Tokyo: one-on-one, game point, a small quick guard against a tall defender. Every shot shows one move. Hand-drawn anime, clean line art, flat colour, two-tone cel shading, painted backgrounds, on twos with ones on the fastest moves, smear frames on the dribble, squash and stretch on the ball, 2-frame black-and-white impact frames.
+
+GUARD: a 17-year-old girl, short, messy black bob, an oversized orange jersey over a white T-shirt, black shorts, white sneakers. Orange belongs only to her.
+DEFENDER: an 18-year-old boy, very tall, long arms, a purple jersey, a white headband, braided hair. Purple belongs only to him.
+
+Location: a fenced asphalt court with one chain-net hoop, painted lines worn, a row of glowing vending machines along the fence, the steel elevated rail track overhead with trains passing, a convenience store glowing across the street. Five friends watch from the fence: each a different height, outfit and pose.
+
+FIRST FRAME: camera on the asphalt at ball height, 47°: the ball pounding the court in the foreground on the left third, her sneakers behind it, the defender's long legs blurred on the right, a train's lit windows streaking overhead. Lit pocket: the ball under the court light.
+
+LIGHTING lock: one white court floodlight, warm vending-machine glow, train windows flashing across everything as they pass; faces always readable.
+
+[Shot 1 — 0 to 2.5 s] Low close-up: she dribbles between her legs, the ball squashing on each bounce.
+[Shot 2 — 2.5 to 5 s] HARD CUT. Medium, camera circling: a crossover so fast the ball becomes a smear; the defender bites, his ankles twist, he stumbles.
+[Shot 3 — 5 to 7.5 s] HARD CUT. Low from behind her: she spins past him; he recovers with one huge stride.
+[Shot 4 — 7.5 to 10 s] HARD CUT. Side view: she drives and leaps; he leaps higher, his long arm rising to block.
+[Shot 5 — 10 to 12.5 s] HARD CUT. Slow motion, camera orbiting under them in the air: she pulls the ball down under his arm and switches hands in mid-air; one 2-frame impact flash.
+[Shot 6 — 12.5 to 15 s] HARD CUT. Close-up on the rim, held still: the ball rolls around the rim once, twice, a train roaring overhead, then drops through the chain net. Hold for one beat.
+[Shot 7 — 15 to 17.5 s] HARD CUT. Medium shot at the fence: the friends explode, shouting and shaking the fence, each reacting differently.
+[Shot 8 — 17.5 to 20 s] HARD CUT. Medium two-shot: the defender sits on the court laughing; she offers her hand and pulls him up. Hold the last second.
+
+[Maintain Consistency]
+Exactly one ball, two players and five friends; same outfits and colours throughout. The only cuts are the specified HARD CUTS. No numbers on jerseys, no on-screen text, no subtitles.
+
+Audio: no music. Ball bouncing hard on asphalt, sneaker squeaks, breathing, the train rumbling overhead, the chain net rattling, friends shouting, one line in Japanese from a friend: 「入ったー！」

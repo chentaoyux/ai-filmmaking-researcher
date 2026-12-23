@@ -1,0 +1,219 @@
+{
+  "url": "https://higgsfield.ai/@kiwuuu/blogs/wow-in-real-life-with-my-son",
+  "title": "I took my son into World of Warcraft: how I made a 3:30 AI film (full prompts)",
+  "blocks": [
+    {
+      "k": "P",
+      "t": "I asked my son if he wanted to play World of Warcraft with me. Then the portal opened.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This is a 3:30 fan film with the two of us in it. It starts at my real desk, goes through Orgrimmar, Dalaran, an arena fight, a griffin flight over Stormwind and the Lich King, and ends back on our sofa. It cost about 490 credits. Below are the prompts I used, what broke, and what I would do differently.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "IRL WOW WITH MY SON\nIRL WOW WITH MY SON\n\nEvery prompt and what it cost: https://higgsfield.ai/@kiwuuu/blogs/wow-in-real-life-with-my-son\n\nWoW in real life: a dad and son adventure. A 3:30 fan film. I ask my son to play World of Warcraft, a portal opens out of the monitor, and we go through Orgrimmar, Dalaran, the arena, a griffin flight over Stormwind and the Lich King raid, then home to the sofa. Made with Seedance 2.5, Happy Wan, MAGI-2 and GPT Image 2.6.\n\nExplore project\nK\nCreated by\nkiwuuu",
+      "links": [
+        "https://higgsfield.ai/@kiwuuu/projects/irl-wow-with-my-son?from=%2F%40kiwuuu%2Fblogs%2Fwow-in-real-life-with-my-son",
+        "https://higgsfield.ai/@kiwuuu/projects/irl-wow-with-my-son?from=%2F%40kiwuuu%2Fblogs%2Fwow-in-real-life-with-my-son",
+        "https://higgsfield.ai/@kiwuuu"
+      ],
+      "media": [],
+      "warning": "部分媒体无静态地址，参见原网页"
+    },
+    {
+      "k": "H2",
+      "t": "Start with one sheet per person",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Faces drift when you describe them in words. So before any video, I made a sheet for everyone and everything that comes back in more than one scene.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Me and my son: front, side, back and close-ups, made from real photos. Then a second sheet in costume: mage for me, rogue for him.\n- Every raid hero: one sheet each. My first spell boards showed a different paladin than the party sheet, so I threw them out and gave each hero their own.\n- Every place: the orc city, the mage city, the arena, the frozen fortress.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Almost every scene prompt then has the same line: \"Keep both faces exactly as in the references.\"",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Scene 1: the portal opens out of my monitor",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Happy Wan, 12 seconds, 1080p, 9:16, 48 credits. The room is my real home office, cleaned up in one still. The voice is a clone of mine, from a short clip attached as @Video1.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "PROMPT",
+      "t": "GLOBAL LOOK\nLocation: the real home office from @Image1 (white L-shaped desk, white drawer units, big curved ultrawide monitor, purple space desk mat, white-and-black keyboard, black gaming chair, white walls, dark wood floor, small desk lamp). Evening: warm lamp light plus cool light from the monitor. The monitor shows a fantasy game: a red-rock orc city with spiked wooden towers, no interface text, no logos.\nThe father from @Image2 (his face sheet: full dark beard, real build), in home clothes: dark t-shirt, jeans. The son from @Image3 (his face sheet: buzz cut, about 7), in home clothes: grey hoodie, joggers. Keep both faces exactly as in the references.\nLive-action family film, real faces, warm and playful. Shot on ARRI Alexa Mini LF, 35mm and 50mm lenses, Kodak Vision3 500T, fine grain. Vertical 9:16. Only the father speaks, one line, in the voice from <<<video_1>>>. The son never speaks. No music. No on-screen text.\n\nSHOT-BY-SHOT TIMELINE\nSHOT 1 (0:00-0:02): Dad playing\n- EFFECT: over-the-shoulder from behind the chair, 35mm, slow push in toward the monitor.\n- Action: the father plays the fantasy game at the desk, keyboard and mouse, the orc city glowing on the curved screen.\n- Sound: keyboard clicks, mouse clicks, soft game ambience from the speakers.\n- Exit: the son steps into frame.\nSHOT 2 (0:02-0:04): The son walks in\n- EFFECT: same angle, 35mm, hold.\n- Action: the son walks in behind the chair, leans on its back and stares at the screen, eyes wide.\n- Sound: small footsteps, chair creak.\n- Exit: cut to the father.\nSHOT 3 (0:04-0:07): The question\n- EFFECT: medium shot from the side of the desk, 50mm, monitor glow on their faces.\n- Action: the father swivels the chair to face his son, smiles and says the line. The son nods hard, grinning.\n- Dialogue (father, warm, playful): \"I'm playing World of Warcraft. Do you want to play with me?\"\n- Sound: chair swivel.\n- Exit: the monitor light grows.\nSHOT 4 (0:07-0:09): The portal opens\n- EFFECT: wide from the doorway like @Image1, 24mm.\n- Action: the monitor glow swells; a round violet portal swirls open out of the curved screen, the same violet as the Orgrimmar portal; loose papers flutter, violet light washes over the room and their faces.\n- Sound: rising magical hum, wind.\n- Exit: they look at each other.\nSHOT 5 (0:09-0:12): Into the game\n- EFFECT: from behind them, 24mm, follow them in.\n- Action: father and son grab hands, run two steps and jump into the violet portal; the frame fills with violet light.\n- Sound: a big portal whoosh.\n- Exit: full violet frame.",
+      "links": [],
+      "media": [],
+      "displayed": "GLOBAL LOOK\nLocation: the real home office from @Image1 (white L-shaped desk, white drawer units, big curved ultrawide monitor, purple space desk mat, white-and-black keyboard, black gaming chair, white walls, dark wood floor, small desk lamp). Evening: warm lamp light plus cool light from the monitor. The monitor shows a fantasy game: a red-rock orc city with spiked wooden towers, no interface text, no logos.\nThe father from @Image2 (his face sheet: full dark beard, real build), in home clothes: dark t-shirt, jeans. The son from @Image3 (his face sheet: buzz cut, about 7), in home clothes: grey hoodie, joggers. Keep both faces exactly as in the references.\nLive-action family film, real faces, warm and playful. Shot on ARRI Alexa Mini LF, 35mm and 50mm lenses, Kodak Vision3 500T, fine grain. Vertical 9:16. Only the father speaks, one line, in the voice from @Video 1. The son never speaks. No music. No on-screen text.\n\nSHOT-BY-SHOT TIMELINE\nSHOT 1 (0:00-0:02): Dad playing\n- EFFECT: over-the-shoulder from behind the chair, 35mm, slow push in toward the monitor.\n- Action: the father plays the fantasy game at the desk, keyboard and mouse, the orc city glowing on the curved screen.\n- Sound: keyboard clicks, mouse clicks, soft game ambience from the speakers.\n- Exit: the son steps into frame.\nSHOT 2 (0:02-0:04): The son walks in\n- EFFECT: same angle, 35mm, hold.\n- Action: the son walks in behind the chair, leans on its back and stares at the screen, eyes wide.\n- Sound: small footsteps, chair creak.\n- Exit: cut to the father.\nSHOT 3 (0:04-0:07): The question\n- EFFECT: medium shot from the side of the desk, 50mm, monitor glow on their faces.\n- Action: the father swivels the chair to face his son, smiles and says the line. The son nods hard, grinning.\n- Dialogue (father, warm, playful): \"I'm playing World of Warcraft. Do you want to play with me?\"\n- Sound: chair swivel.\n- Exit: the monitor light grows.\nSHOT 4 (0:07-0:09): The portal opens\n- EFFECT: wide from the doorway like @Image1, 24mm.\n- Action: the monitor glow swells; a round violet portal swirls open out of the curved screen, the same violet as the Orgrimmar portal; loose papers flutter, violet light washes over the room and their faces.\n- Sound: rising magical hum, wind.\n- Exit: they look at each other.\nSHOT 5 (0:09-0:12): Into the game\n- EFFECT: from behind them, 24mm, follow them in.\n- Action: father and son grab hands, run two steps and jump into the violet portal; the frame fills with violet light.\n- Sound: a big portal whoosh.\n- Exit: full violet frame.",
+      "params": {
+        "videoModel": "happy_wan",
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "duration": "12"
+      }
+    },
+    {
+      "k": "H2",
+      "t": "Scene 2: the arena fight",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Seedance 2.5, 30 seconds, 720p, 9:16, 12 reference images. I made a storyboard first: nine small pictures, one per shot. Each picture went in as the reference for its own shot. That is why nine shots came out in the right order in one take.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "PROMPT",
+      "t": "GLOBAL LOOK\nThe father from @Image 1 (his mage sheet: face, full dark beard, real build, deep violet gold-trimmed mage robes, dark-wood staff with a floating violet crystal) and the son from @Image 2 (his rogue sheet: face, buzz cut, gap-toothed smile, about 7, charcoal leather jerkin, hood, two small black wooden daggers). Keep both faces exactly as in the references. Place: the square sewer arena from @Image 3: raised square platform of cracked brown stone, round iron grate with a rusty red rim in the centre, crate piles at the corners, black iron-grid walkways around it, a huge iron pipe in the vaulted ceiling, green and amber torchlight. Opponents: two tall adult rogues in matte black leather, black hoods and cloth masks, two short curved daggers each. Shot reference stills: @Image 4 to @Image 12, one per shot in order (shot 1 = @Image 4 ... shot 9 = @Image 12). Match each shot's composition, spell effect, lighting and costumes to its still, reframed for vertical 9:16; faces always come from @Image 1 and @Image 2. Live-action fantasy film made to feel like a fast arena game: real faces, real costumes, real wet stone, with bright glowing game-style spell effects, fast cuts, snap zooms and speed ramps. Shot on ARRI Alexa 65, Panavision Ultra Vista anamorphic lenses, Kodak Vision3 500T, fine grain, wet reflections. Vertical 9:16. No music. Every spell has its own punchy game sound.\n\nSHOT-BY-SHOT TIMELINE\nSHOT 1 (0:00-0:03): Gates open\n• Reference: @Image 4.\n• EFFECT: high crane looking down on the platform, 24mm, fast drop toward the floor.\n• Action: two iron grates clank open in opposite walls; father and son sprint out; the two masked rogues flicker out of thin air on the far side.\n• Exit: snap cut to the father.\nSHOT 2 (0:03-0:06): Frost barrier\n• Reference: @Image 5.\n• EFFECT: medium close-up on the father, 35mm, slow push.\n• Action: he slams his staff down and a shimmering shell of swirling pale-blue frost water wraps around his whole body like a bubble, ice crystals spinning inside it.\n• Sound: a liquid, watery whoosh and crystal shimmer as the barrier forms.\n• Exit: a rogue's dagger bounces off the barrier with a ring.\nSHOT 3 (0:06-0:09): Cheap shot\n• Reference: @Image 6.\n• EFFECT: low handheld at the son's height, 35mm, speed ramp to slow motion on the hit.\n• Action: the son fades out of a smoky shimmer right behind the first rogue and lands a fast jab to his side; the rogue freezes mid-step, golden stars spinning around his head.\n• Sound: a heavy punch thud, then a dizzy ringing.\n• Exit: snap back to normal speed.\nSHOT 4 (0:09-0:12): Snap zoom on the stun\n• Reference: @Image 7.\n• EFFECT: fast snap zoom into the son's face, 50mm, then whip pan to the dazed rogue.\n• Action: the son grins up at the frozen rogue, twirling his wooden dagger; the rogue sways, stars still circling.\n• Performance: the son says nothing, just a cheeky silent grin.\n• Exit: whip pan to the second rogue charging the father.\nSHOT 5 (0:12-0:16): Ice Block\n• Reference: @Image 8.\n• EFFECT: low wide, 24mm, then a slow orbit close-up.\n• Action: the second rogue throws a flurry of dagger strikes; the father locks himself inside a thick glowing block of solid blue ice, frost cracking across the stone around his feet; the daggers clang and spark off the ice.\n• Camera: orbits slowly around the ice block, the father's calm face visible inside.\n• Sound: deep ice crack and freeze, metal clangs on ice.\n• Exit: cracks spread through the block.\nSHOT 6 (0:16-0:19): Out of the ice\n• Reference: @Image 9.\n• EFFECT: extreme close-up, then wide, 35mm, speed ramp.\n• Action: the ice block bursts apart in a shower of glittering shards; the father steps out and swings his staff; a ring of frost blasts outward and freezes the rogue's feet to the floor.\n• Sound: shattering ice, frost blast boom.\n• Exit: the father levels his staff at the rogue.\nSHOT 7 (0:19-0:24): Arcane barrage\n• Reference: @Image 10.\n• EFFECT: over-the-shoulder behind the father, 24mm, then reverse close on the rogue.\n• Action: a rapid stream of bright violet arcane missiles streaks from the staff crystal and bursts on the rogue in violet sparkles; the rogue stumbles back each hit; the son tumbles in from the side and spins him dizzy again.\n• Dialogue (shouting): the father calls \"Now!\"\n• Sound: rapid missile whooshes and bright arcane pops.\n• Exit: both rogues sway together, dazed.\nSHOT 8 (0:24-0:27): The finisher\n• Reference: @Image 11.\n• EFFECT: low wide, 24mm, slow-motion orbit.\n• Action: the father raises his staff high inside a crackling column of violet lightning, robes and beard blowing; one huge violet bolt fires; both rogues drop their daggers, raise their hands in surrender and vanish in bursts of golden light.\n• Sound: lightning charge, huge arcane boom.\n• Exit: golden light drifts away.\nSHOT 9 (0:27-0:30): We won\n• Reference: @Image 12.\n• EFFECT: high crane rising off the platform, 24mm.\n• Action: the father lifts the son onto his shoulders; the son throws both arms in the air; the water from the ceiling pipe crashes down behind them in a white spray; a distant crowd cheers.\n• Dialogue (father, yelling, overjoyed, the son silent and cheering with his arms up): the father shouts \"We won!\"\n• Exit: hold on them cheering.\nDetails: exactly nine shots, fast game pace. Family-friendly: no blood, no wounds; hits are flashes, sparkles, stars and stumbles; the rogues surrender and vanish. No text, no numbers, no logos, no game interface on screen.\nSound: grate clank, watery frost barrier whoosh, punch thud and dizzy ring, ice freeze and clangs, ice shatter, missile whooshes, lightning boom, crowd cheer, the father's lines, the son never speaks, no music.",
+      "links": [],
+      "media": [],
+      "params": {
+        "videoModel": "seedance_2_5",
+        "aspectRatio": "9:16",
+        "resolution": "720p",
+        "duration": "30"
+      }
+    },
+    {
+      "k": "H2",
+      "t": "The fight Seedance would not make",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The Lich King fight got flagged four times on Seedance 2.5. I softened the words three times. Still flagged. I paid 210 credits for the original prompt. Flagged again, and the credits came back.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Then I gave the same original prompt and the same references to Happy Wan. It passed the first time. 120 credits, 30 seconds, all 17 shots on script.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "BLOCKQUOTE",
+      "t": "My rule now: if a model flags a scene twice, change the model before you rewrite the scene.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "PROMPT",
+      "t": "GLOBAL LOOK\nThe father from @Image1 (his mage sheet: face, full dark beard, real build, deep violet gold-trimmed mage robes, dark-wood staff with a floating violet crystal) and the son from @Image2 (his rogue sheet: face, buzz cut, about 7, charcoal leather jerkin, hood, two small black wooden daggers). Keep both faces exactly as in the references. The son never speaks: every spoken line is the father's. Their four adult companions, each from their own sheet and always with exactly that face and costume: the hunter from @Image3 (auburn braids, green-and-brown leather, longbow, grey wolf), the shaman from @Image4 (dark skin, braided grey-streaked beard, blue-and-bronze mail, stone mace, wooden totem), the priest from @Image5 (young, short blond hair, white and gold robes, sun staff), the paladin from @Image6 (a dark-skinned woman with very short black hair, silver-and-gold plate with a blue tabard, round silver shield with a golden sunburst, glowing golden warhammer). Each hero's sheet also shows their own spells: use those looks. The enemy from @Image7: a towering undead king in frosted blue-black plate, a spiked crown helm with glowing ice-blue eyes, skull pauldrons, a tattered cloak and a long runed greatsword with ice-blue runes. Place: the round icy platform at the very top of the frozen fortress from @Image8, rune rings in the floor, a jagged ice throne on a stepped pedestal, a snowstorm all around. Home at the end: the living room from @Image10.\nThe king's powers (looks only, never people): @Image9.\nLive-action epic fantasy film cut like a big blockbuster trailer and a game raid at once: real faces, real armour, real snow, bright glowing game-style spell effects. Editing: a new angle every 1 to 2 seconds, whip pans that carry the motion from one hero to the next, crash zooms into faces and weapons, overhead top-down shots of the whole platform, low worm's-eye shots of the king, speed ramps into slow motion on every big hit and back to full speed. Handheld energy on the heroes, slow heavy camera on the king. Shot on ARRI Alexa 65, Panavision Ultra Vista anamorphic lenses, Kodak Vision3 500T, fine grain, anamorphic flares off every spell. Cold blue light, warm spell light on faces. Vertical 9:16. No music.\nVOICE: <<<video_1>>> is the father's voice (its picture is black and never appears). Every line the father says is spoken in exactly that voice, with its tone and accent. The son never speaks.\n\nSHOT-BY-SHOT TIMELINE\nSHOT 1 (0:00-0:02): Ghouls rise\n• EFFECT: overhead top-down, 18mm, slow spin.\n• Action: the king stabs his greatsword into the ice; cracks race outward through the rune rings and hunched grey undead creatures claw up out of the floor all around the party.\n• Sound: ice splitting, groans.\n• Exit: crash zoom down to the shaman.\nSHOT 2 (0:02-0:03): Chain lightning\n• EFFECT: low wide behind the shaman, 24mm.\n• Action: a blue-white lightning bolt leaps from his fist and jumps from creature to creature in bright arcs; each one crumbles into snow.\n• Sound: crackling thunder chain.\n• Exit: whip pan to the hunter.\nSHOT 3 (0:03-0:05): Arrow storm\n• EFFECT: side tracking on the hunter, 35mm, speed ramp.\n• Action: she fires a rapid stream of glowing arrows, one after another, sweeping across the line of creatures; her grey wolf bowls two of them over and they burst into snow.\n• Sound: rapid arrow whistles, wolf growl.\n• Exit: cut overhead.\nSHOT 4 (0:05-0:07): The dark pool\n• EFFECT: high angle straight down, 24mm.\n• Action: a black shadow pool with purple edges spreads across the floor under the party like spilled ink; they leap out of it in every direction.\n• Sound: a deep dark hum.\n• Exit: crash zoom to the priest.\nSHOT 5 (0:07-0:08): Healing light\n• EFFECT: medium close on the priest, 50mm, quick push.\n• Action: the priest fires four quick bolts of golden-white light into the paladin, bang bang bang bang; soft green-gold sparkles start swirling around every hero.\n• Sound: four bright chimes, a soft ticking shimmer.\n• Exit: whip pan wide.\nSHOT 6 (0:08-0:10): Blizzard against blizzard\n• EFFECT: orbiting wide, 24mm, fast.\n• Action: a circular wall of blue blizzard wind spins around the platform; the father answers with his own circle of falling ice shards right on top of the king while his water spirit hurls water bolts.\n• Sound: roaring wind, ice shards, water splash.\n• Exit: snap cut to the hammer.\nSHOT 7 (0:10-0:11): The hammer\n• EFFECT: tracking with the spinning hammer, 35mm, slow motion on impact.\n• Action: the paladin throws her glowing golden hammer; it cracks into the king's helm; golden stars spin around his head and he freezes for a moment.\n• Sound: hammer whoosh, a clang, a dizzy ring.\n• Exit: cut wide and low.\nSHOT 8 (0:11-0:13): The edge breaks\n• EFFECT: low wide, 18mm, the camera shaking.\n• Action: the outer ring of the platform cracks and falls away into the storm; the party sprints and leaps for the centre.\n• Sound: thunderous ice crack, chunks falling away.\n• Exit: slow motion on the son mid-jump.\nSHOT 9 (0:13-0:15): The rescue\n• EFFECT: slow-motion medium, 50mm, then snap back to speed.\n• Action: a pale winged spirit maiden swoops down and lifts the son toward the drop; a thin glassy spear of ice from the father and a purple-pink arrow from the hunter hit her and she bursts into mist; the son drops safely into the paladin's arms, grinning, silent.\n• Sound: ghostly wail, ice lance zip, arrow burst, an armour thud.\n• Exit: whip pan to the shaman.\nSHOT 10 (0:15-0:16): Lava\n• EFFECT: over the shaman's shoulder, 35mm.\n• Action: he hurls a molten ball of orange-red lava that splashes in glowing sparks across the king's chestplate.\n• Sound: lava whoosh and splash.\n• Exit: hard cut behind the king.\nSHOT 11 (0:16-0:17): Behind you\n• EFFECT: low handheld behind the king's heel, 35mm.\n• Action: the son steps out of a dark shimmer right behind the king and jabs his side with a wooden dagger; golden stars spin around the king's helm.\n• Sound: a punch thud, a dizzy ring.\n• Exit: crash zoom into the father.\nSHOT 12 (0:17-0:18): Now\n• EFFECT: extreme close-up on the father's face, 85mm.\n• Action: the father sees the opening, eyes blazing violet.\n• Dialogue (father, shouting): \"Now!\"\n• Exit: smash cut wide.\nSHOT 13 (0:18-0:20): Everything at once\n• EFFECT: overhead top-down, 18mm, then crash in.\n• Action: from every side at once: a spinning ball of ice, a purple-pink arrow, a lightning bolt, the paladin's shield and four golden bolts all hit the king together; his armour cracks with lines of blue light and he staggers back.\n• Sound: a stacked wall of impacts.\n• Exit: cut low to the father.\nSHOT 14 (0:20-0:23): The finisher\n• EFFECT: worm's-eye slow-motion orbit around the father, 24mm.\n• Action: the father raises his staff inside a crackling column of violet lightning, robes and beard blowing, and launches one giant spear of ice wrapped in violet light.\n• Sound: lightning charge, a rising scream of wind.\n• Exit: follow the spear in.\nSHOT 15 (0:23-0:25): The sword breaks\n• EFFECT: extreme slow motion on the blade, 65mm, then wide.\n• Action: the spear hits the runed greatsword and it shatters into shards of blue light; glowing blue-white wisps spiral up into the sky; the king drops to one knee and fades into drifting snow.\n• Sound: glass-like shatter, a huge boom, then silence.\n• Exit: hold on the empty throne.\nSHOT 16 (0:25-0:27): Victory\n• EFFECT: crane up from medium to wide, 35mm.\n• Action: the party cheers, weapons raised; the father lifts the son onto his shoulders, the son throwing both arms up, silent and beaming; the father swirls his staff and a round violet portal opens, warm living-room light glowing through it.\n• Dialogue (father, overjoyed): \"We did it, son!\"\n• Sound: cheering, portal hum.\n• Exit: push into the portal.\nSHOT 17 (0:27-0:30): Home\n• EFFECT: push through the portal, 35mm.\n• Action: father and son step out of the portal into the warm living room from @Image10, still in costume, and drop onto the sofa laughing; the portal fizzles shut behind them.\n• Sound: portal whoosh, sofa thump, laughter.\nDetails: seventeen fast shots, never holding one angle longer than about two seconds except the slow-motion finisher. The son never talks. Family-friendly: no blood, no wounds; creatures crumble to snow, the spirit bursts to mist, the king fades away. No text, no numbers, no logos, no game interface on screen.\nSound: ice, chain lightning, arrows, chimes, blizzard, water, clangs, lava, punch, shatter, cheer, portal, the father's lines, no music.",
+      "links": [],
+      "media": [],
+      "displayed": "GLOBAL LOOK\nThe father from @Image1 (his mage sheet: face, full dark beard, real build, deep violet gold-trimmed mage robes, dark-wood staff with a floating violet crystal) and the son from @Image2 (his rogue sheet: face, buzz cut, about 7, charcoal leather jerkin, hood, two small black wooden daggers). Keep both faces exactly as in the references. The son never speaks: every spoken line is the father's. Their four adult companions, each from their own sheet and always with exactly that face and costume: the hunter from @Image3 (auburn braids, green-and-brown leather, longbow, grey wolf), the shaman from @Image4 (dark skin, braided grey-streaked beard, blue-and-bronze mail, stone mace, wooden totem), the priest from @Image5 (young, short blond hair, white and gold robes, sun staff), the paladin from @Image6 (a dark-skinned woman with very short black hair, silver-and-gold plate with a blue tabard, round silver shield with a golden sunburst, glowing golden warhammer). Each hero's sheet also shows their own spells: use those looks. The enemy from @Image7: a towering undead king in frosted blue-black plate, a spiked crown helm with glowing ice-blue eyes, skull pauldrons, a tattered cloak and a long runed greatsword with ice-blue runes. Place: the round icy platform at the very top of the frozen fortress from @Image8, rune rings in the floor, a jagged ice throne on a stepped pedestal, a snowstorm all around. Home at the end: the living room from @Image10.\nThe king's powers (looks only, never people): @Image9.\nLive-action epic fantasy film cut like a big blockbuster trailer and a game raid at once: real faces, real armour, real snow, bright glowing game-style spell effects. Editing: a new angle every 1 to 2 seconds, whip pans that carry the motion from one hero to the next, crash zooms into faces and weapons, overhead top-down shots of the whole platform, low worm's-eye shots of the king, speed ramps into slow motion on every big hit and back to full speed. Handheld energy on the heroes, slow heavy camera on the king. Shot on ARRI Alexa 65, Panavision Ultra Vista anamorphic lenses, Kodak Vision3 500T, fine grain, anamorphic flares off every spell. Cold blue light, warm spell light on faces. Vertical 9:16. No music.\nVOICE: @Video 1 is the father's voice (its picture is black and never appears). Every line the father says is spoken in exactly that voice, with its tone and accent. The son never speaks.\n\nSHOT-BY-SHOT TIMELINE\nSHOT 1 (0:00-0:02): Ghouls rise\n• EFFECT: overhead top-down, 18mm, slow spin.\n• Action: the king stabs his greatsword into the ice; cracks race outward through the rune rings and hunched grey undead creatures claw up out of the floor all around the party.\n• Sound: ice splitting, groans.\n• Exit: crash zoom down to the shaman.\nSHOT 2 (0:02-0:03): Chain lightning\n• EFFECT: low wide behind the shaman, 24mm.\n• Action: a blue-white lightning bolt leaps from his fist and jumps from creature to creature in bright arcs; each one crumbles into snow.\n• Sound: crackling thunder chain.\n• Exit: whip pan to the hunter.\nSHOT 3 (0:03-0:05): Arrow storm\n• EFFECT: side tracking on the hunter, 35mm, speed ramp.\n• Action: she fires a rapid stream of glowing arrows, one after another, sweeping across the line of creatures; her grey wolf bowls two of them over and they burst into snow.\n• Sound: rapid arrow whistles, wolf growl.\n• Exit: cut overhead.\nSHOT 4 (0:05-0:07): The dark pool\n• EFFECT: high angle straight down, 24mm.\n• Action: a black shadow pool with purple edges spreads across the floor under the party like spilled ink; they leap out of it in every direction.\n• Sound: a deep dark hum.\n• Exit: crash zoom to the priest.\nSHOT 5 (0:07-0:08): Healing light\n• EFFECT: medium close on the priest, 50mm, quick push.\n• Action: the priest fires four quick bolts of golden-white light into the paladin, bang bang bang bang; soft green-gold sparkles start swirling around every hero.\n• Sound: four bright chimes, a soft ticking shimmer.\n• Exit: whip pan wide.\nSHOT 6 (0:08-0:10): Blizzard against blizzard\n• EFFECT: orbiting wide, 24mm, fast.\n• Action: a circular wall of blue blizzard wind spins around the platform; the father answers with his own circle of falling ice shards right on top of the king while his water spirit hurls water bolts.\n• Sound: roaring wind, ice shards, water splash.\n• Exit: snap cut to the hammer.\nSHOT 7 (0:10-0:11): The hammer\n• EFFECT: tracking with the spinning hammer, 35mm, slow motion on impact.\n• Action: the paladin throws her glowing golden hammer; it cracks into the king's helm; golden stars spin around his head and he freezes for a moment.\n• Sound: hammer whoosh, a clang, a dizzy ring.\n• Exit: cut wide and low.\nSHOT 8 (0:11-0:13): The edge breaks\n• EFFECT: low wide, 18mm, the camera shaking.\n• Action: the outer ring of the platform cracks and falls away into the storm; the party sprints and leaps for the centre.\n• Sound: thunderous ice crack, chunks falling away.\n• Exit: slow motion on the son mid-jump.\nSHOT 9 (0:13-0:15): The rescue\n• EFFECT: slow-motion medium, 50mm, then snap back to speed.\n• Action: a pale winged spirit maiden swoops down and lifts the son toward the drop; a thin glassy spear of ice from the father and a purple-pink arrow from the hunter hit her and she bursts into mist; the son drops safely into the paladin's arms, grinning, silent.\n• Sound: ghostly wail, ice lance zip, arrow burst, an armour thud.\n• Exit: whip pan to the shaman.\nSHOT 10 (0:15-0:16): Lava\n• EFFECT: over the shaman's shoulder, 35mm.\n• Action: he hurls a molten ball of orange-red lava that splashes in glowing sparks across the king's chestplate.\n• Sound: lava whoosh and splash.\n• Exit: hard cut behind the king.\nSHOT 11 (0:16-0:17): Behind you\n• EFFECT: low handheld behind the king's heel, 35mm.\n• Action: the son steps out of a dark shimmer right behind the king and jabs his side with a wooden dagger; golden stars spin around the king's helm.\n• Sound: a punch thud, a dizzy ring.\n• Exit: crash zoom into the father.\nSHOT 12 (0:17-0:18): Now\n• EFFECT: extreme close-up on the father's face, 85mm.\n• Action: the father sees the opening, eyes blazing violet.\n• Dialogue (father, shouting): \"Now!\"\n• Exit: smash cut wide.\nSHOT 13 (0:18-0:20): Everything at once\n• EFFECT: overhead top-down, 18mm, then crash in.\n• Action: from every side at once: a spinning ball of ice, a purple-pink arrow, a lightning bolt, the paladin's shield and four golden bolts all hit the king together; his armour cracks with lines of blue light and he staggers back.\n• Sound: a stacked wall of impacts.\n• Exit: cut low to the father.\nSHOT 14 (0:20-0:23): The finisher\n• EFFECT: worm's-eye slow-motion orbit around the father, 24mm.\n• Action: the father raises his staff inside a crackling column of violet lightning, robes and beard blowing, and launches one giant spear of ice wrapped in violet light.\n• Sound: lightning charge, a rising scream of wind.\n• Exit: follow the spear in.\nSHOT 15 (0:23-0:25): The sword breaks\n• EFFECT: extreme slow motion on the blade, 65mm, then wide.\n• Action: the spear hits the runed greatsword and it shatters into shards of blue light; glowing blue-white wisps spiral up into the sky; the king drops to one knee and fades into drifting snow.\n• Sound: glass-like shatter, a huge boom, then silence.\n• Exit: hold on the empty throne.\nSHOT 16 (0:25-0:27): Victory\n• EFFECT: crane up from medium to wide, 35mm.\n• Action: the party cheers, weapons raised; the father lifts the son onto his shoulders, the son throwing both arms up, silent and beaming; the father swirls his staff and a round violet portal opens, warm living-room light glowing through it.\n• Dialogue (father, overjoyed): \"We did it, son!\"\n• Sound: cheering, portal hum.\n• Exit: push into the portal.\nSHOT 17 (0:27-0:30): Home\n• EFFECT: push through the portal, 35mm.\n• Action: father and son step out of the portal into the warm living room from @Image10, still in costume, and drop onto the sofa laughing; the portal fizzles shut behind them.\n• Sound: portal whoosh, sofa thump, laughter.\nDetails: seventeen fast shots, never holding one angle longer than about two seconds except the slow-motion finisher. The son never talks. Family-friendly: no blood, no wounds; creatures crumble to snow, the spirit bursts to mist, the king fades away. No text, no numbers, no logos, no game interface on screen.\nSound: ice, chain lightning, arrows, chimes, blizzard, water, clangs, lava, punch, shatter, cheer, portal, the father's lines, no music.",
+      "params": {
+        "videoModel": "happy_wan",
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "duration": "30"
+      }
+    },
+    {
+      "k": "H2",
+      "t": "3 rules that kept my son looking like my son",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "OL",
+      "t": "- He never speaks on camera. When he talked, his face changed. I took out all his lines. He grins, nods and cheers, and I do the talking.\n- An AI picture of him is not a reference for him. I tried a frame from the film as the face reference for the poster, and it came out as another boy. His sheet and real photos fixed it.\n- If you are not sure, show us from behind. The griffin shot over Stormwind is a 4 second MAGI-2 clip of our backs. 10 credits, and nobody has the wrong face.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "How I hid the cuts",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Start the next scene from the last frame of the one before it.\n- If two clips still jump, use a 9 frame dissolve. I also tried a zoom with a white flash. It looked worse.\n- Run one piece of music under the whole fight, so it never goes silent at a cut.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "What I would do differently",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The first words come at second 4. On TikTok most people were gone by then. If I started again, the portal would be the first thing you see.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "What it cost",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Computer opening: 48 credits\n- Orgrimmar and Dalaran intros: 84\n- Sewer walk and griffin landing: 126\n- Meeting the raid party, and the portal home: 96\n- Lich King fight: 120\n- Griffin shot over Stormwind and stills: 15\n- City trip, arena, griffin flight and Lich King intro: 0, on Unlimited and bonus seconds",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "About 490 credits for 3:30 of film. The project page says 894, because it counts the two bonus-second takes at full price (210 each).",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This is a fan film I made for my son. It is not connected to Blizzard. I'm Kiwu, and I make AI videos and websites at kiwuuu.com. If one of these prompts helps you, leave a like, and tell me in the comments which game you would take your kid into.",
+      "links": [
+        "https://kiwuuu.com/"
+      ],
+      "media": []
+    }
+  ]
+}

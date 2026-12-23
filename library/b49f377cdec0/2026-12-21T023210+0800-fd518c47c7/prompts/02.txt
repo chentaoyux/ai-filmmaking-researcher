@@ -1,0 +1,1 @@
+In a new test level, build a plain gray football stadium from simple shapes. Use a 105 × 68 m pitch as a starting point. Include a player tunnel, touchlines, stepped stands and space for dugouts. Add a human-sized placeholder. Show me the walk out of the tunnel and a high sideline view. Stop before adding art.

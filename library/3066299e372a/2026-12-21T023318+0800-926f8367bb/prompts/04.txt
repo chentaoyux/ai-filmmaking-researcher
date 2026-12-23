@@ -1,0 +1,96 @@
+SCENE CONTEXT
+A young street artist finishes a tag on a shuttered storefront, spots two cops rounding the corner, drops her skateboard and bolts down a gritty brick street, carving and jumping over obstacles as the officers give chase. The entire piece is drawn in the rough <<<image_1>>> hand-drawn medium.
+
+GLOBAL STYLE LOCK (apply to EVERY shot, EVERY subject, EVERY frame — rendered in the <<<image_1>>> medium)
+Rough hand-drawn 2D animation on twos at 12 frames per second. Raw, imperfect, unfinished amateur sketchbook look. Every contour is redrawn each drawing so all outlines shimmer, wobble and boil — scratchy line boil on characters, board, buildings and props alike. Soft graphite and charcoal linework with waxy colored-pencil buildup on toothy off-white paper; visible construction lines, dense cross-hatching, uneven hand pressure, smudges, eraser marks, paper grain and fiber. Monochrome charcoal palette with selective burnt-orange accents (her sneakers, wristband, over-ear headphones, and the fresh tag). Paper grain and pencil texture stay fixed to the frame, never sliding. No smooth digital cel-shading, no vector-clean edges, no airbrush gradients, no polished graphic-novel finish, no idealized rendering.
+
+ACTIVE REFERENCES
+<<<image_1>>>: style-and-medium reference ONLY — controls the drawing texture, not content. Rough hand-drawn sketchbook medium: soft graphite and charcoal with waxy colored-pencil buildup on toothy off-white paper, visible construction and contour lines, dense cross-hatching, uneven hand pressure, smudges, grain and paper fiber. Take medium and texture from it only — no character, pose, or layout.
+<<<image_1>>>: late-teen street artist, slender athletic build, dark chin-length bob with straight fringe and a small white hair clip on the left, thin rectangular glasses, oversized dark navy sailor-collar jacket with white striped collar over a light shirt, dark cropped loose culottes, orange sneakers with white laces, orange wristband, large orange over-ear headphones slung around her neck. Drawn rough in the <<<image_1>>> medium, face built from the same scratchy hatching as the rest. 100% matches the reference.
+<<<image_2>>>: popsicle skateboard, forest-green wood-grain underside with flowing cream cursive "Candy", black textured grip top, silver trucks, white wheels. Drawn rough in the <<<image_1>>> medium. 100% matches the reference.
+<<<image_3>>>: gritty NYC street corner — multi-story brick tenement, fire escapes, wall-mounted AC units, ground-floor storefronts with graffiti-covered roll-down metal shutters, a striped awning, sidewalk trash/recycling bins, a corner street-sign pole, harsh midday light and deep black shadows. Drawn rough in the <<<image_1>>> medium. 100% matches the reference.
+<<<image_6>>>: two stern male police officers in dark short-sleeved uniforms with chest badges, shoulder patches, peaked eight-point caps, loaded utility belts, dark glasses. Drawn rough in the <<<image_1>>> medium. 100% matches the reference.
+
+FORMAT MODE
+Controlled five-segment sequence with HARD CUTS between segments, every segment rendered in the <<<image_1>>> medium. Real-time motion with brief expressive holds on the jumps. Camera is handheld and physically moving in every single shot — operator breath, weight shift, micro-settling, subtle pulse; never a static or locked frame. No subtitles, no music.
+
+LOCATION MAP
+The whole environment is drawn in the <<<image_1>>> medium. Camera on the sidewalk of <<<image_3>>>. Brick tenement wall and shuttered storefront span the right side and background; open street and kerb run down the left. Sun comes from high screen-right, throwing long hard shadows to screen-left across the pavement. Movement path runs from the corner (screen-right, background) toward camera-left down the block, past the awning and the trash bins.
+
+COMPOSITION LAWS (global, hold across all five segments — all framing drawn in the <<<image_1>>> medium, composition never smooths the texture)
+
+- Screen-direction / 180° rule: <<<image_1>>> always flees toward screen-LEFT; <<<image_6>>> always pursue from screen-RIGHT. Never flip this axis on any cut.
+- Depth in three planes every shot: a foreground element (board, bin, shutter, kerb), the subject in midground, architecture in background — no flat single-plane frames.
+- Lead room: always leave open negative space AHEAD of her motion (screen-left) so she has room to move into; keep the pursued side (screen-right) heavier and more closed.
+- Leading lines: use the street perspective, kerb, fire-escape rails and sign-pole as diagonals that funnel the eye toward the subject and her escape direction.
+- Focal magnet: the burnt-orange accents are the only strong color — place them on or near a thirds intersection so the eye locks to her instantly.
+- Silhouette readability: every pose reads as a clear, unmistakable silhouette (critical for the flat hand-drawn look); no limbs tangling into the background mass.
+- Scale contrast during the chase: as she pulls away, widen the size gap between her (large, sharp read) and the cops (small, deep) so the frame itself shows the distance opening.
+
+OPTICS (every segment rendered in the <<<image_1>>> medium)
+SEGMENT 1 — 47° standard normal, camera 3 to 4 meters, natural grounded framing on the tagging, drawn in the <<<image_1>>> medium.
+SEGMENT 2 — 84° classic wide, camera 1.2 meters, over-shoulder onto the cops so the foreground girl looms and the street reads to the edges, drawn in the <<<image_1>>> medium.
+SEGMENT 3 — 84° classic wide, camera low near the ground, board and feet loom in foreground, drawn in the <<<image_1>>> medium.
+SEGMENT 4 — 47° standard normal tracking alongside, environment readable, fire escapes streaking past, drawn in the <<<image_1>>> medium.
+SEGMENT 5 — 84° classic wide, camera 1 meter low, girl airborne fills the frame, straight lines rectilinear, no fisheye, drawn in the <<<image_1>>> medium.
+No lens drift mid-segment.
+
+FIRST FRAME AND SPATIAL BLOCKING
+The first visible frame already contains <<<image_1>>> crouched at the shuttered storefront — no empty establishing frame. Every frame stays in the <<<image_1>>> medium.
+SEGMENT 1: <<<image_1>>> crouched on the RIGHT third, x 62%, y 66%, body angled toward the metal shutter, orange spray can in her right hand finishing a fresh burnt-orange tag; empty street held open on the LEFT third as escape foreshadowing; the striped awning frames the top edge; her eye-line runs down her arm to the spray tip. Drawn in the <<<image_1>>> medium.
+SEGMENT 2: <<<image_1>>> foreground lower-LEFT over-shoulder, x 28%, y 70%, head turning screen-right; <<<image_6>>> midground upper-RIGHT at the corner, x 68%, y 46%, one officer's arm thrown up pointing at her; the tension line runs corner-to-corner along that diagonal. Drawn in the <<<image_1>>> medium.
+SEGMENT 3: <<<image_1>>> center, x 50%, y 58%, in a stable crouched triangle; <<<image_2>>> dropped at her feet, x 50%, y 84%, looming large in the low foreground; her right foot stomps the tail, left foot pushes off the ground. Drawn in the <<<image_1>>> medium.
+SEGMENT 4: <<<image_1>>> on the LEFT thirds line carving toward camera-left, x 38%, y 60%, low crouch on <<<image_2>>>, wide lead room ahead of her; <<<image_6>>> small and deep on the RIGHT, x 74%, y 44%, shrinking with distance; kerb and fire escapes converge to a vanishing point screen-left. Drawn in the <<<image_1>>> medium.
+SEGMENT 5: <<<image_1>>> airborne breaking the UPPER frame line on a rising diagonal, x 50%, y 40%, board tucked under her feet as she ollies the trash bins (x 58%, y 78%), body in a big stretched pose silhouetted clearly against the bright wall; open negative space below and ahead of the arc. Drawn in the <<<image_1>>> medium.
+
+PER-CUT COMPOSITION (each shot drawn in the <<<image_1>>> medium)
+SEGMENT 1 — Rule of thirds, subject and tag on the right, escape space on the left; frame-within-frame under the awning; internal leading line along her arm to the spray tip. <<<image_1>>> medium.
+SEGMENT 2 — Diagonal conflict: girl lower-left vs cops upper-right, tension running corner-to-corner; slight dutch tilt 5 to 8 degrees to spike alarm; her gaze and the cop's pointing arm ride the same diagonal. <<<image_1>>> medium.
+SEGMENT 3 — Low centered hero frame, board looming in foreground, girl towering; crouch reads as a stable triangle; compressed and grounded before the release. <<<image_1>>> medium.
+SEGMENT 4 — One-point perspective down the block, lines converging screen-left the way she flees; girl on the left thirds line with wide lead room; cops small and deep on the right; strong scale contrast opening the gap. <<<image_1>>> medium.
+SEGMENT 5 — Peak-action break-frame, low hero angle, airborne body breaking the upper frame line on a rising diagonal, silhouetted clearly against the bright wall; bins anchor the lower-right as the cleared obstacle; apex pose on a thirds intersection. <<<image_1>>> medium.
+
+CAMERA (handheld in every shot, all rendered in the <<<image_1>>> medium)
+SEGMENT 1: slow handheld push-in on the tagging hand, gentle breath in the frame; <<<image_1>>> medium held.
+SEGMENT 2: fast handheld whip-tilt up from the tag to the cops as she notices them, motion-blur streak on the whip; <<<image_1>>> medium held.
+SEGMENT 3: handheld crash-down to a low angle as she mounts the board, quick reframe following the push-off; <<<image_1>>> medium held.
+SEGMENT 4: handheld tracking dolly alongside her at board height, keeping pace, subtle bob and lag as she accelerates away; <<<image_1>>> medium held.
+SEGMENT 5: handheld low hero angle craning up with her jump, a brief held beat at the apex, then dropping with the landing; <<<image_1>>> medium held.
+
+ACTION TIMING (all beats drawn in the <<<image_1>>> medium, boiling on twos)
+BEAT 1 — <<<image_1>>> presses the spray can, the orange tag hisses onto the shutter; she leans back a hair to check it.
+HARD CUT
+BEAT 2 — her head snaps screen-right; <<<image_6>>> round the corner, one points and both break into a run. Her eyes widen.
+HARD CUT
+BEAT 3 — she flicks <<<image_2>>> down with her foot, stomps the tail so the nose pops up, catches it flat and shoves off hard with her back foot.
+HARD CUT
+BEAT 4 — she drops into a low carve, pumping down the block, weaving past a bin; <<<image_6>>> pound the pavement behind, falling back.
+HARD CUT
+BEAT 5 — she snaps an ollie off the kerb over the trash bins, hangs an instant in a stretched airborne pose, then slams down with a puff of grit and rolls on.
+
+SECONDARY ACTION
+Follow-through and overshoot layered on top of every primary move, redrawn on twos so it also boils in the <<<image_1>>> medium:
+
+- Hair: the bob and fringe whip and lag behind each head turn and jump, overshooting then settling.
+- Jacket: the oversized sailor collar and hem flap and billow with her speed, trailing a beat behind her torso.
+- Headphone cable and the orange headphones bounce and swing around her neck on every impact.
+- Skateboard wheels spin with scratchy motion streaks; the deck flexes slightly on the ollie compression and landing.
+- Kicked-up debris: loose paper, a flattened cardboard scrap and street grit lift and tumble in her wake, drifting down after she passes.
+- Wristband and glasses jostle micro-amounts on landings.
+- Facial micro-expression as secondary action: focused calm during the tag, a flash of alarm on the notice, a fierce grin on the jump — each expression arrives a frame or two after the body reacts.
+- Cops' belts, pouches and cap brims jiggle as they run.
+
+PHYSICS
+All motion is drawn in the <<<image_1>>> medium, boiling on twos. Real weight and contact throughout: the tail stomp and nose-pop obey the board's pivot, the push-off transfers weight onto the front foot, the carve leans her center of mass into each turn, the ollie has real crouch-load, pop, tuck, float and landing compression with ground impact. Cops run with genuine heel-strike, knee lift and opposing arm swing. Spray paint sprays in a fine directional cone. Debris follows gravity and parabolic arcs. Nothing floats or teleports.
+
+MEDIUM FIDELITY LOCK
+Every frame is rendered in the <<<image_1>>> medium — do NOT clean, smooth, or idealize it. Keep graphite tooth, colored-pencil wax streaks, eraser smudges, paper grain and fiber, uneven line weight and scratchy construction lines visible on skin, cloth, board and walls. Line boil: contours and hatching are redrawn each drawing so the texture crawls and shimmers frame to frame — texture is NOT locked flat to the surfaces. Faces stay rough, sketchy and imperfect, built from the same hatching as the rest — never a smooth idealized illustration face. This is a raw amateur sketchbook look, not a polished graphic novel. No anti-aliasing, no digital cel-shading, no airbrush gradients, no glossy comic finish, no beautified faces, no vector-clean edges.
+
+LIGHTING
+Harsh high midday sun from screen-right (matching <<<image_3>>>), hard-edged black shadows racking screen-left across the pavement, hot bright brick and shutters, deep contrast — all rendered as rough charcoal shading and cross-hatching in the <<<image_1>>> medium, not smooth gradients. The burnt-orange accents stay saturated as the only real color pops against the charcoal grayscale. Bounce light from the pavement lifts the shadow side of her face just enough to keep her eyes and micro-expression readable. No flat frontal fill.
+
+AUDIO
+Diegetic only: spray-can hiss and rattle, the clack of the board hitting pavement, urethane wheels rumbling over concrete, running footsteps, sharp cop shouts, city ambient. No music.
+
+POSITIVE LOCKS
+Exactly one girl (<<<image_1>>>) and exactly two officers (<<<image_6>>>) — no extra figures. The rough <<<image_1>>> medium, line boil, 12fps-on-twos cadence, charcoal-and-colored-pencil texture and paper grain hold identically across all five segments and in every block above. Camera is in motion in every shot. She always flees screen-left, cops always chase from screen-right. The orange accents remain the only strong color.

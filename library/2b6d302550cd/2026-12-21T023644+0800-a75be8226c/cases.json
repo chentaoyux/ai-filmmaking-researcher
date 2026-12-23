@@ -1,0 +1,372 @@
+[
+  {
+    "title": "Checkpoint 1: the first design from one brief",
+    "section": "Checkpoint 1: the first design from one brief",
+    "review": "The first request covers the size, the grid, the hero idea and the order of the sections. Video is left for later on purpose.\n\nRequest to Claude:",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use the Higgsfield MCP to generate a web design for a marketing agency called MANIA. \n\nThe hero is a looping video of a giant monster fighting a robot in New York. It's sticky, and the first parts of the content scroll on top of it with a scrim. The content is about helping brands stand out and grab attention.\n\nThen it goes into normal website sections about brands, creators and what we do, then a cool footer area with some subtle image parallax. Nano Banana 3 for images. We can focus on video later.",
+    "timeline": []
+  },
+  {
+    "title": "Checkpoint 1: the first design from one brief",
+    "section": "Checkpoint 1: the first design from one brief",
+    "review": "The first request covers the size, the grid, the hero idea and the order of the sections. Video is left for later on purpose.\n\nRequest to Claude:\n\nNano Banana 3 prompt, hero image (16:9, 2K):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "2k"
+    },
+    "prompt": "Cinematic wide film still, night in Manhattan: a colossal reptilian kaiju with jagged dorsal plates locked in combat with a towering battle-worn mech robot in the middle of a Times Square style intersection. Giant LED billboards glow hot red-orange and white around them, reflecting on rain-soaked streets, sparks and debris mid-air, smoke and steam drifting, tiny yellow taxis and crowds far below for scale. Low camera angle looking up, anamorphic lens, shallow haze, high contrast, deep blacks, moody teal shadows with signal-orange highlights. Billboards are blank glowing panels with no readable text or logos. Photoreal blockbuster VFX quality, 35mm film grain.",
+    "timeline": []
+  },
+  {
+    "title": "Checkpoint 1: the first design from one brief",
+    "section": "Checkpoint 1: the first design from one brief",
+    "review": "The first request covers the size, the grid, the hero idea and the order of the sections. Video is left for later on purpose.\n\nRequest to Claude:\n\nNano Banana 3 prompt, hero image (16:9, 2K):\n\nNano Banana 3 prompt, rooftops for the footer parallax (21:9, 2K):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "21:9",
+      "resolution": "2k"
+    },
+    "prompt": "Foreground layer for a parallax scene: a row of dark New York rooftops in silhouette with old wooden water towers, antennas, AC units and a fire escape, seen at night with a faint red-orange rim light on the edges, isolated on a fully transparent background, only the rooftops filling the bottom 40 percent of the frame, everything above is transparent. Photoreal.",
+    "timeline": []
+  },
+  {
+    "title": "The shortcut: one prompt to the finished design",
+    "section": "Checkpoint 2: design the mascot first",
+    "review": "I got from this first MANI to the final page by hand, one change at a time. Once it was done, I wrote everything I'd learned into a single prompt. Attach the MANI image above, and Claude builds the whole page around him.\n\nOne prompt for Claude:",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "I've attached the first version of my mascot, MANI. Redesign the whole MANIA homepage around him and build it as a website, in one go.\n\nUse the wow-sites skill for writing the image prompts only. Where the skill and this brief disagree, follow this brief. Make the images with Nano Banana 3 on the Higgsfield MCP, and use Higgsfield's background remover for cut-outs. Build the page as one static site in plain HTML, CSS and JavaScript, with real text and separate image layers. The measurements below are for a 1512px wide screen, where the whole page is 6221px tall. Look at every image before you place it.\n\nTHE IDEA\nMANI doesn't fight anyone. He takes over a dull city by pasting loud posters across it. That's what the agency does for brands.\n\nSTEP 1: FIX THE MASCOT (4:5, 2K, attached image as reference)\nKeep the blue fur, the friendly mood and the toothy grin. Change the rest: one tall, rounded bean shape, with the head running straight into the body, smooth fur where ears and a nose would be, and blue fur all the way to the top of his head. Long, shaggy sky-blue fur with deeper blue shadows. Two big round white eyes with grey-blue irises, set close together, heavy dark-blue brows, a wide grin with small, flat, blunt teeth. Leathery grey-blue fingers and toes, short legs, a long furry tail. He carries a wallpaper-pasting brush: a wide head of straw bristles on a thick wooden handle about as long as his arm. He should look like a real animatronic film costume photographed on a set, not a cartoon. Use this image as the reference for every other picture of him.\n\nSTEP 2: MAKE THE OTHER IMAGES\nScenes with MANI, 2K, photoreal, no readable text:\n- Hero (3:2): MANI front-on and centred from the knees up on a dark stage at night, smiling at camera. He's big in the frame, with his head near the top. He holds two paste brushes, one resting on each shoulder, so the bristle heads stick up either side of his head in a V. His fists are at shoulder height, out to the sides, so his chest and belly are clear. Directly behind him, one wide, plain violet billboard (#7B2FF7) with a soft, dusky glow and nothing on it. One stage spotlight on the floor at the far left and one at the far right, beams angled up through haze. He's the brightest thing in the picture. Everything else falls away into deep grape purple, with a dark stage floor either side of him. Then make a cut-out of MANI and his brushes from this exact image.\n- Street (3:2): dusk on a New York street. MANI sits on the roof of a yellow taxi, waving, with a paste brush in his lap. Behind him, a brick wall covered in torn violet and lime posters. Real people around the taxi laugh and film him. In the near foreground, out of focus, two people hold up phones with him on the screens. The taxi bonnet and everything below it fall into shadow.\n- Skyline (4:3): Manhattan at night. MANI sits on top of a skyscraper in the centre, brush over his shoulder, tail hanging down. A ribbon of violet and lime posters winds round his building and a few others. He's about a third of the picture's height, in the lower half, with the ribbon clearly visible below his feet. The top half is empty, dark blue-purple sky.\n- Rooftops (21:9, transparent background): a dark row of brick rooftops with a wooden water tower at each end and a low gap in the middle.\n\nClient work for made-up brands, 3:4, 1K, bright and realistic:\n- VOLTA: a huge city billboard at dusk, orange running shoe on electric blue, with the word VOLTA\n- HALCYON: a laughing blonde woman in a cream shirt with an iced coffee on a sunny street\n- BRUTE: three energy drink cans in black, hot pink and yellow on a pink background\n- Creator: a dark-haired woman in a bright VOLTA jacket filming herself with a ring light at home\n- NOVA/TV: a glowing violet bus-shelter poster on a wet street at night\n- BRUTE: a skater in an acid-yellow BRUTE hoodie holding a can, blue sky\n- A black and red drinks can as tall as the skyscrapers around it\n- A white trainer the size of a bus on a wet street at night, with traffic cones\n\nSTEP 3: STYLE\nColours: deep grape #1A0630 for the page, mid grape #3A1E6E, violet #7B2FF7, lime #C6F432 as the one accent, light grey #E9E9E9 for one section, white text.\nType: Anton for headlines, always capitals, 96px with a 96px line height. Geist for everything else, 16px with a 24px line height, and 14px for the menu and small print.\nHighlight: where I say \"lime block\", put a solid lime rectangle behind the words, tilted by about half a degree, with 24px of padding at the sides and 4px above and below. The words on it are dark grape.\nButtons: 48px tall, fully rounded. The main one is solid lime with dark text and a small round dark arrow icon. The second has a thin outline. \"Let's Work\" has a lime outline and a small round lime icon with a dark diagonal arrow.\nLogo: two round eyes side by side, drawn as one lime outline, 48 × 32px. The outlines join where the circles meet, so the shape is open in the middle and no line crosses inside it. Line weight 3px. Each eye has a solid 12px dot for a pupil, the left one slightly higher than the right.\nMargins are 64px. Use steps of 8px for spacing unless I give a number. Backgrounds run the full width of any screen, and content stays inside 1400px. Load Anton and Geist from Google Fonts.\nNo small labels above headlines, no numbered sections, no letterspaced text, no divider lines, no extra copy. Use only the words below.\n\nSTEP 4: BUILD THE PAGE\n1. Hero, 0 to 982. Layers from back to front: the hero image, filling the section with MANI's head just under the menu; the word MANIA on the billboard in black Anton at 20% opacity, as wide and tall as the billboard; the cut-out of MANI, lined up exactly with the image beneath, so the word is behind him; then fades to #1A0630 at the top and bottom, with the bottom one covering his legs; then the text. Tint the image's blacks towards #1A0630. Menu: logo on the left, \"Work\", \"Services\", \"Creators\" and \"About\" in the centre, and a \"Let's Work\" button with a lime outline on the right. The headline is centred over MANI's belly, below his fists, about 632px from the top: \"WE HELP BRANDS\" in white, then \"STAND OUT.\" on a lime block. Below it, two buttons: \"See how we work\" in lime and \"Watch the reel\" with an outline and a lime play icon.\n2. Statement, 982 to 1964. The background fades from #1A0630 at the top to #3A1E6E at the bottom. At the top, a centred fan of six client images, each about 170 × 225px with small rounded corners, slightly overlapping and tilted between 1 and 7 degrees in different directions. Order: VOLTA, HALCYON, BRUTE cans, creator, NOVA/TV, skater. Below, centred: \"PEOPLE SCROLL PAST / THOUSANDS OF ADS A DAY.\" in white at 50%, \"WE MAKE THE ONE / THEY\" in white and \"STOP FOR.\" in lime. At the bottom, one row of made-up client names, each in a different typeface, white at 50%, 36px with 88px gaps. The row is wider than the page and cut off at both edges: VOLTA, halcyon, BRUTE, Lumen&Co, OKAY CHAOS, parlour, NOVA/TV, kinfolk club.\n3. Services, 1964 to 2946. The street image fills the section, with a strong fade to #1A0630 over the bottom 40% so the text is easy to read, and a light one at the top. Bottom left, in white on three lines: \"MANIA / HELPS / YOU\". Bottom centre: \"STAY TALKED ABOUT\" at 40px on a lime block, then \"Stunts, drops and creator collabs that turn a campaign into a conversation people keep having.\" on two lines, then three short progress bars with the third one lit in lime. Bottom right, a \"Let's Work\" button with a lime outline.\n4. Work, 2946 to 3928, on light grey #E9E9E9. Centred headline in dark grape: \"WORK THAT / BROKE THE FEED.\" Below it, seven client images in one row, as if you're standing inside a curved ring. The centre card is flat and the smallest, 180 × 256px with 20px corners. Cards get taller towards the edges and turn in perspective to face the middle, and the first and last run off the page. Build it with CSS 3D transforms: a ring with a radius of 454px, 24.7 degrees between cards, perspective 872px. Let people drag it sideways, and repeat the cards so it never runs out. Order: VOLTA billboard, NOVA/TV, BRUTE cans, creator in the centre, giant can, giant trainer, skater. Under them, a dark grape \"All work →\" button, then four captions in one row, each one centred on these points across the page: 312px, 552px, 960px and 1196px. Each has a grey client name, a bold title and a violet result: NOVA/TV, Something's watching 23rd St, #1 trending in the US. Halcyon, Unbothered, SS27, 3.1M watch hours. Brute Energy, A can taller than Midtown, +31% sales. Volta Running, The shoe that fell on SoHo, 212M views.\n5. Split, 3928 to 4910, with no gaps. The left 652px is a fade from dark grape to #3A1E6E, with the eyes logo blown up to about 1750px wide in solid lime. Place it so the left eye's pupil sits near the left edge and the point where the two eyes join shows on the right. It's fine for the lime to run into the lime block next to it. The right 860px is two equal blocks: violet on top with \"FOR CREATORS\" in white, lime below with \"FOR BRANDS\" in dark grape. The words start 128px into each block, with a solid diagonal arrow, about 72px, right after them.\n6. Closing and footer, 4910 to 6221. The skyline image fills the top 985px, with the rooftops layer low across the front, about 250px tall, so a water tower frames each side and the city and the ribbon stay visible. Centred near the top: \"READY TO TAKE / OVER THE FEED?\" in white, then a lime \"Start a project\" button and an outlined \"contact@mania.studio\" button. MANI sits below the buttons, fully visible. The scene fades into near-black #0A0212. Over the fade, 874px from the top of this section, four equal boxes in a row, 334 × 118px with 16px corners, each with a small label, a 24px value and a diagonal arrow: Instagram, @mania.studio. TikTok, @mania.studio. LinkedIn, MANIA Creative. Say hello, contact@mania.studio. The first three are dark with a thin outline and a lime arrow. The last is solid lime. Below them, the word MANIA in giant Anton across the full width, white fading to nothing and very faint, cropped by the bottom of the page. On top of it, one line of 14px small print: \"© 2026 MANIA Creative Ltd.\" on the left, \"New York · London · Los Angeles\" in the centre, \"Privacy Terms Cookies\" on the right.\n\nOn phones, stack everything in one column, keep 16px margins, shrink the headlines to fit and keep every button easy to tap. Keep motion light: content fades up as it scrolls in, and the client names drift slowly sideways. Turn both off for people who prefer reduced motion.\n\nDon't stop to ask me between steps. When it's done, open the page in a browser at 1512px and at phone width, take full-page screenshots, compare them with this brief line by line, fix what doesn't match and check again. Then show me the page and tell me anything that's still off.",
+    "timeline": []
+  },
+  {
+    "title": "How I got there, step by step",
+    "section": "Checkpoint 2: design the mascot first",
+    "review": "By this point six scene images had been made with characters I then dropped. The next request put a stop to that. I attached a reference image for the shape and the fur.\n\nRequest to Claude:\n\nIt should look a little closer to this, and the robot isn't right either. Let's nail the characters before we do all the shots.\n\nNano Banana 3 prompt (4:5, 2K):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "4:5",
+      "resolution": "2k"
+    },
+    "prompt": "High-end stylised 3D character render, feature-animation quality, of an ORIGINAL friendly monster mascot called MANI, full body, standing, on a soft pale sky-blue studio gradient background. Body: one tall soft rounded bean or capsule shape with no neck and no ears, slightly wider at the bottom, covered in very long, soft, fluffy, groomed sky-blue fur (bright cyan-leaning blue), short stubby legs with big fluffy feet, two fluffy arms, and a long thick fluffy tail that curls up behind it. Face high on the body: two big separate round white googly eyes with small black pupils and heavy fluffy brows, and a small mouth. A small messy tuft of bright signal-orange fur on the very top of its head. Expression: cheeky, confident grin with one eyebrow raised, fists on hips, ready for a fight. Soft studio lighting, subtle shadow. No text.",
+    "timeline": []
+  },
+  {
+    "title": "The idea that fixed the story",
+    "section": "Checkpoint 2: design the mascot first",
+    "review": "The shape was right. The villain wasn't, even after three more robot options, so I dropped the fight.\n\nRequest to Claude:\n\nWhat about if it's our mascot adding billboards across the town, and not a fight?\n\nNow the hero shows what the agency does. The city is beige and dull, and MANI covers it in loud posters.\n\nNano Banana 3 prompt (16:9, 2K, with both MANI renders as references):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "2k"
+    },
+    "prompt": "Cinematic wide film still, Times Square style intersection in Manhattan at blue-hour dusk. The giant fluffy sky-blue monster from the references (bean-shaped body, long soft fur, big googly eyes, curly tail, small orange tuft on top) is as tall as a ten-storey building, standing in the street with a huge dripping paste brush in one paw and a giant paste bucket at its feet, cheekily slapping an enormous fresh poster onto the side of a skyscraper. Every billboard it has already covered blazes with bold flat graphic shapes in vivid purple, violet and acid lime green, some showing giant googly eyes. Every billboard it hasn't reached yet is dull, beige and grey, blank and corporate. Paste drips, a few torn beige poster scraps fluttering down. Tiny crowds and yellow taxis far below, people filming on phones. The monster is centre-right; the lower-left of the frame is calmer, darker street. Stylised fluffy 3D character integrated into a photoreal city, feature-film quality, rich colour, crisp, high contrast. No readable text or logos.",
+    "timeline": []
+  },
+  {
+    "title": "Making him real",
+    "section": "Checkpoint 2: design the mascot first",
+    "review": "Request to Claude:\n\nIt's the right idea. Our mascot needs to be more furry though, less cartoony and more realistic. And remove the orange tuft.\n\nNano Banana 3 prompt (4:5, 2K, with the previous MANI as a reference):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "4:5",
+      "resolution": "2k"
+    },
+    "prompt": "Live-action film creature still, like a high-end practical animatronic suit from a family feature film, photographed on set. A friendly original monster with the reference's silhouette: tall rounded bean-shaped body with no neck, short legs, big furry feet, long arms, long curling tail. Very furry and realistic: thick, long, layered, shaggy blue fur (deep cobalt with sky-blue highlights) that moves and clumps naturally, real hair texture, slightly matted in places. NO orange tuft; all fur is blue. Face: two large expressive glassy eyes with realistic irises and moist lids, peering out from long fringe fur, a wide mouth with a mischievous grin showing a few small blunt teeth and a dark pink tongue. Leathery dark-blue fingertips and foot pads. Pose: mid-step, holding a big wet wheat-paste brush over one shoulder. Background: blurred night city street with bokeh. Cinematic lighting, 35mm film grain, photoreal, not cartoon, no text.",
+    "timeline": []
+  },
+  {
+    "title": "Checkpoint 3: a hero that reads like a poster",
+    "section": "Checkpoint 3: a hero that reads like a poster",
+    "review": "With MANI locked, the hero scene still had a street, a crowd and dozens of billboards in it. It needed one clear thing to look at.\n\nRequest to Claude:\n\nWe need to dial in our first hero image. It needs to be simplified, more focused, as if it's a poster design. It should look eye-catching in a YouTube thumbnail, have character, and read very easily.\n\nNano Banana 3 prompt (16:9, 2K, with two MANI references):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "2k"
+    },
+    "prompt": "Iconic, simple poster shot with ONE focal point. Use the reference creature exactly: shaggy blue fur, big round eyes, cheeky grin, curly tail, no orange hair. The giant blue creature stands on top of a dark Manhattan skyscraper on the right third of the frame, a giant paste brush resting on its shoulder, looking pleased with itself straight at camera. Directly behind it, one single enormous glowing acid-lime billboard with a bold graphic of two giant cartoon eyes backlights the creature, making a strong clean silhouette with glowing rim light through the fur. The rest of the city below is simplified into dark purple silhouettes. The left half of the frame is clean, deep grape-purple night sky with soft haze: empty negative space for a headline. Strict limited palette: deep grape purple, violet, acid lime, the creature's blue. High contrast, graphic, uncluttered, no crowds, no other billboards. Reads instantly at thumbnail size. Live-action creature with realistic fur, photoreal cinematic key art. No text or logos.",
+    "timeline": []
+  },
+  {
+    "title": "Lighting him so he pops",
+    "section": "Checkpoint 3: a hero that reads like a poster",
+    "review": "The centred composition worked, but MANI was too dark against the night sky.\n\nRequest to Claude:\n\nI'd like to try a few versions just like this, but with brighter lighting that really makes our mascot pop.\n\nThe first relight prompts asked for \"the exact same composition\" with new light, and some came back almost unchanged. The next round said the lighting must be \"DRAMATICALLY different\" and \"at least two stops brighter\", and the change was finally visible. I picked one image for its spotlights and another for its bright fur, and asked for a mix.\n\nRequest to Claude:\n\nA mix of 1 and 2, with the spotlights but a brighter mascot.\n\nNano Banana 3 prompt (16:9, 2K, with both lighting tests and MANI as references):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "2k"
+    },
+    "prompt": "Keep the exact composition, framing, creature pose, brush, billboard and rooftop of the first image, including the two stage spotlights on the rooftop at the far left and far right with their soft visible beams. Now make the creature MUCH brighter, like the second image but even more: the spotlights blast the creature with bright cool-white light, so its fur is luminous, glossy, highly saturated cyan-blue, two stops brighter than the background, with silky highlights on every tuft, face fully lit, bright sparkling catchlights in both eyes, teeth bright. A crisp acid-lime rim light from the billboard outlines the whole silhouette. Beam haze glows around the creature. Sky stays deep grape purple and the roof dark so the creature is by far the brightest, most vivid thing in frame. Premium campaign key art, crisp, punchy, high contrast. Live-action creature with realistic fur, photoreal. No text or logos.",
+    "timeline": []
+  },
+  {
+    "title": "Small edits, one at a time",
+    "section": "Checkpoint 3: a hero that reads like a poster",
+    "review": "For the fixes, the prompt lists everything that must stay the same and then names the changes.\n\nRequest to Claude:\n\nWe need to fix one of the brush heads, as only one is showing right now and he's holding two. Can we also try a variation where the billboard in the back is purple?\n\nNano Banana 3 prompt (edit of the previous image):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "2k"
+    },
+    "prompt": "Edit this image. Keep everything exactly the same — composition, creature, pose, lighting, spotlights, sky, rooftop — with two changes. 1) The creature is holding TWO separate paste brushes, one in each paw, resting on its shoulders and angled outward like a V; give the right brush a matching bristle head at its top right end so both brushes have visible heads. 2) The billboard behind is now a glowing electric violet-purple (#7B2FF7) instead of lime: the two giant cartoon eyes stay but are drawn with acid-lime outlines and pupils on the purple. The billboard casts a violet glow and violet rim light on the creature's back edges, while the creature stays brightly lit cyan-blue from the front by the spotlights. No text or logos.",
+    "timeline": []
+  },
+  {
+    "title": "Example client work",
+    "section": "Checkpoint 4: the rest of the page",
+    "review": "The agency needed a portfolio, so Claude invented the clients: VOLTA running shoes, BRUTE energy drinks, HALCYON coffee and NOVA/TV. These are small cards, so 1K was enough.\n\nRequest to Claude:\n\nWhere we have these cards, can we have them be example client work? Some graphic brand design things, billboard images, lifestyle images, etc.\n\nNano Banana 3 prompt, billboard (3:4, 1K):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "3:4",
+      "resolution": "1k"
+    },
+    "prompt": "Portrait photo of a huge vertical billboard on the side of a city building at dusk advertising a fictional running shoe brand called VOLTA: a giant close-up of a neon-orange running shoe mid-stride on a clean electric-blue background with the bold word VOLTA. Shot from street level looking up, people walking below, cinematic, vivid, premium advertising photography.",
+    "timeline": []
+  },
+  {
+    "title": "Example client work",
+    "section": "Checkpoint 4: the rest of the page",
+    "review": "The agency needed a portfolio, so Claude invented the clients: VOLTA running shoes, BRUTE energy drinks, HALCYON coffee and NOVA/TV. These are small cards, so 1K was enough.\n\nRequest to Claude:\n\nWhere we have these cards, can we have them be example client work? Some graphic brand design things, billboard images, lifestyle images, etc.\n\nNano Banana 3 prompt, billboard (3:4, 1K):\n\nNano Banana 3 prompt, packaging (3:4, 1K):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "3:4",
+      "resolution": "1k"
+    },
+    "prompt": "Brand identity product shot for a fictional energy drink called BRUTE: three matte aluminium cans in bold hot pink, acid yellow and black with a chunky, playful BRUTE wordmark and graphic stripes, standing on a pink seamless studio background with hard shadows and a splash of liquid. Clean, punchy packaging design photography.",
+    "timeline": []
+  },
+  {
+    "title": "Three street scenes",
+    "section": "Checkpoint 4: the rest of the page",
+    "review": "The services section has three tabs, and each one gets its own full-screen scene. These stills matter twice, because they become the first frames of the videos later.\n\nRequest to Claude:\n\nOne per card. They need to feel like real life in a way.\n\nNano Banana 3 prompt, taxi (16:9, 2K, with the final hero as a reference):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "2k"
+    },
+    "prompt": "Use the exact same blue furry monster from the reference image. Real-life over-the-shoulder photo at dusk on a city sidewalk: in the foreground, slightly out of focus, several people hold up their phones filming, and the phone screens clearly show the monster. In sharp focus in the middle distance, the monster sits on top of a parked yellow taxi waving, holding a paste brush, with a freshly pasted violet and acid-lime poster wall behind him. A small crowd is gathering, someone taking a selfie with him. Warm street lights and shop windows, realistic colours, candid documentary feel, slight grain, like a viral moment caught on the street. Keep the bottom third of the frame darker.",
+    "timeline": []
+  },
+  {
+    "title": "Three street scenes",
+    "section": "Checkpoint 4: the rest of the page",
+    "review": "The services section has three tabs, and each one gets its own full-screen scene. These stills matter twice, because they become the first frames of the videos later.\n\nRequest to Claude:\n\nOne per card. They need to feel like real life in a way.\n\nNano Banana 3 prompt, taxi (16:9, 2K, with the final hero as a reference):\n\nThe last line leaves room for the text that sits over the image.\n\nThe subway and taxi scenes\n\nThe third scene, on a scissor lift, came back in daylight and stood out against the dark page. An edit moved it to night and kept the composition.\n\nNano Banana 3 prompt (edit of the daytime image):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "2k"
+    },
+    "prompt": "Edit this photo: keep the exact same composition, monster, scissor lift, billboard poster, buildings, street and people, but change the time to late night. Deep dark navy-purple night sky, the street lit by sodium street lamps and glowing shop windows, traffic lights and the bus headlights glowing, wet road reflections. A work light on the scissor lift lights up the monster and the fresh violet and lime poster so they pop against the dark. Keep it a candid, real-life documentary photo with natural grain, not glossy. Keep the top and bottom of the frame dark.",
+    "timeline": []
+  },
+  {
+    "title": "Checkpoint 5: from design to a working site",
+    "section": "Checkpoint 5: from design to a working site",
+    "review": "The build starts with a short request. Claude takes the approved design and the original images and writes plain HTML, CSS and JavaScript, with no framework.\n\nRequest to Claude:",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Generate this design as a static HTML and CSS site. It needs to be responsive, and give it tasteful animations.",
+    "timeline": []
+  },
+  {
+    "title": "Checkpoint 6: the looping hero",
+    "section": "Checkpoint 6: the looping hero",
+    "review": "Only now, with the hero approved and running in the browser, does video come in.\n\nRequest to Claude:",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use the Higgsfield MCP and turn our hero image into a looping Happy Wan video of our monster. He jumps up and lands back down in place, has subtle idle movement, and looks around a little. The spotlights on each side move up and down every so often. The smoke moves slightly. It should be a perfect loop to the image we have right now.",
+    "timeline": []
+  },
+  {
+    "title": "Checkpoint 6: the looping hero",
+    "section": "Checkpoint 6: the looping hero",
+    "review": "Only now, with the hero approved and running in the browser, does video come in.\n\nRequest to Claude:\n\nClaude flattened the hero's layers into one image and used it as both the start frame and the end frame. That tells Happy Wan to finish where it began.\n\nHappy Wan prompt (8 seconds, 1080p, 16:9, no audio, same start and end image):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "16:9",
+      "resolution": "1080p",
+      "duration": "8"
+    },
+    "prompt": "Seamless looping website hero animation. Locked-off static camera, fixed framing, no zoom, no pan. The same scene throughout: a fluffy blue monster stands centre stage on a night rooftop in front of a glowing purple billboard with faint MANIA lettering, two wooden brooms resting across his shoulders, held in both hands. Two floor spotlights at the far left and far right shine beams up through light purple haze.\n\n0-1.5s: calm idle. Gentle breathing, fur sways softly, eyes glance left then right.\n1.5-3.5s: he bends his knees and does one happy hop straight up in place, brooms stay on his shoulders, then lands back on exactly the same spot with a soft squash and a bounce of fur.\n3.5-6.5s: calm idle again, he looks around curiously, head turns slightly to his left, then slightly to his right, one happy blink.\n6.5-8s: he settles back into the exact starting pose, facing the camera with the same grin.\n\nThroughout: the two spotlights slowly tilt their beams up and down a little, subtle and occasional. The haze drifts slowly. All motion is subtle and smooth.\n\nKeep the billboard, lettering, lighting, colours and composition identical to the first frame. The final frame matches the first frame exactly for a perfect loop.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 1.5,
+        "direction": [],
+        "action": "calm idle. Gentle breathing, fur sways softly, eyes glance left then right"
+      },
+      {
+        "start": 1.5,
+        "end": 3.5,
+        "direction": [],
+        "action": "he bends his knees and does one happy hop straight up in place, brooms stay on his shoulders, then lands back on exactly the same spot with a soft squash and a bounce of fur"
+      },
+      {
+        "start": 3.5,
+        "end": 6.5,
+        "direction": [],
+        "action": "calm idle again, he looks around curiously, head turns slightly to his left, then slightly to his right, one happy blink"
+      },
+      {
+        "start": 6.5,
+        "end": 8.0,
+        "direction": [],
+        "action": "he settles back into the exact starting pose, facing the camera with the same grin."
+      }
+    ]
+  },
+  {
+    "title": "Checkpoint 7: three street clips with sound",
+    "section": "Checkpoint 7: three street clips with sound",
+    "review": "The three scenes from checkpoint 4 become the start frames. These don't loop, so the camera and the crowd are free to move.\n\nRequest to Claude:",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Let's turn these three images into three Happy Wan videos, 10 seconds each. These ones don't need to loop. Lots of exciting movement and real-life expressions of people. Cinematic camera movements. No cuts, but make it feel alive. With sound.",
+    "timeline": []
+  },
+  {
+    "title": "Checkpoint 7: three street clips with sound",
+    "section": "Checkpoint 7: three street clips with sound",
+    "review": "The three scenes from checkpoint 4 become the start frames. These don't loop, so the camera and the crowd are free to move.\n\nRequest to Claude:\n\nEach prompt follows the same order: one line for the scene, the camera move, the action second by second, how people behave, then the audio.\n\nHappy Wan prompt, scissor lift (10 seconds, 1080p, with audio):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "16:9",
+      "resolution": "1080p",
+      "duration": "10"
+    },
+    "prompt": "One continuous cinematic shot, no cuts. Night on a wet New York street corner. A big fluffy blue monster stands on a scissor lift, pasting a giant purple and lime poster onto a red brick wall with a long-handled paste brush.\n\nCamera: starts wide at street level, then a smooth slow crane up and push in toward the monster on the lift, drifting gently to the right with subtle handheld life.\n\n0-3s: the monster sweeps the brush up and down with big energetic strokes, fur bouncing, wet paste glistening and dripping down the poster. Traffic and a city bus roll through the intersection behind, a cyclist pedals past, headlights streak across the wet road.\n3-6s: pedestrians crossing the street slow down, look up and point. A couple stops and laughs, one pulls out a phone to film.\n6-10s: the monster slaps the final corner flat, spins round on the lift and gives a big proud wave to the crowd below with a huge grin. People wave back, laughing and cheering.\n\nReal, natural human expressions and body language, lively and joyful. Steam drifts from a street grate, street lights flicker on wet tarmac. Keep the poster artwork and the monster's look consistent with the first frame.\n\nAudio: busy night city ambience, distant car horns, a bus hissing past, the wet slap and swish of the paste brush, the hum of the lift, people laughing and a cheer at the end. No music, no speech.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [],
+        "action": "the monster sweeps the brush up and down with big energetic strokes, fur bouncing, wet paste glistening and dripping down the poster. Traffic and a city bus roll through the intersection behind, a cyclist pedals past, headlights streak across the wet road"
+      },
+      {
+        "start": 3.0,
+        "end": 6.0,
+        "direction": [],
+        "action": "pedestrians crossing the street slow down, look up and point. A couple stops and laughs, one pulls out a phone to film"
+      },
+      {
+        "start": 6.0,
+        "end": 10.0,
+        "direction": [],
+        "action": "the monster slaps the final corner flat, spins round on the lift and gives a big proud wave to the crowd below with a huge grin. People wave back, laughing and cheering."
+      }
+    ]
+  },
+  {
+    "title": "Checkpoint 7: three street clips with sound",
+    "section": "Checkpoint 7: three street clips with sound",
+    "review": "The three scenes from checkpoint 4 become the start frames. These don't loop, so the camera and the crowd are free to move.\n\nRequest to Claude:\n\nEach prompt follows the same order: one line for the scene, the camera move, the action second by second, how people behave, then the audio.\n\nHappy Wan prompt, scissor lift (10 seconds, 1080p, with audio):\n\nHappy Wan prompt, taxi (10 seconds, 1080p, with audio):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "16:9",
+      "resolution": "1080p",
+      "duration": "10"
+    },
+    "prompt": "One continuous cinematic shot, no cuts. Dusk on a lively New York street. A big fluffy blue monster sits on the roof of a yellow taxi holding a paste brush, in front of a brick wall layered with purple and lime posters. A crowd surrounds the taxi filming on their phones.\n\nCamera: starts over the shoulder of the man in the right foreground holding up his phone, then a slow cinematic arc around him and push through the crowd toward the taxi, with gentle handheld life and shallow depth of field.\n\n0-3s: the monster waves his big furry hand at the crowd, bounces on the taxi roof and swings the brush like a conductor. Phones are held high, screens glowing.\n3-6s: the monster stands up on the taxi roof and does a goofy happy dance. People in the crowd laugh out loud, a woman in a hood throws her head back laughing, a young man grins and points, friends nudge each other.\n6-10s: the monster strikes a big pose with the brush raised high and the crowd cheers, someone whistles, a guy high-fives his friend. Headlights and street lights glow, traffic moves behind.\n\nReal, natural human expressions and body language, lively and joyful. Keep the posters, taxi and the monster's look consistent with the first frame.\n\nAudio: excited crowd cheering and laughing, a whistle, phone camera shutter clicks, car horns and city traffic. No music, no speech.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [],
+        "action": "the monster waves his big furry hand at the crowd, bounces on the taxi roof and swings the brush like a conductor. Phones are held high, screens glowing"
+      },
+      {
+        "start": 3.0,
+        "end": 6.0,
+        "direction": [],
+        "action": "the monster stands up on the taxi roof and does a goofy happy dance. People in the crowd laugh out loud, a woman in a hood throws her head back laughing, a young man grins and points, friends nudge each other"
+      },
+      {
+        "start": 6.0,
+        "end": 10.0,
+        "direction": [],
+        "action": "the monster strikes a big pose with the brush raised high and the crowd cheers, someone whistles, a guy high-fives his friend. Headlights and street lights glow, traffic moves behind."
+      }
+    ]
+  },
+  {
+    "title": "The take that went wrong",
+    "section": "Checkpoint 7: three street clips with sound",
+    "review": "The first subway prompt had this in its last few seconds:\n\n6-10s: a subway train rushes into the station behind the crowd, wind blowing coats and the monster's fur.\n\nThe start frame has a tiled wall behind MANI, so there was nowhere for a train to arrive. Happy Wan dissolved the wall, and the poster with it, into a train.\n\nRequest to Claude:\n\nThe subway one shouldn't have the wall disappearing.\n\nThe second prompt says the wall is solid, removes the train, and keeps all the action on the platform.\n\nHappy Wan prompt, subway take 2 (10 seconds, 1080p, with audio):",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "16:9",
+      "resolution": "1080p",
+      "duration": "10"
+    },
+    "prompt": "One continuous cinematic shot, no cuts, no transitions. A busy New York subway platform under flickering fluorescent tubes. A big fluffy blue monster with a paste brush is slapping a purple and lime poster onto a backlit ad panel on the white tiled wall, a metal paste bucket at his feet. The tiled wall and the ad panel stay solid and fixed in place for the entire shot.\n\nCamera: smooth tracking dolly sliding gently from left to right along the platform and slowly pushing in toward the monster, subtle handheld energy, commuters in the foreground parallaxing past the lens.\n\n0-3s: the monster scrubs the brush across the poster with big wild strokes, smoothing the last peeling corner flat, fur shaking, wet paste dripping down the panel. A man in headphones holding a coffee walks by, does a double take and breaks into a big grin.\n3-6s: on the left the crowd of commuters films on their phones. A small kid in a beanie jumps up and down pointing and laughing, a woman covers her mouth laughing, two friends nudge each other.\n6-10s: the monster steps back from the finished poster, turns to the crowd, throws his arms up and does a little happy dance with the brush. The crowd bursts into laughter and applause, people walking past slow down and smile.\n\nReal, natural human expressions and body language, lively and joyful. Keep the poster artwork, the tiled wall and the monster's look consistent with the first frame. No train.\n\nAudio: echoing subway platform ambience, footsteps, a distant rumble from the tunnel, wet brush swishes and slaps, a kid giggling, crowd laughter and applause. No music, no speech.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [],
+        "action": "the monster scrubs the brush across the poster with big wild strokes, smoothing the last peeling corner flat, fur shaking, wet paste dripping down the panel. A man in headphones holding a coffee walks by, does a double take and breaks into a big grin"
+      },
+      {
+        "start": 3.0,
+        "end": 6.0,
+        "direction": [],
+        "action": "on the left the crowd of commuters films on their phones. A small kid in a beanie jumps up and down pointing and laughing, a woman covers her mouth laughing, two friends nudge each other"
+      },
+      {
+        "start": 6.0,
+        "end": 10.0,
+        "direction": [],
+        "action": "the monster steps back from the finished poster, turns to the crowd, throws his arms up and does a little happy dance with the brush. The crowd bursts into laughter and applause, people walking past slow down and smile."
+      }
+    ]
+  },
+  {
+    "title": "Checkpoint 8: make it light and put it online",
+    "section": "Checkpoint 8: make it light and put it online",
+    "review": "Request to Claude:",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Compress all assets so it's light and ready for web, then upload this to Higgsfield so we can get a live link.",
+    "timeline": []
+  }
+]

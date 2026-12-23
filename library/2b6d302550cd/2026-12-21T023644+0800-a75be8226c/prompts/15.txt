@@ -1,0 +1,1 @@
+Generate this design as a static HTML and CSS site. It needs to be responsive, and give it tasteful animations.

@@ -1,0 +1,1 @@
+Generate 5 themed skin variants of Capy for our in-game Daily Shop: Cyber, Galaxy, Lava, Diamond, and Shadow, formatted as clean shop item cards --ar 1:1

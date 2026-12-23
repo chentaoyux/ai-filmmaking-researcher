@@ -1,0 +1,97 @@
+Sound: a quiet bedroom with birds outside, one sharp waking gasp, a short happy laugh, one relieved line in English in shot 2, fast socked feet drumming down wooden stairs, a hand squeaking on a handrail, sneakers stamped on, a door flung open, birdsong and fast footsteps on a garden path. No music.
+
+STYLE
+Live-action cinema footage filmed on anamorphic lenses. The picture fills the whole 16:9 frame from edge to edge in every shot. Heavy characterful anamorphic glass, shallow focus in close shots, backgrounds melting into tall oval out-of-focus highlights; natural motion blur on fast movement, readable faces. A bright, warm, ordinary spring morning in a small family house: clean true-to-life colour, soft white daylight with low golden sun through the windows, medium contrast.
+
+REFERENCES — each tag gives only what its line names.
+R1 <<<image_1>>> — the inside of the house only: the small entrance hall with pale stone floor tiles, the straight pale oak staircase with a white handrail climbing along the wall to the upper landing, the dark wooden front door with its small frosted pane, the shoe bench and coat hooks, its light and colours. The bedroom of shots 1 and 2 is upstairs in the same house, in the same white plaster and pale oak. Design reference only; every shot builds its own angle from its CAMERA line.
+R2 <<<image_2>>> — the outside of the same house only: the cream house with its dark front door, the front yard, the path, the low white wall, the open green gate, the cherry tree, the narrow road and the hedge beyond. Used in shot 6. Design reference only.
+R3 @character_sheet — the hero: face, hair, body and costume exactly as in this sheet, 100% in every shot: their build and proportions, the butter-yellow knitted cardigan, white T-shirt, wide light-blue jeans, white sneakers and the small cream canvas bag, exactly as in this sheet. The hero's face matches the selfie 100%; their skin has the tone of this sheet. In shots 1 to 3 the hero is in white socks with no sneakers and no bag; the hero puts the sneakers on and takes the bag in shot 4.
+R4 @selfie — the same person in a photo: their real face and hair. The hero's face in every shot matches this photo 100%: the same eyes, nose, lips, jaw and skin colour. Use only the person; place, clothes and action come from the other references and the text.
+
+CRITICAL — What holds through the whole clip.
+C1 Six shots joined by five hard cuts in the written order; every shot is its own camera set-up.
+C2 Every frame is live-action film footage: real skin, real fabric, real wood, real morning light.
+C3 Exactly one person is in the clip: the hero of the sheet with the face of the selfie. The house, the yard and the road are empty and peaceful.
+C4 The hero is fast from the moment the hero understands the hero is home: the hero runs every step from shot 3 on, real time, full speed, never strolling.
+C5 The hero's mood: pure relief turning into joy. The hero was sure the hero was dead; the hero is in their own bed. A real smile: their cheeks lift and their eyes narrow before their lips part.
+C6 Nothing dangerous is seen or heard anywhere in the clip: no vehicle, no engine, no horn. The road beyond the gate is empty and quiet to the last frame.
+C7 The hero's skin keeps the tone of the sheet in every shot; their face is lit from the front by soft white bounce light from the walls and floor and is clearly readable in every close shot, whatever the sun does behind them.
+C8 One line is spoken: the hero's, in shot 2, once.
+C9 The picture holds no lettering anywhere.
+C10 The last frame is the loop point: the hero is in the open green gate between the two gateposts, seen from behind, mid-stride, the sunny road one step ahead of them. The clip ends there, in motion, on a hard cut.
+
+SCENE — The hero wakes with a gasp on top of their made bed, fully dressed, morning sun on the wall. The hero stares at the ceiling, at their hands, at their own room — it was all a dream. The hero laughs with relief, rolls off the bed and runs: down the wooden staircase two steps at a time with one hand skimming the rail, across the entrance hall where the hero stamps into their white sneakers and snatches their bag off a hook, out through the front door into the bright morning with their arms thrown wide, and down the garden path to the open green gate, grinning.
+
+FORMAT — Multi-shot: exactly six shots, 15 seconds in all, hard cuts between the shots. Real time, full speed, no slow motion.
+
+SHOT 1 — opening on a close shot, the hero in frame, 3 seconds
+1.1 START  Camera level with the bed, a step off their left side: the hero lies on their back on top of a made bed with a pale linen cover, their head on a white pillow on the right third, their left cheek and ear to the camera, their nose pointing to the top of the frame, eyes closed, lips slightly parted, perfectly still. White plaster wall behind them, a pale oak bedside table with a glass of water at the left edge, a soft golden shape of window light on the wall.
+1.2 ACTION For the first second — the hero lies still; a curtain edge stirs. As a bird calls outside the window — their eyes snap open and the hero drags in one sharp gasp through their mouth, their chest lifting off the bed, their fingers gripping the cover. The hero's eyes go to the ceiling, then left, then right across their own room; the hero lifts both hands above their face and turns them over once.
+1.3 OPTICS Close shot: head and shoulders. About 29° view: their face sharp, the wall and the table soft.
+1.4 CAMERA The camera beside the bed at pillow height; locked, one slow push in of a hand's width as their eyes open.
+1.5 LIGHT  Soft white daylight bounced off the walls on their face from the camera side, the golden window shape on the wall behind them: their face evenly lit.
+1.6 SOUND  Birds outside, a curtain moving, one sharp gasp, fast breathing slowing down.
+1.7 END    The hero on their back on the right third, eyes wide open, both hands held above their face.
+
+SHOT 2 — cut to a medium shot, the hero in frame, 2 seconds
+2.1 START  From the foot of the bed and a step to its right, at their sitting eye height: the hero sits bolt upright on the bed on the left third, waist-up, turned three-quarters, their right cheek and ear to the camera, their nose pointing to screen-right, their eyes on the sunny window beyond the right edge of the frame. Bookshelves and a wardrobe soft behind them.
+2.2 ACTION From the first frame — the hero pats their chest, their ribs and their face with both hands, finds themselves whole, and the breath goes out of them in a laugh: their cheeks lift, their eyes narrow, then their mouth opens in a wide smile. The hero says their line, swings their legs off the bed and is already pushing off it toward the door as the shot ends.
+2.3 LINE   The hero (as their hands stop on their own cheeks; breathless, laughing, light and fast, the sentence ending upward): "It was a dream!"
+2.4 OPTICS Medium shot: from the waist up. About 47° view: their face sharp, the room readable.
+2.5 CAMERA The camera at the foot of the bed at their eye height; handheld, a small move left with them as the hero swings off the bed.
+2.6 SOUND  Hands patting fabric, a short happy laugh, their line, the bed creaking, socked feet hitting the floor.
+2.7 END    The hero leaving the bed toward the left edge of the frame, grinning, hair swinging.
+
+SHOT 3 — cut to a long shot, the hero in frame, 3 seconds
+3.1 START  Camera at the foot of the staircase of <<<image_1>>>, low, a step to the right of the stairs, looking up along them at a three-quarter angle: the pale oak steps and the white handrail climb from the right foreground to the upper landing on the left third, golden window shapes lying across the lower steps. The hero appears at the top on the left third, whole figure, in white socks, their body angled down the stairs so that their right cheek shows.
+3.2 ACTION From the first frame — the hero comes down the stairs at a run, two steps at a time, their right hand skimming the handrail, their left arm out for balance, their hair bouncing on every landing of their feet, their eyes on the steps, grinning. The hero's socks slip half a step on the smooth wood near the bottom; the hero catches the rail with a short laugh without slowing, jumps the last two steps and lands on the tiles on both feet with their knees bending.
+3.3 OPTICS Long shot from a low angle. About 84° view: the whole staircase reads, the hero grows from small at the top to large at the bottom.
+3.4 CAMERA The camera at knee height at the foot of the stairs; it tilts down with them as the hero descends and ends level on their landing.
+3.5 SOUND  Socked feet drumming fast on wood, a hand squeaking on the rail, a short laugh, a two-footed thump on the tiles.
+3.6 END    The hero landed at the foot of the stairs on the right third, knees bent, already turning toward the front door beyond the right edge.
+
+SHOT 4 — cut to a medium shot, the hero in frame, 2.5 seconds
+4.1 START  Inside the entrance hall of <<<image_1>>>, camera low beside the shoe bench, looking across the tiles at a three-quarter angle to the front door: the dark wooden door on the left third, the coat hooks above the bench with the small cream canvas bag hanging on one; a pair of white sneakers on the doormat. The hero runs in from the right edge, from the knees up, their left cheek to the camera, their nose pointing to screen-left.
+4.2 ACTION From the first frame — without stopping the hero stamps their right foot into one sneaker and their left into the other, hopping once on each, drops for half a second to pull one heel on with a finger, springs up, and snatches the cream bag off its hook with their left hand as their right hand takes the brass door handle.
+4.3 OPTICS Medium shot from a low angle. About 47° view: their hands, the sneakers and their face all in frame, the door sharp behind them.
+4.4 CAMERA The camera at knee height beside the bench; handheld, rising with them as the hero springs up.
+4.5 LIGHT  Golden sun through the frosted pane behind them, soft white bounce from the tiles and walls on their face: their face light and readable.
+4.6 SOUND  Two quick stamps, a rubber heel snapping on, the bag strap sliding off the hook, the handle turning.
+4.7 END    The hero upright at the door on the left third, bag in their left hand, right hand pulling the handle, smiling at the door.
+
+SHOT 5 — cut to a medium shot, the hero in frame, 2 seconds
+5.1 START  Outside the cream house of <<<image_2>>> on the porch, a step to the left of the doorway, at chest height, looking back at the dark front door at a three-quarter angle. The door is swinging open; the hero is on the right third in the doorway, waist-up, their right cheek to the camera, the dim hall behind them.
+5.2 ACTION From the first frame — the hero bursts out of the door into the sun, stops for one beat on the porch, throws both arms wide with the bag swinging from their left hand, tips their face up to the sky with their eyes closed and breathes in the morning with a huge open smile; then the hero drops their arms and runs on past the camera toward the left edge of the frame.
+5.3 OPTICS Medium shot: from the waist up. About 47° view: their face sharp, the door and the cream wall soft behind them.
+5.4 CAMERA The camera on the porch at chest height; locked, a small pan left with them as the hero runs out.
+5.5 LIGHT  Open bright morning sky and the pale path below light their face from the front; the low sun is behind the camera's left shoulder: their face bright, no hard shadow.
+5.6 SOUND  The door banging open, birdsong bursting in, one long happy breath, fast footsteps.
+5.7 END    The hero running out of the left edge of the frame, hair streaming, smiling.
+
+SHOT 6 — cut to a medium shot, the hero in frame, 2.5 seconds
+6.1 START  Locked-off view from inside the front yard of <<<image_2>>>, straight along the garden path toward the open green gate: the low white wall on both sides, the two green gate leaves swung open, the narrow sunny empty road running across the frame beyond the gateposts, the tall hedge across the road, the cherry tree at the right edge. The hero runs into the frame from the bottom right, seen from behind from the knees up, the nape of their neck and their shoulder blades to the camera, the bag bouncing at their left side.
+6.2 ACTION From the first frame — the hero runs down the path away from the camera toward the gate, light and quick, with one small skip in their stride, their hair swinging, their free right arm swinging wide. The hero reaches the gate and runs into the opening between the two gateposts.
+6.3 OPTICS Medium shot from behind. About 47° view: the gate, the wall and the road sharp, the hero is on the left third of the gate opening.
+6.4 CAMERA The camera inside the yard at chest height; completely locked.
+6.5 SOUND  Birdsong, fast light footsteps on the path, the bag bumping their hip. The street beyond is silent.
+6.6 END    The hero in the gate opening between the two gateposts, seen from behind, mid-stride, the empty sunny road one step ahead of them. Hard cut here, in motion.
+
+STYLE — The style of the whole clip.
+S1 A warm, light comedy beat: the happiest ten seconds of their day, played completely straight.
+S2 Camera style: grounded and physical; each shot holds one camera idea as its CAMERA line names.
+S3 Light: bright spring morning; soft white daylight and bounce from white walls and pale floors on their face in every shot, low golden sun only as shapes on walls, floors and behind them; their skin in the tone of the sheet.
+S4 Colour 60/30/10: 60% warm white plaster and cream, 30% pale oak, light stone and spring green, 10% the butter yellow of their cardigan and the dark walnut of the door.
+S5 The hero's body is solid and quick: socks slip on wood, the rail takes their weight, their knees bend on the landing, the bag swings and settles.
+
+AUDIO — Sound only, no score in any shot: birds, breath, a laugh, feet on wood and tiles, sneakers, a door, footsteps on a path. No music. Voice identity: the hero: a light voice that fits this person, breathless and laughing; flat General American accent. The only words in the film are their one line.
+
+CONSTRAINTS
+X1 No subtitles.
+X2 The line word for word, once, by the hero.
+X3 The hero's face, hair and skin match the selfie and the sheet in every shot, the same face from shot to shot.
+X4 One person only; the road stays empty and silent to the last frame.
+X5 The clip ends on shot 6 with them in the gate opening, in motion.
+X6 The references give only the hero and the house; action, camera and cuts come from this text.
+
+Audio: birds, a waking gasp, a laugh, one happy line, feet drumming down stairs, sneakers stamped on, a door flung open, footsteps on a path. No music. No subtitles.

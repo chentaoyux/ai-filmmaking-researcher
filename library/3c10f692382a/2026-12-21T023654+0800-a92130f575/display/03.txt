@@ -1,0 +1,119 @@
+Sound: a bright upbeat pop tune from the first frame, cut dead by the crash in shot 3; one short shouted line in English in shot 2, said once; a heavy-metal scream and chord in shots 8 and 9.
+
+STYLE
+Live-action cinema footage filmed on anamorphic lenses, anamorphic widescreen: heavy characterful anamorphic glass, shallow focus, backgrounds melting into tall oval out-of-focus highlights, straight lines bowing toward the frame edges in wide views; natural motion blur on fast movement, readable faces.
+The film is in full colour.
+
+REFERENCES — each tag gives only what its line names.
+R1 Error while loadingthe media...@Image 1 — the place only: the street, the cream house with its front door and yard, the low white wall, the open green gate, the cherry tree, the hedge, its light and colours. Design reference only; every shot builds its own angle from its CAMERA line.
+Error while loadingthe media...
+R2 @character_sheet — the hero: face, hair, body and costume exactly as in this sheet, 100% in every shot. Use only the person; their pose and action come from the text; the light on them comes from the place.
+R3 @selfie — the same person in a photo: their real face. The face of the sheet matches this photo 100%. Use only the person; place, clothes and action come from the other references and the text.
+
+CRITICAL — What holds through the whole clip.
+C1 Nine shots joined by eight hard cuts in the written order; every shot is its own camera set-up and lasts its written time
+C2 The hit is instant and happens right at the gate: shot 3 opens with them already between the gateposts; their first step lands on the asphalt one stride past the gateposts and on that step the truck, driving hard against the white wall, hits them; the hit comes half a second after the shot begins, while the hero is still close to the camera and large in the frame; the camera of shot 3 is locked off on a tripod inside the yard and stays perfectly still
+C3 The hit has zero warning: shots 1 and 2 hold only them, the house, the yard and bright music; the truck's very first appearance in the clip is a fraction of a second before it hits them inside shot 3; engine and horn are silent before the contact
+C4 The truck is one small plain white flat-nosed truck with an open cargo bed and blank white sides; it is travelling at full road speed at the moment of contact and keeps driving forward through the hit in every shot; it brakes only after the hero is already in the air
+C5 The same single hit is shown five times: at real speed in shots 3, 4, 5 and 6 from four different camera positions, and in extreme slow motion in shot 7; each time the moving front of the truck strikes their running body and their body is thrown by that force
+C6 The hit is hard stunt physics: their body folds, whips and is thrown forward along the truck's path and upward, limp and heavy with real weight
+C7 The hero's body stays whole and clean in every shot: clothes and skin unmarked; the only red in the clip is the flat graphic splash shape printed over the frozen still in shot 9
+C8 The air around them is clean in every shot: only them, their hair, their clothes, one sneaker and grains of windscreen glass fly
+C9 The same low golden morning sun and the same person with the same face and hair in every shot
+C10 Shot 7 and shot 8 run in constant extreme slow motion; shots 1 to 6 run at real speed; shot 9 is one frozen still
+C11 One line is shouted, once, in shot 2; in every other shot their mouth makes no words
+C12 From the moment of contact their face is pure shock in every shot: eyes wide, mouth open, the laugh gone; in the slow-motion shot their whole body leaves the bonnet and rises higher than the cab roof
+C14 The hero in this scene: an oversized butter-yellow knitted cardigan over a white T-shirt, wide light-blue jeans, white sneakers, a small cream canvas bag zipped shut and held against their chest.
+
+SCENE — A bright spring morning. The hero, in a cheerful mood, steps out of their front door shouting goodbye and sprints across the yard and out through the open garden gate. The camera stands still inside the yard: one step past the gateposts a small white truck crosses the gate opening from the right at full road speed and takes them off their feet, and the bright music is cut dead. The hit is shown again three times in quick cuts, from above, from the asphalt in front of the bumper and from inside the cab, then once more in extreme slow motion from the street. The hero turns backwards up through the bright sky and the picture freezes on them arched in the air with the colours flipped to a negative.
+
+FORMAT — Multi-shot: exactly nine shots, 20 seconds in all, hard cuts between the shots.
+
+SHOT 1 — opening on a close-up, the hero in frame
+1.1 START  Inside the small bright entrance hall of the cream house, from above: the hero crouched on the pale tiled floor on the right third, one hand on the heel of their white sneaker, their face tipped up toward the light of the open doorway beyond the left edge, their left cheek to the camera.
+1.3 ACTION The hero: right third, crouched on the tiled floor, seen from above; body turned toward the bright doorway beyond the left edge; eyes the doorway; hands one hand on their sneaker heel, the other pressing the cream bag to their chest.
+1.4 ACTION As the sneaker heel snaps on — HERO their cheeks lift into a huge open grin, their eyes go wide and bright, and the hero springs up off the floor.
+1.5 OPTICS Close-up: the face from the chin to the hairline. About 63° view, natural proportions.
+1.6 CAMERA The camera inside the entrance hall, above them, looking steeply down, at overhead; locked; it starts as the hero looks up.
+
+SHOT 2 — cut to a medium shot, the hero in frame
+2.1 START  Outside the cream house at the dark wooden front door: the door swings open and the hero comes out of it fast toward the camera and the left edge of the frame, waist-up, their right cheek to the camera, the low sun flaring gold from the top left.
+2.3 ACTION The hero: right third, coming out of the doorway, waist-up; body turned toward the yard and the gate beyond the left edge; eyes the gate ahead; hands their left arm pumping, their right hand pressing the bag to their chest.
+2.4 ACTION As the door swings open — the hero runs out of the doorway and past the camera, hair flying back, mouth wide on their shout, eyes half shut in a laugh.
+2.5 LINE   The hero (as the hero clears the doorway; shouted back into the house at the top of their voice, bright, the last word stretched long): "I'm off!"
+2.6 OPTICS Medium shot: from the waist up. About 63° view, natural proportions.
+2.7 CAMERA The camera just outside the front door on the porch, a step to the left of the doorway, looking back at the door, at chest height; locked; it starts as the door swings open.
+
+SHOT 3 — cut to a medium shot, the hero in frame
+3.1 START  Locked-off view from inside the front yard, straight out through the open green gate: the low white wall on both sides, the two green gate leaves swung open, the narrow sunny road running across the frame directly beyond the gateposts, the tall hedge close across the road; the hero is already in the gate opening between the two gateposts, seen from behind from the knees up, large in the frame, mid-stride, a little left of the middle of the opening.
+3.3 ACTION The hero: a little left of the middle of the gate opening, between the gateposts, seen from behind, from the knees up; body turned toward the road beyond the gate; eyes the hedge across the road; hands arms pumping, the bag at their chest.
+3.4 ACTION From the first frame — HERO one flat-out stride out between the gateposts; their leading foot lands on the asphalt one stride past the gate.
+3.5 ACTION As their leading foot lands on the asphalt — WORLD on that one step the white truck flashes in from the right edge at full speed, hard against the wall, and its front smashes into their right side; the hero is thrown up and to the left, out over the left wall and out of the frame.
+3.6 ACTION As the hero leaves the frame — WORLD the truck's cab and open cargo bed rush on across the gate opening toward the left, filling it from post to post.
+3.7 OPTICS Medium shot: from the waist up. About 63° view, natural proportions.
+3.8 CAMERA The camera on a tripod inside the front yard, two steps back from the gate, looking straight out through the open gate at the narrow road, at chest height; locked.
+
+SHOT 4 — cut to a long shot, the hero in frame
+4.1 START  The same hit again from high above the road at an angle, at real speed: the gate post and the white wall in the bottom right corner, the grey asphalt filling the frame; the hero whole figure seen from above, mid-stride just past the white road-edge line; the white truck already entering from the right edge at full speed, one arm's length from them.
+4.2 ACTION The white truck at full road speed smashes into the hero 's right side; its windscreen bursts into a white web, their body whips over the bonnet and is flung out through the bottom left edge of the frame while the truck keeps driving.
+4.4 ACTION From the first frame — WORLD the truck front smashes into their right side at full speed; the windscreen bursts white; their body whips over the bonnet and is flung out through the bottom left edge; the truck keeps driving left.
+4.5 OPTICS Long shot: the whole body from head to feet, floor around the feet. About 84° view: the whole place reads, straight lines straight.
+4.6 CAMERA The camera high above the roadway, looking down at an angle across the lane, at overhead; locked.
+
+SHOT 5 — cut to an insert, the hero in frame
+5.1 START  Asphalt level on the road, just ahead of the oncoming truck, at real speed: the white front bumper, headlights and front wheels of the truck rushing at the lens; the hero 's white sneaker and jeans leg stepping onto the road at the right of the frame.
+5.2 ACTION The bumper reaches the hero 's legs and sweeps them off the asphalt: both legs and sneakers fly up and out through the top right of the frame; the truck keeps coming at the lens, which travels backward ahead of it.
+5.4 ACTION As their foot lands — WORLD the white bumper rushes at the lens; their legs are swept off the asphalt and fly up out of the top right of the frame; the front wheels keep rolling fast.
+5.5 OPTICS Insert: the object in the hand fills the frame. About 107° view from closer than an arm's length: the white bumper looms huge at the lens.
+5.6 CAMERA The camera at asphalt level on the road just ahead of the truck, travelling backward in front of its bumper at the truck's speed; it starts as their foot lands.
+
+SHOT 6 — cut to a medium shot, the hero in frame
+6.1 START  From inside the moving truck cab, through the windscreen, at real speed: the dashboard top and the wipers along the bottom of the frame, the sunny road rushing toward the glass; the hero on the road dead ahead on the left third, two arm's lengths from the glass, mid-stride, their head turning toward the truck, their right cheek and wide eyes to the camera.
+6.3 ACTION The hero: left third beyond the glass, from the knees up, mid-stride; body turned toward the far side of the road; eyes the truck; hands arms coming up, the bag at their chest.
+6.4 ACTION From the first frame — WORLD the road rushes at the glass; their head turns, eyes wide; the hero slams into the windscreen, the glass bursts into a white web, and the hero is flung up across it and out over the top right.
+6.5 OPTICS Medium shot: from the waist up. About 84° view: the whole place reads, straight lines straight.
+6.6 CAMERA The camera fixed inside the truck cab at the driver's eye height, looking forward through the windscreen, at eye height; locked; it starts as the hero turns their head.
+
+SHOT 7 — cut to a medium long shot, the hero in frame, in slow motion
+7.1 START  The same hit again, from the roadway two steps behind their left shoulder, in extreme slow motion, starting one moment before contact: the hero on the left third, from the knees up, seen from behind, mid-stride, their right ear and the edge of their right cheek to the camera; the flat white front of the truck one arm's length from their right hip, filling the right half of the frame, moving fast toward them, its wheels turning.
+7.3 ACTION The hero: left third, from the knees up, seen from behind their left shoulder; body turned toward the truck at their right hip; eyes the truck's windscreen; hands arms flung wide by the hit, the cream bag pinned to their chest by their right hand.
+7.4 ACTION As the truck's shadow crosses them — HERO their head snaps round to the right toward the truck; their laugh breaks, their eyes go wide and white, their mouth opens; the truck front closes the last arm's length.
+7.5 ACTION As the bumper touches their hip — HERO the bumper smashes into their right hip; their legs are swept out from under them and their upper body folds down hard onto the bonnet, their hair thrown forward, the bonnet denting under their weight.
+7.6 ACTION As their shoulder meets the glass — WORLD their shoulder and back slam into the windscreen; the glass bursts into a white web and a spray of small glass grains fans out past them.
+7.7 ACTION As the glass bursts — HERO the truck keeps driving forward under them; the hero is thrown clear of the bonnet and the glass, up and toward the left, heels over head, their whole body higher than the cab roof with clear sky under them, their face in shock with wide eyes and open mouth, one white sneaker whipping off their foot and spinning away.
+7.8 ACTION As the hero clears the cab roof — WORLD the hero climbs out through the top left corner of the frame, spinning backwards, limbs loose; the camera pans slowly to the right with the truck as it rolls on toward the lens with a dented bonnet, a white-webbed windscreen and locked smoking front tyres.
+7.9 OPTICS Medium long shot: from the knees up. About 47° view: four paces away, true-to-life perspective, the background gently out of focus.
+7.10 CAMERA The camera on the road two steps behind their left shoulder, at the height of their shoulders, looking across them at the oncoming truck, at chest height; locked; it starts as the bumper touches them.
+
+SHOT 8 — cut to a medium close-up, the hero in frame, in slow motion
+8.1 START  In extreme slow motion, tight on their upper body high in the air against the bright morning sky, a dark house roof and far hills low at the bottom edge of the frame: the hero from the waist up on the right third, on their back in the air, in profile, their chest to the sky, their head hanging back toward the left, their hair whipping below their head.
+8.4 ACTION From the first frame — HERO their back arches harder and their head hangs further back; their hair whips in a slow wave; their cardigan flaps open around their ribs.
+8.5 ACTION As their head passes below their chest — the hero turns a quarter turn further backwards, their face tipping upside down, eyes wide, mouth open; the low sun rims their profile with a hard gold edge.
+8.6 OPTICS Medium close-up: from the chest up. About 29° view: their arched upper body fills the right two thirds of the frame, sharp, against the bright sky.
+8.7 CAMERA The camera below and beside them, rising with them and drifting slowly up; it starts as the hero arches.
+
+SHOT 9 — cut to a medium close-up, the hero in frame
+9.1 START  The last frame of shot 8 held as one frozen still: the hero arched backwards in the air on the right third, in profile, every hair held still.
+9.2 ACTION The picture freezes on the hero arched in the air and the whole still flips at once into a true photographic negative with hard contrast: the bright sky turns black, their hair flips to its negative tone, their yellow cardigan turns deep blue, their skin turns blue-grey; one flat red graphic paint-splash shape slaps across the left of the frame, a flat printed poster graphic; the still holds to the last frame.
+9.4 ACTION As the picture freezes — WORLD the frozen still holds, every part of it motionless: a true negative, black sky, white hair, deep blue cardigan, one flat red graphic splash shape on the left.
+9.5 OPTICS The same frame as the end of shot 8, frozen.
+9.6 CAMERA Frozen still: zero camera movement.
+9.9 END    The frozen negative still of the hero arched in the air, a flat red graphic splash on the left of the frame.
+
+STYLE — The style of the whole clip.
+S1 Comedy. Live-action feature film footage: real skin with pores, real fabric, fine organic grain, bright clean spring daylight, strong natural motion blur on fast movement, real stunt weight in every body movement.
+S2 Camera style: every shot is filmed from a tripod, locked off and perfectly still, except where its CAMERA line names a move.
+S3 Light: every lumen comes from exactly one source: key: the low warm morning sun from above the hedge on the far side of the street, above the heads, reaching the whole street: long soft shadows across the asphalt, warm gold on the cream house wall, the green gate and the cherry tree, hard, warm gold; dark: the long shadow of the hedge across the far lane. Shadow stays shadow; the only other light is the pale asphalt and the cream house wall bounce the sun back as soft warm fill. The light belongs to the place and holds on every cut: whatever angle the camera takes, the light on the people keeps coming from these sources, from the same directions, in the same colours. Shot 9 alone leaves this light: it is a frozen still in flipped negative colours.
+S4 Colour and light 70/20/10: 70% warm cream walls and pale grey asphalt, 20% fresh spring green and clear sky blue, 10% cherry-blossom pink and the butter yellow of their cardigan.
+S6 Nothing in them knows what is coming until the last tenth of a second: the hero runs flat out with their face lifted, laughing, never checking the road.
+
+LOCATION — Near the camera: soft blurred leaves of a branch at the left edge. Far: pastel houses, utility poles and wires melting soft down the street. The camera always stays on this side, and screen direction holds on every cut: seen from the yard, the road runs across the frame beyond the gate and the truck always travels from the right edge of the frame toward the left edge; after the hit the hero is thrown up and toward the left.
+
+AUDIO — Music and sound follow the picture exactly. Shots 1 and 2 and the start of shot 3: a bright sugary upbeat pop tune at full volume from the first frame, with the door bang, their running footsteps and their one shouted line on top. Shot 3, on the frame of contact: the tune is cut dead in the middle of a note by one enormous crash of metal and bursting glass; the engine and the horn are silent before that frame. Shots 4, 5 and 6: the crash again each time, dry and hard, and a tyre shriek. Shot 7: slowed, deep and huge: an impact boom, a groan of bending metal, a stretched glass burst, then dead silence. Shot 8: a harsh distorted heavy-metal scream rises out of the silence and swells. Shot 9: one heavy distorted metal guitar chord with a cymbal crash, ringing out. Voice: the hero: a bright light voice that fits this person, loud, the last vowel stretched long; flat General American accent. The only voice in the film is their one line in shot 2.
+
+CONSTRAINTS
+X1 No subtitles.
+X2 The one line word for word, once.
+X3 The hero's face, hair and skin match the references in every shot from 1 to 8, the first shot included.
+X4 Bodies and objects are solid and heavy: the truck front strikes their body from outside and throws it; the windscreen is the one thing that breaks, and it stays broken.
+X5 The truck is in fast motion in every frame it is in; it is seen for the first time a fraction of a second before it hits them in shot 3.

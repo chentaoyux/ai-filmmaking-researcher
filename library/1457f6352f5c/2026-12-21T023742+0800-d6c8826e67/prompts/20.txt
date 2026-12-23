@@ -1,0 +1,35 @@
+NO MUSIC ANYWHERE IN THIS FILM — real recorded sound only.
+TWO SHOTS, EIGHT SECONDS IN TOTAL, ONE HARD CUT BETWEEN THEM.
+
+INPUTS:
+<<<image_1>>> = THE PLACE — THE ONLY SOURCE OF THE LOCATION. The vintage photo booth built into the street front: the glowing PHOTOS sign, the transom of small warm-lit glass panes, the brown wood panelling, the red velvet curtain, the round red-and-black stool inside, the two framed black-and-white photos, the chrome coin slot, the small red plate, the old door on the left, the grey stone wall on the right, the yellow autumn leaves drifting down, and the warm light are copied exactly from <<<image_1>>>. Nothing is invented, nothing is added to the place. The word PHOTOS on the sign stays exactly as in <<<image_1>>>.
+<<<image_2>>> = THE DINOSAUR — take its exact look: the massive head with yellowed teeth and amber eye, the dark olive-brown striped and mottled hide, the pale belly, the huge clawed three-toed feet, the thick scaly legs. Ignore its meadow and its overcast sky.
+@character_sheet = THE MAIN CHARACTER — THE ONLY SOURCE OF THEIR LOOK. Take their face, their hair and their exact outfit: dusty-pink linen shirt worn open and knotted at the waist over a royal-blue tee, sleeves rolled, wide beige chino culottes below the knee with a brown leather belt, grey wool socks, brown leather hiking boots. Ignore the grey studio backdrop and the panel layout of @character_sheet.
+SCALE: the tyrannosaurus is enormous — each of its feet is as long as the photo booth is wide; its head alone is bigger than the main character's whole upper body.
+
+SHOT 1 — ONLY LEGS, FROM THE GROUND, ABOUT THREE SECONDS:
+The camera lies low on the sidewalk in front of the booth, framing ONLY THE LOWER PART: the sidewalk, the bottom of the booth with the stool and the hem of the red curtain, up to about knee height. No faces, no bodies above the knees.
+The main character's legs walk into frame from the left — brown hiking boots, grey wool socks, the hem of the beige culottes — and step up into the booth, settling by the stool, the curtain swaying.
+Then, right behind them, ONE GIGANTIC SCALY FOOT of the tyrannosaurus comes down into frame on the sidewalk beside the booth with a heavy thud — three huge clawed toes, as long as the booth is wide — then the second foot lands next to it. The ground trembles: fallen leaves jump on the pavement, the booth's sign flickers. The giant feet shift their weight and stay there, waiting by the booth.
+Camera: low on the ground, a still frame with a tiny tremor on each footfall. Cinematic anamorphic look: oval bokeh, soft halation, fine film grain.
+
+HARD CUT.
+
+SHOT 2 — INSIDE THE BOOTH, THE PHOTO SESSION, ABOUT FIVE SECONDS:
+Inside the same booth, seen exactly from the booth's own camera behind its glass: straight-on, at seated head height, fixed and locked like a real photo-booth camera. The plain brown wooden back wall, the red curtain on the left side.
+The main character sits on the little stool, squeezed hard against the right wall, shoulders hunched, barely fitting — because THE TYRANNOSAURUS HAS PUSHED ITS ENORMOUS HEAD IN THROUGH THE CURTAIN SIDE: the red curtain draped over its snout, the massive head filling the whole left half of the booth and more, its jaw resting beside the main character, one big amber eye looking straight into the lens, teeth showing, totally deadpan. There is no room left: its snout presses against the side wall, their elbow is squashed against its jaw.
+THE SESSION — four flashes:
+— FLASH ONE: a hard white flash bursts; the main character smiles politely at the lens, the dinosaur stares blankly.
+— FLASH TWO: the main character makes a peace sign squeezed against their cheek; the dinosaur slowly opens its jaws a little — its version of a smile.
+— FLASH THREE: the main character leans their head against its huge cheek; it blinks slowly.
+— FLASH FOUR: it turns its eye toward the main character, who bursts out laughing.
+Between the flashes, the soft warm light of the booth and a small red light blinking above the lens.
+Camera: fixed booth camera, no movement except the tiny shake when the dinosaur breathes. Each flash is a real bright white burst that flattens the light for an instant and fades. Fine film grain, soft halation.
+
+LIGHT: shot 1 — the warm late-afternoon autumn light of <<<image_1>>>; shot 2 — the warm dim booth light, with hard white flashes.
+
+REALISM: real footage of a real person and a real animal — real weight in every footfall, the hide wrinkling around the eye, wet glossy eye, breath fogging slightly in the small booth, the velvet curtain crushed over the snout, real skin with pores on the main character, real creases in the linen. Nothing glides, nothing floats, nothing moves like an animation rig.
+
+SOUND DESIGN, NO MUSIC: shot 1 — street ambience, their boots on the pavement and the step into the booth, the rustle of the curtain, then two deep heavy thuds of the giant feet with a low rumble and leaves skittering, the sign's light buzzing; shot 2 — the cramped muffled room tone of the booth, the dinosaur's huge slow breathing filling the space, the electric whine and sharp pop of each flash, the mechanical clunk of the booth camera, their squeezed little laugh at the end. Absolutely no music, no score, no strings, no drone track, no sound cue.
+
+NEGATIVE: no music, no score, no soundtrack, no beat; no more than one cut, no third shot; in shot 1 no faces, no bodies above the knees, no full view of the dinosaur; in shot 2 no camera movement, no angle other than the booth camera, no dinosaur body inside the booth — only its head through the curtain; no booth breaking, no dinosaur biting; no other people; no change to the main character's face, hair or outfit; no readable text other than PHOTOS on the sign, no logos; no waxy skin, no CGI look, no video-game look, no slow motion.

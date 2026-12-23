@@ -1,0 +1,6 @@
+/scene-pass-refine Audit this scene.
+
+Story goal: [what your hero is fighting for across the whole story]
+Genre: [e.g. horror western, thriller]
+
+[paste your scene here, or attach your script]

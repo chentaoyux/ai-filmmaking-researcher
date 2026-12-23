@@ -1,0 +1,222 @@
+REFERENCES — The Higgsfield elements of this clip; each tag gives only what its line names.
+
+CRITICAL — What holds through the whole clip.
+C1 Twenty-four separate shots joined by hard cuts; every shot shows a different subject in a different part of the same rodeo ground
+C2 Shot lengths in seconds, in order: 1.0, 1.3, 1.7, 0.8, 0.6, 1.1, 1.6, 1.0, 0.7, 1.7, 1.5, 1.5, 2.2, 1.2, 0.8, 0.7, 1.5, 1.0, 1.1, 1.8, 0.3, 0.5, 0.4, 4.0
+C3 In every colour shot the sun is low and behind the action: riders and animals are near-black shapes with a thin golden rim, the dust behind them glows amber, the shadows are pure black
+C4 Shots 4, 5, 15 and 16 are black-and-white with coarse film grain and heavy motion blur
+C5 Shot 6 is graded cool blue-green; shot 23 is pale and neutral; every other colour shot is golden amber
+C6 Slow motion in shots 2, 3, 7, 8, 10, 12, 13, 14, 17, 20 and 24; shot 24 is the slowest: in four seconds the bull completes half of one buck
+C7 The animals are real, with real weight; hooves sink into the dirt and throw real clods
+C8 The banners carry plain blocky lettering in white, red and black
+
+SCENE — A small-town rodeo at sunset in green hill country, cut as a fast commercial montage of twenty-four separate shots: riders, horses, bulls, ropes, the announcer, the crowd and the timekeeper, each seen once, building to one bull ride in extreme slow motion.
+
+FORMAT — Multi-shot: exactly 24 shots, 30 seconds in all, hard cuts between the shots.
+
+SHOT 1 — opening on a shot
+1.1 START  A sunset rodeo arena: a rider in a white shirt and a pale hat gallops a chestnut horse from left to right, small against full bleachers, tall trees and a green hill; the low sun blazes just right of centre.
+1.2 ACTION The horse gallops flat out, the rider low over its neck; the pan carries them into the glare of the sun, where they flare orange at the edges; a white barrel slides in at the right edge, large and soft.
+1.3 OPTICS Framing: extreme wide on a long lens: horse and rider a sixth of the frame high near the centre, dark dirt in the lower half, the crowd and the banners one blurred band behind.
+1.4 CAMERA The camera at the arena rail, side-on to the run, at waist height; pans right with the horse on a slow shutter, the dirt and the crowd smearing into horizontal streaks; it starts as the horse gallops.
+1.5 LIGHT  The sun shines straight into the lens: a wide white-gold flare, the horse rimmed in orange.
+1.6 END    Horse and rider are in mid-gallop inside the sun flare, the white barrel soft at the right edge.
+
+SHOT 2 — cut to a shot, in slow motion
+2.1 START  A dark bay horse in profile facing frame right, its head and neck filling the right half; at the left edge a cowgirl in a hat and a dark shirt leans forward, one arm stretched over the mane to the reins; the sun glows as a soft white spot behind her shoulder.
+2.2 ACTION In slow motion the horse drives one stride forward: the head dips and rises, the mane lifts in separate locks, each edged in gold; the bridle with silver conchos swings; dust specks drift across the frame.
+2.3 OPTICS Framing: a tight profile detail on a very long lens: the muzzle at the lower right, the rider's torso and studded belt at the left edge, blurred spectators and amber dust behind.
+2.4 CAMERA The camera at the arena rail, far from the horse, side-on, at shoulder height; holds still, drifting a hand's width with the stride; it starts as the horse strides.
+2.5 LIGHT  Pure backlight: horse and rider near-black, a thin gold rim on the mane, the ears and the hat brim.
+2.6 END    The horse's head is level in profile facing right, the mane still floating, the rider's arm stretched over it.
+
+SHOT 3 — cut to a shot, in slow motion
+3.1 START  Ground level in the arena: on the left the bare legs of a man in shorts, a white knee brace, white socks and running shoes, in mid-step; on the right the lowered head and one foreleg of a bull; all of it black against a wall of glowing orange-gold dust.
+3.2 ACTION In slow motion the legs take one quick step back, the shoe lifting with its laces flying; grains of dirt hang in the air; the bull's muzzle swings a hand's width toward the legs, a thread of saliva catching the light.
+3.3 OPTICS Framing: a low detail on a very long lens: the man from the hips down in the left third, the bull's muzzle hanging from the top edge in the right third, the lower fifth black ground.
+3.4 CAMERA The camera on the dirt, far from them, at ankle; sits locked at ground level, side-on to the legs; it starts as the shoe lifts.
+3.5 LIGHT  The dust is lit from behind into a bright orange-gold wall; the legs and the bull are black shapes with sharp edges.
+3.6 END    Both feet are on the ground one step back; the bull's muzzle hangs low in the right third; dirt still hangs in the glowing dust.
+
+SHOT 4 — cut to a shot
+4.1 START  The frame bursts from a dark smear into a white flash, then black-and-white: two cowboys ride side by side across open ground, seen from a horse beside them; the nearer one wears a pale vest, the farther one carries a coiled rope.
+4.2 ACTION Black-and-white, coarse grain, heavy motion blur: the two riders bounce in their saddles at a fast trot; in the last quarter the pale brim of a cowboy hat sweeps across the lens from the right and covers the whole frame.
+4.3 OPTICS Framing: waist-up on a wide lens close to the riders: the cowboy in the pale vest at the centre in profile facing right, the second rider at the right edge, a dark horse neck across the lower third.
+4.4 CAMERA The camera on horseback, an arm's length from the nearer rider, at chest height; rides beside them, shaking hard with every stride; it starts as the horses run.
+4.5 LIGHT  Black-and-white: pale shirts and hats, black horses, grey streaked ground.
+4.6 END    The pale brim and crown of a cowboy hat fill the whole frame, out of focus.
+
+SHOT 5 — cut to a shot
+5.1 START  Black-and-white, from high above at a steep angle: a small white-and-black spotted calf runs across dark arena dirt, its tail up; at the lower left corner a man in a pale shirt leans on a fence corner.
+5.2 ACTION Black-and-white, coarse grain: the calf sprints away across the dirt, legs flying; in the last instant the whole frame burns out to white.
+5.3 OPTICS Framing: a steep high angle on a long lens: the calf a tenth of the frame, just above centre, dark dirt everywhere else.
+5.4 CAMERA The camera on the platform above the chutes, two storeys over the dirt, at overhead; looks steeply down and swings a little to keep the calf near the centre; it starts as the calf runs.
+5.5 LIGHT  Black-and-white: the white calf glows against near-black dirt.
+5.6 END    The frame is almost white, the calf a pale blur in it.
+
+SHOT 6 — cut to a shot
+6.1 START  In cool blue-green daylight: a white metal announcer's booth on stilts with green trim stands against green hills; in its one open window a small figure of a man in a cowboy hat and a dark shirt; two dark fence rails cross the top and the bottom of the frame, soft and out of focus.
+6.2 ACTION The man in the window throws both arms straight up over his head and holds them there while the fast zoom carries the frame to the window.
+6.3 OPTICS Framing: a long lens across the arena: at the start the whole booth in the centre between the two soft rails; at the end the open window fills the middle and the man is seen from the waist up.
+6.4 CAMERA The camera across the arena, behind the fence, at chest height; zooms in fast in one move from the whole booth to the open window, the frame trembling at the end; it starts as the man lifts his arms.
+6.5 LIGHT  Soft flat daylight graded cool blue-green: the booth pale mint-white, the hills deep green, the window dim inside.
+6.6 END    The open window fills the middle of the frame; the man stands in it from the waist up with both arms straight up.
+
+SHOT 7 — cut to a shot, in slow motion
+7.1 START  Very close on the red-brown head of a horned steer facing the lens in the left half of the frame, pale horns spreading wide; a man's hand in a white shirt sleeve holds it by the nose from the left; a leg in blue jeans presses in beside its neck; the dark chest of a horse with a leather breast collar fills the right third.
+7.2 ACTION In slow motion the hand in the white sleeve turns the steer's nose slowly down and to the left; the head twists with it, the horns tilting, the red-brown hair rippling; dust drifts behind.
+7.3 OPTICS Framing: a tight detail on a very long lens: the horns at the top edge, the nose at the lower left third, the denim leg in the centre.
+7.4 CAMERA The camera far across the arena, level with the steer's eye, at knee height; holds almost still and sinks a hand's width with the steer's head; it starts as the hand closes on the nose.
+7.5 LIGHT  Low-key warm side light from the left on the white sleeve, the horn tips and the denim; the steer's face and the horse stay close to black.
+7.6 END    The steer's head is twisted a quarter turn down to the left, the hand still on its nose.
+
+SHOT 8 — cut to a shot, in slow motion
+8.1 START  Ground level: the front hoof of a horse in a white leg wrap digs into the arena dirt in the centre of the frame; a wave of dirt and clods stands in the air to the left of it; a boot in a stirrup at the top edge; golden dust behind.
+8.2 ACTION In slow motion the hoof slides through the dirt and stops; the wave of dirt rises, spreads and breaks into separate clods and grains that hang in the golden backlight.
+8.3 OPTICS Framing: a low detail on a very long lens: the hoof and the lower leg in the centre, the wave of dirt in the left half, the lower third black ground.
+8.4 CAMERA The camera on the dirt, far from the horse, at ankle; sits locked at ground level, side-on to the hoof; it starts as the hoof bites the dirt.
+8.5 LIGHT  Backlight through the dust: every grain has a gold edge, the hoof and the leg dark brown, the ground black.
+8.6 END    The hoof stands planted in the dirt, the cloud of clods hanging in the air to the left of it.
+
+SHOT 9 — cut to a shot
+9.1 START  Inside the dim wooden announcer's booth, seen from below: a heavy-set man in a pale straw cowboy hat, dark-rimmed glasses and a dark plaid shirt holds a chrome vintage microphone in his fist at his chin, in the middle of a long call.
+9.2 ACTION The announcer holds one long loud call into the microphone, jaw dropped wide, head pushed forward, the hat brim trembling.
+9.3 OPTICS Framing: a close low angle on a moderately wide lens: his face and hat in the centre and upper left, the chrome microphone at the lower centre, dark beams across the top.
+9.4 CAMERA The camera inside the booth, an arm's length from him, below his chin, at chest height; holds from below with a small handheld tremble; it starts as he calls.
+9.5 LIGHT  One soft window light from the right on the hat brim, the cheek and the chrome; the rest dark brown shadow.
+9.6 END    The announcer is still in the call, the microphone at his chin, head pushed forward.
+
+SHOT 10 — cut to a shot, in slow motion
+10.1 START  From low on the ground looking up: a cowboy on a standing horse, both black against the sky, swings a wide rope loop over his head; the low sun sits right behind the loop.
+10.2 ACTION In slow motion the loop makes one full slow turn over the cowboy's head; the rope bends and ripples, each strand edged in gold; the sun flares every time the rope crosses it; dust floats up past the lens.
+10.3 OPTICS Framing: a low angle on a wide lens: the rider and the horse's head in the lower left half, the rope loop a wide ring across the upper right, the sun inside the ring.
+10.4 CAMERA The camera on the dirt beside the horse's shoulder, looking up, at knee height; holds low and tilts up a hand's width with the loop; it starts as the loop comes round.
+10.5 LIGHT  The sun straight into the lens through the loop: a hard star flare, man, horse and rope pure black with gold edges.
+10.6 END    The loop hangs open and flat over the cowboy's head, the sun in its centre.
+
+SHOT 11 — cut to a shot
+11.1 START  Along the arena fence: a rider on a pale horse gallops from right to left holding a tall pole with a large red flag streaming behind; the sun is low behind them, full bleachers beyond.
+11.2 ACTION The horse gallops flat out along the fence; the red flag snaps and ripples, the sun glowing through its cloth; clods fly from the hooves.
+11.3 OPTICS Framing: wide on a long lens: horse, rider and flag a third of the frame high, the flag stretched across the upper right, the fence one blurred line along the bottom.
+11.4 CAMERA The camera at the arena rail, side-on to the run, at waist height; pans left with the horse on a slow shutter, the crowd smearing into streaks; it starts as the horse gallops.
+11.5 LIGHT  Backlight: the flag glows translucent red, horse and rider dark with orange rims.
+11.6 END    Horse and rider are in mid-gallop left of centre, the glowing red flag streaming behind them.
+
+SHOT 12 — cut to a shot, in slow motion
+12.1 START  At the arena rail among the spectators: a small boy in an oversized straw cowboy hat sits on his father's shoulders, both seen from the side as dark shapes against the low sun, the boy's hands on the top rail of the fence.
+12.2 ACTION In slow motion the boy lifts one hand off the rail and pushes the big hat up from his eyes; dust drifts through the light around his head; the father's head turns a little toward the arena.
+12.3 OPTICS Framing: chest-up on a very long lens: the boy's head and hat in the upper centre, the father's hat and shoulder below, blurred spectators and amber dust around them.
+12.4 CAMERA The camera across the arena from the rail, at shoulder height; holds still, breathing a finger's width; it starts as the boy lifts his hand.
+12.5 LIGHT  Pure backlight: a gold rim on the two hat brims, the boy's cheek and fingers; the faces in soft warm shadow.
+12.6 END    The boy holds the brim of his hat up with one hand, looking out over the rail.
+
+SHOT 13 — cut to a shot, in slow motion
+13.1 START  In the open arena: a dark bucking horse is in the air with all four hooves off the dirt, back arched, head down between its forelegs; its rider leans far back in the saddle, one hand on the rein, the free arm high, his hat leaving his head; the sun is low right behind them.
+13.2 ACTION In slow motion the horse hangs at the top of its jump and kicks both hind legs out behind; the rider's body whips back, the fringe of his chaps opening; his hat lifts off and turns slowly in the air above him; clods of dirt float under the hooves.
+13.3 OPTICS Framing: wide on a very long lens: horse and rider in the centre, half the frame high, a band of glowing dust under the hooves, blurred bleachers behind.
+13.4 CAMERA The camera far across the arena, at the rail, at chest height; holds rock-steady and tilts up a hand's width with the jump; it starts as the horse leaves the ground.
+13.5 LIGHT  The sun right behind the horse: horse and rider one black shape with a burning gold outline, the dust under them bright amber.
+13.6 END    The horse is at full stretch in the air, hind legs kicked out; the rider leans back with the free arm high; the hat floats above them.
+
+SHOT 14 — cut to a shot, in slow motion
+14.1 START  Ground level in the arena: a pale felt cowboy hat falls crown down toward the dirt in the centre of the frame, a hand's width above it; far behind it the dark blurred legs of a bucking horse move away through golden dust.
+14.2 ACTION In slow motion the hat hits the dirt, bounces once and settles on its brim; a ring of dust rolls out from under it and rises into the backlight.
+14.3 OPTICS Framing: a low detail on a very long lens: the hat in the centre, a third of the frame wide, the lower third black ground.
+14.4 CAMERA The camera on the dirt, far from the hat, at ankle; sits locked at ground level; it starts as the hat lands.
+14.5 LIGHT  Backlight: a gold edge along the brim, the dust ring glowing, the ground black.
+14.6 END    The hat rests on its brim in the dirt, a low glowing cloud of dust around it.
+
+SHOT 15 — cut to a shot
+15.1 START  A white flash, then black-and-white: a taut rope runs from the lower left corner across the frame to the saddle horn of a galloping horse; its rider leans back against the pull; a second rider gallops beside him.
+15.2 ACTION Black-and-white, coarse grain, heavy motion blur: the rope snaps tight and quivers; the rider's gloved hand takes two fast turns of it around the saddle horn; the horse sits back on its haunches.
+15.3 OPTICS Framing: waist-up on a wide lens close to the horses: the rope a hard diagonal line, the nearer rider at the right, streaked ground behind.
+15.4 CAMERA The camera on horseback, two arm's lengths from the nearer rider, at chest height; runs beside the horses, shaking hard; it starts as the rope snaps tight.
+15.5 LIGHT  Black-and-white: the rope a white line, dark horses, grey streaked ground.
+15.6 END    The rope is tight around the saddle horn, the horse braking low on its haunches.
+
+SHOT 16 — cut to a shot
+16.1 START  Black-and-white: a bleacher packed with spectators in cowboy hats, seen from the arena, most of them half out of their seats.
+16.2 ACTION Black-and-white, coarse grain: the whole bleacher jumps to its feet at once, arms and hats thrown up, while the fast zoom drives into the middle of the crowd.
+16.3 OPTICS Framing: a long lens across the arena: at the start six rows of the bleacher; at the end three faces and their raised hats fill the frame.
+16.4 CAMERA The camera across the arena, at the rail, at chest height; zooms in fast in one move from the whole bleacher to three spectators in its middle; it starts as the crowd rises.
+16.5 LIGHT  Black-and-white: white hats and shirts against dark faces and a dark stand.
+16.6 END    Three spectators stand with their hats held high over their heads, filling the frame.
+
+SHOT 17 — cut to a shot, in slow motion
+17.1 START  Very close on a rider's boot heel at the shoulder of a moving horse: a worn brown leather boot, a steel spur with a small toothed wheel, a leather strap; the horse's dark hide ripples beside it; golden dust behind.
+17.2 ACTION In slow motion the boot swings forward along the horse's shoulder; the spur wheel spins, each tooth flashing gold in turn; the fringe of the chaps sweeps over the boot; hairs and dust lift off the hide.
+17.3 OPTICS Framing: a tight detail on a very long lens: the spur wheel in the centre, the boot from the left edge, the horse's shoulder filling the right half.
+17.4 CAMERA The camera far across the arena, level with the stirrup, at knee height; holds almost still and rises a finger's width with the boot; it starts as the boot swings.
+17.5 LIGHT  Backlight: sparks of gold on the turning spur, the leather dark brown, the hide close to black.
+17.6 END    The boot is stretched forward along the horse's shoulder, the spur wheel still turning.
+
+SHOT 18 — cut to a shot
+18.1 START  At the arena fence: a man in a red jersey and black shorts is in mid-jump with both hands on the top rail and both feet off the ground; a dark bull charges the fence one body-length behind him, head down; dust flies.
+18.2 ACTION The man swings both legs over the top rail and drops down outside the fence; the bull's horn strikes the rail where his legs were and the whole fence shudders; dust bursts over both of them.
+18.3 OPTICS Framing: full-body on a wide lens close to the fence: the man in the centre above the rail, the bull filling the left third, the fence across the lower half.
+18.4 CAMERA The camera outside the fence, two steps from the rail, at chest height; shakes hard, handheld, and jerks up with the jump; it starts as the man leaves the ground.
+18.5 LIGHT  Warm low side light from the right: the red jersey bright, the bull a dark mass in the dust.
+18.6 END    The man lands in a crouch outside the fence; the bull stands at the rail with its head turned aside.
+
+SHOT 19 — cut to a shot
+19.1 START  Macro, inside the bucking chute: a hand in a worn tan leather glove lies palm up in the braided handle of a flat rope stretched across the cream hide of a bull's back; the other hand holds the loose tail of the rope above it.
+19.2 ACTION The free hand lays the rope tail across the gloved palm and wraps it once around the hand; the gloved fingers close over it and the free fist pounds the closed hand twice; rosin dust jumps from the leather at each blow.
+19.3 OPTICS A hand's width from the gloved hand on the rope: its texture huge, the zone in focus as thin as a fingernail; framing: the gloved hand and the braided rope fill the frame, the cream hide below, a dark steel bar across the top edge.
+19.4 CAMERA The camera inside the chute, over the bull's back, at chest height; holds a hand's width away and jolts a little with each blow; it starts as the rope comes across the palm.
+19.5 LIGHT  One hard shaft of low gold sunlight between the chute bars on the glove and the rope; the rest deep shadow.
+19.6 END    The gloved hand is a tight fist locked in the rope handle on the bull's back.
+
+SHOT 20 — cut to a shot, in slow motion
+20.1 START  Inside the bucking chute, close on a bull rider in a black helmet with a steel face cage and a dark vest, seen in three-quarter profile facing frame left, his head bowed toward the bull under him; dust hangs in the shafts of sunlight between the bars.
+20.2 ACTION In slow motion the rider lifts his head and looks out through the cage toward the arena; his free hand comes up to the top rail; he gives one short hard nod; the dust around the helmet swirls.
+20.3 OPTICS Framing: head and shoulders on a long lens through the bars: his helmet in the right half, a dark steel bar soft at the left edge, glowing dust behind.
+20.4 CAMERA The camera outside the chute, at the gate, at shoulder height; pushes in a hand's width, slow and steady; it starts as he lifts his head.
+20.5 LIGHT  Backlight through the bars: a gold rim along the helmet and the shoulder, stripes of light across the face cage, the eyes in shadow.
+20.6 END    The rider's head is up, facing the arena, at the end of the nod, his free hand on the top rail.
+
+SHOT 21 — cut to a shot
+21.1 START  Extremely close through the green steel bars of the chute: the curly white face and one dark wet eye of a bull, lit from behind.
+21.2 ACTION The bull's eye rolls toward the lens and the head shifts a finger's width behind the bars.
+21.3 OPTICS A hand's width from the eye of the bull: its texture huge, the zone in focus as thin as a fingernail; framing: the white curly forehead in the upper half, the dark eye at the lower left, a green bar across the bottom edge.
+21.4 CAMERA The camera against the chute gate, level with the bull's eye, at chest height; holds with a small tremble; it starts as the eye turns.
+21.5 LIGHT  Bright daylight behind the bars, the white curls glowing at their edges, the eye dark and wet.
+21.6 END    The bull's eye looks straight out between the bars.
+
+SHOT 22 — cut to a shot
+22.1 START  From behind the chute, over its green top rail: the gate is swinging open and a brown bull lunges out into the arena with the helmeted rider on its back, seen from behind; at the left edge a man in a plaid shirt pulls the gate; beyond them full bleachers under a yellow evening sky.
+22.2 ACTION The bull explodes out of the chute to the right and away from the lens, twisting; the rider whips back, then forward, his free arm flung out; dust bursts from under the bull.
+22.3 OPTICS Framing: a very wide lens at the rail: the green rail across the lower frame, the rider's back in the centre, the arena and the yellow sky in the upper half.
+22.4 CAMERA The camera behind the chute, at the top rail, at shoulder height; shakes hard, handheld, and swings right with the bull; it starts as the gate swings open.
+22.5 LIGHT  The yellow evening sky ahead, the men and the bull in warm shadow.
+22.6 END    The bull is one length out in the arena, the rider on its back with his free arm out, the gate wide open.
+
+SHOT 23 — cut to a shot
+23.1 START  Macro: a woman's hand with pale polished nails holds a yellow digital stopwatch on a black cord, the dark display toward the lens; behind it a pale desk, out of focus.
+23.2 ACTION The thumb presses the top button and the whole hand dips with the press; the cord swings.
+23.3 OPTICS A hand's width from the yellow stopwatch: its texture huge, the zone in focus as thin as a fingernail; framing: the hand and the stopwatch fill the centre, the forearm from the left edge, the cord hanging to the bottom edge.
+23.4 CAMERA The camera a little above the stopwatch, at chest height; holds still; it starts as the thumb presses.
+23.5 LIGHT  Soft pale daylight, neutral with a faint green cast; the yellow case the only strong colour.
+23.6 END    The hand grips the stopwatch, the thumb down on the button.
+
+SHOT 24 — cut to a shot, in slow motion
+24.1 START  In front of the dark steel bucking chutes: a cream-coloured bull is in the middle of a buck, front hooves on the dirt, hind legs kicked high behind it; on its back a rider in a helmet, a dark shirt and fringed chaps, one hand in the rope, the free arm straight up; two steps to the right a man in a red jersey and black shorts stands facing them; behind them cowboys in white hats lean on the platform rail under a white metal building.
+24.2 ACTION In extreme slow motion the bull's hind legs climb to the top of the kick and its body twists a little toward the lens; the rider bends back against it, the fringe of the chaps opening strand by strand, the free arm sweeping slowly back over his head; dust rolls out from under the front hooves; the man in the red jersey takes half a step; the cowboys on the platform lean forward.
+24.3 OPTICS Framing: full-body on a very long lens: bull and rider just left of centre, half the frame high; the man in the red jersey in the right third; the dark gates and the row of white hats in the upper half; a white banner at the lower left; dust along the bottom.
+24.4 CAMERA The camera across the arena from the chutes, at the rail, at chest height; holds rock-steady and creeps in a hand's width over the whole shot; it starts as the hind legs rise.
+24.5 LIGHT  The low sun from the left edge rims the bull's cream hide, the rider's arm and the fringe in gold; the chutes, the men behind and the ground stay in deep warm shadow; the dust at the hooves glows.
+24.6 END    The cream bull hangs at the top of its buck, hind legs high, twisted a little toward the lens; the rider sits upright on its back with the free arm in the air; the man in the red jersey stands two steps to the right; golden dust around the hooves.
+
+STYLE — The style of the whole clip.
+S1 Sport. Live-action sports commercial photography on long lenses into the low sun: golden amber backlight, people and animals as near-black shapes with a thin glowing rim, crushed black shadows, dust glowing in the backlight, shallow depth of field, fine film grain; real horsehide, leather, denim and arena dirt. The one light of the golden shots is the low evening sun a hand above the green hills, behind the action.
+S2 Camera style: Every shot is a separate set-up in a separate part of the rodeo ground, and every cut is a hard cut. The long-lens shots are held rock-steady from far across the arena. Shots 1 and 11 pan with a galloping horse on a slow shutter. Shots 4, 5, 15, 18 and 22 are handheld and shake. Shots 6 and 16 are one fast zoom in. Shots 2, 3, 7, 8, 10, 12, 13, 14, 17, 20 and 24 run in slow motion; every other shot runs at real speed.
+S4 Colour and light 70/20/10: 70% the golden amber of the backlit dust and the low sun, 20% the near-black of the silhouettes and the shadows, 10% the white of barrels, banners and the booth, the blue of denim, the red of one jersey and one flag, the yellow of the stopwatch.
+S5 Dust and clods of dirt: only from hooves, boots and a falling hat striking the dry arena dirt. A light breeze moves through the place the whole time: it lifts loose strands of hair and the edges of clothing, stirs whatever hangs loose, and keeps moving to the last frame.
+S6 Shared, unspoken: nobody plays to the camera: every person is busy with one thing: the animal, the rope, the gate, the microphone, the clock.
+
+LOCATION — Landmarks: an oval arena of pale brown dirt inside a pipe fence; white and red sponsor banners along the fence; bleachers full of spectators; white barrels in the dirt; a row of dark steel bucking chutes with a platform above them and a white metal building behind; a white metal announcer's booth on stilts with green trim; tall leafy trees and a long green hill behind everything. The world here keeps moving the whole time, in every shot, behind and around the people: on the bleachers and on the platform above the chutes, spectators in cowboy hats sit and lean on the rails, all the time; low over the dirt, fine dust drifts across the arena and glows in the backlight, all the time. In close shots this life goes on behind the faces, soft and still moving.
+
+AUDIO — Sound only: the roar and whistles of a rodeo crowd, low under the music; hooves pounding dirt; the clang of a steel gate; an announcer's raised voice through a loudspeaker, the words lost in the noise; one electronic beep of a stopwatch. Music: a hard instrumental trap beat at about 145 beats per minute with a deep booming bass under the whole clip, the cuts falling near the beats; it drops low under the final bull ride.
+
+CONSTRAINTS
+X1 No subtitles.
+X2 Every step lands with real weight: the heel strikes, the weight rolls over the foot, the hips shift, the toe pushes off; a run keeps real ground contact, the knees lift and the arms swing against the legs.

@@ -1,0 +1,108 @@
+AUDIO RULE: NO MUSIC at any point — no score, no songs. No speech, no narration. Only the sound effects listed in AUDIO.
+
+RULE #1 — THE LOOK. Hand-drawn 2D animation cel frames, not illustration: a modern city at night, characters drawn with very few lines, a thin loose expressive outline, flat single-tone colour fills, no shading on faces or clothes, a deliberately flat picture plane, exaggerated readable poses. People are slim and angular in plain flat clothing. Creatures are bulky, rounded, soft and heavy — eerie, never funny. A restrained dark palette of six flat colours and one acid accent, hot pink #ff2e88, used ONLY for the puppy's collar. Every liquid is flat, thick, opaque black. Violence is drawn graphically: a held wind-up pose, one smear frame, then flat shapes that part cleanly along the line of the blade and bursts of flat black — silhouettes and splashes, never anatomy, never insides, never red. Walls, buildings and structures fill every frame; open sky is never more than a third of the picture; the figures are large in the frame.
+
+RULE #2 — ONE NIGHT, ONE CHAIN OF EVENTS. She cuts her way through the creatures of the night city with a tiny puppy inside her coat — and in the end it is the puppy that saves her. Every shot starts where the previous one ended. Her coat starts clean off-white and the black stays on it: both sleeves black after SHOT 4, four slashes across the back after SHOT 5; the patch over her chest, where the puppy is, stays clean to the end. She never smiles; nobody licks, strokes or cuddles. Exactly two hits (SHOT 1 and SHOT 13) are marked by one pure black frame then one pure white frame. No text, letters or logos anywhere.
+
+FORMAT MODE: 40 seconds, 16:9, 16 shots, hard cuts, hand-drawn 2D cel animation on twos and threes: poses are held, moves are sudden.
+
+SCENE CONTEXT:
+Place: a city at night after rain — an alley, the ramp and one level of a multi-storey car park, its open roof under a tall blank billboard on steel legs. Flat dark buildings with small off-white squares of windows, sagging wires, puddles as flat shapes.
+Palette: deep navy #0d1326 (sky), dark teal #17424a (buildings), cold grey #7d8794 (concrete), off-white #ece8df (her coat, faces, windows, the blade, the billboard, teeth), dull grey-violet #5b5470 (creatures), black (hair, outlines, boots, the puppy, all liquid).
+SHE — a slim adult woman with a short black bob, a long off-white raincoat buttoned to the neck, black boots; a face of very few lines — two short brows, small dark eyes, a short hard mouth. She carries a long straight single-edged blade.
+THE PUPPY — a tiny black puppy, a round ball of fur that fits in two hands, two small white eyes, a hot-pink collar far too big for it.
+THE CREATURES — bulky rounded soft bodies of dull grey-violet, a head taller than her, on short legs, each with one disturbing feature: a second mouth across the belly; a neck twice too long; a blank head with two empty round white eyes; fingers twice too long.
+THE COLOSSAL CREATURE — colossal, as high as a car-park level: a soft grey-violet mass like dough, a small blank head with two empty round white eyes, arms far too long, a mouth as wide as its body lined with flat square off-white teeth. It never smiles and makes no sound but breathing. A blade passes through it and the cut closes again.
+THE ENLARGED PUPPY — what the puppy becomes for a few seconds: the same round black shape grown taller than the billboard, two white eyes, white teeth, the pink collar stretched tight round its neck.
+
+LIGHTING: no light effects, no glow, no gradients. Night is the flat dark colours themselves; a lit place is a flat grey or off-white patch with a hard edge. In the last shot the sky becomes flat cold grey with one thin pale-orange line on the horizon.
+
+AUDIO: rain dripping, a far traffic hum, a thin whimper, her quick breathing, boots on wet concrete, the blade whistling, heavy wet splashes, soft bodies thudding, cloth tearing, the slow heavy breathing of something huge, concrete groaning, steel bending under strain, a blade ringing into a board, one small bark, a growl that drops lower and lower, one long tearing rip, a great gulp, one second of total silence, wind at dawn, a door closing.
+
+SHOT 1 (0.0–2.0s)
+Camera: locked, low at ground level, tilted horizon.
+Composition: a narrow alley; in the foreground a wet cardboard box with THE PUPPY in it, shaking; above it, filling the top of the frame, the belly of a CREATURE: its second mouth, lined with flat square teeth, closing down over the box.
+Action: SHE appears behind it, blade drawn back — pose held 4 frames; one smear frame; one pure black frame, one pure white frame. The creature stops; its upper half slides off the lower along a clean diagonal. A fan of thick black sprays over the walls. The box is untouched.
+
+SHOT 2 (2.0–4.5s)
+Camera: locked, medium, level.
+Composition: SHE on one knee by the box, large in the frame, the blade in her right hand; the two halves of the creature sagging like emptied sacks behind her.
+Action: she lifts THE PUPPY out by the scruff of its neck with her left hand and holds it up in front of her face: a black ball with a pink collar far too big for it. Her face does not change. She puts it inside her coat and buttons the coat over it.
+
+SHOT 3 (4.5–7.0s)
+Camera: behind her, low, travelling forward at her speed.
+Composition: the alley running toward the ramp of the car park; SHE from behind, large in the frame, walking fast, one hand on the bulge in her coat; in the dark ahead pairs of empty round white eyes opening one after another.
+Action: the long-necked CREATURE swings its head down at her from above. She does not slow: one upward stroke — one smear frame — and the head with half the neck comes away and drops behind her. Black falls like rain.
+
+SHOT 4 (7.0–9.5s)
+Camera: side-on wide, travelling with her; hand-drawn wide-angle distortion.
+Composition: the car-park ramp; SHE running up it to the left; the blank-headed CREATURE coming down at her, arms wide.
+Action: she runs two steps up the side wall and brings the blade straight down through it from the top of its head. She lands behind it. One held beat: the two halves fall apart to left and right. Black arcs out in a wide fan; both her sleeves turn black.
+
+SHOT 5 (9.5–12.0s)
+Camera: locked, low angle, medium.
+Composition: one level of the car park; SHE in the centre beside a concrete pillar; from behind the pillar the long fingers of a CREATURE closing on her back.
+Action: the fingers rake down her back — four slashes open in the coat. She turns with the stroke: the hand comes away as one flat piece and lies on the concrete, fingers still curling. The creature sags and falls. She presses her free hand to her chest: the bulge is still there.
+
+SHOT 6 (12.0–14.0s)
+Camera: locked close-up, looking down over her face into the coat.
+Composition: her face above; below it the opened collar of the coat; inside, against her chest, THE PUPPY — a black ball, two small white eyes, the pink collar; the patch of coat round it clean off-white.
+Action: it shakes. She looks at it for one second — the hard face does not change — and closes the coat.
+
+SHOT 7 (14.0–16.5s)
+Camera: locked, wide, level.
+Composition: the far end of the level — a dead end; between the pillars THE COLOSSAL CREATURE fills it from floor to ceiling; SHE small at left, blade low.
+Action: it breathes. It unfolds two arms far too long and lays its hands on the floor; the concrete sags. It begins to pull itself toward her.
+
+SHOT 8 (16.5–19.0s)
+Camera: locked, medium, low angle.
+Composition: SHE in front of the grey-violet wall of its body.
+Action: she cuts: a long diagonal opens in it — and closes again like dough. She cuts again, level: it closes. A hand as big as a car sweeps at her; she rolls under it and runs for the stairway.
+
+SHOT 9 (19.0–22.0s)
+Camera: locked, wide, level.
+Composition: the open roof; the tall blank billboard on its steel legs at left; SHE running in from the right; dark buildings behind.
+Action: she kneels at a leg of the billboard, takes THE PUPPY out of her coat by the scruff and sets it down behind the leg. She stands and turns. Behind her THE COLOSSAL CREATURE rises over the roof edge, higher than the billboard.
+
+SHOT 10 (22.0–25.5s)
+Camera: locked, wide, low, hand-drawn wide-angle distortion.
+Composition: SHE in the centre, running at it; THE COLOSSAL CREATURE over her; the billboard at left.
+Action: she leaps and cuts across its blank head: the cut closes. Its arm swats her out of the air: she is thrown through a leg of the billboard — the steel buckles, the board tilts — and the blade flies from her hand, turns over and sticks high up in the board, out of reach. She lies on the concrete.
+
+SHOT 11 (25.5–28.0s)
+Camera: locked, low close-up at ground level.
+Composition: SHE on her back, pinned under one huge grey-violet palm; above her the mouth of THE COLOSSAL CREATURE opening, flat square teeth filling the top of the frame; between her face and the teeth, small in the centre, THE PUPPY, seen from behind, legs apart, fur on end.
+Action: it has walked out from behind the billboard leg. It does not run. The mouth comes down.
+
+SHOT 12 (28.0–31.0s)
+Camera: locked, side-on wide.
+Composition: the roof in black silhouette against the navy sky: the mass of THE COLOSSAL CREATURE at right, bent over her; THE PUPPY, a dot, at left.
+Action: one small bark. Then the dot unfolds: the black shape swells, rises and goes on rising — past her, past THE COLOSSAL CREATURE, past the billboard — into THE ENLARGED PUPPY, the pink collar stretched tight round its neck. THE COLOSSAL CREATURE lifts its blank head and looks up.
+
+SHOT 13 (31.0–33.5s)
+Camera: locked, wide, low angle.
+Composition: THE ENLARGED PUPPY over THE COLOSSAL CREATURE, both huge against the dark buildings.
+Action: its jaws close on the grey-violet mass — one pure black frame, one pure white frame — and tear it in two along a ragged line. This cut does not close. A flood of thick black pours over the roof. THE ENLARGED PUPPY throws back its head and swallows both halves.
+
+SHOT 14 (33.5–35.5s)
+Camera: locked, medium, level.
+Composition: THE ENLARGED PUPPY sitting in a wide black puddle in the middle of the roof, the tilted billboard behind it.
+Action: it sinks and shrinks — smaller, smaller — until a tiny black puppy sits alone in the puddle, the pink collar loose round its neck again. One second of total silence.
+
+SHOT 15 (35.5–38.0s)
+Camera: locked, medium, level.
+Composition: SHE on one knee in front of THE PUPPY; her coat black on the sleeves, four slashes across the back, the chest patch clean.
+Action: she stares at it for one second. Then she lifts it by the scruff with her left hand — exactly as in SHOT 2 — puts it inside her coat and buttons the coat over it.
+
+SHOT 16 (38.0–40.0s)
+Camera: locked, wide, level.
+Composition: dawn on the roof: flat cold grey sky, one thin pale-orange line on the horizon; the tilted billboard with the blade stuck high in it; SHE, small, walking away toward the stairway door; dark buildings round the roof.
+Action: in the windows of the buildings pairs of round white eyes open, watch her and close again. She does not look round. The door shuts behind her. Hold.
+
+PHYSICS: creatures are soft and heavy like full sacks: a cut parts them cleanly, the pieces slide, drop with a wet thud and sag. THE COLOSSAL CREATURE is dough: a blade passes through it and the cut closes; only tearing ends it. Black liquid moves as flat graphic shapes — fans, arcs, drops, a flood — thick and opaque, never shiny. She is light and fast: every stroke is a held wind-up, one smear frame, a held result.
+
+STYLE: hand-drawn 2D animation cel frame, not an illustration: very few lines, a thin loose outline that wobbles slightly, flat single-tone fills, a flat picture plane, a slim angular human against bulky rounded creatures, stretched smear frames on the strokes. Cold and restrained: a hard face, no gestures of comfort. Level calm framing in the quiet shots; distorted hand-drawn wide angle only in SHOTS 4 and 10. No gradients, no bloom, no lens flare, no glossy highlights, no 3D render, no realistic anatomy, no photorealistic skin, no paper texture.
+
+QUALITY: clean flat colour, stable designs from shot to shot; the black on her coat only grows and the chest patch stays clean; the pink collar is the only saturated colour in the film; correct hands and fingers; no morphing except the puppy growing in SHOT 12 and shrinking in SHOT 14.
+
+POSITIVE CONSTRAINTS: six flat colours, hot pink only on the puppy's collar, one pale-orange line only in the last shot. All liquid is black. Walls and buildings fill every frame; the figures are large. Three creatures are cut in SHOTS 3–5. THE COLOSSAL CREATURE cannot be cut; THE ENLARGED PUPPY tears it in two in SHOT 13. The puppy is inside her coat from SHOT 2 to SHOT 9 and again from SHOT 15. The blade sticks in the billboard in SHOT 10 and stays there. The film ends on her walking away at dawn with the puppy in her coat.

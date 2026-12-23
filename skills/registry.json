@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "description": "AI Filmmaking Researcher 技能台账：主技能位于 .agents/skills/（项目级自动加载），产出技能位于 skills/<name>/（一级标准分发目录）。",
+  "skills": [
+    {
+      "name": "ai-filmmaking-researcher",
+      "role": "core",
+      "status": "active",
+      "version": "2.0.0",
+      "path": ".agents/skills/ai-filmmaking-researcher",
+      "purpose": "项目主技能（研究引擎）：打开本仓库时由通用 Agent 自动加载，驱动采集、版本归档、中文研读、周报汇总，并将成熟方法蒸馏为 skills/ 下的产出技能。"
+    },
+    {
+      "name": "kling-4-5-animation-studio",
+      "role": "distilled",
+      "status": "released",
+      "version": "1.0.0",
+      "path": "skills/kling-4-5-animation-studio",
+      "target_models": [
+        "kling_4_5_preview"
+      ],
+      "purpose": "产出技能：面向 Kling 4.5 的 15–45 秒动画短片导演与提示词诊断（四赛道、硬切/一镜到底/连续动作、首尾帧与空间路标板）。",
+      "provenance": [
+        "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-for-animation",
+        "https://higgsfield.ai/@cicino1919/blogs/how-to-make-any-animation-with-higgsfield-kling-4-5",
+        "research/methods.md"
+      ]
+    }
+  ]
+}

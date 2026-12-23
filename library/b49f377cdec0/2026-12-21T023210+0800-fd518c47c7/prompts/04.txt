@@ -1,0 +1,1 @@
+Use the approved image to plan separate pieces for one row of seats, stairs, a rail, one glass dugout, a box, a floodlight and a strip of fictional ads. Show dimensions and any generation costs first. Assemble one test section in Unreal. Inspect it from the tunnel and the broadcast camera. Once I approve it, repeat the section around the pitch using instances where practical.

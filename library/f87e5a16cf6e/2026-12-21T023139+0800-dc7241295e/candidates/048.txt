@@ -1,0 +1,8 @@
+Open the attached ZIP in a fresh folder. Check the
+source and run render.py with Python 3. Give me
+both playable MP4s. Keep the camera, timing and
+park identical. In the second take, let the disc
+fly 50 pixels lower halfway through, with the same
+start and finish. Check both clips are silent, 15
+seconds at 24 fps. If a tool is missing, tell me
+which one. No paid generation.

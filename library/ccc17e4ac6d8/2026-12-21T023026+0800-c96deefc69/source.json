@@ -1,0 +1,163 @@
+{
+  "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+  "title": "Free Higgsfield Skills for Live Workshop Practice",
+  "blocks": [
+    {
+      "k": "H2",
+      "t": "In the live Higgsfield AI Film Workshop, Adil generates a film scene on air. We packed the prompt library he uses into six free skills, so you can practice along.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "How it works: describe your scene to Claude in plain words. The skill writes the plan or the prompt. ",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "JOIN THE LIVE WORKSHOP\nSign up",
+      "links": [
+        "https://www.youtube.com/live/38f14vHSCFo"
+      ],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Step 1. Install the skills in Claude",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "OL",
+      "t": "- Download the six files below.\n- In Claude, open Plugins → Skills, click Add and upload the files. You can add several at once.\n- Start a new chat and ask in plain words.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "MEDIA",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/613e776d-1058-4af1-9eec-e4c3f9d7b16e.png",
+          "alt": "claude-skill-step-1.png"
+        },
+        {
+          "type": "IMG",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/51a8f744-4ee1-4664-a477-9c497c36045d.png",
+          "alt": "claude-skill-step-2.png"
+        },
+        {
+          "type": "IMG",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/ad7bf652-4172-431f-819a-23a71d432b3a.png",
+          "alt": "claude-skill-step-3.png"
+        },
+        {
+          "type": "IMG",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/ac77edca-6861-4550-a0f8-aa269cb0b883.png",
+          "alt": "claude-skill-step-4.png"
+        }
+      ]
+    },
+    {
+      "k": "DIV",
+      "t": "higgsfield-film-scene-plan.skill\nSKIL",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "higgsfield-film-asset-prompts.skill\nSKIL",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "higgsfield-seedance-shot-prompt.skill\nSKIL",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "higgsfield-film-take-check.skill\nSKIL",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "higgsfield-previz-to-film.skill\nSKIL",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "higgsfield-creature-sculpt.skill\nSKIL",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Step 2. What each skill does",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "For the live build, in this order",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "ASIDE",
+      "t": "1. Higgsfield Film Scene Plan\n\nTurns a one-line idea into a plan for one scene: the beat, a floor plan, a 3-shot list and the assets to make.\n\nSay: \"Plan my scene: a night courier walks into an empty diner.\"",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "ASIDE",
+      "t": "2. Higgsfield Film Asset Prompts\n\nWrites the image prompts for your location, character sheet and props.\n\nSay: \"Write the asset prompts for this plan.\"",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "ASIDE",
+      "t": "3. Higgsfield Seedance Shot Prompt\n\nWrites one finished Seedance 2.5 prompt with timings, camera, light and sound.\n\nSay: \"Seedance 2.5, 30 seconds, 3 shots. She comes in out of the rain and says one line.\"",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "ASIDE",
+      "t": "4. Higgsfield Film Take Check\n\nFinds why a take came out wrong and gives the exact lines to rewrite.\n\nSay: \"This take came out wrong: she looks into the camera.\"",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Extras for later",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Higgsfield Previz to Film. Turns your own reference video into a grey previz, then renders the finished shot from it.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Higgsfield Creature Sculpt. Designs detailed, photoreal fantasy creatures, mechs and hero props in stages: grey sculpt, real materials, studio photo.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "JOIN THE LIVE WORKSHOP\nSign up",
+      "links": [
+        "https://www.youtube.com/live/38f14vHSCFo"
+      ],
+      "media": []
+    }
+  ]
+}

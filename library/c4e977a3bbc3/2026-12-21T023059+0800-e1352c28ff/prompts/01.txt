@@ -1,0 +1,31 @@
+STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look, drawn exactly like the reference character sheet. Loose expressive sakuga in the action beats: smear frames, rubbery limbs, hair moving as one big mass, hands ballooning toward the lens in extreme foreshortening. Clean, steady and on-model whenever the HOST speaks to camera, with clear lip-sync. Handheld wide-angle camera, 2-frame motion-blur whips between shots. Every location is lit by one strong light behind the HOST, giving him a soft rim light. 16:9. No subtitles, no logos, and no text anywhere except the phone screen in Shot 3.
+>
+HOST (the character in the reference image): a man about 30, short ash-brown hair with a soft messy fringe, light stubble, blue-grey eyes, a friendly face. A black bomber jacket over a white T-shirt, dark navy jeans, white high-top sneakers, orange headphones around his neck. The orange headphones are visible in every shot. He talks straight to the camera like a confident, playful video host. His voice: a warm, energetic man's voice in clear English, the same voice in every shot.
+>
+A multi-shot sequence, 12 shots, hard cuts. Every line he says is shown on screen at the same moment.
+>
+Shot 1 (0-3s): Night, a neon city rooftop in the rain. Low handheld camera. The HOST drops into frame from above, lands in a crouch and skids across the wet roof in a spray of water, jacket flaring. He rises into a close-up on the right third, grins at the lens and says: "Everything you're about to see..."
+>
+Shot 2 (3-5s): Whip pan to an extreme close-up of his face, rain on his cheek, eyes sharp. He says: "...was made with one AI model."
+>
+Shot 3 (5-9s): Day, an empty school classroom with bright overexposed windows. Medium shot. The HOST sits backwards on a chair on the left third and holds a smartphone up toward the lens, its screen facing the camera and filling the right third of the frame. The screen is black and shows only the words "Kling 4.5" in big, bold, bright neon-yellow letters, glowing, sharp and perfectly readable, with nothing else on the screen. He says to camera: "Kling four-point-five just landed on Higgsfield, and it was built for anime."
+>
+Shot 4 (9-12s): Same classroom, low wide fisheye. A faceless black shadow fighter charges in from screen right. The HOST blocks a punch, ducks a kick in a smear frame and lands a counter, his fist ballooning toward the lens, desks skidding away. Mid-fight he says: "Fight scenes." Impact frame: white screen with two black silhouettes.
+>
+Shot 5 (12-15s): Same classroom, low angle. Behind the HOST the shadow fighter swells, cracks and transforms into a towering beast of black smoke with glowing white eyes, its head scraping the ceiling. The HOST glances up at it over his shoulder, unbothered, and says: "Transformations."
+>
+Shot 6 (15-18s): Day, a busy city street. The HOST walks straight toward the camera. Every second the world behind him switches style: a black-and-white ink manga page with grey screentone, then a 1930s rubber hose cartoon, then 8-bit pixel art, then back to anime. The HOST never changes. He raises one eyebrow and says: "Styles that switch mid-shot."
+>
+Shot 7 (18-21s): Dusk, a quiet train platform in soft rain. Steady close-up. The HOST's face goes calm and warm, his eyes soften, a small honest smile, and he says softly: "Characters that can actually act."
+>
+Shot 8 (21-24.5s): A giant sunlit animator's desk seen from above. The HOST is tiny, standing on a drawing among pencils as tall as he is, next to a huge stopwatch. He slaps the stopwatch button and it starts ticking. He says: "Up to forty-five seconds in a single generation, with sound."
+>
+Shot 9 (24.5-28.5s): Sunset, on the roof of a speeding train through a mountain pass. Wind blasts his hair and jacket as one mass; he ducks as a tunnel mouth rushes past behind him and shouts over the wind: "I'll show you my whole workflow: what works, and what breaks."
+>
+Shot 10 (28.5-31.5s): Back on the neon rooftop at night, the rain has stopped and the city glows. Medium close-up. The HOST points straight at the lens, his hand ballooning in foreshortening, and says: "The link is in the description."
+>
+Shot 11 (31.5-33.5s): Wide from behind the HOST at the rooftop edge, the whole neon skyline in front of him. He looks back over his shoulder at the camera and says: "Let's go."
+>
+Shot 12 (33.5-35s): He leaps off the edge toward the skyline; the camera dives after him, city lights streaking past in 2-frame motion blur. Cut to black on a final whoosh.
+>
+SOUND: no music. The HOST's voice is close, clear and in lip-sync in every speaking shot, and it is always the loudest sound. Only sound effects underneath: short whooshes on the whip pans, rain on the rooftop, a soft phone chime when the screen appears, punches and a heavy impact boom in the fight, a deep rumbling growl from the smoke beast, city traffic on the street, wind on the train, a stopwatch click. No subtitles.

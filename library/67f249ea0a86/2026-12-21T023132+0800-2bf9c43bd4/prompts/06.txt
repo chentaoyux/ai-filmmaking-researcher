@@ -1,0 +1,1 @@
+Read the plan and inspect the approved map. Block out Room 1 near the origin in Roblox Studio using simple gray parts. Add a temporary test spawn and center the exit in the far wall. Keep a clear path through the room. Let me walk it before you decorate. Make a list of reusable pieces we’ll need from the reference and save it as room1_kit_list.md. Don’t generate assets yet.

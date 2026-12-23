@@ -1,0 +1,5 @@
+Use the Higgsfield MCP to generate a web design for a marketing agency called MANIA. 
+
+The hero is a looping video of a giant monster fighting a robot in New York. It's sticky, and the first parts of the content scroll on top of it with a scrim. The content is about helping brands stand out and grab attention.
+
+Then it goes into normal website sections about brands, creators and what we do, then a cool footer area with some subtle image parallax. Nano Banana 3 for images. We can focus on video later.

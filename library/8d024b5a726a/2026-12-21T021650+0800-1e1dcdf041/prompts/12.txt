@@ -1,0 +1,70 @@
+[Generation Goal]
+Generate a 45-second animated comedy sketch, 16:9, eight shots joined by hard cuts. Two attic-clearing workers visit an old lady about a noise in her attic, find a polite clay creature living there, and the problem resolves itself without them. Deadpan, awkward, mundane reactions to absurd things, an anticlimax instead of a climax. The drawing style and the mixed-media tricks are the priority.
+
+[Drawing Style]
+Base look: simple flat 2D cartoon with a loose, hand-made, slightly imperfect charm. Characters are soft rounded shapes with big heads and small limbs, each filled with one flat pastel colour. Faces are minimal: dot eyes, a simple nose shape, a simple dark mouth.
+Line: even dark outline of medium weight, slightly wobbly, hand-drawn feel. Shading is absent or one thin flat shadow shape.
+Backgrounds: flat, simple, slightly crooked perspective, muted pastel colours with a light paper texture, far less detailed than you expect.
+Acting: naturalistic small gestures on simple designs — shrugs, glances away, fidgeting hands, slow blinks, weight shifting from foot to foot. Mouths flap in loose simple shapes. Movement is snappy pose to pose, then held still.
+Camera: flat sitcom staging, mostly locked shots at eye level; one sudden crash zoom on a face.
+
+[Mixed-Media Tricks]
+Different beings exist in different animation techniques in the same frame, and nobody in the scene notices or comments on it.
+Gross-up close-up: for about two seconds a flat cartoon face is replaced by a hyper-detailed painted close-up of the same face — pores, wrinkles, wet eyes, tiny veins, individual hairs — then snaps back to flat.
+Clay character: a lumpy stop-motion clay figure with visible fingerprints and a slightly jerky 12-frames-per-second movement, lit like a real miniature, standing inside the flat drawn room.
+Low-poly character: a crude early-1990s video-game 3D model — a few dozen flat polygons, blurry pixelated texture, stiff looping animation, no shadows.
+Awkward hold: a locked shot where nobody moves or speaks for a long beat, only one slow blink.
+Instant event: a sudden accident happens in a single frame with no anticipation, followed by silence.
+
+[Characters]
+SHORT WORKER: short, pear-shaped, mint-green, a huge round head, dot eyes, a tiny red tie, no visible neck. Earnest and nervous, speaks fast.
+Dennis: very tall and thin, lavender, a long neck, half-closed eyes, a grey hoodie, a phone in one hand. Calm and distracted, speaks slowly.
+Mrs. Plimm: a tiny pale-pink old lady, shaped like a thumb, white cloud of hair, a blue cardigan. Quiet shaky voice.
+The Thing: a lumpy grey-brown clay creature the size of a dog, two glass-bead eyes, a wide soft mouth, short arms. Speaks like a polite, tired ordinary guy.
+The Bird: a low-poly 3D pigeon the size of a man, grey and blocky, flat voice.
+
+[Shot 1 — 0 to 7 s]
+Locked wide shot: a flat pastel suburban porch on a sunny day. SHORT WORKER and Dennis stand at the door; Dennis looks at his phone. The door opens and Mrs. Plimm peers out at knee height.
+SHORT WORKER waves with his whole arm and says: {Hi! We're here about the noise in your attic!}
+Mrs. Plimm says: {It's been saying my name.}
+Dennis, not looking up, says: {...Cool.}
+
+[Shot 2 — 7 to 11 s]
+HARD CUT. Crash zoom to a gross-up close-up: Mrs. Plimm's face in hyper-detailed painted realism, wet trembling eyes, every wrinkle visible. She whispers: {It knows my PIN.}
+HARD CUT back to the flat locked porch shot. Awkward hold: nobody moves. A bird chirps. SHORT WORKER blinks once.
+
+[Shot 3 — 11 to 17 s]
+HARD CUT. A dark drawn attic, flat shapes of boxes and beams. SHORT WORKER climbs in through the hatch holding a flashlight in both hands, the beam shaking; Dennis's head rises behind him, still lit by his phone.
+SHORT WORKER says, in a bright wobbling voice: {Okay! Probably just a raccoon! A normal one!}
+Something crunches in the dark.
+
+[Shot 4 — 17 to 24 s]
+HARD CUT. The flashlight beam lands on the Thing: a clay stop-motion creature sitting on a drawn cardboard box, eating dry cereal out of the packet with one hand. It stops chewing and turns its head in three jerky steps.
+The Thing says: {Oh — hey. Sorry. Is this about the noise?}
+Locked two-shot of SHORT WORKER and Dennis, lit from below. Awkward hold. Dennis slowly lowers his phone.
+
+[Shot 5 — 24 to 30 s]
+HARD CUT. Locked three-shot in the attic: the Thing on its box, SHORT WORKER and Dennis facing it.
+The Thing shrugs in two jerky steps and says: {I'm kind of between apartments right now.}
+Dennis nods slowly and says: {Yeah. Rent's crazy.}
+SHORT WORKER turns his whole body to Dennis and whisper-shouts: {Dennis. Don't bond with it.}
+
+[Shot 6 — 30 to 35 s]
+The Thing says: {Anyway, I'll get out of your —} and slides off the box. The moment its foot touches the floor, a board snaps and it is gone through a hole in a single frame. A crash below.
+Locked two-shot of SHORT WORKER and Dennis looking at the hole. Awkward hold for three seconds. Dust drifts. SHORT WORKER blinks once.
+
+[Shot 7 — 35 to 40 s]
+HARD CUT. Locked wide shot of a flat pastel living room. The Thing has landed sitting upright in an armchair next to Mrs. Plimm's armchair. Both are watching a small television, its light flickering on them. She reaches over and pats its head; her hand leaves a dent in the clay. A hole in the ceiling above. SHORT WORKER and Dennis stand in the doorway.
+SHORT WORKER says quietly: {So... do we still get paid, or...}
+
+[Shot 8 — 40 to 45 s]
+The window shatters and the low-poly Bird tumbles into the room, stands up stiffly and turns its head.
+The Bird says: {Wrong house.}
+It walks out through the door past SHORT WORKER and Dennis in a stiff looping walk. Nobody reacts. Mrs. Plimm keeps watching television.
+Dennis says: {Okay.}
+Hold on the room.
+
+[Maintain Consistency]
+SHORT WORKER, Dennis and Mrs. Plimm stay flat 2D except in the gross-up; the Thing is always clay stop-motion; the Bird is always low-poly 3D. Same colours and costumes throughout. The only cuts are the specified HARD CUTS. No on-screen text, no subtitles, no watermark, no music.
+
+Audio: quiet suburban ambience, one bird; mumbled natural line delivery with small hesitations; dry cereal crunching; creaking attic boards; one sharp wood crack and a crash; quiet television murmur; glass breaking; then room tone.

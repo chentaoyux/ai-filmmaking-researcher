@@ -1,0 +1,1 @@
+Walk me through a final playtest on a private copy. Check a fresh spawn, the portal, all three room gates, the Titan intro, loot, return to the lobby, a blacksmith upgrade and a second run. Check that no temporary health, damage or movement boosts remain. Separate what you verified from what I need to test myself. Don’t publish or change audience settings.

@@ -1,0 +1,46 @@
+Turn the previz <<<video_1>>> into the finished photoreal car commercial. This is the last 15 seconds of the same film: keep its length, every cut, every camera move and all motion exactly.
+
+REFERENCES
+<<<video_1>>>: grey-block Blender previz. The blocks are pure placeholders. Follow their position in frame, their path, their speed and the timing of every cut. Ignore their shapes, grey colour and flat light. Nothing grey, blocky, flat white or untextured may stay in the final picture.
+<<<image_1>>>: the car. Flat slabs on four smooth cylinders with a plank on two sticks = this exact silver Porsche 911 GT3 with the black centre stripe and rear wing, the same from every angle. The stripe carries one word, PORSCHE, in white capitals, exactly as on the sheet. Glowing red bar = its tail light strip, two front bars = its headlights, two pipes = its centre exhausts.
+<<<image_2>>>: the driver. Sphere on boxes = this exact man in the matte black racing suit with silver piping and black gloves. Bigger sphere with a dark block = his matte black full-face helmet, visor down. Smaller sphere with a nose block = his bare head.
+<<<image_3>>>: the location. Cones on sticks = tall pines, balls = bushes, boxes = rocks, rail on posts = steel guardrail: this forest road.
+<<<image_4>>>: two frames from the first part of this same film, for continuity only, never copy their framing. Left: the car's wheel, a satin silver centre-lock wheel with a red brake caliper. Right: the driver's helmet, matte black with a blue iridescent mirrored visor. Wheels, calipers and visor look exactly like this in every shot.
+
+CAMERA
+Follow the previz camera exactly, its handheld energy and shake included, only dialled down a little: about two thirds of the previz amplitude. The shake is the tight, fast vibration of a camera rigged to a speeding car, never a big sloppy wobble, and the car stays readable in every frame.
+
+LOOK
+1970s racing-film look on vintage anamorphic glass, printed like aged Eastmancolor: a warm amber, ochre and olive palette, creamy highlights, slightly lifted warm blacks, oval bokeh, soft blooming flares, heavy visible grain. The car, the driver and the locations stay modern; only the photography is vintage.
+Aggressive supercar film, not a pretty postcard: heavy directional motion blur, camera vibration, heat haze over the asphalt, dust, grit and rubber thrown by the tyres, heat shimmer and short flame pops from the centre exhausts.
+
+REAL, NOT RENDERED
+Real photography of a real car on a real road, never CGI, a game engine or a studio render. The paint is real metallic lacquer: fine metal flake, slight orange peel in the clearcoat, true mirror reflections of sky, road and trees sliding over the body, a film of road dust low on the sills, brake dust on the wheels, heat-blued exhaust tips. Glass has depth and reflections. Tyres are matte worn rubber. The road is worn asphalt with patches, cracks, tar seams and loose grit. Skin has pores, stubble, sweat and uneven tone, fabric has weave and stitching, the helmet has fine scratches. Highlights roll off softly and never clip to flat white, shadows hold detail. Real lens character: gentle vignette, slight edge softness, natural flare and veiling glare when the sun hits the glass. No waxy or airbrushed surfaces, no plastic sheen, no over-sharpening, no HDR glow, no neon oversaturation.
+The car's shape, wheels and proportions stay perfect and identical in every shot. The wheels are satin silver centre-lock wheels with red brake calipers, never black wheels, never yellow calipers. The helmet visor is a blue iridescent mirror, never plain black or gold. The only lettering on the car: the word PORSCHE on the black stripe, PORSCHE across the tail light strip and the GT3 badge on the tail. Whenever it is readable it is spelled exactly P-O-R-S-C-H-E, seven clean white capitals, never scrambled or invented letters. No other letters, numbers or decals anywhere on the car. No captions, no added logos, no on-screen text.
+
+CUTS: hard cuts at exactly these times, 15.0s total
+0.00 Head-on low pursuit, headlights blazing warm white: the car closes in, the camera sweeps up over the hood and into the windscreen.
+1.16 Inside the cockpit, warm low sun through the side glass so the driver is clearly lit and readable, never a black silhouette: orbit around the helmeted driver, front three-quarter, profile, over the shoulder, pulling back.
+1.92 Pull out through the rear glass: roof silhouette, tree corridor, the tail rises into a sun flare.
+2.24 ONE unbroken shot with no cut at all until 6.64, the camera stays outside the car the whole time: a low rear chase directly behind the car for the first two seconds, then the camera climbs straight up through the canopy, keeps rising while tilting down, and ends as a high top-down aerial of the car on the forest road. No cockpit and no other angle inside this shot.
+6.64 Strobe: helmet close-up.
+6.88 Strobe: the driver's bare face, close-up, eyes open and locked ahead, sweat on his skin.
+7.24 Strobe: his plain black gloved hand, no logos on the glove, snaps the steering wheel paddle, macro.
+8.44 Strobe: his face, tighter, eyes wide open, a flash, then black.
+8.76 Strobe: visor extreme close-up, final flashes.
+9.12 Tail macro: the letters PORSCHE across the burning red tail light strip, the GT3 badge and the rear plate.
+9.84 Brake caliper macro through the spinning silver wheel: the caliper is red, the disc glowing orange.
+10.64 Helmet in profile, hard cockpit shake, tree shadows strobing across the visor.
+11.36 Low front three-quarter lead through the forest bend, the car chasing the lens, tyres loaded, grit flying.
+12.16 Rear wing POV: the road streaming away behind the wing.
+12.92 The driver through the windscreen, trees and sky sliding over the glass.
+13.12 Punch-in: frontal helmet, the visor reflecting the road.
+13.24 Punch-in: the blue mirrored visor fills the frame.
+13.40 The blue mirrored visor still fills the frame: reflected in it, the car rushes head-on down the forest road.
+14.56 Strobe crash-zoom into the crest on the hood.
+14.76 One white flash frame.
+14.80 Flank whip-by macro: silver front wheel with its red caliper, door, rear arch, rear tyre.
+14.96 The driver's bare face, extreme close-up, eyes wide open and locked on the lens, one last light strobe. His eyes stay open to the very last frame. End.
+
+SOUND
+Naturally aspirated flat-six screaming to 9,000 rpm, hard upshift cracks and overrun pops, tyre howl, wind roar, tight whooshes on the whip cuts, sub-bass hits on the strobes. No voice.

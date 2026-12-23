@@ -1,0 +1,1 @@
+In Studio, add a brief flash, sparks and a floating damage number on a hit. Add a short trail to the spin and dash. For the Titan, show a warning circle before the slam, then trigger the shockwave on impact. Test the timing with the sound muted. I should be able to see where to move before the effect lands. Keep the boss bar readable.

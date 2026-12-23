@@ -1,0 +1,119 @@
+[
+  {
+    "title": "Recreate Everything",
+    "section": "Recreate Everything",
+    "review": "What it does: This is the whole workflow in one brief. Claude designs the cast, the locations and the props, splits the story into 10 scenes, shows you the storyboard and the price, then generates, checks and stitches the film. Swap my story for yours and keep the structure.",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/ab5ed90e-6321-495a-8b82-c0fe83fb3c04.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "/anime-studio\n\nMake an original anime short film called \"Aya\". About 2 minutes, 16:9. If reference frames are attached, use them for the look only, not for the characters.\n\nSTORY\nA daughter has to stop her father, who has turned into a demon. She cannot bring herself to kill him.\n\n5 BEATS\n1. Action from second one. Night, a snowstorm, a mountain shrine. Aya is already charging the demon with her blade drawn. No title card, no establishing shot.\n2. A gut punch by a cut. From the cold blue night, hard cut to a warm memory: her father's hands carve a small wooden swallow while Aya, a child, watches.\n3. A middle with momentum. Three clashes, and each one changes something: first she only defends, then she cuts him, then the shrine catches fire and he breaks her guard. Between the clashes, short memories show who he was: he teaches her the sword on a pier at sunset, and carries her home on his back.\n4. The twist. On her knees in the fire, Aya stops holding back. Her eyes light up, and her strike takes the shape of a giant swallow made of blue lightning.\n5. The loop. The demon skin cracks and falls away, and her father looks at her one last time. End on a quiet memory of the two of them at the lake at dawn.\n\nCHARACTERS: one color, one silhouette and one detail each\n- Aya, the daughter: white. High ponytail of black curls, white headband, white quilted jacket. Detail: a wooden swallow on a cord, tied to her katana.\n- The demon, her father: red. A huge horned silhouette, twice her size, with a jagged black blade full of glowing red cracks. Detail: an X-shaped scar across his chest.\n- The father, in memories: the same man before the demon. Red kimono, red headband, a wooden training sword.\n- Aya as a child, in memories: white kimono, white headband, the same curls.\n- Second sheets for the last act: Aya wounded and covered in soot, the demon wounded.\n\nLOCATIONS, empty, no people\n- A mountain shrine at night in a snowstorm, lit by stone lanterns. The same shrine on fire. The same shrine after the fire.\n- A wooden hut on a pier by a lake: in summer, at sunset and at dawn.\n\nPROPS\n- The wooden swallow on a cord. Aya's katana, and the same katana charged with blue lightning. The demon's sword. The wooden training sword.\n\nDIRECTION\n- Style: Modern TV Anime, with heavy ink lines and film grain like 90s cel animation.\n- Color: the fight is cold blue against red. Each blade floods the frame with its own color: blue lightning for Aya, red fire for the demon. Memories are warm gold and sunset pink.\n- Genre: Fight for the clashes, Family for the memories.\n- Tempo: One take for the stance before a strike, Rapid for the exchange of blows.\n- Frame rate: 12.\n- Language: Japanese. One line per scene at most, 2 to 4 words, always on a pause and never on impact.\n- Music: no music inside the scenes. Add one track over the whole film at the end.\n\nHOW TO RUN IT\n1. First generate the character, location and prop sheets, and show them to me.\n2. Split the story into 10 scenes of 6 to 12 seconds. Attach the sheets as references to every scene.\n3. Show me the full storyboard and the total cost in credits. Do not generate any video until I say yes.\n4. Generate every scene as a 480p draft. Check each one against the storyboard, then show me the cut.\n5. Finalize in 1080p only the takes I approve, and stitch them into one film.",
+    "timeline": []
+  },
+  {
+    "title": "Turn your idea into 5 beats",
+    "section": "Stage 2 — Write the Story in 5 Beats",
+    "review": "What it does: Takes a one-line idea and returns five beats and a 10-scene outline, ready for your brief. It only writes. No credits spent.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Turn my idea into a 5-beat story for a 2-minute anime short.\n\nMy idea: [one sentence: who wants what, and what stands in the way]\n\nWrite exactly 5 beats:\n1. Action from second one. No title card, no establishing shot.\n2. A gut punch in the first 10 seconds, done with a cut and not with dialogue. It has to show what is at stake.\n3. A middle with momentum: 3 rounds, and each round changes something. No repeated fights.\n4. The twist: one single frame that flips the story.\n5. The loop: a final frame that rhymes with the opening shot.\n\nThen split the beats into 10 scenes of 6 to 12 seconds. For every scene write one line: where we are, what happens and what changes. At most one spoken line per scene, 2 to 4 words.\n\nDo not generate anything yet.",
+    "timeline": []
+  },
+  {
+    "title": "Trap 1 — Faces morph in fast fights",
+    "section": "Stage 4 — Avoid the 3 Traps",
+    "review": "In a fast fight the faces drift, and the viewer loses track of who is hitting who.\n\nAnime Studio has three tools for this:\n\n- Anime Cast draws a character sheet: front, back and a close-up, with control over details as small as eye color and hair tips.\n- Anime Locations draws empty backgrounds.\n- Anime Props draws objects: a sword, a mask, a wooden bird on a cord.\n\nThe tool alone will not save you if your characters look alike. So the brief follows the readability rule: one color, one silhouette and one detail per character.\n\n- Aya: white, a high ponytail, a wooden swallow on her sword.\n- Her father: red, a huge horned silhouette, an X-shaped scar across his chest.\n\nBody type and hair make the silhouette. Eyes, hair and outfit carry the color.\n\nClaude generates the sheets first, keeps them at hand and attaches them as references to every scene, up to 10 images per scene. That is what stops the faces from morphing.\n\nOne more trick: if a character changes during the story, make a second sheet for the new state. Aya and the demon both have an \"after the fire\" version.\n\nWhat it does: Builds your cast with the readability rule and generates the sheets before any video. Fill in the brackets.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/a19747fe-8272-4eb7-a7ec-5395764f939e.jpg",
+        "alt": "Aya"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/84f3ca67-8b3f-4854-b2c7-ea7b077cec65.jpg",
+        "alt": "The demon"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/38318263-8e2a-4752-b356-aed16dfe3761.jpg",
+        "alt": "Her father, in memories"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/3ea730fd-8708-41cb-819c-71de6c03b66c.jpg",
+        "alt": "Aya as a child"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/0d64d180-f17e-4e4f-a7ba-610f92470c41.jpg",
+        "alt": ""
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/25905b8e-49b0-4a3b-9f5a-4b36a672536b.jpg",
+        "alt": ""
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/2a56bba9-1892-4578-b2c8-ea1cd62b5098.jpg",
+        "alt": ""
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/ed670569-d350-4796-ac04-5cb562216741.jpg",
+        "alt": ""
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/703c945d-7229-4987-8c64-d06cbd22393f.jpg",
+        "alt": ""
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/99996dc0-4c69-4a75-9943-2be76afed248.jpg",
+        "alt": ""
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/bf0bc6e3-11f8-4d95-9d42-0c0bb96a4dbe.jpg",
+        "alt": ""
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/47e68965-9c17-4450-9763-f56b7feb15cd.jpg",
+        "alt": ""
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/549fb5d1-4071-4983-8150-5fddb6247182.jpg",
+        "alt": ""
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/1ba0f027-fe89-423e-b68f-144a446a4b6a.jpg",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "/anime-studio\n\nBefore any video, design my cast, locations and props, and show me the sheets.\n\nReadability rule: every character gets one color, one silhouette and one detail that nobody else has.\n\nCharacters:\n- [Name]: [color]. [Silhouette: body type and hair]. Detail: [one object or mark].\n- [Name]: [color]. [Silhouette: body type and hair]. Detail: [one object or mark].\n\nLocations, empty, no people: [place 1], [place 2].\nProps: [object 1], [object 2].\nStyle: Modern TV Anime, heavy ink lines, film grain.\n\nUse Anime Cast for the characters, Anime Locations for the places and Anime Props for the objects. Show me the price first and wait for my yes. If two characters could be confused in a fast fight, tell me and suggest a fix.",
+    "timeline": []
+  },
+  {
+    "title": "Let Claude review and stitch",
+    "section": "Stage 6 — The Final Cut",
+    "review": "When all 10 scenes are done, I ask Claude in the same chat to watch them, check the storyboard against the script, make sure every line is heard, and stitch everything into one file.\n\nWhat it does: Makes Claude review every draft before you pay for finals, then assemble the film with music.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "All scenes are done. Watch every draft and check it against the storyboard:\n- faces and outfits match the sheets\n- the action in every shot is readable\n- every spoken line is audible\n\nTell me which scenes fail and why, and ask before you pay for a new take.\n\nThen stitch the approved takes into one film with one music track. The music comes in on the first clash, the last beat lands on the final strike, and it dips under every line of dialogue.",
+    "timeline": []
+  }
+]

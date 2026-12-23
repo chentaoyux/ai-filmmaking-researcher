@@ -1,0 +1,67 @@
+Generate single shot. One continuous 6-second take, no cuts. Vertical 9:16, 24 fps.
+
+OVERALL
+A lone gunslinger, the person in Error while loadingthe media...@Image 1, stands with their back to us in a sun-blasted Old West street, looking at the saloon at the far end. At exactly 2.0 s the saloon explodes behind them. They do not flinch. Unbothered, they slowly turn their head over their right shoulder and look straight into the lens through small round dark sunglasses, a dry straw stalk between their teeth, while a wall of fire and black smoke climbs into the blue sky behind them. Pure cool. A classic spaghetti-western hero beat, photoreal, shot on film.
+Error while loadingthe media...
+
+REFERENCES
+Error while loadingthe media...@Image 1 = THE FACE AND IDENTITY OF THE HERO. The only standard for the hero's face, in every frame. Take: the face and hair exactly — identity, bone structure, skin tone, eyes, brows, facial hair only if the photo has it, hairstyle and hair colour where it shows under the hat — and how this face moves: the look, a half-smile at one corner of the mouth. The hero is a man or a woman exactly as in the photo. Don't take: the clothes, the background, the light, the framing or the expression of the photo.
+Error while loadingthe media...
+Error while loadingthe media...@Image 2 = THE OUTFIT. Take exactly: the wine-red wool poncho with the cream zigzag band, the cream linen shirt under it, the dark flat-brimmed felt hat. Don't take: the pose, the background, the blank patch over the face on the sheet (the face is always Error while loadingthe media...@Image 1).
+Error while loadingthe media...
+Error while loadingthe media...
+
+WORLD (single source of truth)
+A dusty frontier town at high noon. Hard blue desert sky, almost cloudless. A wide dirt street of pale sun-baked earth, wheel ruts, horse tracks. Weathered wooden false-front storefronts with shaded porches and hitching rails on both sides. At the far end of the street, about 30 m behind the hero, a two-storey wooden saloon with a balcony, swing doors and a tall false front. Beyond the town, red-tan mesas on the horizon. Nobody else in the street. A light hot wind moves the dust.
+
+THE HERO
+The person from Error while loadingthe media...@Image 1, dressed exactly as Error while loadingthe media...@Image 2: dark flat-brimmed felt hat, wine-red wool poncho with a cream zigzag band, cream linen shirt. Small perfectly round dark sunglasses with thin gold wire frames. A thin dry straw stalk between their teeth. They stand still, weight even, shoulders relaxed, body facing the saloon for the whole shot. Calm, slow, total control. The coolest person in the world, and they know it.
+Error while loadingthe media...
+Error while loadingthe media...
+
+CAMERA (the same single move from the first frame to the last)
+The camera stands close behind the hero, slightly below the eye line, looking up past the shoulders toward the saloon. Medium close-up: the back of the head and the shoulders centred, the hat crown in the upper part of the frame, the whole saloon small and soft above the hero's right shoulder, the blue sky above it. 75–85 mm lens look, shallow depth of field: the hero is tack sharp, the town and the saloon are soft but readable. One slow, steady push-in for all 6 seconds, ending a little tighter on the face. Subtle handheld breath. At 2.1 s the blast wave reaches the camera: one short, sharp, damped jolt that settles in under half a second, then the same slow push-in carries on. No pan, no orbit, no zoom, no speed change.
+
+EXPLOSION PHYSICS
+2.0 s: the saloon detonates from the inside. A white-hot flash, then a huge rolling fireball of orange and yellow flame bursts out through the front and up past the false front. It rises behind the hero and to the right of the head, on the frame-right side, and keeps climbing. The balcony, the swing doors and the facade shatter into planks, shingles and glass that fly up and out toward camera on real ballistic arcs, spinning, trailing smoke and falling back to the street. The fireball rolls upward and turns into a thick black-brown smoke column that spreads until fire and smoke fill the whole background behind the head by 4 s. A ring of dust races along the ground. Inner fire stays bright for the whole rest of the shot. Real scale: the fireball is 15–20 m tall, far behind the hero, enormous, but sharp detail stays on the hero.
+Shockwave: around 2.1 s the air hits. The poncho snaps hard in the gust and keeps flapping. The hat brim and the body do NOT move. Small burning bits and ash drift down through the frame for the rest of the shot.
+
+LIGHT
+Before 2.0 s: harsh high midday sun from upper left, hard short shadows, a deep shadow under the hat brim, warm skin, bleached sky.
+At 2.0 s: a brief overexposed orange-white flash floods the frame and bounces off the dust.
+After 2.0 s: the sun stays the key on the face, and the fire behind becomes a hot, flickering orange rim light on the hat brim, the ear, the edge of the jaw, the shoulders and the wool fibres of the poncho. The fireball is reflected small and bright in both round lenses of the sunglasses. Heat shimmer bends the air between the hero and the fire.
+
+THE TAKE (one continuous shot, timed)
+0.0–2.0 s: STILLNESS. The hero stands with their back to camera, looking down the street at the saloon. The camera pushes in slowly. Wind, a faint flutter at the poncho's edge. Silence before the storm.
+END STATE: back of the hat and poncho centred, the saloon whole and soft above the right shoulder, everything calm.
+2.0–2.2 s: BOOM. The saloon explodes behind them: flash, fireball rising on the frame-right side, flying debris, the camera jolt, the poncho snaps. The hero does not react at all.
+END STATE: fireball rising behind and to the right of the head, debris in the air, the body exactly as before.
+2.2–3.6 s: THE TURN. Slow, deliberate, unbothered, the hero turns the head over the RIGHT shoulder, toward frame right, until the face looks back into the lens; the shoulders follow only slightly and the body stays facing the saloon. The round dark sunglasses catch the fire. The straw stalk moves lazily from one corner of the mouth to the other.
+END STATE: three-quarter face turned to camera over the right shoulder — clearly the face of Error while loadingthe media...@Image 1 — looking straight into the lens over the sunglasses' gold rims, the fire reflected in both lenses.
+Error while loadingthe media...
+3.6–6.0 s: THE LOOK. The hero holds the look into the lens. A slow, small, confident half-smile at one corner of the mouth, the way the person in Error while loadingthe media...@Image 1 smiles. The camera keeps pushing in. Behind them the fireball turns into a towering column of black smoke and fire that fills the whole background; burning bits and ash drift down.
+Error while loadingthe media...
+END STATE (last frame): head centred, three-quarter face, sunglasses, straw, half-smile, a wall of fire and black smoke behind, the poncho moving in the hot wind.
+
+CONSISTENCY
+Same face as Error while loadingthe media...@Image 1 in every frame. Same outfit as Error while loadingthe media...@Image 2 in every frame. The hat never moves, falls or changes shape. The sunglasses stay round, small, dark and gold-framed. The straw stays in the mouth. The hero never flinches, ducks, squints or looks back at the explosion. One explosion only, at 2.0 s. Daylight the whole time.
+Error while loadingthe media...
+Error while loadingthe media...
+
+DIALOGUE
+No dialogue. The hero says nothing. The look is the line.
+
+SOUND
+0.0–2.0 s: dry wind, dust hissing across the street, a distant hawk cry, a creaking sign, the soft flap of the poncho.
+2.0 s: a massive deep explosion: sharp crack, then a long rolling boom with low-end rumble, shattering glass and splintering wood.
+2.1–3.5 s: debris and planks thudding and clattering onto the street, fire roaring, the poncho snapping in the gust, a short high tinnitus-like ring that fades.
+3.6–6.0 s: a steady roar of fire, crackling, small pieces still falling, the wind back, the quiet click of the straw against the teeth.
+No background music.
+
+STYLE
+Photoreal live action, shot on 35 mm film: anamorphic feel, fine film grain, warm amber highlights, rich deep blacks, saturated reds and oranges against a hard blue sky. Bold modern-western colour, revenge-western energy. Real practical pyro, real dust, real wool, real skin texture. Premium commercial finish.
+
+NEGATIVE
+No cuts, no self-inserted edit points, no second explosion, no extra people, no horses in the foreground, no night, no sunset, no text, no logos, no letterbox bars, no slow motion, no speed ramps, no CGI look, no cartoon fire, no top hat, no flinching, no ducking, no squinting, no turning over the left shoulder, no body turning away from the saloon, no looking back at the fire, no hat falling, no broken sunglasses, no straw falling out, no warped face, no extra fingers, no face drift from Error while loadingthe media...@Image 1, no outfit change from Error while loadingthe media...@Image 2.
+Error while loadingthe media...
+Error while loadingthe media...

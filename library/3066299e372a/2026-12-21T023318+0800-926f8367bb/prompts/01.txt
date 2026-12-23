@@ -1,0 +1,61 @@
+Create a 31-second hand-drawn 2D anime sequence in 16:9 at 24 fps. A lone swordsman faces a sky full of giant, one-eyed creatures over a modern city at dusk. Build the entire sequence around one swing. Let the audience see the energy gather, follow the shape of the wave across the skyline, then experience the impact from the creatures’ side. End in stillness on the same rooftop where the scene began.
+
+REFERENCE IMAGES
+
+@main — Keep the swordsman’s face, long dark hair tied half up, loose fringe across one eye, dark clothes and flowing deep-purple cloak consistent from the back, in profile and in close-up.
+@eye — Use the same creature design throughout. Each orb has a smooth grey shell, a single vivid blue iris, expressive fleshy eyelids and thin black tendrils with pale glowing tips. Vary their distance and apparent size to give the swarm depth.
+@loc_design — Match the city’s architecture, rooftop details, glass façades and cool dusk palette. Compose new views of the same city for each shot.
+
+VISUAL DIRECTION
+
+Use crisp ink contours, clean cel shadows and painted backgrounds under a heavy blue-grey sky. Hold strong character poses for a few frames while hair, cloth, smoke and energy continue to move. Keep the camera movement fluid. Use electric blue for the creatures’ eyes and the scattered fires below. Reserve saturated violet, deep indigo and white-hot highlights for the swordsman’s energy. Let that light spill across the cloak, the roof, the orbs and the glass buildings as it passes. Draw the effects with sharp silhouettes, broad brush shapes and bright cores. Keep the shadows rich even during the brightest flashes.
+
+SHOT TIMING
+
+0.00–2.50 s  |  The rooftop
+
+Open directly behind the swordsman at the edge of a high roof, his back on the right side of the frame. A huge blue eye floats close on the left. Hundreds of smaller orbs hang over the avenue, fading into the cloudy distance. Patches of blue fire already burn between the buildings. Ease back slightly as the cloak billows toward the right and settles. Let the nearest creature drift in the air. Hold the confrontation before any violet light appears.
+
+2.50–5.42 s  |  The power-up
+
+Cut closer to the cracked concrete roof. Sweep around the swordsman from behind toward his front, rising into a steep overhead angle as he raises the katana. Thin violet ribbons gather along the steel and spiral upward. His cloak lifts and opens behind him, dust curls in a circle around his feet, and the light grows bright enough to cast a hard shadow across the roof.
+
+5.42–9.33 s  |  The column
+
+Cut to a locked extreme wide shot. Keep the city low in the frame and the swarm scattered across the sky, heaviest on the left. The rooftop is a tiny point of violet light to the right of centre. Start with a narrow flicker. Around 6.5 seconds it surges upward and winds into a huge twisting column. Dark purple bands coil around a luminous lavender core like a vortex. The base stays fixed on the roof. The top widens into the cloud ceiling and lights the clouds from below. Hold this view long enough to feel its size.
+
+9.33–11.75 s  |  The pause and the swing
+
+Cut to a tight high-angle view looking down between his raised arms. One eye is visible beneath his fringe. The light flickers over his still face as thin arcs of violet electricity cross his sleeve. He quietly says “消えろ。” Give the expression a brief hold. Pull rapidly back as his body turns and the cloak sweeps across the roof. A single fast swing sends a white-violet streak across the foreground. Match the motion into the next wide shot.
+
+11.75–13.83 s  |  The energy wave
+
+The energy wave is the continuation of that same swing. In a distant side view, keep the swordsman as a tiny bright point on the lower right. A narrow violet trail rises from that point, bends high over the skyline and unfurls toward the left. Its brilliant white leading edge curves downward into a huge crescent. The body of the wave stretches behind it in ragged, tapering ribbons of indigo and magenta, with gaps of sky visible between them. Violet sparks peel away from the trailing edge.
+
+Follow the bright front left as it descends to rooftop height. Around 13 seconds it sweeps across the tops of several towers. Upper floors lift and tilt away in large pieces, scattering small orange sparks. Keep the luminous crescent visible through the debris as it continues toward the swarm. The column, the arc and the travelling crescent are three phases of one continuous effect. Do not launch a second wave.
+
+13.83–17.83 s  |  The first orb
+
+Cut in close beside a glass building. One orb fills the left side. The white edge of the wave enters from the right and reflects in the blue eye. Give the orb a moment to see it coming. At contact the eyelids squeeze shut, then the eye snaps wide open, the iris small against the exposed white. Fine violet cracks spread around the shell. Hold that startled expression for a beat before the light breaks through.
+
+From about 15.3 seconds, white-violet light swells inside the fractured shell. Branching lightning flickers across the glass behind it. Around 16.8 seconds the glow breaks into sharp radial streaks and the shell bursts apart. Send dark fragments and orange sparks past the camera. Let the smoke linger around the torn-open façade after the fast debris has passed.
+
+17.83–23.50 s  |  Through the avenue
+
+Cut to a high, tilted view down a broad street. Make this one continuous moving shot. The camera sweeps past a rooftop sign, drops toward street level and travels backwards along the avenue as large orbs slide very close past the lens. Use a bus, parked cars, lane markings, crosswalks and the round shadows of the creatures to show distance and speed.
+
+Stagger the impacts down the street. Thin violet streaks arrive from above, followed by brilliant bursts that expand into rounded purple-grey smoke clouds. Let the nearest orbs briefly hide the blasts behind them. Each flash lights a different part of the street. As the camera rises and banks over the intersection, a nearby orb erupts in a sharp white starburst. Let the flash fill the frame and carry the cut.
+
+23.50–28.50 s  |  The citywide blast
+
+Cut out to a distant, level skyline. A bright central flash spreads into a chain of separate explosions across the city. Keep the foreground rooftops dark and readable. Rolling banks of smoke rise above white-violet cores, with occasional forks of lightning between them. Around 25.4 seconds the blasts merge into one enormous white dome. Two pale horizontal shock rings expand beyond its edges.
+
+The dome contracts rapidly into a thick vertical shaft of light, then narrows to a hairline and disappears by about 27.8 seconds. Hold on the same view as the dust spreads sideways, revealing damaged towers with smoke rising from their broken tops.
+
+28.50–31.00 s  |  The rooftop again
+
+Cut behind the swordsman, closer than in the opening. Keep him on the right, slightly bent forward, with the blade low across the bottom left. The last violet wisps break into tiny sparks and fade as he straightens. The sky is clear of creatures. Distant smoke drifts over the city beneath a pale blue sky and a narrow warm band of light on the horizon. A few orange embers float past his dark silhouette. End on the held image.
+
+SOUND AND FINISH
+
+Begin with rooftop wind, the snap of cloth and a distant low rumble. Build from a sharp metallic sound into the roar of the vortex. Pull the sound down for the quiet Japanese line, then add a short, forceful vocal exclamation as the swing accelerates. Follow the wave with a rising rush of air, a sharp crack at first contact and a delayed heavy burst. Layer the street explosions in quick succession. Let the final low boom decay into wind and distant rumble. Keep the sound effects in the foreground. No narration, subtitles, titles, logos or on-screen timing labels.

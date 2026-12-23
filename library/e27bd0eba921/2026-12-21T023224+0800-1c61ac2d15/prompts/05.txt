@@ -1,0 +1,58 @@
+STYLE
+Dark hand-inked 2D boxing anime. One continuous fight interrupted by sharp, fully animated memory cuts.
+- Backgrounds: a black pit of an arena, dirty white overhead strips, steel-blue canvas. Red corner left, blue corner right. Amber gym, pale green lockers under white fluorescent strips, a floodlit fenced court at blue hour and copper sunset. Keep silhouettes very clear against the light in the memories.
+- Characters: thick broken black contours dominate, knife scratches inside the shadows, angular cheeks and tense tendons cut into three flat tones. Half of each face disappears in ink. Bone-white twists and oxblood gloves pierce the dark.
+- Effects: white needles of sweat, red brush smears and flexing leather. Match movements across hard cuts. Every cut lands during an action. No fades or black frames until the end.
+- Camera: fly in a low near-side arc, dive under elbows, rush up with the counter. Shift to a stable floor profile to show weight. Shoot both memory grabs from exactly the same side, with the same direction of pull.
+- Animation: rapid exchanges on ones, two-frame compressions. Only a fraction of the fall slows. No floating, still portraits or idle reactions. Each return advances the struggle to stand.
+16:9. One continuous 30-second scene. Desperate, intimate, ferocious. No music, no text, no subtitles, no logos, no 3D.
+
+BOXER
+Compact Black southpaw aged 29, deep brown skin, sharp cheekbones, crooked nose, pale scar slicing his left eyebrow. Short thick black twists over shaved temples, exactly two bone-white twists hanging over his brow, gold mouthguard. Oxblood gloves, cream trunks with black waistband, black boots. He twitches his lead right shoulder to bait a jab.
+
+SCHOOLBOY
+BOXER at thirteen: short, skinny, round cheeks, thin neck, short tight black twists, same left brow notch, no beard. Oversized white school shirt, loose striped tie, yellow backpack with black straps. Shoulders folded inward, eyes down. No boxing gear outside the gym.
+
+YOUTH
+BOXER at nineteen: lanky, lean, smooth young face, same brow notch, long thin black braids flying behind him. Emerald track jacket with a broad white sleeve stripe, faded jeans, bare fists. He now turns into the same pull that used to knock him down.
+
+RIVAL
+Tall wiry pale man aged 27 with wet slicked blond hair and a narrow sneer. Black gloves, white wrist tape, black trunks, white boots. He pressures from the blue corner and drives straight rights down the center.
+
+FATHER
+One man at two ages. At 35, dark skin, short curls, black moustache split by a small lip scar, ochre shirt and black focus mitts. At 58 he is BOXER's coach, same split moustache now silver, navy tracksuit. At both ages he wears a bright yellow wristband and taps his heart twice before offering his hand.
+
+WOMAN
+A woman of 24 with dark curls in a loose high bun, stray spirals at her temples, a silver hoop and a faded red windbreaker. She looks back while running, her eyes finding him just before she smiles.
+
+LOCATION
+A crowded basement boxing hall. Memories of a tiny gym, a school corridor, a fenced court after rain and a sunset footbridge.
+
+CAMERA RULE
+BOXER left facing right, RIVAL right facing left. Orbit on the near side only. Knockdown moves left parallel to lens. Head left, feet right. FATHER outside red ropes. In both grabs the hero moves right and is pulled back left.
+
+SHOT LIST
+[0-1]s Frontal 50mm close: BOXER twitches his shoulder. At 0.3s a black jab smashes his cheek from frame right. The lens whips with the recoil as he rolls under the next glove.
+[1-3]s Flying 18mm near-side arc: swing out to both fighters, dive past their scissoring boots and rise between the ropes. BOXER slips a cross, hammers ribs twice and hooks upstairs. RIVAL crashes against the blue ropes.
+[3-4.5]s Tight 40mm side track: RIVAL springs off the ropes, shoves into a clinch and snarls “Stay down!” through his mouthguard. BOXER tears free swinging.
+[4.5-6]s Ringside 28mm lateral rush: BOXER misses by inches. RIVAL drives a straight right through the guard from right to left. Impact drawings. The recoil folds BOXER's knees beneath him.
+[6-7.5]s Floor-level 21mm side wide: BOXER drops backward LEFT onto his left hip, knees slack, heels scraping canvas. Three frames of a child's red glove striking a mitt. His shoulder follows his hip onto the mat. Canvas ripples.
+[7.5-8.5]s Mat-level 35mm track: BOXER rolls toward his stomach, draws his right knee under his hip and levers his chest up on his left forearm. His boot scrabbles for grip.
+[8.5-10.5]s Gym memory, child-height 24mm: BOXER aged six, fluffy curls and giant gloves, yellow tank. Race beside a straight left into FATHER's mitt. CUT low as the boy trips over his sneakers. FATHER crouches into frame.
+[10.5-11.5]s School, bright side track 35mm: SCHOOLBOY walks right clutching notebooks. Two taller uniformed boys follow, one mocking his hunched walk while the other grabs the black strap on his left shoulder from behind. Keep his face visible.
+[11.5-12.5]s Macro insert 85mm: fingers yank the strap hard LEFT. Yellow backpack jerks taut. CUT to SCHOOLBOY's shoe slipping on polished tile as he loses balance, notebooks flying open.
+[12.5-13.5]s Floor wide 24mm: SCHOOLBOY lands on his left forearm. A loose page slides under his cheek. Both boys laugh in the background as he fights back tears. An abrupt match cut on his shaking elbow.
+[13.5-14.5]s Ring side close 50mm: same elbow, adult BOXER. He drives halfway up, the arm gives way and his shoulder slams down again. Crowd gasps. Right knee stays tucked.
+[14.5-16.5]s Gym memory 65mm to present: young FATHER taps his heart twice with the yellow wristband visible, offers his hand to the fallen boy. CUT mid-reach to the SAME scarred face 23 years older reaching between red ropes. His voice breaks screaming “GET UP!”
+[16.5-17.5]s Courtyard side track 35mm: two pairs of young men brawl deep behind YOUTH. A stocky attacker in rust orange grabs his jacket at the left shoulder and yanks LEFT. EXACT REPLAY of the school framing and sharp fabric sound. Clear air, wet ground, bright side light.
+[17.5-18.5]s Ground insert 28mm: this time the sneaker stops dead, planting in a puddle. CUT up the white sleeve stripe as YOUTH pivots sharply back into the pull. His braids whip across the light. He ducks a wild swing.
+[18.5-19.5]s Clean side two-shot 40mm: YOUTH lands one unmistakable short bare-fisted hook to the ribs. Show contact and compression. The attacker releases him and recoils into the wire fence, bowing it outward. Nobody crosses the foreground.
+[19.5-20.5]s Canvas skim 35mm: fence springs back into a vibrating ring rope. BOXER braces both forearms, drags the tucked knee under his weight. His boot plants just like the sneaker. Leather creaks.
+[20.5-22]s Sunset bridge, running 35mm POV: WOMAN grabs his hand and pulls him forward. CUT to an arcing 85mm close-up as she spins back still running, loose curls flying. Her eyes catch his just before she smiles.
+[22-24]s Match her pull to the boy taking FATHER's hand, then cut to adult BOXER rising unaided. Low 24mm tilt from the same knee to both feet on a huge gasp. He taps his heart twice back at his father.
+[24-26]s Wide 21mm tracking right as fight resumes: RIVAL charges with the same straight right. BOXER slips it, digs to the liver and pivots just clear of a hook. The crowd leaps to its feet.
+[26-28.5]s Fast 28mm near-side orbit: RIVAL unloads three punches against a tight red guard. BOXER rolls under the last one and explodes out with a short right hook. Camera surges up with the spray of sweat.
+[28.5-30]s Boot insert to frontal opponent POV, 20mm: BOXER drives off his rear foot. Two frames of the child's left hitting the mitt. The adult straight left completes that motion into the lens. Red leather fills frame. Cut to black on contact, no aftermath.
+
+AUDIO
+Strictly diegetic sound design. Absolutely no music, beat, score, drone, melodic tones or trailer risers. Close leather cracks and moving shoe squeals. On knockdown hear through a blocked ear: crowd collapses to a muffled wash, breath inside the skull, distant referee counting. The school strap snaps taut sharply in the left ear. Paper flutters inches away, laughter stretches into a crowd gasp. Two hollow palm taps bridge the father's ages. His desperate “GET UP!” bursts through dry and close. Repeat that same left-ear snap on the jacket grab, now followed by a rubber skid that abruptly grips. One breath punched out, chain-link rattles into a ring rope twang. The glove seam creaks. Wind past her curls, huge gasp, two answering taps. Stereo crowd floods back. Last punch sounds exactly like the childhood mitt. Cut dead.

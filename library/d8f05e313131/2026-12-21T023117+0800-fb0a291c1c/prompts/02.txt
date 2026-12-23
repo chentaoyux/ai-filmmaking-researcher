@@ -1,0 +1,14 @@
+Turn my idea into a 5-beat story for a 2-minute anime short.
+
+My idea: [one sentence: who wants what, and what stands in the way]
+
+Write exactly 5 beats:
+1. Action from second one. No title card, no establishing shot.
+2. A gut punch in the first 10 seconds, done with a cut and not with dialogue. It has to show what is at stake.
+3. A middle with momentum: 3 rounds, and each round changes something. No repeated fights.
+4. The twist: one single frame that flips the story.
+5. The loop: a final frame that rhymes with the opening shot.
+
+Then split the beats into 10 scenes of 6 to 12 seconds. For every scene write one line: where we are, what happens and what changes. At most one spoken line per scene, 2 to 4 words.
+
+Do not generate anything yet.

@@ -1,0 +1,12 @@
+Use Higgsfield MCP to build an editable 40-second blocking in Blender at 24 fps, 16:9. Use simple geometry and a keyed camera.
+
+Make one continuous looping FPV flight. Bank gently into turns, accelerate between actions and slow briefly at each encounter.
+
+0–4s. A boy lifts a snow globe to his face and shakes it. Keep the snow inside the glass. Fly through the flakes at a slight tilt into a miniature New York.
+4–10s. Drop between rooftops to a street. Fly under the gift Santa hands a girl beside her mother. Tilt up toward Santa and cross the street diagonally.
+10–17s. Pass under the wheel of a flipping BMX rider. Bank into a market alley. A cat clears a crate, then a dog follows. Fly diagonally between them and under the jumping dog.
+17–22s. Follow the chase to four kids throwing snowballs. Pick up one snowball and follow it right through the red car’s side window at impact.
+22–30s. Curve through the cabin. The driver reacts and the pair sing along to the radio. Keep the car interior clear of snow.
+30–40s. Exit through the windshield, bank above the same rooftops and pull back through the glass. The boy looks surprised and shakes the globe again. Match the opening angle and movement. If I supply the music, sync the cabin performance to it.
+
+Save snow-globe-loop.blend and render a clean MP4 from the active camera with no overlays. Review the transitions frame by frame and return both files.

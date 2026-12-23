@@ -1,0 +1,10 @@
+Use Higgsfield MCP to build an editable 17-second blocking in Blender at 24 fps, 16:9. Use simple geometry and a keyed camera.
+
+Build a single uninterrupted camera path. Place a woman on a sofa holding a phone. Use a bright red proxy for the sports car.
+
+0–5s. Start on a frontal medium shot and orbit around her right side to look over her shoulder. Keep the screen visible as she swipes twice and taps a red button. A miniature 3D city appears instantly on the screen. Use actual buildings with a clear route between them. No text or scale animation.
+5–10.8s. Push forward into the city, dive between rooftops and level out just above the asphalt. Keep flying down the empty avenue. Do not pause at the change of scale.
+10.8–14s. The red car passes on the left, brakes, drifts and stops broadside at the intersection. Point its nose to frame left with the driver’s side facing us. Slow the camera beside it.
+14–17s. Open the driver’s door only after the stop. The same woman steps out and faces us. Keep her whole body in frame as the camera settles.
+
+Save phone-to-street.blend and render a clean MP4 from the active camera with no overlays. Review the transitions frame by frame and return both files.

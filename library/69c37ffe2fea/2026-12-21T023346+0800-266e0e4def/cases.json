@@ -1,0 +1,716 @@
+[
+  {
+    "title": "Step 1: Logo",
+    "section": "Step 1: Logo",
+    "review": "Every brand needs a logo, so that’s where we’ll start. I’m building a streetwear brand with a Y2K feel. I ask Claude to come up with names and generate 12 different logo ideas through Higgsfield MCP. Here are some of the results.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Make me 12 logos in Y2K style. Random names. Use recraft and give me vectors.",
+    "timeline": []
+  },
+  {
+    "title": "Step 1: Logo",
+    "section": "Step 1: Logo",
+    "review": "Every brand needs a logo, so that’s where we’ll start. I’m building a streetwear brand with a Y2K feel. I ask Claude to come up with names and generate 12 different logo ideas through Higgsfield MCP. Here are some of the results.\n\nThe original concept is a vector. Download its SVG if you want to inspect or refine the paths.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/d997af5f-1b0b-4b46-8bbf-93a84a41a485.webp",
+        "alt": "11.webp"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/caf78bef-f0b4-4d7d-a443-6fb068867ab9.webp",
+        "alt": "02.webp"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/72c3d88e-16d9-4897-892c-1879e5fa6d28.webp",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Flat vector logo in the style of an early-2000s Y2K sportswear and denim label. Above: an abstract fluid mark of two sweeping horizontal wave shapes with sharp pointed tips, like a stylised splash or wing in motion, solid warm yellow. Below it: the single word \"YUZU\" in a very wide, extended, geometric techno sans-serif, all capitals, bold, even letter spacing, denim navy blue. Only this one word, spelled exactly Y-U-Z-U. Centered on a plain white background with generous empty margin. No gradients, no shadows, no mockup, no other text.",
+    "timeline": []
+  },
+  {
+    "title": "Step 1: Logo",
+    "section": "Step 1: Logo",
+    "review": "Every brand needs a logo, so that’s where we’ll start. I’m building a streetwear brand with a Y2K feel. I ask Claude to come up with names and generate 12 different logo ideas through Higgsfield MCP. Here are some of the results.\n\nThe original concept is a vector. Download its SVG if you want to inspect or refine the paths.\n\nI like the YUZU symbol, but it’s too wide. Let’s fix the shape first.\n\nAttach the HF Logo Skill and the original SVG, then send this request in the same Claude chat.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Let’s go with the yuzu one. Remove the name, make the icon more compact and clean up the shape with /logo-vector-redraw. Oh and make it black",
+    "timeline": []
+  },
+  {
+    "title": "Step 1: Logo",
+    "section": "Step 1: Logo",
+    "review": "Every brand needs a logo, so that’s where we’ll start. I’m building a streetwear brand with a Y2K feel. I ask Claude to come up with names and generate 12 different logo ideas through Higgsfield MCP. Here are some of the results.\n\nThe original concept is a vector. Download its SVG if you want to inspect or refine the paths.\n\nI like the YUZU symbol, but it’s too wide. Let’s fix the shape first.\n\nAttach the HF Logo Skill and the original SVG, then send this request in the same Claude chat.\n\nRefined HIGZ symbol. Keep the approved artwork as a separate input; later generations should use it rather than inventing a similar mark.\n\nThe symbol is ready. Now I ask Claude to try the name HIGZ in 12 fonts.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3DiY2MbHSIvzM3FG2DOgC6Cf2MM%2F00886705-93d6-4471-a236-1464157b8bc0.png&w=1280&q=85",
+        "alt": "symbol_black.png"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Keep the icon. The name will be HIGZ. Give that to me in 12 fonts. Use recraft again.",
+    "timeline": []
+  },
+  {
+    "title": "Step 1: Logo",
+    "section": "Step 1: Logo",
+    "review": "Every brand needs a logo, so that’s where we’ll start. I’m building a streetwear brand with a Y2K feel. I ask Claude to come up with names and generate 12 different logo ideas through Higgsfield MCP. Here are some of the results.\n\nThe original concept is a vector. Download its SVG if you want to inspect or refine the paths.\n\nI like the YUZU symbol, but it’s too wide. Let’s fix the shape first.\n\nAttach the HF Logo Skill and the original SVG, then send this request in the same Claude chat.\n\nRefined HIGZ symbol. Keep the approved artwork as a separate input; later generations should use it rather than inventing a similar mark.\n\nThe symbol is ready. Now I ask Claude to try the name HIGZ in 12 fonts.\n\nHere’s the Recraft prompt for the version I chose.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Flat one-colour vector wordmark, solid black on off-white. Only the single word \"HIGZ\" in capitals, set in a very wide, extended, ultra-heavy grotesque sans-serif with flat terminals and tight spacing, like a wide extended display grotesk. The word is large, horizontal, centred. Spelled exactly H-I-G-Z, four letters. No symbol, no icon, no frame, no underline, no other text. Perfectly flat, no gradients, no shadows, no texture, wide empty margin.",
+    "timeline": []
+  },
+  {
+    "title": "Step 1: Logo",
+    "section": "Step 1: Logo",
+    "review": "Every brand needs a logo, so that’s where we’ll start. I’m building a streetwear brand with a Y2K feel. I ask Claude to come up with names and generate 12 different logo ideas through Higgsfield MCP. Here are some of the results.\n\nThe original concept is a vector. Download its SVG if you want to inspect or refine the paths.\n\nI like the YUZU symbol, but it’s too wide. Let’s fix the shape first.\n\nAttach the HF Logo Skill and the original SVG, then send this request in the same Claude chat.\n\nRefined HIGZ symbol. Keep the approved artwork as a separate input; later generations should use it rather than inventing a similar mark.\n\nThe symbol is ready. Now I ask Claude to try the name HIGZ in 12 fonts.\n\nHere’s the Recraft prompt for the version I chose.\n\nI like option 2. I ask Claude to make it bold and italic, so it leans the same way as the symbol.\n\n\n",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "I like option 2. Make it bold and italic, use /logo-vector-redraw",
+    "timeline": []
+  },
+  {
+    "title": "Step 1: Logo",
+    "section": "Step 1: Logo",
+    "review": "Every brand needs a logo, so that’s where we’ll start. I’m building a streetwear brand with a Y2K feel. I ask Claude to come up with names and generate 12 different logo ideas through Higgsfield MCP. Here are some of the results.\n\nThe original concept is a vector. Download its SVG if you want to inspect or refine the paths.\n\nI like the YUZU symbol, but it’s too wide. Let’s fix the shape first.\n\nAttach the HF Logo Skill and the original SVG, then send this request in the same Claude chat.\n\nRefined HIGZ symbol. Keep the approved artwork as a separate input; later generations should use it rather than inventing a similar mark.\n\nThe symbol is ready. Now I ask Claude to try the name HIGZ in 12 fonts.\n\nHere’s the Recraft prompt for the version I chose.\n\nI like option 2. I ask Claude to make it bold and italic, so it leans the same way as the symbol.\n\n\n\n\nFinally, I ask Claude to combine the symbol and the name into versions for the website, clothes and labels. Save the symbol and wordmark separately too: we’ll use them as inputs in the next steps.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3DiY2MbHSIvzM3FG2DOgC6Cf2MM%2F200c1920-2486-402a-a395-d8ecf589c405.png&w=1280&q=85",
+        "alt": "wordmark_black.png"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "That works. Now put the icon and the word together: in a row, stacked and on a plate",
+    "timeline": []
+  },
+  {
+    "title": "Step 2: Brandbook",
+    "section": "Step 2: Brandbook",
+    "review": "A brand book is a guide to how your brand should look. It includes the logo, colors, fonts and examples of how to use them.\n\nIn the same chat, add HF Brandbook Skill and give Claude the approved wordmark and icon. Ask it to assemble the brand book, then use the result as a reference for the clothes, content and website.\n\n\n",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Error while loadingthe media...\nError while loadingthe media...\n/hf-brandbook Assemble a brand book based on the logo and the icon: black on grey, cold pale tones, plain grotesque headlines",
+    "timeline": []
+  },
+  {
+    "title": "Step 3: Test the logo and generate the clothes",
+    "section": "Step 3: Test the logo and generate the clothes",
+    "review": "Test the identity on a T-shirt, long sleeve and hoodie before expanding the collection. The HIGZ pieces use a vintage, slightly washed finish. The hoodie and long sleeve show front, back and label detail together on white; the selected T-shirt sheet pairs the front with a close-up of its chest print.\n\nMy request is one line:",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "/garment-sheet-prompts Generate a t-shirt, a long sleeve and a hoodie, using our brand book. Give them a vintage, slightly washed-out look. Use Seedream 5.5.",
+    "timeline": []
+  },
+  {
+    "title": "Washed T-shirt",
+    "section": "Step 3: Test the logo and generate the clothes",
+    "review": "",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3DiY2MbHSIvzM3FG2DOgC6Cf2MM%2F18be7e85-0ac9-4862-aea6-77b10de0a9c6.png&w=1280&q=85",
+        "alt": "908d04f1-a5de-41de-a277-01c6dd012235.png"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Error while loadingthe media...\nError while loadingthe media...\nCreate one photorealistic HIGZ e-commerce product sheet in landscape 16:9, with exactly two equal-width panels on a continuous solid pure-white #FFFFFF canvas. LEFT: complete front of the T-shirt in a straight overhead flat lay, with both sleeves, neckline and bottom hem fully in frame. RIGHT: tight straight-on close-up of the same chest print on the very same garment, with the full flash silhouette and all four letters visible and sharp, surrounded by a narrow margin of navy jersey. Reveal the cotton knit, fine halftone grain and subtle vintage ink cracks. All exposed margins and the gutter are uniform pure white. No rear view, third panel, captions, lines separating panels, backdrop shadows, people or props.\n\nDesign an oversized boxy heavyweight short-sleeve tee in washed ink navy, with dropped shoulders, a broad ribbed crew neck, double-needle hems, and subtle fading along the seams. Both sleeves are plain. A small black woven HIGZ neck label sits inside the neckline.\n\nUse input 1 as the exact standalone HIGZ flash and input 2 as the exact HIGZ wordmark. The chest print consists of exactly TWO elements: a large airbrushed metallic flash in steel blue and icy cyan, and one warm-cream HIGZ wordmark layered horizontally across its middle. Give the flash soft elongated highlights and fine halftone grain within the exact supplied silhouette. Keep the exact outlines, cut-ins, letter spacing, slant and proportions. Bare navy fabric surrounds the combined graphic. No circular seal, no badge, no number 26 or any other numbers, no decorative rules, no registration lines, no underline, no arrows, and no additional graphics or text. Match the artwork, garment wash, and lighting across both panels.",
+    "timeline": []
+  },
+  {
+    "title": "Long sleeve",
+    "section": "Step 3: Test the logo and generate the clothes",
+    "review": "Seedream 5.5 · 16:9 · 4K. Image 1: HIGZ wordmark. Image 2: standalone symbol.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3DiY2MbHSIvzM3FG2DOgC6Cf2MM%2F5f37938b-2c18-4105-bdfb-e4d36f3adc53.png&w=1280&q=85",
+        "alt": "e7c05164-8777-4d89-8992-b571da0c51da.png"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Error while loadingthe media...\nError while loadingthe media...\nCreate one photoreal 16:9 e-commerce garment character sheet. Three equal-width panels, ordered left to right: full front overhead flat lay, full back overhead flat lay at matching scale and alignment, and a tight in-focus macro of the sewn-in neck label with the entire label visible, including all letters, weave, and attachment stitches. Use a single uniform digital pure white #FFFFFF background across all exposed canvas, gutters and margins. Isolate the garment with clean cutout edges and keep soft shading inside the fabric silhouette. No gradients, texture, cast shadows or contact shadows on the background. The macro can fill its panel with fabric. Entire garments including sleeves and hems fit comfortably. No model, props, borders, captions, hangtags, care labels, side-seam tabs, or other text. Preserve the exact geometry, letterforms and proportions of all supplied artwork. Use references for their artwork only. The only garment label is one small black woven neck label inside the back neckline with the exact HIGZ wordmark from reference 1 woven in white. Only use artwork at the positions specified here.\n\nOversized boxy long-sleeve tee, dropped shoulders, gently tapered sleeves, ribbed crew neck, slightly curved raw hem, pocket-free chest. Subtle garment wash on cotton jersey, gently lightened shoulders and cuffs, mild collar fray. Vivid cobalt blue with slightly lighter blue fading. Oversized centered faded charcoal HIGZ wordmark from reference 1 across the upper chest, around 75% of the body width. Oversized centered charcoal flash icon from reference 2 across the upper back.",
+    "timeline": []
+  },
+  {
+    "title": "Hoodie",
+    "section": "Step 3: Test the logo and generate the clothes",
+    "review": "Seedream 5.5 · 16:9 · 4K. Image 1: HIGZ wordmark. Image 2: standalone symbol.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3DiY2MbHSIvzM3FG2DOgC6Cf2MM%2Fa4ddad25-5a89-4530-909c-bfcc8affb1ea.png&w=1280&q=85",
+        "alt": "641253c5-8163-4112-8a0a-333bfe2f2c19.png"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Error while loadingthe media...\nError while loadingthe media...\nCreate a 16:9 landscape garment character sheet with three equal-width panels on a single solid pure-white (#FFFFFF) background. Show the full front on the left, the full back in the center, and a macro close-up of the woven neck label on the right. Keep all exposed background uniformly pure white, including the gaps between panels and the outer margins. No gradients, texture, vignettes, or cast shadows on the background.\n\n\n\n\nDesign an oversized pullover hoodie in pale ice blue with a lightly washed finish. Use heavyweight garment-washed cotton fleece with a soft matte surface and subtle tonal variation. Let the shoulders, cuffs, and raised seam edges fade slightly, with a touch more blue in the folds. Give the hoodie a boxy body, dropped shoulders, roomy sleeves, wide ribbed cuffs and hem, a deep double-layer hood without drawstrings, and a low kangaroo pocket.\n\n\n\n\nLEFT PANEL - FRONT. Show the full hoodie in a straight overhead flat lay. Print the exact HIGZ wordmark from Image 1 in deep navy blue, centered across the upper chest and spanning about 75% of the body width. Use matte screen-print ink with a subtly worn finish. Preserve the original letterforms, slant, spacing, and proportions. Print the exact flash icon from Image 2 in the same navy ink on the outer left forearm, just above the ribbed cuff. Arrange the sleeve so the icon is fully visible. Show a small black woven label stitched inside the back neckline with the HIGZ wordmark from Image 1 in white.\n\n\n\n\nCENTER PANEL - BACK. Show the same hoodie at the same scale, with the shoulders and hem aligned to the front view. Keep the back and the outside of the hood plain. Show the subtle wash along the shoulder seams and hood edges.\n\n\n\n\nRIGHT PANEL - NECK LABEL MACRO. Look into the hood opening and tightly frame the same black woven label stitched inside the back neckline. Keep the entire label and all four white HIGZ letters in sharp focus. Show the woven threads, attachment stitches, and surrounding washed ice-blue fleece.\n\n\n\n\nUse soft studio lighting to reveal the fabric texture while keeping the background solid #FFFFFF. Match the fabric, wash, and colors across all three panels. The black woven neck label is the only garment label. Keep the side seams, cuffs, and hem free of tags. No care labels, white fabric tabs, hangtags, models, props, captions, or panel borders.",
+    "timeline": []
+  },
+  {
+    "title": "Step 4: UGC",
+    "section": "Step 4: UGC",
+    "review": "The clothes are ready. Now let’s show someone wearing them. Add the HF UGC Skill to Claude: it casts Ivy with SOUL 2, builds her character sheet and her outfits with Seedream 5.5, makes the room with SOUL Cinema and films the 30-second video on HappyWan.\n\n\n",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3DiY2MbHSIvzM3FG2DOgC6Cf2MM%2Fc874db39-31b8-43cc-97fc-1fdd3e9485fb.png&w=1280&q=85",
+        "alt": "04-01-ivy-base-casting-sheet.png"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "A 16:9 photorealistic three-panel fashion reference sheet of one woman, Ivy, 20, a very beautiful young fashion model with soft, delicate, harmonious features and fresh natural beauty, tall and slim, 177 cm, fair skin with a healthy natural glow. Long straight light-blonde hair with a centre part, falling behind the shoulders and tucked behind both ears. Blue-grey eyes. A calm, serene, relaxed face with soft eyes and lips gently closed, bare natural look. She wears a plain black fitted crew-neck T-shirt, black relaxed straight-leg trousers and plain black low-profile sneakers, all in matte fabric; no logos, no graphics, no jewellery.\n\n\n\n\nThe three panels sit side by side in one horizontal 16:9 frame, separated by thin white gutters, on a seamless mid-gray studio backdrop that curves smoothly into a matching mid-gray floor - the same gray value in every panel, no horizon line, no props, no text, no labels.\n\n\n\n\nLEFT PANEL - long shot, full-length front view, eye level perspective: the whole body from above the head to below the shoes, standing naturally and at ease facing the camera, feet close together, weight resting slightly on one leg, shoulders loose, arms hanging softly against the body with relaxed hands, eyes to camera. Camera at 1.1 m height, 4.5 m from the subject, 50 mm lens, roughly 40° horizontal field of view, the figure filling about 85% of the panel height.\n\n\n\n\nCENTER PANEL - long shot, true straight-on back view, not a three-quarter or profile view: the whole body from directly behind, standing naturally and at ease, feet close together, arms hanging softly against the body, head facing directly away. Same camera: 1.1 m height, 4.5 m distance, 50 mm, the figure at about 85% of the panel height, hair fall and back of the wardrobe fully visible.\n\n\n\n\nRIGHT PANEL - close-up portrait, eye level perspective: head and shoulders, face straight to camera, head level, both ears equally visible, eyes to camera, the same calm soft expression. Camera at eye height, 1.5 m from the subject, 85 mm lens, roughly 24° horizontal field of view, the face sharp with natural skin texture.\n\n\n\n\nLighting: soft overcast-window daylight from high and slightly camera-left, wrapping evenly, one window-shaped catchlight in each eye, gentle natural shadow, no hard shadows, no rim light, no coloured light. Neutral colour foundation: true skin tone, true wardrobe colour, mid-gray exactly neutral, no colour cast, no vignette, no grain, no film look.\n\n\n\n\nRealistic natural fashion casting photography, soft and clean, 4K, high resolution, sharp focus, natural.\n\n\n\n\nExactly one person repeated in three panels - the same face, hair, body, wardrobe and skin in all three. No other people, no props, no text, no logos, no watermark.",
+    "timeline": []
+  },
+  {
+    "title": "The finished try-on",
+    "section": "Step 4: UGC",
+    "review": "",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/2bb411b0-e7a7-4ecc-b16a-2caae7c9a07a.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Error while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nSound: one girl's close phone-microphone voice with her laughs and gasps, action sounds and quiet natural room ambience only; no music of any kind.\n\nVertical 9:16 authentic UGC fit-check video, 30 seconds, filmed by a girl on her own iPhone, propped at chest height on a shelf in her bedroom. The phone stays where she propped it for the whole video; she moves relative to it - right up to the lens to talk, back onto the open floor in front of the desk to show the outfit. Three hard jump cuts inside the same frame, at 10, 17 and 24 seconds. The recording phone IS the camera - it is never visible in frame. No phone in her hands, no second phone, no other camera anywhere on screen. Only this one girl exists in frame.\n\nReference media: four images and one audio; zero video references.\nImage 1 is the girl, Ivy, in outfit one - keep her face, long blonde hair, the pastel check HIGZ puffer jacket worn open, the white HIGZ tee, the beige HIGZ sweatpants and the grey sneakers exactly as shown.\nImage 2 is the second HIGZ puffer jacket on its own, in a multicolour patchwork check - keep its colours, check pattern, zip and the large HIGZ mark on its back exactly as shown.\nImage 3 is her bedroom from exactly this view - keep everything where it is in every part of the video. She stands and moves only on the open floor in front of the dark wooden shelf and desk, left of centre; the bed in the lower right foreground stays clear. Soft bright window daylight from behind the camera lights her face and the room evenly; the paper lantern is unlit; both mirrors show only the wall and the room's own things.\nImage 4 is the same girl, Ivy, in outfit two - keep the multicolour check puffer from Image 2 worn open, the plaid trapper hat, the white tee and the dark jeans exactly as shown.\nShe carries no bag anywhere in this video.\nAudio 1 supplies vocal TIMBRE only; replace its pacing and mood with the delivery described below.\n\nCharacter: Ivy talks to the lens the way she talks to her best friend on a video call - with her whole body, faster than the room around her, grabbing clothes roughly and fondly by the collar. She blinks naturally and regularly throughout, with soft, lively micro-expressions.\nVOICE - IVY: uses the voice timbre from Audio 1; natural American English; bright and quick; she laughs easily in the middle of a sentence, and her pitch jumps on the word she cares about.\n\nACTING TASK - IVY (she is fully invested in her tactic; the work happens in her eyes):\nSCENE DIRECTION (shared with the friend behind the lens, unspoken): this is a real emergency between best friends, and it is fun.\nMOTIVE (her fuel): she is in love with both jackets and cannot bear to send either one back.\nGOAL: to get her friend to tell her she may keep the two of them.\nOBSTACLE: she promised herself only one; every time she looks at either jacket she falls for it again.\nTACTIC: she pretends to ask for a verdict and oversells both jackets to her friend, searching the lens after every point the way you search a friend's face - did that land, are you with me, are you laughing too - and she gets carried away by her own pitch.\nHer gaze is always engaged in this task, alive and moving between the clothes and her friend's face; she blinks now and then.\n\nFIRST FRAME: the whole bedroom from Image 3. Ivy stands RIGHT in front of the lens, two steps away on the open floor in front of the desk, left of centre, seen from the knees up, dressed as in Image 1. She is already mid-throw and already laughing: her weight is on her front foot, both arms are flung straight at the lens, her mouth is open in a laugh and her eyes are bright on the lens. The multicolour check jacket from Image 2 has just left her hands and hangs spread open in the air between her and the lens.\n\nHOOK (0-3s): She whips the jacket straight INTO the camera - violent blur, patchwork check fabric fills the whole frame, a soft thump, the frame bumps and wobbles and goes dark. Her hand yanks the jacket off the lens by its collar: light floods back, autofocus hunts for a beat and locks on her face, right up close to the lens, chest-up, out of breath and laughing.\nIVY (breathless, laughing through the words, grabbing her friend's attention): \"Okay WAIT- you guys, I need help.\"\n\n(3-10s): She holds the multicolour jacket up beside her face by its collar, right next to the pastel one she is wearing, and looks from the jacket to the lens to see if her friend sees the problem.\nIVY (fast, complaining to her friend, almost laughing at how unfair it is): \"Same Higz puffer, two colours, and I can only keep ONE. So you're picking.\"\nOn the last sentence her free hand points straight at the lens, and she waits, grinning, to see how her friend takes it.\n\nJUMP CUT at 10s - OPTION ONE (10-17s): the same frame and the same room. Ivy is three steps back on the open floor in front of the desk, her whole figure in frame from head to sneakers, in outfit one from Image 1, her hands empty. She is already mid-spin and laughing over her shoulder at the lens, the back of the pastel jacket to the lens exactly as in the back view of Image 1. She finishes the playful spin facing the lens, shoves both hands into the jacket pockets and pops one hip.\nIVY (selling it to her friend, bright, drawing out the stressed word): \"Option one, the pastel. SO soft, goes with literally everything. I've lived in it all week.\"\nAfter the last sentence she does a little happy shimmy inside the jacket and checks the lens: did that land?\n\nJUMP CUT at 17s - OPTION TWO (17-24s): the same frame and the same room. Ivy, in outfit two from Image 4, is already popping up into frame from below the lens, right in front of it, her hands empty; she bounces back one step, seen from the hips up. She grabs the open jacket by both lapels and pulls it wide toward the lens, pushing the check at her friend.\nIVY (gasps at her own jacket, louder, the words tumbling out): \"Option two- look at THIS. Every colour I own in one jacket. I'm obsessed.\"\nOn the last two words she lets go of the lapels, presses both hands to her chest and shakes her head with a short laugh - she has just sold it to herself.\n\nJUMP CUT at 24s - THE TURN (24-30s): the same frame and the same room. Ivy is one step from the lens, chest-up, in outfit one from Image 1 again. She is already hugging the multicolour jacket from Image 2 to her chest with both arms and already shaking her head at herself, mid-laugh, her eyes on the lens.\nIVY (groans, then gives up and confesses to her friend, giddy): \"Okay, no, I can't. I'm keeping BOTH.\"\nShe squeezes the jacket tighter and bounces once on her toes.\nIVY (quick, handing the choice over, one hand lets go for a finger-gun at the lens): \"Link in bio - go pick yours.\"\nAt 28 seconds the same hand reaches toward the lens - the frame goes shaky for a split second before cutting.\n\nEach line is spoken once, by Ivy, in this order. Her eyes are on the lens whenever she speaks.\n\nStyle: fast, excited, talking-to-your-best-friend speech energy, with real little pauses, laughs and breaths between the sentences. Emotional arc: mock-panic -> selling energy -> obsession -> giddy surrender; her face and body change with every beat. Soft bright daylight from behind the camera. Matte real skin - visible pores, texture, faint redness, flyaway baby hairs, NO smooth skin, NO glare, no retouch. Phone-quality image: slight grain, compression, imperfect framing, no beauty filter, no cinematic grading. The HIGZ logos stay sharp and correctly spelled. No captions, no on-screen text, no watermark.\n\nAudio: only Ivy's spoken lines with her own laughs, gasps and breaths, the soft thump of the jacket landing on the phone, her steps on the wooden floor, cloth rustling, and quiet natural room ambience at a low, constant level. No music, background music, BGM, score, soundtrack, instrumental, melody, synth, ambient pad, drone or swelling tone. No narration. No subtitles. One close phone-microphone female voice, precise lip sync, clear standard pronunciation.",
+    "timeline": []
+  },
+  {
+    "title": "Three looks in Paris",
+    "section": "Step 5: Trend videos",
+    "review": "",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/6cf42c91-bba1-49b5-a395-48315a88eaf1.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Error while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nSound: one instrumental afrobeats track at 120 BPM from the first frame to the last - log-drum bass, shakers, talking drum, a crisp clap on every downbeat - plus her sneakers on stone, cloth snaps, and one deep bass drop with a whoosh on each match cut; distant Paris city air; free of voices.\n\nSCENE CONTEXT\n\nVertical 9:16 fashion dance film for the streetwear brand HIGZ, 30 seconds, one location: the Trocadero terrace in Paris with the Eiffel Tower across the river, on a bright, sunny late morning. One dancer, Valeria, dances to afrobeats in three complete outfits; the outfits change on two match cuts.\n\nReference media: five images; zero video and zero audio references.\n\nImage 1 is Valeria in LOOK 1: olive-and-charcoal hooded shell jacket half-zipped over a black tee, charcoal technical trousers with the lime \"HIGZ\" wordmark down the leg, teal beanie with a lime cuff, charcoal-and-lime trail sneakers - face and outfit exactly as shown.\n\nImage 2 is Valeria in LOOK 2: oxblood quilted hooded puffer zipped up, oxblood waist bag with the ice-blue flash across her chest, oxblood sweatpants with the ice-blue \"HIGZ\" wordmark down the leg, silver-and-plum sneakers, bare head - face and outfit exactly as shown.\n\nImage 3 is Valeria in LOOK 3: cobalt-and-navy hooded puffer with the large ice-blue HIGZ flash across its front, cobalt-and-cream HIGZ trucker cap, cobalt sweatpants with the white \"HIGZ\" wordmark down the leg, white-and-cobalt sneakers - face and outfit exactly as shown.\n\nImage 4 is her face: the same face, warm golden-tan skin, freckles, gold hoops, sleek jet-black chin-length bob with a centre part, in every frame.\n\nThese photos give identity and outfit only; their grey wall and their light never appear.\n\nImage 5 is the place: the pale limestone Trocadero terrace with the Eiffel Tower across the river under a clean blue sky, kept exactly as photographed, otherwise empty.\n\nLIGHT: only the natural late-morning sunlight of Image 5, the sun high behind the camera and out of frame: the same sunlight on her face, skin and clothes as on the stone around her, crisp natural shadows falling away from the lens. No added light on her: no key light, no reflector, no rim light, no glow. Her skin stays matte and natural with no shine and no blown highlights; the exposure keeps full detail in her face and in the bright stone. The sun itself is never in the frame in any shot - no sun disc, no sunburst, no lens flare; the sky stays an even, clean blue.\n\nCAMERA: handheld gimbal at hip height, slightly low, 28mm, moving with the groove, circling her and pushing in and out on the beat; she fills about two thirds of the frame height; the Eiffel Tower stays visible behind her.\n\nFORMAT MODE\n\nThree continuous dance shots joined by two match cuts, at 9.0 s and 17.0 s, each exactly on a downbeat. Each match cut happens in the middle of one sharp dance move: on the last frame before and the first frame after the cut her body is in the very same pose and the same place in frame; only the camera angle and the outfit change, instantly and totally.\n\nFIRST FRAME: Image 5 with Valeria in LOOK 1 standing in the middle of the terrace, whole figure, head to sneakers, the tower above her right shoulder, chin down, arms loose, waiting for the beat.\n\nACTION\n\n0.0-2.0 s LOOK 1: the beat drops; she snaps her head up and starts an afrobeats groove - bouncing knees, rolling shoulders, a Shaku Shaku arm swing.\n\n2.0-9.0 s LOOK 1: fast legwork - Zanku leg kicks, quick cross-steps, heel taps, a shoulder shimmy toward the lens; the camera circles from her left side to her front.\n\n9.0 s MATCH CUT 1: on the downbeat she hops, lands both feet with a hard stomp and swipes one arm across her body - cut in the middle of the swipe from the front to a low angle from her right side: the same stomp and swipe complete in LOOK 2.\n\n9.0-17.0 s LOOK 2: a lower, heavier groove - Gwara Gwara shoulder rolls, hip sways, a slow body wave, her bob swinging; she turns her back to the camera for one beat and spins back; the waist bag bounces on her chest.\n\n17.0 s MATCH CUT 2: on the downbeat she spins a full turn and claps her hands above her head - cut in the middle of the spin from the side to a straight-on front angle, a little wider: the same spin completes and the clap lands in LOOK 3.\n\n17.0-24.0 s LOOK 3: the energy peaks - Azonto steps, quick footwork; she pulls the cap brim down and points at the lens on a clap, then pushes toward the lens so the large ice-blue HIGZ flash across the front of the cobalt puffer fills the camera for one beat, and steps back.\n\n24.0 s: the music hits a final accent; she plants her feet shoulder-wide, crosses her arms over her chest, lifts her chin and holds a proud grin straight into the lens.\n\n24.0-30.0 s: she holds the pose, only breathing and a small smile; the camera slowly dollies straight back and rises a little, revealing the whole terrace and the full Eiffel Tower above her; the music plays on to the end.\n\nPERFORMANCE: Valeria dances with joy and swagger, loose and exactly on the beat; real, natural skin, living eyes, natural blinking.\n\nPOSITIVE LOCKS\n\nOne dancer only, the same face and the same black bob in every frame. Exactly three outfits in this order: LOOK 1, LOOK 2, LOOK 3, each complete from headwear to sneakers; each change happens only on its match cut, instant and total, never a blend. The place stays the same sunny Trocadero with the Eiffel Tower. Every HIGZ mark stays sharp and correctly spelled; nothing else carries a brand, a letter or a number. No captions, no on-screen text, no watermark.\n\nAudio: afrobeats instrumental, sneakers on stone, cloth, a whoosh and a bass drop on each match cut. No dialogue, no vocals, no narration. No subtitles.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "direction": [],
+        "action": "LOOK 1: the beat drops; she snaps her head up and starts an afrobeats groove - bouncing knees, rolling shoulders, a Shaku Shaku arm swing"
+      },
+      {
+        "start": 2.0,
+        "end": 9.0,
+        "direction": [
+          "环绕"
+        ],
+        "action": "LOOK 1: fast legwork - Zanku leg kicks, quick cross-steps, heel taps, a shoulder shimmy toward the lens; the camera circles from her left side to her front."
+      },
+      {
+        "start": 9.0,
+        "end": 17.0,
+        "direction": [],
+        "action": "LOOK 2: a lower, heavier groove - Gwara Gwara shoulder rolls, hip sways, a slow body wave, her bob swinging; she turns her back to the camera for one beat and spins back; the waist bag bounces on her chest."
+      },
+      {
+        "start": 17.0,
+        "end": 24.0,
+        "direction": [],
+        "action": "LOOK 3: the energy peaks - Azonto steps, quick footwork; she pulls the cap brim down and points at the lens on a clap, then pushes toward the lens so the large ice-blue HIGZ flash across the front of the cobalt puffer fills the camera for one beat, and steps back."
+      },
+      {
+        "start": 24.0,
+        "end": 30.0,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "she holds the pose, only breathing and a small smile; the camera slowly dollies straight back and rises a little, revealing the whole terrace and the full Eiffel Tower above her; the music plays on to the end."
+      }
+    ]
+  },
+  {
+    "title": "Three looks in Paris",
+    "section": "Step 5: Trend videos",
+    "review": "I also made a 45-second treadmill video, where the outfits and seasons change while the mannequin keeps walking.\n\nHere is the prompt for a 30-second version with ten looks. The thirty product sheets below are its references: attach them in this order.",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/e82e1a9b-ed78-4eb4-945f-e07c00167f6a.mp4",
+        "alt": ""
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/41c31a8a-1692-4fee-9a68-698032ec2bbd.png",
+        "alt": "Image 1 = Hoodie"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/1b658c81-5a74-4f22-a4d7-a9d50472a94f.png",
+        "alt": "Image 2 = IcePuffer"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/5b59c95a-a600-4455-bbaf-e94c11db3f88.png",
+        "alt": "Image 3 = NavyTrapper"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/1fb5d706-0363-4d78-b0f7-47bd1b45cd53.png",
+        "alt": "Image 4 = LightJeans"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/18e1d0c8-20a6-459f-a8e9-fcbdcac22b93.png",
+        "alt": "Image 5 = WhiteSneakers"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/10c74811-c30c-4e3e-a275-d542d8c950b6.png",
+        "alt": "Image 6 = Crossbody"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/24369d3c-3a5f-4c24-9267-b6b2ca356be3.png",
+        "alt": "Image 7 = CreamTee"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/c423ad0d-4fc0-45fb-8609-cbb0eb409995.png",
+        "alt": "Image 8 = BluePuffer"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/78e4861d-44e8-4d09-bd48-ace5a3202b00.png",
+        "alt": "Image 9 = BlueCap"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/b2b65e98-656c-4c80-a552-6080831f9b08.png",
+        "alt": "Image 10 = DarkJeans"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/37be1906-5c3d-47df-a2eb-6112e3b16ff7.png",
+        "alt": "Image 11 = BlueRunners"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/01d43e98-1f06-4290-a914-8ef6dcb7efb4.png",
+        "alt": "Image 12 = CanvasTote"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/9bf11d11-ef3d-4434-8f10-b7cd261f017b.png",
+        "alt": "Image 13 = LimeTee"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/8fe828dd-932c-442b-99f3-6539576e30ae.png",
+        "alt": "Image 14 = BlackPuffer"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/4335975e-d6e0-40ef-ad10-526d5126b313.png",
+        "alt": "Image 15 = BlackBeanie"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/5b805d8f-a165-4045-af5f-a22f0a885ac8.png",
+        "alt": "Image 16 = GreySweats"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/34a29c41-fe0b-46c9-aea0-4e0664f92cf9.png",
+        "alt": "Image 17 = LimeRunners"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/d8333634-fc24-4e5f-8999-6073436f5598.png",
+        "alt": "Image 18 = OliveTee"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/cf91ece0-0870-464d-a3b9-614424a74e7b.png",
+        "alt": "Image 19 = EarthCheckPuffer"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/a912d12d-4929-4811-aaea-ff8c805ec5c1.png",
+        "alt": "Image 20 = BrownCap"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/5ff20691-7139-4dca-aab5-0c6879a10837.png",
+        "alt": "Image 21 = OliveWaistBag"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/d9c32ca6-8892-49bd-95fa-232467398a45.png",
+        "alt": "Image 22 = BurgundyTee"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/f75cf346-e855-417f-a786-9704584dbdc6.png",
+        "alt": "Image 23 = Vest"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/4327995f-8bf1-43e0-bf96-cd02d953e48f.png",
+        "alt": "Image 24 = BurgundySocks"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/a8fb6b80-562a-4582-a0ea-cc9a0039043b.png",
+        "alt": "Image 25 = TartanTote"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/b05bc669-4b96-45a8-9c14-d2300f6ee4af.png",
+        "alt": "Image 26 = BlueLongsleeve"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/bd51a2dd-c0cd-48ff-a037-374842a38f5a.png",
+        "alt": "Image 27 = BlueShell"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/18f0bc56-be21-4e92-8ff4-7526a1d3fa52.png",
+        "alt": "Image 28 = BlueSweats"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/f702ca09-aa45-42a7-8b80-173e6a8b6fe2.png",
+        "alt": "Image 29 = WhiteSocks"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/c01ed494-3e75-4ac7-8bf2-5134409ed892.png",
+        "alt": "Image 30 = BlueWaistBag"
+      }
+    ],
+    "caption": "Image 1 = Hoodie",
+    "params": {},
+    "prompt": "ACTIVE REFERENCES\nEvery image below is a white-background product sheet of ONE item. It defines that item's shape, colours, materials, prints and logo placement only; the sheet layout and extra views are not inherited.\nError while loadingthe media...@Image 1 = Hoodie\nError while loadingthe media...\nError while loadingthe media...@Image 2 = IcePuffer\nError while loadingthe media...\nError while loadingthe media...@Image 3 = NavyTrapper\nError while loadingthe media...\nError while loadingthe media...@Image 4 = LightJeans\nError while loadingthe media...\nError while loadingthe media...@Image 5 = WhiteSneakers\nError while loadingthe media...\nError while loadingthe media...@Image 6 = Crossbody\nError while loadingthe media...\nError while loadingthe media...@Image 7 = CreamTee\nError while loadingthe media...\nError while loadingthe media...@Image 8 = BluePuffer\nError while loadingthe media...\nError while loadingthe media...@Image 9 = BlueCap\nError while loadingthe media...\nError while loadingthe media...@Image 10 = DarkJeans\nError while loadingthe media...\nError while loadingthe media...@Image 11 = BlueRunners\nError while loadingthe media...\nError while loadingthe media...@Image 12 = CanvasTote\nError while loadingthe media...\nError while loadingthe media...@Image 13 = LimeTee\nError while loadingthe media...\nError while loadingthe media...@Image 14 = BlackPuffer\nError while loadingthe media...\nError while loadingthe media...@Image 15 = BlackBeanie\nError while loadingthe media...\nError while loadingthe media...@Image 16 = GreySweats\nError while loadingthe media...\nError while loadingthe media...@Image 17 = LimeRunners\nError while loadingthe media...\nError while loadingthe media...@Image 18 = OliveTee\nError while loadingthe media...\nError while loadingthe media...@Image 19 = EarthCheckPuffer\nError while loadingthe media...\nError while loadingthe media...@Image 20 = BrownCap\nError while loadingthe media...\nError while loadingthe media...@Image 21 = OliveWaistBag\nError while loadingthe media...\nError while loadingthe media...@Image 22 = BurgundyTee\nError while loadingthe media...\nError while loadingthe media...@Image 23 = Vest\nError while loadingthe media...\nError while loadingthe media...@Image 24 = BurgundySocks\nError while loadingthe media...\nError while loadingthe media...@Image 25 = TartanTote\nError while loadingthe media...\nError while loadingthe media...@Image 26 = BlueLongsleeve\nError while loadingthe media...\nError while loadingthe media...@Image 27 = BlueShell\nError while loadingthe media...\nError while loadingthe media...@Image 28 = BlueSweats\nError while loadingthe media...\nError while loadingthe media...@Image 29 = WhiteSocks\nError while loadingthe media...\nError while loadingthe media...@Image 30 = BlueWaistBag\nError while loadingthe media...\n\nSTYLE\nVertical minimalist streetwear lookbook worn by one faceless, all-black living mannequin, photorealistic, crisp editorial look, filmed as one locked-off full-length shot in which the season changes with the clothes.\nLocation: one spot in a wide, empty mountain valley, seen in four seasons. On the right third a slim matte-black treadmill pad without handrails sits on a low concrete slab, angled toward the lower left corner. On the left third grows one big old tree; behind them an open field runs to far mountains. The pad, the slab, the tree, the mountains and the framing are identical in every season.\n\nLIGHTING\nSun from the upper left in every season, with a real shadow side on every fold; the WALKER's soft shadow lies on the slab.\n\nCOLOR\nEach season in its own clean palette around a matte-black figure; the clothes keep their true colours.\n\nCAMERA\n30 seconds, one locked-off shot on a tripod from the first frame to the last: a full-length wide shot from hip height, the frame rock-steady. All the movement is the WALKER's own, at real speed: one bar of music per look.\nThe pad's belt runs backward under the sneakers, so the WALKER stays on one spot on the right third, body in three-quarter view, left shoulder and left leg nearer the lens, the black head pointing to screen-left.\nPACE: in every look the WALKER walks at an unhurried, even pace, one easy step on every beat, arms swinging low and loose. Only in the sport looks marked JOG does it break into a light, easy jog, elbows bent.\nSTRIDE CUT: a hard cut on the downbeat at the instant the left heel lands on the belt: the WALKER is in the next look and the valley is in the season that look names, on the same spot; pad, slab, tree, mountains and camera unchanged.\n\nRULES\n1. The WALKER is the only figure in the film and the same one in every look: a living mannequin sealed in matte black. Its head, neck and hands are black fabric in every frame; skin, hair and facial features never show. Each look is worn over the black suit; 'bare black head' means no headwear.\n2. An item is worn only in the looks that name it; the look and the season change only on a STRIDE CUT, always together.\n3. Every item matches its reference in colour, print and logo placement. The only lettering in the film is the wordmark HIGZ on the items.\n\nCHARACTERS\nWALKER — a living mannequin: a tall athletic figure sealed from head to toe in a seamless matte-black morphsuit. The head is a smooth black egg with no eyes, nose, mouth or hair; the neck is black; the hands are in black gloves. It moves loosely and naturally, the chest rising with breath.\n\nSEASONS\nWINTER: deep snow on the field, the tree bare and white with frost, a pale low sun, slow snowflakes falling.\nSPRING: fresh short grass, the tree in white blossom, petals drifting on a light wind, a soft bright sky.\nSUMMER: tall green grass with red poppies, the tree in full dark-green leaf, a high warm sun, a deep blue sky with white clouds.\nAUTUMN: the grass gone golden, the tree in orange and red leaf, leaves falling and blowing across the slab, a low amber sun and thin mist.\n\nACTION TIMING\n0-2.5s — SHOT 1 — BARE SUIT, GREY MIST, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: The WALKER walks on the pad at an unhurried, even pace, one easy step on every beat, in the bare black morphsuit and WhiteSneakers, in a grey dawn mist that hides the season: rolls the shoulders, shakes out both gloved hands, then lifts the right hand and snaps its fingers on the downbeat. END STATE: the snap.\n\n2.5-5s — SHOT 2 — LOOK 1, WINTER, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into WINTER. Look 1 on the black WALKER: NavyTrapper, IcePuffer open over the light-blue Hoodie, LightJeans, WhiteSneakers. Walking on at the same even pace, arms loose, the WALKER tugs both earflaps of NavyTrapper down, then shoves both hands into the pockets of IcePuffer, the Hoodie print showing between its open fronts.\n\n5-7.5s — SHOT 3 — LOOK 2, SPRING, JOG, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into SPRING. Look 2 on the black WALKER: BlackBeanie, LimeTee, GreySweats, LimeRunners. JOG: the WALKER breaks into a light, easy jog, elbows bent, black forearms bare below the sleeves; the lime leg print of GreySweats flashes on the near leg at every stride, the lime mark of LimeTee on the chest.\n\n7.5-10s — SHOT 4 — LOOK 3, AUTUMN, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into AUTUMN. Look 3 on the black WALKER: BrownCap, EarthCheckPuffer zipped, DarkJeans, BlueRunners. The WALKER flips the collar of EarthCheckPuffer up with both gloved hands, brushes a fallen leaf off one shoulder and tips the brim of BrownCap down.\n\n10-12.5s — SHOT 5 — LOOK 4, SUMMER, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into SUMMER. Look 4 on the black WALKER, bare black head: BurgundyTee, LightJeans, BurgundySocks, WhiteSneakers, TartanTote on the shoulder. The WALKER lets TartanTote slide off the shoulder into one hand and swings it like a pendulum in time with the stride; BurgundySocks show above WhiteSneakers at every step.\n\n12.5-15s — SHOT 6 — LOOK 5, WINTER, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into WINTER, the snow falling thicker. Look 5 on the black WALKER: BlueCap, BluePuffer zipped, DarkJeans, BlueRunners, CanvasTote in one hand. The WALKER lifts CanvasTote in both hands to chest height, its red HIGZ print toward the lens, drops it back to one hand and turns the brim of BlueCap to the side.\n\n15-17.5s — SHOT 7 — LOOK 6, SUMMER, JOG, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into SUMMER. Look 6 on the black WALKER, bare black head: OliveTee, GreySweats, LimeRunners, OliveWaistBag across the chest. JOG: a light, easy jog, OliveWaistBag snug across the chest over the gold mark of OliveTee; the WALKER throws two soft jabs with its black fists and jogs on.\n\n17.5-20s — SHOT 8 — LOOK 7, WINTER, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into WINTER, a hard wind driving the snow from the left. Look 7 on the black WALKER: BlackBeanie, BlackPuffer zipped, DarkJeans, LimeRunners. The WALKER drags the zip of BlackPuffer up to the chin, pulls BlackBeanie low and digs both fists into the puffer pockets, shoulders leaning into the wind.\n\n20-22.5s — SHOT 9 — LOOK 8, SUMMER, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into SUMMER. Look 8 on the black WALKER, bare black head: CreamTee, BlueSweats, WhiteSocks, WhiteSneakers, Crossbody. At the same even pace the WALKER swings Crossbody round from the hip to the chest and hooks both thumbs in the pockets of BlueSweats, the white leg print and WhiteSocks showing above WhiteSneakers.\n\n22.5-25s — SHOT 10 — LOOK 9, AUTUMN, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into AUTUMN. Look 9 on the black WALKER, bare black head: Vest zipped over BlueLongsleeve, LightJeans, WhiteSneakers. The WALKER drags the zip of Vest down, opening it on the print of BlueLongsleeve, and pushes both sleeves up to the black elbows.\n\n25-30s — SHOT 11 — LOOK 10, SPRING RAIN, JOG, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into SPRING under a grey sky and steady rain. Look 10 on the black WALKER, bare black head: BlueShell zipped, BlueSweats, WhiteSocks, BlueRunners, BlueWaistBag at the hip. 25-27.5s: JOG: a light, easy jog in the rain; the WALKER pops the collar of BlueShell up round its black neck, rain beading on the shell and on the smooth black head, and taps BlueWaistBag at the hip. 27.5-30s: it slows to a calm walk, turns the black head to the lens and opens both arms wide, gloved palms up to the rain, on the last downbeat. END STATE: the WALKER walking on, unhurried, in Look 10 in the rain.\n\nAUDIO\n[Music] a laid-back hip-hop beat at 96 BPM, one bar per look; every STRIDE CUT lands on a downbeat.\n[Sound design] the hum of the pad's belt, sneaker steps in time, fabric swish, zips, one finger snap. [Dialogue] none.\n\nHOLD FOR THE FULL TIMELINE\nOne faceless matte-black figure from the first frame to the last: black egg head, black neck, black gloves under every look; the valley holds no one else.\nOne locked-off full-length frame for the whole film; only the clothes and the season change, on the beat. A calm walk; a light jog only in the three looks marked JOG.\nClean picture: free of subtitles and watermarks.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 2.5,
+        "direction": [],
+        "action": "— SHOT 1 — BARE SUIT, GREY MIST, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: The WALKER walks on the pad at an unhurried, even pace, one easy step on every beat, in the bare black morphsuit and WhiteSneakers, in a grey dawn mist that hides the season: rolls the shoulders, shakes out both gloved hands, then lifts the right hand and snaps its fingers on the downbeat. END STATE: the snap"
+      },
+      {
+        "start": 2.5,
+        "end": 5.0,
+        "direction": [],
+        "action": "— SHOT 2 — LOOK 1, WINTER, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into WINTER. Look 1 on the black WALKER: NavyTrapper, IcePuffer open over the light-blue Hoodie, LightJeans, WhiteSneakers. Walking on at the same even pace, arms loose, the WALKER tugs both earflaps of NavyTrapper down, then shoves both hands into the pockets of IcePuffer, the Hoodie print showing between its open fronts"
+      },
+      {
+        "start": 5.0,
+        "end": 7.5,
+        "direction": [],
+        "action": "— SHOT 3 — LOOK 2, SPRING, JOG, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into SPRING. Look 2 on the black WALKER: BlackBeanie, LimeTee, GreySweats, LimeRunners. JOG: the WALKER breaks into a light, easy jog, elbows bent, black forearms bare below the sleeves; the lime leg print of GreySweats flashes on the near leg at every stride, the lime mark of LimeTee on the chest"
+      },
+      {
+        "start": 7.5,
+        "end": 10.0,
+        "direction": [],
+        "action": "— SHOT 4 — LOOK 3, AUTUMN, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into AUTUMN. Look 3 on the black WALKER: BrownCap, EarthCheckPuffer zipped, DarkJeans, BlueRunners. The WALKER flips the collar of EarthCheckPuffer up with both gloved hands, brushes a fallen leaf off one shoulder and tips the brim of BrownCap down"
+      },
+      {
+        "start": 10.0,
+        "end": 12.5,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "— SHOT 5 — LOOK 4, SUMMER, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into SUMMER. Look 4 on the black WALKER, bare black head: BurgundyTee, LightJeans, BurgundySocks, WhiteSneakers, TartanTote on the shoulder. The WALKER lets TartanTote slide off the shoulder into one hand and swings it like a pendulum in time with the stride; BurgundySocks show above WhiteSneakers at every step"
+      },
+      {
+        "start": 12.5,
+        "end": 15.0,
+        "direction": [],
+        "action": "— SHOT 6 — LOOK 5, WINTER, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into WINTER, the snow falling thicker. Look 5 on the black WALKER: BlueCap, BluePuffer zipped, DarkJeans, BlueRunners, CanvasTote in one hand. The WALKER lifts CanvasTote in both hands to chest height, its red HIGZ print toward the lens, drops it back to one hand and turns the brim of BlueCap to the side"
+      },
+      {
+        "start": 15.0,
+        "end": 17.5,
+        "direction": [],
+        "action": "— SHOT 7 — LOOK 6, SUMMER, JOG, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into SUMMER. Look 6 on the black WALKER, bare black head: OliveTee, GreySweats, LimeRunners, OliveWaistBag across the chest. JOG: a light, easy jog, OliveWaistBag snug across the chest over the gold mark of OliveTee; the WALKER throws two soft jabs with its black fists and jogs on"
+      },
+      {
+        "start": 17.5,
+        "end": 20.0,
+        "direction": [],
+        "action": "— SHOT 8 — LOOK 7, WINTER, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into WINTER, a hard wind driving the snow from the left. Look 7 on the black WALKER: BlackBeanie, BlackPuffer zipped, DarkJeans, LimeRunners. The WALKER drags the zip of BlackPuffer up to the chin, pulls BlackBeanie low and digs both fists into the puffer pockets, shoulders leaning into the wind"
+      },
+      {
+        "start": 20.0,
+        "end": 22.5,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "— SHOT 9 — LOOK 8, SUMMER, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into SUMMER. Look 8 on the black WALKER, bare black head: CreamTee, BlueSweats, WhiteSocks, WhiteSneakers, Crossbody. At the same even pace the WALKER swings Crossbody round from the hip to the chest and hooks both thumbs in the pockets of BlueSweats, the white leg print and WhiteSocks showing above WhiteSneakers"
+      },
+      {
+        "start": 22.5,
+        "end": 25.0,
+        "direction": [],
+        "action": "— SHOT 10 — LOOK 9, AUTUMN, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into AUTUMN. Look 9 on the black WALKER, bare black head: Vest zipped over BlueLongsleeve, LightJeans, WhiteSneakers. The WALKER drags the zip of Vest down, opening it on the print of BlueLongsleeve, and pushes both sleeves up to the black elbows"
+      },
+      {
+        "start": 25.0,
+        "end": 30.0,
+        "direction": [
+          "远景"
+        ],
+        "action": "— SHOT 11 — LOOK 10, SPRING RAIN, JOG, FACELESS BLACK WALKER, RIGHT THIRD, FIELD BEYOND: STRIDE CUT into SPRING under a grey sky and steady rain. Look 10 on the black WALKER, bare black head: BlueShell zipped, BlueSweats, WhiteSocks, BlueRunners, BlueWaistBag at the hip. 25-27.5s: JOG: a light, easy jog in the rain; the WALKER pops the collar of BlueShell up round its black neck, rain beading on the shell and on the smooth black head, and taps BlueWaistBag at the hip. 27.5-30s: it slows to a calm walk, turns the black head to the lens and opens both arms wide, gloved palms up to the rain, on the last downbeat. END STATE: the WALKER walking on, unhurried, in Look 10 in the rain."
+      }
+    ]
+  },
+  {
+    "title": "A 45-second sports ad",
+    "section": "Step 6: Commercial ads",
+    "review": "",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/91d00748-e925-48b6-98d2-0e496e8c864b.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Error while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nSound: one driving cinematic sports anthem at 140 BPM from the first frame to the last - heavy taiko drums, distorted sub bass, a rising synth-brass hook - hitting hard on every scene change, plus sound effects on their frames: wind and snow roar, skis carving, trail footsteps and steady breathing, skateboard wheels on concrete and the pop of the tail, chalk slaps on rock; free of voices.\n\nSCENE CONTEXT\n\nVertical 9:16 spec commercial for the streetwear brand HIGZ, 45 seconds: four athletes in four extreme places, all wearing HIGZ. Epic, fast, physical, cut hard on the beat.\n\nReference media: eight images; zero video and zero audio references.\n\nImage 1 is ERIK, the freeride skier - copper-red beard, wind-burned face; ice-blue hooded HIGZ puffer, navy trapper hat with the ice-blue flash, navy technical trousers, teal backpack with the ice-blue flash. Exactly as shown, plus skis and ski poles.\n\nImage 2 is NIA, the trail runner - close-cropped hair, nose stud, very dark skin; cobalt-and-navy HIGZ windbreaker, navy beanie with the ice-blue flash, cobalt waist bag with the lime flash across her chest, navy trousers with the light-blue \"HIGZ\" wordmark down the leg, cobalt running shoes with yellow outlines. Exactly as shown.\n\nImage 3 is KARIM, the climber - short buzz-cut hair, thick short black beard, forearm tattoos, taped fingers; black tee with the chrome \"HIGZ\" graphic, camo beanie, olive waist bag with the tan flash, olive trousers with the tan \"HIGZ\" wordmark down the leg, navy-and-yellow shoes. Exactly as shown.\n\nImage 4 is JUN, the skateboarder - choppy bleached blond mullet, thin mustache, eyebrow ring, clean skin; open multicolour checkerboard patchwork HIGZ puffer, oxblood long-sleeve with the chrome \"HIGZ\" graphic, black-washed baggy jeans, brown-and-orange HIGZ trucker cap, navy-and-orange sneakers, plus a plain black skateboard. Exactly as shown.\n\nThese photos give identity and outfit only; their grey wall never appears.\n\nImage 5 the alpine powder couloir, Erik's place. Image 6 the sunny Dolomites ridge trail above the clouds, Nia's place. Image 7 the orange desert sandstone overhang, Karim's place. Image 8 the bright concrete plaza with the stair set, Jun's place. Each place kept exactly as photographed, otherwise empty.\n\nCAMERA: FPV drone, long-lens tracking and low handheld, always moving; every athlete stays large in frame so the cloth and every HIGZ mark read clearly. Real-time action except the shots marked SLOW MOTION. Hard cuts only.\n\nFIRST FRAME: Image 5, extreme close-up on Erik at the top of the couloir: the navy trapper hat, his frosted red beard and his breath steaming in the bright daylight.\n\nACTION\n\n0.0-1.25 s: Erik snaps the ear flaps of the trapper hat down, eyes on the drop.\n\n1.25-2.5 s: HARD CUT to Image 6: low close on Nia's cobalt running shoes digging into the dirt at the start of the ridge.\n\n2.5-3.75 s: HARD CUT to Image 7: Karim claps chalk off his hands, a white cloud in the sun, camo beanie low.\n\n3.75-5.0 s: HARD CUT to Image 8: Jun drops his board on the concrete, the tail snaps up into his hand.\n\n5.0-14.0 s SKI: HARD CUT. Erik drops into the couloir: the FPV drone chases him from behind and low as he slashes huge turns, powder exploding over his ice-blue puffer; at 9.0 s the drone swings to his side; 10.5-12.5 s SLOW MOTION: he launches off a wind lip, powder hanging in the air like smoke, the ice-blue flash on his backpack facing the lens; 12.5-14.0 s he lands in an explosion of snow and keeps going.\n\n14.0-22.0 s RUN: HARD CUT. Nia sprints along the knife-edge ridge above the sea of clouds; a long lens tracks her from the side, the pale peaks behind; at 16.5 s low close on her legs and the light-blue HIGZ letters striding past; 18.5-20.0 s SLOW MOTION: she leaps a gap between two rocks, arms wide, windbreaker snapping; 20.0-22.0 s she lands and runs on down toward the lens, breathing steadily.\n\n22.0-30.0 s SKATE: HARD CUT. In Image 8, Jun pushes hard across the bright plaza; the camera rolls beside him at board height; 25.0-27.5 s SLOW MOTION: he kickflips down the whole stair set, the open patchwork puffer flaring like wings, the board spinning under him; 27.5-30.0 s he lands, the wheels crack on the concrete, he rolls away and glances back at the lens with a calm half smile.\n\n30.0-38.0 s CLIMB: HARD CUT. Karim hangs in the splitter crack under the orange overhang, deep shadow above, blazing rock beside; the camera orbits him; 32.5-34.5 s SLOW MOTION: he dynos, lets go with both hands and flies to the lip, chalk bursting from his fingers; 34.5-38.0 s he catches it with one hand, swings once over the drop, and pulls himself up with a slow, controlled breath.\n\n38.0-42.0 s FINISH: four hard cuts on the beat, one second each, each athlete in their own place:\n\n38.0 s, Image 5: Erik skids to a stop in a wall of spray, lets out one slow breath and gives a small, satisfied smile.\n\n39.0 s, Image 6: Nia stands on the summit of the ridge, hands on her hips, catching her breath, a quiet, content smile, eyes on the sea of clouds.\n\n40.0 s, Image 8, at the foot of the stair set: Jun flips his board up into his hand and gives one calm, satisfied nod.\n\n41.0 s, Image 7: Karim stands on top of the orange cliff against the deep blue sky, chalky hands loose at his sides, looking out over the desert with a calm, content look.\n\n42.0-45.0 s FINAL: HARD CUT back to Image 5 at the foot of the couloir: Erik stands with his back to the lens, skis on his shoulder, the snow settling around him; the camera pushes straight in until the large ice-blue HIGZ flash on his teal backpack fills the frame, and holds for the last second.\n\nPERFORMANCE: real effort in the action - sweat, breath, frost, chalk, strain; living eyes and natural blinking. Every finish is quiet: calm, satisfied and content, steady breathing, relaxed shoulders, small closed-mouth smiles.\n\nPOSITIVE LOCKS\n\nFour athletes only, each always in their own place and their own complete outfit, the same faces in every shot: Erik only in the couloir, Nia only on the ridge, Karim only on the sandstone cliff, Jun only in the concrete plaza. Jun's face stays clean. The cloth moves like real cloth in wind, snow and speed. Every logo in the film is HIGZ, sharp and correctly spelled; nothing else carries a brand, a letter or a number. No captions, no on-screen text, no watermark.\n\nAudio: the driving sports anthem plus the sound effects above. No dialogue, no vocals, no shouting, no narration. No subtitles.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 1.25,
+        "direction": [],
+        "action": "Erik snaps the ear flaps of the trapper hat down, eyes on the drop"
+      },
+      {
+        "start": 1.25,
+        "end": 2.5,
+        "direction": [],
+        "action": "HARD CUT to Image 6: low close on Nia's cobalt running shoes digging into the dirt at the start of the ridge"
+      },
+      {
+        "start": 2.5,
+        "end": 3.75,
+        "direction": [],
+        "action": "HARD CUT to Image 7: Karim claps chalk off his hands, a white cloud in the sun, camo beanie low"
+      },
+      {
+        "start": 3.75,
+        "end": 5.0,
+        "direction": [],
+        "action": "HARD CUT to Image 8: Jun drops his board on the concrete, the tail snaps up into his hand"
+      },
+      {
+        "start": 5.0,
+        "end": 14.0,
+        "direction": [],
+        "action": "SKI: HARD CUT. Erik drops into the couloir: the FPV drone chases him from behind and low as he slashes huge turns, powder exploding over his ice-blue puffer; at 9.0 s the drone swings to his side; 10.5-12.5 s SLOW MOTION: he launches off a wind lip, powder hanging in the air like smoke, the ice-blue flash on his backpack facing the lens; 12.5-14.0 s he lands in an explosion of snow and keeps going"
+      },
+      {
+        "start": 14.0,
+        "end": 22.0,
+        "direction": [
+          "远景",
+          "俯视线索"
+        ],
+        "action": "RUN: HARD CUT. Nia sprints along the knife-edge ridge above the sea of clouds; a long lens tracks her from the side, the pale peaks behind; at 16.5 s low close on her legs and the light-blue HIGZ letters striding past; 18.5-20.0 s SLOW MOTION: she leaps a gap between two rocks, arms wide, windbreaker snapping; 20.0-22.0 s she lands and runs on down toward the lens, breathing steadily"
+      },
+      {
+        "start": 22.0,
+        "end": 30.0,
+        "direction": [],
+        "action": "SKATE: HARD CUT. In Image 8, Jun pushes hard across the bright plaza; the camera rolls beside him at board height; 25.0-27.5 s SLOW MOTION: he kickflips down the whole stair set, the open patchwork puffer flaring like wings, the board spinning under him; 27.5-30.0 s he lands, the wheels crack on the concrete, he rolls away and glances back at the lens with a calm half smile"
+      },
+      {
+        "start": 30.0,
+        "end": 38.0,
+        "direction": [
+          "环绕",
+          "俯视线索"
+        ],
+        "action": "CLIMB: HARD CUT. Karim hangs in the splitter crack under the orange overhang, deep shadow above, blazing rock beside; the camera orbits him; 32.5-34.5 s SLOW MOTION: he dynos, lets go with both hands and flies to the lip, chalk bursting from his fingers; 34.5-38.0 s he catches it with one hand, swings once over the drop, and pulls himself up with a slow, controlled breath"
+      },
+      {
+        "start": 38.0,
+        "end": 42.0,
+        "direction": [],
+        "action": "FINISH: four hard cuts on the beat, one second each, each athlete in their own place:"
+      },
+      {
+        "start": 42.0,
+        "end": 45.0,
+        "direction": [],
+        "action": "FINAL: HARD CUT back to Image 5 at the foot of the couloir: Erik stands with his back to the lens, skis on his shoulder, the snow settling around him; the camera pushes straight in until the large ice-blue HIGZ flash on his teal backpack fills the frame, and holds for the last second."
+      }
+    ]
+  },
+  {
+    "title": "Looping video banner",
+    "section": "Step 6: Commercial ads",
+    "review": "\n",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/8469588c-0bcf-4cee-a02f-7de6877f92eb.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Error while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nError while loadingthe media...\nREFERENCES. Image 1 is the location: a long, steep snow-covered mountain slope rising diagonally from the lower left to the upper right, dark rocks and cloud-wrapped granite faces above. Image 2 is the woman's character sheet (front, back and a close-up of her face): keep her exact face, olive skin with natural texture and pores, dark brown eyes, strong dark brows, long softly wavy dark brown hair and tall slim build; her grey base outfit from image 2 never appears. Images 3 to 14 are product photos of real garments (each shows front, back and a close-up); reproduce every garment exactly - colours, quilting, patchwork, hood, chest patch, lightning-bolt logo and HIGZ print placement - and add no other logos or text. LOOK A = image 3 bright pink hooded puffer jacket, image 4 pink and lilac plaid beanie with a black cuff, image 5 bright blue trousers with the vertical white HIGZ print, image 6 magenta and teal trail shoes. LOOK B = image 7 multicoloured checkerboard patchwork puffer jacket, image 8 orange and navy plaid trapper hat with ear flaps, image 9 sage-green trousers with the vertical orange HIGZ print, image 10 mustard-yellow and navy trail shoes. LOOK C = image 11 cobalt blue hooded puffer with navy shoulders, image 12 teal beanie with the lime cuff, image 13 washed black trousers with the vertical lime HIGZ print, image 14 lime and black trail shoes. Every puffer is zipped all the way up to her chin, so only the puffer shows on her torso.\n\nSHOT. One continuous take for all 15 seconds, no cuts. She climbs the slope alone, walking steadily uphill from the lower left toward the upper right, leaning slightly into the slope, each step sinking into the deep snow and leaving footprints behind her. The camera travels slowly up the slope alongside her at her exact pace on a smooth track, in a three-quarter side view, so she stays full length head to toe, large in the frame, at the same size and in the same place, about 80 percent of the frame height. 50mm lens at hip height, natural moderate depth of field: she is the sharpest thing in frame and the rock faces are softened by the snow. She is a real woman physically inside the scene, not composited: natural, imperfect skin with a cold flush on her cheeks and nose, lit only by the same soft, shadowless overcast sky light as the snow around her; her steps kick up loose powder. A light snowfall drifts down the whole time, soft flakes falling at every depth, near the lens and far away, and a gentle wind carries them sideways, lifts strands of her long dark hair and presses the puffer fabric on her windward side; her breath shows as faint vapour. No sun anywhere in frame, no sunlight, no lens flare. The world is graded in a refined, expensive deep blue - blue-white snow, steel-blue and slate shadows, a cool cyan tint in the highlights - while every garment keeps its true, vivid colour and pops brightly against it.\n\nGAZE. From the start until the third look she never looks at the camera: her eyes stay on the slope ahead and up toward the summit, focused on the climb.\n\n0 to 1 s: the video opens on the lens completely covered by a thick layer of packed snow, the whole frame solid soft textured white. A gust of wind blows the snow off the glass from left to right, the white clumps sliding and scattering away to reveal the scene.\n\n1 to 5 s: LOOK A. She climbs steadily in profile and three-quarter, eyes on the slope ahead, the whole pink puffer, plaid beanie, blue HIGZ trousers and shoes clearly visible as she walks.\n\n5 to 6 s: a violent gust hurls a dense wall of snow straight onto the lens; the entire frame turns solid white, a complete white-out in which she and the landscape disappear.\n\n6 to 10 s: the white-out blows away and she is climbing in exactly the same place and size, now fully dressed in LOOK B, still looking ahead up the slope; she pulls the trapper hat down over her ears with one hand as she walks.\n\n10 to 11 s: a second violent gust hurls the same dense wall of snow onto the lens; the entire frame turns solid white, a complete white-out.\n\n11 to 14 s: the white-out clears on LOOK C, same place and size. She takes two last steps, stops and stands still on the slope, turns her body to the camera, full length, and for the first time looks straight into the lens with a calm, confident gaze, hair lifting in the wind, holding the pose.\n\n14 to 15 s: one last gust throws a thick clump of snow straight onto the lens; it spreads across the glass and covers the entire frame, ending on solid soft textured white, exactly like the opening frame, so the end flows straight back into the start as a seamless loop.\n\nEach look is complete and fully assembled, garments never mix between looks, and the outfit changes only during the full white-outs. Photoreal luxury outerwear campaign, true-to-life skin, fine film grain.\n\nSOUND: mountain wind, soft hiss of falling and blowing snow, crunch of each step in deep snow, nylon puffer rustling, a deep heavy whoosh on each white-out and a soft muffled thud as snow hits the lens at the end; no music, no dialogue.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 1.0,
+        "direction": [],
+        "action": "the video opens on the lens completely covered by a thick layer of packed snow, the whole frame solid soft textured white. A gust of wind blows the snow off the glass from left to right, the white clumps sliding and scattering away to reveal the scene"
+      },
+      {
+        "start": 1.0,
+        "end": 5.0,
+        "direction": [],
+        "action": "LOOK A. She climbs steadily in profile and three-quarter, eyes on the slope ahead, the whole pink puffer, plaid beanie, blue HIGZ trousers and shoes clearly visible as she walks"
+      },
+      {
+        "start": 5.0,
+        "end": 6.0,
+        "direction": [],
+        "action": "a violent gust hurls a dense wall of snow straight onto the lens; the entire frame turns solid white, a complete white-out in which she and the landscape disappear"
+      },
+      {
+        "start": 6.0,
+        "end": 10.0,
+        "direction": [],
+        "action": "the white-out blows away and she is climbing in exactly the same place and size, now fully dressed in LOOK B, still looking ahead up the slope; she pulls the trapper hat down over her ears with one hand as she walks"
+      },
+      {
+        "start": 10.0,
+        "end": 11.0,
+        "direction": [],
+        "action": "a second violent gust hurls the same dense wall of snow onto the lens; the entire frame turns solid white, a complete white-out"
+      },
+      {
+        "start": 11.0,
+        "end": 14.0,
+        "direction": [],
+        "action": "the white-out clears on LOOK C, same place and size. She takes two last steps, stops and stands still on the slope, turns her body to the camera, full length, and for the first time looks straight into the lens with a calm, confident gaze, hair lifting in the wind, holding the pose"
+      },
+      {
+        "start": 14.0,
+        "end": 15.0,
+        "direction": [],
+        "action": "one last gust throws a thick clump of snow straight onto the lens; it spreads across the glass and covers the entire frame, ending on solid soft textured white, exactly like the opening frame, so the end flows straight back into the start as a seamless loop."
+      }
+    ]
+  },
+  {
+    "title": "A giant T-shirt between skyscrapers",
+    "section": "Bonus - CGI ads",
+    "review": "",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/0a3e449a-b751-4b76-bb7b-f2f64e36f6ad.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Error while loadingthe media...\nSound: action sounds and natural ambience only; no dialogue, no music of any kind.\n\nThe reference image shows THE TEE: a washed black short-sleeve t-shirt with a large silver chrome jagged emblem and the white word HIGZ across the chest on a white studio backdrop. It gives only the product's look; the backdrop is not part of the film, and the place comes from this text.\n\nCAMERA: one continuous take with no cut, filmed by a passer-by on an iPhone held upright, with natural hand sway and small bumps for the whole take. The phone keeps one fixed wide lens from the first frame to the last, with no zoom; the picture changes only because the person filming walks or turns the phone. Natural phone colour, bright midday sun, a clear deep-blue sky with no clouds.\n\nPLACE: a modern downtown avenue between tall glass towers.\n\nFIRST FRAME: vertical shot from the sidewalk, the phone tilted up between two glass towers. A black helicopter is small in the upper right of the sky, flying toward us along the avenue. Under it, on four long cables and a steel hanger bar, hangs THE TEE, enormous, three times as wide as the helicopter is long, its chest print toward us. The glass facade of the nearer tower fills the left third; the blue sky fills the rest. At the bottom edge a man is seen from behind, the nape of his neck toward the camera, lifting his phone to the sky.\n\nACTION:\nStage 1, 0-5 s. The helicopter comes nearer along the avenue. The tee swings a little under it and ripples in the wash of the rotor.\nStage 2, 5-10 s. It passes low overhead: the phone tilts up and turns to follow it, the tee fills most of the picture, and its reflection slides across the glass facade.\nStage 3, 10-15 s. The helicopter flies on away from us down the avenue; now the plain black back of the tee is toward us, and it grows small between the towers. The man lowers his phone and looks after it.\n\nLIFE: Everyone in this take breathes and blinks at a natural, uneven rate, and each person has one thing to do. All eyes stay inside the scene. One light, steady wind moves loose cloth and hair, all the same way.\n\nLock: there is one helicopter and one tee, and the tee's colour, emblem and lettering stay as in the reference image. The sky stays clear and blue to the last frame.\n\nAudio: no dialogue. Only the helicopter's rotor passing overhead, cloth snapping in the rotor wash, wind and far city traffic, at a low, constant level. No music, background music, BGM, score, soundtrack, instrumental, melody, synth, ambient pad, drone or swelling tone. No narration. No subtitles.",
+    "timeline": []
+  },
+  {
+    "title": "Tote bags crossing a viaduct",
+    "section": "Bonus - CGI ads",
+    "review": "",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/41539e8c-091a-475e-920d-7d5de697bcb0.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Error while loadingthe media...\nSound: action sounds and natural ambience only; no dialogue, no music of any kind.\n\nThe reference image shows THE TOTE BAG, seen from the front and from the back: a charcoal canvas tote bag with dark handles, a neon-lime jagged emblem on the front and the neon-lime word HIGZ on the back, on a white studio backdrop; it gives only the product's look, and the place comes from this text.\n\nCAMERA: one continuous take with no cut, handheld phone footage shot upright with natural hand sway; one fixed wide lens, no zoom; the camera and the hands holding it are never in the frame. Bright midday sun, a clear deep-blue sky with no clouds.\n\nFIRST FRAME: vertical shot from a meadow at the bottom of a green valley, tilted up at a tall stone railway viaduct that crosses the frame from the upper left to the right. On the viaduct, where a train would be, a line of GIANT TOTE BAGS rolls in from the left: each bag is as big as a railway carriage, sits upright on a low steel wheel frame and is coupled to the next, handles up, the neon-lime emblem on each bag toward us. A stream and two grazing cows are in the meadow at the bottom, and the blue sky fills the top.\n\nACTION:\nStage 1, 0-5 s. The line of bags rolls out onto the viaduct, one arch after another.\nStage 2, 5-10 s. It crosses high above us; the handles sway and the canvas ripples in the wind of its own speed; the cows lift their heads.\nStage 3, 10-15 s. The last bag passes; the line runs off the viaduct to the right, and the cows go back to grazing.\n\nAll people stay at ground level, each busy with one thing, and all eyes stay inside the scene. All the bags are the same charcoal tote, and their colours and emblem stay as in the reference image. The sky stays clear and blue to the last frame.\n\nAudio: no dialogue. Only steel wheels on the rails of the viaduct, canvas flapping, the stream, cowbells and wind, at a low, constant level. No music, background music, score, soundtrack, melody, synth, ambient pad or drone. No narration. No subtitles.",
+    "timeline": []
+  },
+  {
+    "title": "Tote bags above a harbour",
+    "section": "Bonus - CGI ads",
+    "review": "",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/0c48c858-f0db-4632-8678-935ee137ed44.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Error while loadingthe media...\nSound: action sounds and natural ambience only; no dialogue, no music of any kind.\n\nThe reference image shows THE TOTE BAG, seen from the front and from the back: a cream canvas tote bag with two cream handles and the royal-blue word HIGZ on its front, on a white studio backdrop; it gives only the product's look, and the place comes from this text.\n\nCAMERA: one continuous take with no cut, handheld phone footage shot upright with natural hand sway; one fixed wide lens, no zoom; the camera and the hands holding it are never in the frame. Bright midday sun, a clear deep-blue sky with no clouds.\n\nFIRST FRAME: vertical shot from a harbour quay, tilted up. A cable-car line crosses the harbour from a hill on the left to a tower on the right. On the cable, where the cabins would be, hang four GIANT TOTE BAGS spaced far apart, each as big as a cable-car cabin, held by its two handles from a steel grip on the cable, the blue word HIGZ toward us. Fishing boats and their masts fill the bottom of the frame, and the blue sky fills the rest.\n\nACTION:\nStage 1, 0-5 s. The bags glide slowly along the cable from left to right, swaying a little.\nStage 2, 5-10 s. The nearest bag passes above the masts; its canvas sides breathe in and out in the wind. A fisherman on a boat deck, his hand on a rope, tips his head back to it.\nStage 3, 10-15 s. The bags move on toward the tower, and the next one comes into the frame from the left at the same slow speed.\n\nAll people stay at ground level, each busy with one thing, and all eyes stay inside the scene. All the bags are the same cream tote, hanging only from the cable, and their colour and the word HIGZ stay as in the reference image. The sky stays clear and blue to the last frame.\n\nAudio: no dialogue. Only the cable running over its wheels, rigging tapping on the masts, water against the quay and gulls far away, at a low, constant level. No music, background music, score, soundtrack, melody, synth, ambient pad or drone. No narration. No subtitles.",
+    "timeline": []
+  },
+  {
+    "title": "A hoodie on the Eiffel Tower",
+    "section": "Bonus - CGI ads",
+    "review": "",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/15c83539-0108-4d98-88ab-51f43b4d8a9f.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Error while loadingthe media...\nSound: action sounds and natural ambience only; no dialogue, no music of any kind.\n\nThe reference image shows THE HOODIE, seen from the front and from the back: a washed pale-blue hooded sweatshirt with the navy word HIGZ across the chest, a kangaroo pocket and a plain back on a white studio backdrop. It gives only the product's look; the backdrop is not part of the film, and the place comes from this text.\n\nCAMERA: one continuous take with no cut, filmed by a passer-by on an iPhone held upright, with natural hand sway and small bumps for the whole take. The phone keeps one fixed wide lens from the first frame to the last, with no zoom; the picture changes only because the person filming walks or turns the phone. Natural phone colour, bright midday sun, a clear deep-blue sky with no clouds.\n\nPLACE: Paris, the Seine and the Eiffel Tower.\n\nFIRST FRAME: vertical shot from the stone quay across the river, at a three-quarter angle to the tower, so that two of its sides show. The Eiffel Tower rises on the right third. A giant wooden clothes hanger with a steel hook is hooked over the edge of the tower's second platform, and on it hangs THE HOODIE, enormous, its shoulders as wide as the tower at that level and its hem reaching down to the first platform, the chest word toward us. The river, a row of green trees and the blue sky fill the left two thirds.\n\nACTION:\nStage 1, 0-5 s. The person filming walks a few steps along the quay. The hoodie sways slowly on the hanger; its sleeves, hood and drawstrings move in the wind.\nStage 2, 5-10 s. A white river boat passes from left to right. In the lower left corner two tourists, seen from behind, stop on the quay; one lifts a phone to the tower and the other shades her eyes with her hand.\nStage 3, 10-15 s. A gust lifts the hem and one sleeve of the hoodie, and the cloth settles again. A small helicopter crosses the sky far behind the tower. The phone tilts up a little to keep the hanger's hook in the picture.\n\nLIFE: Everyone in this take breathes and blinks at a natural, uneven rate, and each person has one thing to do. All eyes stay inside the scene. One light, steady wind moves loose cloth and hair, all the same way.\n\nLock: there is one hoodie on one hanger, and its colour and lettering stay as in the reference image. The sky stays clear and blue to the last frame.\n\nAudio: no dialogue. Only wind, heavy cloth moving, water against the quay, the boat's engine, a far helicopter and quiet voices without words, at a low, constant level. No music, background music, BGM, score, soundtrack, instrumental, melody, synth, ambient pad, drone or swelling tone. No narration. No subtitles.",
+    "timeline": []
+  },
+  {
+    "title": "Step 7: Website",
+    "section": "Step 7: Website",
+    "review": "Now we have the products and the content. Let’s put them on a website. Attach the HF Website Skill, brandbook and product images, then ask Claude to build the store.\n\nHere is my first request:",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Build an online store for HIGZ. It’s our first drop. Use the brand book and the product photos we already made in this chat. Make the catalogue yourself: a name, type, colour, price and sizes for every piece.\n\nThe main thing I want is that people can spin the clothes in 360, for real. So pick seven pieces, make a turning video of each one in Higgsfield with Happywan, and cut it into frames, so the piece turns when I drag it.\n\nI don’t want a static page with pictures. I want a first screen with one spinning piece, a wall of all the items, a catalogue with filters and search, a page for every product, and a bag with a checkout. It’s a demo store, so nothing is charged and nothing ships, and say that on the site.\n\nMake it optimised for phones as well.",
+    "timeline": []
+  },
+  {
+    "title": "Step 7: Website",
+    "section": "Step 7: Website",
+    "review": "Now we have the products and the content. Let’s put them on a website. Attach the HF Website Skill, brandbook and product images, then ask Claude to build the store.\n\nHere is my first request:\n\n\n\n\nFor the 360° view, a video of the product turning becomes a sequence of frames. The visitor drags through them to see it from different angles.\n\nThe first version works, but it has no people in it and it only exists as a file on my laptop. So I send a second request:",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "I want people on the first screen. Grab 4 people in our clothes from the previous steps or create new ones. Stand them in a row and make each one turn all the way around when I move the mouse over them. You can use Happywan for this too. Next to the person I pick, list what they’re wearing with prices, and add a \"wear this fit\" button.\n\nThen add a wardrobe with five shelves: head, top, bottom, feet and bags. I click a piece and it goes into my outfit, and the total changes as I swap pieces.\n\nMove the 360 product view lower on the page.\n\nAt the very bottom, put a jacket with a zipper that opens as I scroll, with the footer inside.\n\nAdd a welcome popup: leave your email, get ten percent off. Make the checkout a popup too.\n\nAnd host the website using Higgsfield. Still a demo, so no payments.",
+    "timeline": []
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "title": "You — Character Sheet",
+    "section": "Stage 1 — The Assets",
+    "review": "What it does: turns your photo into an anime character sheet (front, back and portrait) that every scene uses as a reference. In Anime Studio pick the Realistic Seinen style for every asset and attach an Attack on Titan still as a style reference: the sunset light and painted backgrounds come from it.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Attack on Titan style anime: clean thin line art, soft cel shading, warm golden light. Anime character sheet, three panels on one flat light background: full-body front, full-body back, close-up portrait. David: a slim young man, the face, hairline, haircut and glasses of the reference. Round thin metal-rimmed glasses, very short black buzz cut. Navy bomber jacket with orange lining over a white tee, black cargo pants, white sneakers. A thin scar through the left eyebrow. Empty hands. Calm, slightly amused expression. Voice: calm, low, slightly amused. Identical design in all three panels. No text, no labels.",
+    "timeline": []
+  },
+  {
+    "title": "Taro — Character Sheet",
+    "section": "Stage 1 — The Assets",
+    "review": "What it does: builds your sparring partner, using your approved sheet as the style reference so the whole cast looks drawn by one hand.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "In exactly the same art style as the reference: Attack on Titan style anime, clean thin line art, soft cel shading. Anime character sheet, three panels on one flat light background: full-body front, full-body back, close-up portrait. Taro: a tall, heavy-shouldered young man, a head taller than David. Messy brown hair, lazy half-closed eyes, no glasses. Charcoal grey hoodie with the sleeves pushed up, dark jeans, black trainers. Holds a wooden sword in one hand, resting on his shoulder. Voice: low, slow, unbothered. Identical design in all three panels. No text, no labels.",
+    "timeline": []
+  },
+  {
+    "title": "The Rooftop — Location",
+    "section": "Stage 1 — The Assets",
+    "review": "What it does: an empty plate of the location with a readable entrance and one landmark, so the viewer always knows where they are.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Background art painted exactly in the style of the reference: Attack on Titan style anime, richly painted semi-realistic background, golden-hour sun low on the horizon, warm volumetric haze, big glowing clouds in orange, pink and violet. Empty wide establishing shot of a city rooftop at sunset, windy. A chain-link fence around the edge, a concrete stairwell door on the left as the entrance, and a tall rusted water tank on steel legs on the right as the landmark. Tokyo skyline fading into warm haze behind. Long soft shadows across the concrete, a few loose leaves blowing. No people, no text.",
+    "timeline": []
+  },
+  {
+    "title": "The Bokken — Prop",
+    "section": "Stage 1 — The Assets",
+    "review": "What it does: locks the wooden sword as its own asset, so it looks the same in every shot.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "In exactly the same art style as the reference: Attack on Titan style anime, clean thin line art, soft cel shading. A single wooden practice sword (bokken), pale worn oak with dark grip tape wrapped around the handle and a small chip near the tip. Shown whole, side view, centred on a flat light-grey background. No hands, no text.",
+    "timeline": []
+  },
+  {
+    "title": "Pick the Story",
+    "section": "Stage 2 — The Prompting Framework",
+    "review": "What it does: Claude gives you five premises to choose from before anything is generated.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Give me five ideas for a 30–45 second anime short starring me. For each one, write: the premise in one sentence, what I want, what stands in my way, the turn, and what the viewer must understand in the final shot. Make them different in genre: one fight, one comedy, one emotional story, one story about my work, and one wildcard.",
+    "timeline": []
+  },
+  {
+    "title": "Build the Storyboard",
+    "section": "Stage 2 — The Prompting Framework",
+    "review": "What it does: turns the idea you picked into a scene-by-scene storyboard for you to approve, then generates the video in Anime Studio.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Turn the idea I selected into a short anime story starring me. Use my uploaded photos as character references. Create a scene-by-scene storyboard for me to approve, then use Anime Studio through Higgsfield MCP to generate the video.",
+    "timeline": []
+  },
+  {
+    "title": "Scene 1 — The Rooftop Spar",
+    "section": "Stage 3 — The Scenes",
+    "review": "What it does: a three-shot sparring match. David knocks the sword out of Taro's hands.\n\nStyle header: the top of the prompt (SOUND and LOOK) locks the look of the series: no music, Attack on Titan style line art, painted backgrounds, warm sunset haze. Every scene reuses it word for word, and only the shots change. The skill writes every scene in this order: SOUND → REFERENCES → premise → CHARACTERS → EDITING → LOOK → SHOTS → TALK.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "SOUND. No music. Rooftop wind, wooden swords clacking, one sharp crack, then silence.\nREFERENCES. @Image 1 David. @Image 2 Taro. @Image 3 the city rooftop at sunset with the rusted water tank. @Image 4 the wooden sword.\n12-second anime sparring match. David must knock the sword out of Taro's hands; Taro is bigger and stronger, David is faster and calm.\nCHARACTERS. David: slim, very short black buzz cut, round thin metal glasses, navy bomber jacket with orange lining, white tee, black cargos, the wooden sword in both hands. Taro: tall, heavy-shouldered, messy brown hair, charcoal hoodie, holds his wooden sword in one hand.\nEDITING. Exactly 3 shots at these times. Match on action. David stays screen-left, Taro screen-right.\nLOOK. Attack on Titan style anime: clean thin line art, soft cel shading, richly painted semi-realistic background, sun low on the horizon, warm volumetric haze, soft rim light on hair and shoulders, glowing orange and violet clouds. Impact frames and smear frames only on the fastest swings.\nSHOTS.\n1 (0-4s) LOW WIDE by the water tank. Taro swings down hard; David ducks under it and steps inside his reach.\n2 (4-8s) CLOSE on the swords, camera arcing, the sun flaring between the blades. David hooks his blade under Taro's guard and twists. Taro's grip slips.\n3 (8-12s) MEDIUM. Taro's sword spins up past the tank and clatters down. David points his sword at Taro's chest, sun glinting on his glasses, a small smile. DAVID: 「一本。」\nTALK. Japanese, only the line written, lips in sync. No subtitles.",
+    "timeline": []
+  }
+]

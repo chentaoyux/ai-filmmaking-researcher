@@ -1,0 +1,114 @@
+Sound: four quiet seconds of a murmuring bar and one sharp waking breath, then a loud bar brawl with no pause: pistol shots indoors, bottles and mirrors bursting, tables and chairs breaking, men shouting without words, a body sliding down a bar counter through glasses, a double bass falling, then a sudden hush, one startled line in English in shot 8, one dull silenced shot cut off by silence. No music.
+
+STYLE
+Black-and-white 1940s crime film footage, live action, pure monochrome in every frame: hard low-key lighting, deep crushed blacks, bright highlights on glass and brass, thick cigarette smoke, swinging lamp light, organic 35mm black-and-white film grain, soft halation around lamps. Filmed on anamorphic lenses, anamorphic widescreen: shallow focus, backgrounds melting into tall oval out-of-focus highlights; strong motion blur on the fastest movement, readable faces. Violent, fast, crowded action: every frame is full of moving bodies, flying glass and smoke.
+This film is black and white.
+
+REFERENCES — each tag gives only what its line names.
+R1 Error while loadingthe media...@Image 1 — the place only: the smoky bar, its long wooden counter with stools and brass rail, the mirrored back bar with shelves of bottles, the round tables and bentwood chairs, the small stage with piano, double bass and drums, the hanging cone lamps and ceiling fans, the double door with frosted glass. Design reference only; every shot builds its own angle from its CAMERA line. In this scene the room is packed with people.
+Error while loadingthe media...
+R2 @character_sheet — the hero: face, hair, body and costume exactly as in this sheet, 100% in every shot, photographed here in black and white. Use only the person; their pose and action come from the text; the light on them comes from the place. The hero carries no bag.
+R3 @selfie — the same person in a photo: their real face. The face of the sheet matches this photo 100%. Use only the person; place, clothes and action come from the other references and the text.
+R5 The man in the tuxedo, in words: a tall man in a black wool tuxedo with satin peak lapels, a white wing-collar dress shirt and a black silk bow tie, his hair combed back with one loose strand over the forehead, in shots 7 and 8, photographed here in black and white. He holds in his right hand a black pistol with a long round silencer on the barrel.
+
+CRITICAL — What holds through the whole clip.
+C1 Eight shots joined by seven hard cuts in the written order; after shot 8 the picture is pure black.
+C2 Every frame is black-and-white film: no colour anywhere.
+C3 The bar is packed: about twenty men in 1940s suits and hats and a few women in evening dresses. Two gangs fight across the room with fists, chairs, bottles and pistols; the others dive under tables. For the four seconds of shot 1 the bar is calm and nobody fights; the fight breaks out at the cut to shot 2 without any warning. In every shot of shots 2 to 6 at least three people behind the hero are in violent motion.
+C4 Exactly one person wears modern clothes and is the lead, the hero: a pale knitted cardigan over a white T-shirt, wide pale jeans, white sneakers; their hands are empty. Nobody aims at them until shot 8.
+C5 Things break in every shot from shot 2 on: bottles burst on the shelves, the mirror cracks, tables split, chairs shatter, a lamp swings. Glass, splinters and liquor fly; no blood, no wounds.
+C6 The man in the tuxedo appears only in shots 7 and 8, calm and untouched in the doorway. His shot is seen only as a white muzzle flash that fills the frame, then black.
+C7 One line is spoken: the hero's, in shot 8, once. The man in the tuxedo never speaks.
+C8 The picture holds no lettering: bottles, mirror and door glass carry no words.
+
+SCENE — The hero, in modern clothes, comes to life slumped over the counter of a bar in a black-and-white crime film: the hero wakes with a gasp, lifts their head and stares at their own grey hand. Four seconds later a gang war breaks out in the bar. Bottles burst along the shelves toward them, a man is thrown the whole length of the counter, the hero drops to the floor and crawls through boots and broken chairs, the room tears itself apart above them. The hero gets up and runs for the door. In the doorway stands a tall man in a tuxedo. The hero says one line; he fires a silenced pistol: white flash, black.
+
+FORMAT — Multi-shot: exactly eight shots, 15 seconds in all, hard cuts between the shots. Real time, full speed, no slow motion.
+
+SHOT 1 — opening on a close shot, the hero in frame, 4 seconds
+1.1 START  Close view along the bar counter from a step off their left side, the lens just above the wood: the hero sits on a bar stool slumped forward over the counter, their head resting on their folded arms on the right third, their left cheek and ear to the camera, their nose pointing to screen-left, eyes closed, perfectly still. Soft behind them the bar of Error while loadingthe media...@Image 1 is full and calm: men in hats drinking at the tables, smoke under the cone lamps, a barman's hands polishing a glass at the left edge of the frame.
+Error while loadingthe media...
+1.2 ACTION In the first second — the hero lies still, their back rising with one slow breath. As a glass is set down on the wood beside their head — the hero drags in one sharp breath through their mouth, their eyes open, the hero blinks twice and lifts their head off their arms. The hero raises their right hand in front of their face, turns it over and stares at it: their hand and their sleeve are grey. The hero's eyes go from their hand to the room beyond the left edge of the frame and widen.
+1.3 OPTICS Close shot: head and shoulders. About 29° view: their face sharp, the bar soft behind them in tall oval highlights.
+1.4 CAMERA The camera a step off their left side at counter height; a slow push in toward their face, ending still.
+1.5 LIGHT  A hard cone lamp above the counter lights their face from the front and above: their face bright and clearly readable, the room behind them darker.
+1.6 SOUND  A low murmur of voices, a glass set on wood, their one sharp breath; in the last half second a chair scrapes and a man shouts.
+1.7 END    The hero upright on the stool on the right third, their grey hand still raised, their eyes on the room beyond the left edge of the frame.
+
+SHOT 2 — cut to a long shot, the hero in frame, 1.5 seconds
+2.1 START  Wide view from a corner of the bar at chest height, at a three-quarter angle to the counter: the hero sits on a bar stool on the left third, whole figure, turned three-quarters away, their right ear and the edge of their cheek to the camera, upright now, their head turning toward the room. The room of Error while loadingthe media...@Image 1 is full: in the middle a round table is already flipping into the air, cards and glasses flying; men in hats on the right fire pistols across the room, men behind the stage fire back.
+Error while loadingthe media...
+2.2 ACTION From the first frame — the table crashes down on its edge, three men dive behind it; muzzle flashes strobe the smoke from both sides; a row of bottles on the back bar bursts one after another toward them.
+2.3 OPTICS Long shot. About 84° view: the whole bar reads, counter running into the depth on the left.
+2.4 CAMERA The camera in the corner at chest height; locked, shaking with the shots.
+2.5 SOUND  A crash of wood, pistol shots indoors, bottles bursting in a row, shouting.
+2.6 END    The hero on the stool on the left third, ducking low over the counter; the room in full fight.
+
+SHOT 3 — cut to a low shot along the counter, the hero in frame, 1.5 seconds
+3.1 START  Camera on the bar counter looking along it into the depth: rows of glasses and an ashtray on the wood, the hero ducked low over the counter on the right third near the camera, their right cheek to the camera. At the far end two men in shirt sleeves swing a third man in a suit up onto the counter.
+3.2 ACTION From the first frame — they hurl him: he slides the whole length of the counter on his back toward the camera, sweeping every glass and bottle off it in a wave of flying glass. The hero sees him coming, eyes wide, and drops straight down off their stool out of the bottom of the frame a split second before he shoots through the place where the hero sat and off the end of the counter past the lens.
+3.3 OPTICS Low shot. About 107° view close to the wood: the sliding man grows fast from small to huge.
+3.4 CAMERA The camera on the counter top; locked, one hard shake as he passes.
+3.5 SOUND  A body rushing along wood, dozens of glasses smashing, a crash off the end.
+3.6 END    The counter swept empty, glass still falling; their stool spinning empty on the right third.
+
+SHOT 4 — cut to a floor-level shot, the hero in frame, 1.5 seconds
+4.1 START  Camera on the floor boards: the hero crawls fast on hands and knees on the left third toward screen-right, in profile, their nose pointing to screen-right, hair hanging, broken glass around their hands. Around them a forest of legs: stamping shoes, a fallen hat, an overturned chair.
+4.2 ACTION From the first frame — the hero crawls three fast strides; a chair smashes to pieces across a man's back just above them and the splinters rain down; a man falls flat on the boards in front of them with a slap, face away, and the hero swerves around him; a pistol skids across the floor past their fingers.
+4.3 OPTICS Floor-level full shot. About 47° view.
+4.4 CAMERA The camera at floor height tracks with them and keeps them on the left third.
+4.5 SOUND  Wood splintering, a body hitting boards, shoes scuffling, shots above.
+4.6 END    The hero on the left third on all fours, looking ahead to screen-right, splinters in their hair.
+
+SHOT 5 — cut to a high wide shot, the whole room in frame, 1.5 seconds
+5.1 START  High angle from above the back bar looking down across the whole room at an angle: the bar in full chaos, the hero small in the lower left corner crawling between table legs.
+5.2 ACTION From the first frame — everything happens at once: two men locked together crash down through a round table that splits in half; on the stage the drummer dives over his drums and the double bass topples; a shot cuts the cord of a hanging lamp, which swings wildly and throws a sweeping pool of light over the fight; a man is punched backwards over a chair; muzzle flashes from three corners.
+5.3 OPTICS High wide shot. About 84° view: the whole floor reads.
+5.4 CAMERA The camera high above the back bar; locked.
+5.5 SOUND  A table splitting, drums and bass crashing, shots, shouting.
+5.6 END    The room wrecked and still fighting under the swinging lamp; the hero small in the lower left corner, getting to their feet.
+
+SHOT 6 — cut to a medium shot, the hero in frame, 1.5 seconds
+6.1 START  From behind and to the left of the hero: the hero runs away from the camera on the left third, their back and left ear to the camera, toward the double door with frosted glass on the right third; the swinging lamp sweeps light and shadow across them; a man reels across the foreground.
+6.2 ACTION From the first frame — the hero runs bent low, shoves a chair aside, ducks under a thrown bottle that bursts on the door frame, and reaches for the door handle. The door opens inward before the hero touches it.
+6.3 OPTICS Medium shot from behind. About 47° view.
+6.4 CAMERA The camera follows them from behind, handheld, and keeps them on the left third.
+6.5 SOUND  The hero's running steps on glass, a bottle bursting on wood, the door latch.
+6.6 END    The hero stopped dead on the left third, one hand out; the door open on blackness.
+
+SHOT 7 — cut to a medium shot, the man in the tuxedo in frame, 1.5 seconds
+7.1 START  From behind the left shoulder of the hero: the back of their head dark and soft at the right edge of the frame. In the black doorway on the left third stands the man in the tuxedo, waist-up, turned three-quarters, his right cheek to the camera, perfectly still; a strip of hard light from the swinging lamp crosses his near eye, cheekbone, white shirt front and bow tie, the rest of him black. His right hand hangs at his side with the silenced pistol.
+7.2 ACTION From the first frame — he does not move; the lamp light swings off him and back; his eye rests on them. Behind the two of them the fight goes quiet, shot by shot, until the room is hushed.
+7.3 OPTICS Medium shot past a near shoulder. About 47° view: he is sharp, their shoulder soft.
+7.4 CAMERA The camera behind their left shoulder at their eye height; locked.
+7.5 SOUND  The last two shots, a bottle rolling on the floor, then a hush.
+7.6 END    The man in the tuxedo in the doorway on the left third, lit by the strip of light, eyes on them.
+
+SHOT 8 — cut to a close two-shot, the hero and the man in the tuxedo in frame, 2 seconds
+8.1 START  Close from the side, a step off the line between them: the man in the tuxedo chest-up on the right third against black, his left cheek to the camera, his nose pointing to screen-left; the hero at the left edge of the frame, the back of their shoulder and their raised open palm soft in the foreground.
+8.2 LINE   The hero (as their palm comes up; fast and breathless, the voice climbing on the last word): "Wait — I just got here!"
+8.3 ACTION On their last word — without a change in his face he raises the silenced pistol level toward the left edge of the frame, at them, his lit eye sighting along the barrel; one beat of stillness; he fires: a white muzzle flash bursts from the silencer and fills the whole frame. Hard cut to pure black on the flash.
+8.4 OPTICS Close shot. About 29° view: his lit eye sharp, their palm and the silencer soft in the foreground.
+8.5 CAMERA The camera at his eye height; locked.
+8.6 SOUND  The hero's line in the hush, one dull silenced shot cut off at once, silence over black.
+8.7 END    Pure black frame, silence.
+
+STYLE — The style of the whole clip.
+S1 Comedy played as a straight, brutal hard-boiled crime film: the room is in total war, the hero is the one person who does not belong in it.
+S2 Camera style: calm and close in shot 1; low, close and shaken by the action in shots 2 to 6; dead still in shots 7 and 8.
+S3 Light: hard cone lamps through thick smoke, one lamp swinging from shot 5 on, white muzzle flashes, highlights on glass and brass; faces half in shadow.
+S4 Tone 60/30/10: 60% deep black shadow and dark wood, 30% mid grey smoke, 10% white lamp light, flashes and flying glass.
+S5 Bodies and objects are solid and heavy: tables split, chairs shatter, a thrown man sweeps a counter clean.
+
+AUDIO — Sound only, no score in any shot: shots indoors, glass, wood, falling bodies, wordless shouting, then a hush, one line, one silenced shot. No music. Voice identity: the hero: a light voice that fits this person, fast and breathless; flat General American accent. The only words in the film are their one line.
+
+CONSTRAINTS
+X1 No subtitles.
+X2 The line word for word, once, by the hero.
+X3 The hero's face, hair and skin match the references in every shot; the man's face and costume match his sheet.
+X4 Black and white in every frame.
+X5 Shot 1 is calm; shots 2 to 6 never rest: something breaks or someone falls in every second.
+X6 The last shot is a white flash, then black: nothing after it.
+X7 The references give only the hero and the place; action, camera and cuts come from this text.
+
+Audio: a quiet bar and one waking breath, then a loud bar brawl with shots, glass and breaking wood, a hush, one line, one silenced shot, silence. No music. No subtitles.

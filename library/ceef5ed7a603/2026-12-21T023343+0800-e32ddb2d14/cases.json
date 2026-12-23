@@ -1,0 +1,69 @@
+[
+  {
+    "title": "Step 1. The template",
+    "section": "",
+    "review": "Write it like a shot, one line per part ⬇️\n\nReplace every [bracket] with your own idea\nUpload your character. It becomes @Image 1. No upload? Drop \"from @Image 1\"\nSkip any line you don't need. MUSE fills in the rest\nTap Recreate, then Generate",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3GK0MOJ0kGj4Sncd7p3TdnvKo2O%2F27081bd7-a561-4d79-a4c3-af055e375d75.jpg&w=1280&q=85",
+        "alt": "muse-template-v3.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "[A film scene / a trailer / a phone video / a TV segment], [the look: film or camera, colour, texture].\n[Name] from Error while loadingthe media...@Image 1, [their mood], [does what] in [the place, time of day, weather].\nError while loadingthe media...\n0–3s: [the first moment, already in action].\n3–7s: [what happens next]. [Name] says, [how they say it]: \"[exact line]\"\n7–10s: [how it ends].\nCamera: [where it stands and how it moves].\nLight: [where the light comes from and its colour].\nSound: [what we hear around them].",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [],
+        "action": "[the first moment, already in action"
+      },
+      {
+        "start": 3.0,
+        "end": 7.0,
+        "direction": [],
+        "action": "[what happens next]. [Name] says, [how they say it]: \"[exact line]\""
+      },
+      {
+        "start": 7.0,
+        "end": 10.0,
+        "direction": [],
+        "action": "[how it ends].\nCamera: [where it stands and how it moves].\nLight: [where the light comes from and its colour].\nSound: [what we hear around them"
+      }
+    ]
+  },
+  {
+    "title": "Step 2. An example",
+    "section": "",
+    "review": "Here's the template filled in: a 10-second street interview with one character photo ⬇️\n\nMuse Video 2.0 · References · @Image 1 = your character · 9:16 · 10 s · 10 credits\n\nUpload a character sheet or a clear photo of your character. It becomes @Image 1\nSwap \"Maya\" for your character's name\nTap Recreate, then Generate",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "A phone video that looks like a real street interview, handheld, natural colours.\nMaya from Error while loadingthe media...@Image 1, in a great mood, holds a microphone on a busy night-market street right after the rain.\nError while loadingthe media...\n0–3s: Maya turns from the crowd to the camera and lifts the microphone.\n3–7s: She turns to a street vendor tossing noodles in a flaming wok and asks, laughing: \"What's the secret to your noodles?\" He grins and says: \"More fire, less talking!\"\n7–10s: Maya turns back to the camera and gives a thumbs-up.\nCamera: handheld at eye level, one step in front of Maya, following her turns.\nLight: warm light from the food stalls on her face, neon reflections on the wet street behind her.\nSound: crowd chatter, a sizzling wok, a scooter passing behind them.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [],
+        "action": "Maya turns from the crowd to the camera and lifts the microphone"
+      },
+      {
+        "start": 3.0,
+        "end": 7.0,
+        "direction": [],
+        "action": "She turns to a street vendor tossing noodles in a flaming wok and asks, laughing: \"What's the secret to your noodles?\" He grins and says: \"More fire, less talking!\""
+      },
+      {
+        "start": 7.0,
+        "end": 10.0,
+        "direction": [
+          "跟拍",
+          "手持"
+        ],
+        "action": "Maya turns back to the camera and gives a thumbs-up.\nCamera: handheld at eye level, one step in front of Maya, following her turns.\nLight: warm light from the food stalls on her face, neon reflections on the wet street behind her.\nSound: crowd chatter, a sizzling wok, a scooter passing behind them"
+      }
+    ]
+  }
+]

@@ -1,0 +1,114 @@
+Sound: a two-stroke chainsaw engine screaming and revving, fast sneaker footsteps, a crowd screaming and scattering, metal shrieking and sparks, a shop window bursting, a lamp post falling, a car cut in two, breaking wood, one panicked line in English in shot 7, then the saw roar cut off by black. No music.
+
+STYLE
+2D hand-drawn TV anime in a dark action style; every frame is a drawing, never 3D, never CGI, never a photograph. Line: thin, slightly uneven outlines like clean pencil, thicker on the silhouette; faces drawn with few lines; strain lines only in strong moments. Shading: flat cel colour with two shadow tones and one highlight, hard-edged shadows. Timing: character animation is on twos and threes: each drawing is held for two or three frames and the next drawing is a clearly different pose, never an in-between; nothing glides and nothing is in slow motion; the fastest frames are drawn smears. Camera moves, dust, sparks and speed streaks move on every frame. Backgrounds: densely detailed hand-painted layouts; in the fastest cuts a soft blur with speed streaks. Framing: figures fill the frame unless a shot says small. Camera: short hard moves: whip pans, sudden pushes, shake on impacts. Density: the frame is never empty and never calm: in every shot people scatter, something is cut apart and debris flies. Effects: sparks, dust and debris are uneven hand-drawn shapes with ragged edges and an outline, changing shape on every drawing.
+
+REFERENCES — each tag gives only what its line names.
+R1 The drawn place, in words: the quiet street in front of a small corner shop, its pale tiled facade, the wide gridded window, the wooden door, the potted plants, the dark bollards and the puddles, its colours and the way it is painted. The chase runs from this street into a narrow alley beside it, painted the same way. Every shot builds its own angle from its CAMERA line.
+R2 @drawn_character — the hero, their anime model sheet: drawn exactly in this sheet's style, on model in every shot: the same face, eyes and hair, butter-yellow cardigan, white T-shirt, light-blue jeans, white sneakers and the cream canvas tote bag on their shoulder.
+R3 The three head drawings of the same sheet give how the hero's face, eyes and hair are drawn in close shots. In this clip the hero wears nothing around the neck and their hands are empty.
+R4 The saw man, in words: a tall lean man whose head is a chainsaw: an orange engine-housing head with a saw bar standing up from the brow, a handle on top and a jaw of long steel fangs; a white short-sleeved shirt, a thin black tie, black trousers, white high-top sneakers; a long chainsaw bar grows out of each forearm. On model in every shot. His saw bars are clean grey steel.
+
+CRITICAL — What holds through the whole clip.
+C1 Eight shots joined by seven hard cuts in the written order.
+C2 Every frame is 2D hand-drawn TV anime: flat cel colour, drawn outlines, painted backgrounds.
+C3 Two leads: the hero and one saw man. The street is busy: about ten drawn passers-by in plain everyday clothes, a cyclist, two cafe tables with customers, a parked delivery van and a small parked car. The passers-by scream, scatter and dive out of the way in every street shot; none of them is touched.
+C4 The whole chase runs from screen-left to screen-right: the hero flees toward the right edge, the saw man comes from the left.
+C5 The saw man never touches the hero on screen. Each of his saws cuts only things of the street, and cuts them violently: the cafe tables, the shop window frame, a bollard, a lamp post, the small parked car, laundry lines, crates. The clip shows no wound and no blood.
+C6 The hero stays on model: the same face, eyes, hair, cardigan, jeans, sneakers and tote bag; their face changes with emotion: wide eyes, gritted teeth, an open shouting mouth.
+C7 The saw man stays on model: orange chainsaw head, fangs, white shirt, black tie, black trousers, one saw bar from each forearm.
+C8 One line is spoken, once, in shot 7, by the hero. The saw man has no words: only his engine roars.
+C9 The picture holds no lettering: boards, walls and crates are blank.
+C10 Shot 8 ends on a hard cut to black as the saw comes down, on the peak of the roar.
+
+SCENE — The hero, who has just woken up as a drawing in a quiet drawn street turns around: a man with a chainsaw for a head stands at the far end of the street, his saws screaming. He charges through a busy street: people dive away, cafe tables fly apart, the shop window bursts. The hero runs for their life along the shop front, ducks a swing that slices a bollard, a lamp post and a parked car in one stroke, dives into a narrow alley, vaults a stack of crates that he simply saws through, and skids into a dead end. With their back to the wall the hero shouts one line, and the saw comes down toward the camera. Black.
+
+FORMAT — Multi-shot: exactly eight shots, 15 seconds in all, hard cuts between the shots. Real time, full speed.
+
+SHOT 1 — opening on a long shot, both figures in frame, 1.5 seconds
+1.1 START  2D hand-drawn anime. From behind the right shoulder of the hero: the back of their head, their right ear and the edge of their cheek large and dark at the right edge of the frame. Far down the busy street, small on the left third, among passers-by who are freezing in mid-step and turning to stare at him, the saw man stands whole, head to sneakers, feet apart, both saw bars hanging at his sides. The shop front runs along the left, the puddles on the roadway between them.
+1.2 ACTION The saw man lifts both saw bars away from his sides; the chains spin up, his head tips back and the engine screams; a ring of dust jumps off the asphalt around his sneakers; the passers-by around him break and run in all directions, a cyclist swerves and falls.
+1.3 ACTION As the engine screams — the hero flinches, their shoulder jerks up, a held drawing.
+1.4 OPTICS Long shot past a near shoulder. Flat long-lens layout, the street compressed behind him.
+1.5 CAMERA The camera behind their right shoulder at their eye height; a sudden short push toward him as the chains spin up.
+1.6 SOUND  The engine catching and screaming, chain whine.
+1.7 END    The saw man small on the left third, both saws raised and spinning; their shoulder at the right edge.
+
+SHOT 2 — cut to a close-up, the saw man in frame, 1 second
+2.1 START  2D hand-drawn anime, close-up from a low side angle on the head of the saw man, filling the left two thirds of the frame: the orange housing, the saw bar rising from the brow, the fangs; his head points to screen-right. Pale sky and wires on the right.
+2.2 ACTION The chain on his head races as a drawn blur of teeth, sparks spit off it, the fangs part and steam bursts between them; the whole head shakes with the engine.
+2.3 OPTICS Close-up: the head fills the frame. Wide layout close to him, the head looming.
+2.4 CAMERA The camera a step from his head, below his jaw, looking up; shaking with the engine.
+2.5 SOUND  The saw roar at full volume.
+2.6 END    The fanged jaw wide open, the chain a blur, sparks in the air.
+
+SHOT 3 — cut to a close-up, the hero in frame, 1 second
+3.1 START  2D hand-drawn anime, close-up of the face of the hero on the left third, drawn as in the head drawings of the sheet, their right cheek and ear to the camera, their nose pointing to screen-right, their eyes pulled to the corner toward the sound behind them; the pale facade soft behind them.
+3.2 ACTION The hero's pupils shrink to dots, their mouth drops open in a soundless gasp; in one snapped move the hero whips their head to screen-right and bolts out of the right edge of the frame, their hair and the tote bag trailing as a smear.
+3.3 OPTICS Close-up: chin to hairline. Flat long-lens layout, the background soft.
+3.4 CAMERA The camera in front of them, a step off their right side, at their eye height; locked.
+3.5 SOUND  A sharp gasp, the first two footsteps, the saw behind.
+3.6 END    The frame empty of them, only loose strands of hair and dust where the hero stood.
+
+SHOT 4 — cut to a long shot, both figures in frame, 2.5 seconds
+4.1 START  2D hand-drawn anime, side-on view from across the roadway: the hero sprints in profile on the right third toward screen-right, whole figure, leaning far forward, arms pumping, the tote bag flying behind them; the shop front with its gridded window and potted plants streaks past behind them; dark bollards flick through the foreground.
+4.2 ACTION The hero runs flat out on twos, teeth gritted, eyes wide. The saw man bursts in from the left edge in huge leaning strides, his right saw bar dragging along the tiled wall and throwing a long fan of sparks; he gains on them with every stride. In his path two cafe tables with their cups and chairs burst apart under his left saw, the customers diving flat; as his right saw crosses the gridded window the glass explodes outward in a sheet of drawn shards; passers-by throw themselves out of his way to both sides.
+4.3 ACTION As he closes to two steps behind them — the hero glances back over their left shoulder, one eye and their cheek visible, and screams without words.
+4.4 OPTICS Long shot: both whole figures. Flat long-lens layout, the background a streaked blur.
+4.5 CAMERA The camera across the roadway at hip height, tracking with them at their speed and keeping them on the right third.
+4.6 SOUND  Fast sneaker slaps, steel shrieking on tile, the saw, their scream.
+4.7 END    The hero on the right third, mid-stride; the saw man two steps behind them at the centre, his left saw drawn back for a swing.
+
+SHOT 5 — cut to a medium shot, both figures in frame, 1.5 seconds
+5.1 START  2D hand-drawn anime, low angle from the roadway beside a dark bollard in the right foreground: the hero runs toward the camera along the left third, waist-up, their body angled so that their left cheek shows; the saw man towers behind them on the upper right, his left saw bar swung back.
+5.2 ACTION His saw bar swings on a diagonal from the upper left to the lower right, a drawn smear that passes the lens. The hero ducks under it, both hands over their head, hair whipping; the saw shears the bollard in the foreground clean in two in a white flash frame, and the same stroke goes on through the lamp post behind it and through the roof of the small parked car: the lamp post topples across the road, the car's front half drops apart from its back half, a cloud of sparks and glass; two passers-by leap clear.
+5.3 OPTICS Medium shot from a low angle. Wide layout close to the ground, the figures looming.
+5.4 CAMERA The camera at ankle height beside the bollard, tilted up; one hard shake on the cut.
+5.5 SOUND  A whoosh, a steel shriek, a clang as the bollard top hits the road.
+5.6 END    The hero bent low on the left third, still running; the cut bollard stump glowing at the right edge; the saw man behind, his saw low at the end of the swing.
+
+SHOT 6 — cut to a long shot, both figures in frame, 2 seconds
+6.1 START  2D hand-drawn anime, following the hero from behind and to their left into a narrow alley between pale walls: their back on the right third, the nape of their neck and their shoulder blades to the camera, the tote bag bouncing; laundry lines full of sheets cross the alley overhead, a cook with a stack of pots stands in a side doorway, a stack of wooden crates blocks the alley ahead of them.
+6.2 ACTION The hero plants one hand on the crates and vaults over them in three drawings, landing and running on. The cook drops his pots and dives back through his doorway. Behind them the saw man does not jump: one saw rips through the laundry lines so that the sheets fall in shreds, both saws cross in front of him and the crates burst apart into planks and splinters that fly toward the camera, pots bouncing off the walls.
+6.3 OPTICS Long shot down the alley. Wide layout, the walls rushing past.
+6.4 CAMERA The camera runs behind them at shoulder height and keeps them on the right third; it whips back toward the crates as they burst.
+6.5 SOUND  The hero's hand slapping wood, a landing, both saws biting, wood exploding.
+6.6 END    Planks and dust filling the left of the frame, the orange head of the saw man coming through them; the hero running on at the right edge.
+
+SHOT 7 — cut to a medium close-up, the hero in frame, 2 seconds
+7.1 START  2D hand-drawn anime, medium close-up at the dead end of the alley: the hero skids to a stop on the right third and spins around, their back flat against a blank pale wall, chest heaving, their left cheek and ear to the camera, their nose pointing to screen-left, their eyes on the saw man beyond the left edge of the frame.
+7.2 ACTION The hero presses both palms flat to the wall behind them; a long toothed shadow rises over them and the wall from the left; their eyes go wide and the hero shouts their line at him, their whole body bobbing on the last word.
+7.3 LINE   The hero (as the shadow covers their face; a loud cracked shout across three steps, the last word highest): "Oh, not again!"
+7.4 OPTICS Medium close-up: from the chest up; their head sits on the right third and looks across the frame toward the left edge. Flat long-lens layout.
+7.5 CAMERA The camera at their eye height, a step off their left side; a slow push toward their face.
+7.6 SOUND  The hero's breath, the line, the saw idling low and then climbing.
+7.7 END    The hero on the right third, back to the wall, mouth just closed, the toothed shadow across their face and the wall.
+
+SHOT 8 — cut to a medium shot, the saw man in frame, 3.5 seconds
+8.1 START  2D hand-drawn anime, steep low angle from where the hero stands: the saw man walks toward the camera on the left third, waist-up, his body turned so that his right shoulder leads, both saw bars low and idling, dust and splinters hanging behind him in the alley, the strip of pale sky above.
+8.2 ACTION From the first frame — the saw man takes two slow heavy steps toward the camera, a held drawing between each step, his fangs parted.
+8.3 ACTION As he stops over the camera — he raises his right saw bar high above his head, the engine climbs to a scream, sparks rain from the chain.
+8.4 ACTION As the engine peaks — the saw bar comes straight down toward the lens as one stretched drawn smear filling the frame; hard cut to black.
+8.5 OPTICS Medium shot from a steep low angle. Wide layout close under him, the saw looming.
+8.6 CAMERA The camera at their chest height looking up at him; locked, shaking harder as the engine climbs.
+8.7 SOUND  Two heavy steps, the saw climbing to a scream, cut off by the black.
+8.8 END    The saw bar filling the frame as a smear; black.
+
+STYLE — The style of the whole clip.
+S1 Black comedy played as a straight action chase: full panic on their side, a wordless machine on his.
+S2 Camera style: never still in the chase: it tracks, pushes, whips and shakes; shots 3 and 7 are held on their face.
+S3 Light: soft pale daylight, painted as light warm-grey fills with hard-edged shadows; the alley is one step darker; sparks throw a brief warm orange light on whatever is beside them.
+S4 Colour 70/20/10: 70% pale warm grey and cream, 20% dark grey-green shadow and black, 10% the orange of his head and the butter yellow of their cardigan.
+S5 Dust, sparks, glass and splinters come from the saws, the things they cut and the running feet; there is always something in the air.
+S6 Acting: the hero is loose key animation: gritted teeth, wide eyes, a shout, simplified in the fastest shots; he moves in heavy held poses joined by fast smears.
+
+AUDIO — Sound only, no score in any shot: a two-stroke chainsaw engine, a screaming crowd without words, footsteps, bursting glass, steel on tile and concrete, a falling lamp post, breaking wood. No music. Voice identity: the hero: a light voice that fits this person, breathless and panicked, a cracked shout; AMERICAN English: flat General American accent. The only words in the film are their one line. The saw man makes no voice.
+
+CONSTRAINTS
+X1 No subtitles, no on-screen text, no lettering, no speech bubbles.
+X2 The one line word for word, once, in shot 7.
+X3 2D cel animation in every frame; the hero stays on model with the sheet and the saw man with his description.
+X4 The saws cut only things: tables, window, bollard, lamp post, car, laundry lines, crates; no person is touched, no wound, no blood. Shot 8 ends on a hard cut to black on the peak of the roar.
+X5 The reference gives only the hero and the way the hero is drawn; action, camera and cuts come from this text.
+
+Audio: chainsaw engine screaming, fast footsteps, steel shrieking, sparks, wood breaking, one shouted line, the saw roar cut off by black. No music. No subtitles.

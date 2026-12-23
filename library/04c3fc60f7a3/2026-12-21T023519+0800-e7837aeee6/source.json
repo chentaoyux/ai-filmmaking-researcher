@@ -1,0 +1,192 @@
+{
+  "url": "https://higgsfield.ai/@slowjow/blogs/muse-2-0-on-higgsfield-how-to-use-meta-s-new-image-and-video-models",
+  "title": "Muse 2.0 on Higgsfield: How to Use Meta's New Image and Video Models",
+  "blocks": [
+    {
+      "k": "P",
+      "t": "Meta's Muse 2.0 model family is now on Higgsfield, and it comes in two parts. Muse Image 2.0 handles text-to-image, single-image edits and multi-image composition. Muse Video 2.0 handles text-to-video, reference-based generation, and editing or extending an existing clip. If you followed Higgsfield Arena, you may have already voted on it: the video model was tested there before launch under the codename \"Black Swan.\"",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Here is what each model does, how to set it up, and the prompting habits that Higgsfield's own early tests say get the best results.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_310Dfv2yNeay9vNRIUUxUKg4804%2Ffbdeb53a-1361-4b90-9c00-db4842efa4bd.png&w=1280&q=85",
+          "alt": "upload-176fd97cf12802dc.png"
+        }
+      ]
+    },
+    {
+      "k": "H2",
+      "t": "Muse Image 2.0 at a glance",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Modes: Text-to-image, Edit (one image) and Composition (2 to 10 images).\n- Quality: 1K by default, or 2K. There is no 4K, so use Higgsfield's Upscale tool if you need a bigger file.\n- Aspect ratios: Auto, 1:1, 16:9, 9:16, 4:3, 3:4, 3:2, 2:3, 4:5, 5:4 and 21:9.\n- Batch size: 1 to 4 images per run.\n- References: Up to 10 images in PNG, JPEG, WebP or GIF, each up to 50 MB.\n- Output: PNG, in about 5 to 15 seconds per image.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "According to Higgsfield's tests, the image model is strongest at faithful edits that keep faces, lighting and composition intact, and at small local changes. It also does well with consistent new angles, Soul image inputs, film and handmade looks, readable text and layouts, and character sets. Its weak spot is short prompts, which tended to come out flat and ad-like.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Muse Video 2.0 at a glance",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Modes: Text-to-video, References, Edit and Extend.\n- Length: 4 to 30 seconds, 5 by default.\n- Quality: 720p MP4.\n- Aspect ratios: 16:9 (default), 9:16, 4:3, 3:4, 1:1 and 21:9.\n- Audio: Always on, including character voices.\n- Prompt length: Up to 32,000 characters.\n- References: Up to 20 images, 5 videos and 5 audio files. Each video must be at least 4 seconds, with 30 seconds maximum combined.\n- Edit and Extend: Both start from one video of at least 4 seconds. Edit can also take reference images; Extend takes nothing else.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The video model shines at acting: expressive delivery, consistent character voices, realistic camera behavior and readable on-screen text. Action scenes and object handling were harder, with faces and bodies sometimes drifting. That tells you where to point it first: dialogue scenes, talking characters and slower cinematic moments.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Pricing right now",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Muse Video 2.0 has promotional pricing until December 22, 2026, at 1 credit per second of generated video. Higgsfield's post does not list Muse Image 2.0 pricing, but both models show the credit cost on the Generate button before you confirm.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "How to make an image with Muse Image 2.0",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "OL",
+      "t": "- Open Image and select Muse Image 2.0.\n- Click + in the prompt bar to add references. For an edit, upload the image you want to change here first. Only use images you own or have permission to use.\n- Write your prompt. For a new image, describe the lighting, the style and the concept. For an edit, describe only what should change.\n- Set the aspect ratio, quality and batch size.\n- Check the credit cost on Generate, then click it.\n- Find your results in the Image section and in Assets.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "How to make a video with Muse Video 2.0",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "OL",
+      "t": "- Open Video, select Create Video, and choose Muse Video 2.0 in the left control bar.\n- Pick a mode: References, Edit video or Extend video.\n- Upload the references that mode allows.\n- Write your prompt and tag references with @.\n- Set the duration and aspect ratio.\n- Check the credit cost on Generate, then click it.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "You can also save your own Muse Video 2.0 preset or start from one in the preset library.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "An example prompt to start from",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Higgsfield's tips favor concrete over long: who, where, what, where the light comes from, an ordered chain of actions, a clear camera position, and short quoted dialogue. Here is a prompt I put together following those rules for a 10-second, 16:9 clip:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "BLOCKQUOTE",
+      "t": "A woman in her 60s in a small bakery before dawn. Warm light from the open oven on her left, the rest of the room in blue shadow. She pulls a tray of bread out, sets it on the counter, wipes her hands on her apron, then looks up at the camera and smiles. Camera at counter height, slowly pushing in from across the room. Shallow depth of field, the window behind her soft. She says quietly, in a tired but happy voice: \"First batch is always the best.\" Sound: oven door creak, tray on wood, a radio playing low in the background.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Notice there is no \"masterpiece, 8K, ultra detailed.\" The post says quality buzzwords like that tend to make results look plastic.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Tips from Higgsfield's early tests",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "For images",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Always name the light, style and concept. Without them, images can come out overexposed.\n- For cinematic frames, have an assistant such as Claude study film stills and write their light and mood into your prompt.\n- Be precise about the task. When blending faces, for example, give the proportion of each face.\n- If the content filter rejects a prompt or upload, rephrase or try a different reference.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "For video",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Show emotion through physical action instead of naming it. Naming an emotion can produce stock acting.\n- Keep the action chain short. Too many actions and the model starts inventing or dropping some.\n- Set the camera by its position and whose point of view it takes.\n- Describe sound explicitly, and write the prompt in the language you want spoken, since the video follows the prompt's language.\n- Time codes work: the model can follow them to within about half a second in a single shot, even across 30 seconds.\n- For multi-shot clips, use 3 to 6 timed shots for 15 seconds, or up to 17 shots for 30 seconds. Give each shot its look, camera, rules and sound.\n- For video-to-video, name the source camera and keep prompts under about 1,500 characters.\n- For animation, describe both the visual style and the style of motion.\n- Run several takes. Results vary between runs.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "For cinematic work, Higgsfield suggests starting from film-style keyframes, such as Soul 2 or Soul Cinema images built from film-still references. Muse Video 2.0 can pick up director, cinematographer, camera, lens and film-era styles, and carry color over from a film reference.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Who should try it",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "If your work leans on characters who talk, react and stay consistent from shot to shot, Muse Video 2.0 is worth testing this week while it costs 1 credit per second. If you mostly edit existing images and need faces and lighting to survive the edit, Muse Image 2.0 is the one to try first.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Sources",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Higgsfield blog, \"Introducing Muse 2 on Higgsfield: Meta's New Image and Video Model Family\" (Dec 16, 2026)",
+      "links": [],
+      "media": []
+    }
+  ]
+}

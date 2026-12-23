@@ -1,0 +1,127 @@
+[
+  {
+    "title": "1. Connect your agent and price one GPU",
+    "section": "1. Connect your agent and price one GPU",
+    "review": "Using ChatGPT? Connect Higgsfield to ChatGPT, sign in and mention @Higgsfield in your chat. If you’re using Claude, use the button below. You only need one connection. Use Copy prompt to keep working in the same chat.\n\nType /gpu in the connected chat. If your app doesn’t show the picker, use this prompt.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/be2c4.svg",
+        "alt": ""
+      },
+      {
+        "type": "IMG",
+        "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/54ec6.svg",
+        "alt": ""
+      },
+      {
+        "type": "IMG",
+        "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/39792.svg",
+        "alt": ""
+      },
+      {
+        "type": "IMG",
+        "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/07bf8.svg",
+        "alt": ""
+      }
+    ],
+    "caption": "CONNECT HIGGSFIELD MCP IN CLAUDE\n\nThen recreate the workflow\n\nConnect MCP",
+    "params": {},
+    "prompt": "Show me the Higgsfield GPU options for Blender Studio. Compare one L40S with one RTX PRO 6000 if available. Show the VRAM, current credits per hour and estimated cost of a 10-minute test for each. Recommend one for a single street corner. Wait for my approval before starting anything.",
+    "timeline": []
+  },
+  {
+    "title": "2. Get one corner right before building the block",
+    "section": "2. Get one corner right before building the block",
+    "review": "On Santa Monica Pier, I needed to know where the Ferris wheel sat on the deck before I cared about the color of a single light. An aerial view gives you the footprint. Street photos give you the heights and details.\n\nAttach an overhead view with a scale, a street photo and one side view. Pick a measurement you trust, like the width of a marked crossing. These are my prompts adapted for a smaller build. You can change the location in the first one.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Blender on my running Higgsfield computer. Build just the Times Square intersection in my references. Use meters and set the origin at the nearest crosswalk corner. Calibrate the overhead view with the known distance. Block out the road, curbs, red steps, façades and billboard shapes. Match the street photo with one fixed camera. Save corner_v01.blend and render a 960 × 540 gray preview. Flag any dimensions you had to guess. Stop for review.",
+    "timeline": []
+  },
+  {
+    "title": "3. Split the scene into files your agents can share",
+    "section": "3. Split the scene into files your agents can share",
+    "review": "For the pier I had different agents working on the wheel, the coaster and the buildings. Each agent could open Blender, render its part and make changes without saving over somebody else’s work.\n\nwheel.blend, coaster.blend and buildings.blend share a scale and origin. The assembly file brings them together.\n\nFor Times Square I used T3 Code with GPT‑6.3 Astra in persistent mode, four more Astra agents and Claude Opus 5.5 as a separate visual reviewer. The key was to ask for that split explicitly. One GPU can run several Blender instances. Add a machine when jobs start waiting on one another.\n\nMy Times Square prompt, adapted for a fixed budget",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3KJGMOizrn303xzK5lyKopGcrt7%2Fffa797b4-b6fc-4573-8602-0a3b37c4df3e.jpg&w=1280&q=85",
+        "alt": "Blender-files.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Rebuild the visible exteriors of Times Square in Blender and Unreal Engine 5. Gather geographic data and reference photos. Use my approved blockout, shared world origin, meters, axes and material names. Keep a master assembly and link each separate .blend file into it.\nIf supported, coordinate four parallel builders for streets, west façades, east façades and signs. Otherwise run those tasks in sequence. Have an independent reviewer compare renders with the photos and rank the three most visible errors after each pass.\nUse Higgsfield GPU for Blender and Higgsfield MCP for reference images. Use only my approved computer. Quote any extra rental or generation and wait for my approval. Import a first pass into my local UE5 project early if you have access. Otherwise export it for me.\nMake a daylight version and a blue-hour version with illuminated fictional ads, wet pavement and puddles. Save timestamped versions, a build log and fixed-camera renders every 10 minutes. Report progress hourly. Stop at my agreed time or credit limit and ask for review before expanding the map.",
+    "timeline": []
+  },
+  {
+    "title": "4. Bring the first pass into Unreal",
+    "section": "4. Bring the first pass into Unreal",
+    "review": "I asked for an early Unreal build so I could catch scale and import problems while the city was still cheap to change. Try one block in a test level first.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Save a copy of the approved block. Export the selected static meshes as FBX with consistent pivots and include a 1 m cube for scale. Keep the textures and material assignments together. Import into a fresh UE5 test level if available, or give me the files and import steps. Check that the cube measures 100 cm. Add simple collision to the road and sidewalks, then test a walk from the curb to the steps. Report any floating props, blocked paths or flipped faces.",
+    "timeline": []
+  },
+  {
+    "title": "5. Put the light from the signs on the street",
+    "section": "5. Put the light from the signs on the street",
+    "review": "At blue hour, the upper half of Times Square looked great. The lower half was concrete. Adding patches of wet pavement gave the billboards a second place to show up.\n\nThe darker strips between the reflections are deliberate. Leave some of the pavement dry.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3KJGMOizrn303xzK5lyKopGcrt7%2F26e8dd6e-3346-47c5-8452-4e1437a7bd46.jpg&w=1280&q=85",
+        "alt": "Blue-hour.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Make one original billboard for the largest sign using Higgsfield. Match the panel’s aspect ratio. Use a fictional brand, a short headline and two strong colors. Show me the generation cost first and wait for approval. Put the approved art on an emissive material. In Unreal, vary the pavement roughness with a patchy mask and make puddles smoother than the dry areas. Render the same camera with the sign off and on. Keep the lettering readable and check that its colors reach the pavement.",
+    "timeline": []
+  },
+  {
+    "title": "6. Render a few frames before you rent more GPUs",
+    "section": "6. Render a few frames before you rent more GPUs",
+    "review": "My Santa Monica Pier animation took 4 hours 4 minutes on my RTX 4090. Four RTX PRO 6000s on Higgsfield finished it in 51 minutes 41 seconds. That saved me over three hours on this shot. The hardware and the GPU count both changed.\n\nEach GPU takes a different frame. That’s why the four views show different points in the camera move.\n\nIf you already have a scene, pack your external resources in Blender and attach a copy of the .blend file. Open Higgsfield GPU and test the first, middle and last frames on one machine.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3KJGMOizrn303xzK5lyKopGcrt7%2F3c4dc250-e65a-4606-b9cb-bf9c8c242763.jpg&w=1280&q=85",
+        "alt": "Render.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "On the approved Higgsfield GPU, open my packed .blend file. Check for missing textures and caches. Use Cycles GPU rendering with my existing camera, resolution, samples and denoising. Render the first, middle and last frames as numbered PNGs. Report seconds per frame, peak memory and estimated credits for the full sequence. Show me the previews and wait.",
+    "timeline": []
+  },
+  {
+    "title": "6. Render a few frames before you rent more GPUs",
+    "section": "6. Render a few frames before you rent more GPUs",
+    "review": "My Santa Monica Pier animation took 4 hours 4 minutes on my RTX 4090. Four RTX PRO 6000s on Higgsfield finished it in 51 minutes 41 seconds. That saved me over three hours on this shot. The hardware and the GPU count both changed.\n\nEach GPU takes a different frame. That’s why the four views show different points in the camera move.\n\nIf you already have a scene, pack your external resources in Blender and attach a copy of the .blend file. Open Higgsfield GPU and test the first, middle and last frames on one machine.\n\nIf the frames look right and you’re on a deadline, compare the quote for more GPUs. I’d check the total credits as well as the finish time.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Compare my single-GPU estimate with a four-GPU option using the current rate. Show both totals and wait for my approval. If approved, split the frame list into non-overlapping jobs, one per GPU. Keep render settings identical. Check for missing or duplicate frames, retry only failures within budget and assemble the sequence in order.",
+    "timeline": []
+  },
+  {
+    "title": "7. Save the project and stop the clock",
+    "section": "7. Save the project and stop the clock",
+    "review": "Back on my PC, I used Unreal for the final lighting and retargeted the robots to the Game Animation Sample skeleton so I could explore the pier.\n\nTimes Square took about 19 hours. I had up to three cloud GPUs running at once and used 4,384 rental credits. The 15 generated images used another 17.5 credits. My AI coding plan was separate. The four-GPU test above was for the pier.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3KJGMOizrn303xzK5lyKopGcrt7%2F5df09966-8522-405c-9461-2a6f9ce4b88d.jpg&w=1280&q=85",
+        "alt": "Pier.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Save and pack this project’s .blend files, textures, exports, previews and build log. Give me the download location and check that the files are readable. Stop every Higgsfield computer started for this project. Confirm each one has stopped and report rental and generation credits separately.",
+    "timeline": []
+  }
+]

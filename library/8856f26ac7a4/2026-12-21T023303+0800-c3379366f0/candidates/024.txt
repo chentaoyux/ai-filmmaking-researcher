@@ -1,0 +1,3 @@
+- <<<image_1>>>: the young man in the tuxedo (Minato). Take: his face and black hair from the large close-up, his black velvet tuxedo jacket and trousers, pleated white shirt, black bow tie, black leather shoes; an ordinary adult man's height. Ignore: the grey backdrop and the standing pose; the sheet shows his body from the neck down, the close-up is his face.
+- <<<image_3>>>: the rapier. Take: a slim silver blade and a lemon-yellow hilt and guard; the yellow hilt is the brightest coloured object in every shot it is in. Ignore: the backdrop.
+- <<<image_4>>>: the street canyon, looking along it. Take: the buildings, windows, neon and colours of the canyon between tall buildings. Ignore: the camera angle.

@@ -1,0 +1,692 @@
+[
+  {
+    "title": "The setup",
+    "section": "The setup",
+    "review": "Every scene is one 20-second text-to-video generation with Kling 4.5 on Higgsfield, 16:9, 480p. 480p is a draft resolution: it costs 20 credits per 20 seconds, so I could rewrite and rerun until the prompt was right, then upscale only the keepers.\n\nThe first round of action scenes came out slow: 7 or 8 shots of about 3 seconds each, and Kling filled every shot with slow motion and posing. What fixed it was not a better description. It was rules. Below is the block I now paste into every fast action prompt.\n\nFree prompt: the SPEED & IMPACT LAW (paste into any Kling 4.5 action prompt)",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "kling_4_5_preview",
+      "aspectRatio": "16:9",
+      "duration": "20"
+    },
+    "prompt": "SPEED LAW: everything happens at real-time speed or faster. No slow motion anywhere, no speed ramping, no posing, no standoffs, no shot holds still. Every shot starts in the middle of the action and cuts at its peak. The camera is always within one or two metres of the subject, foreground objects whip past the lens, and the camera shakes on every hit or pass. The subject fills at least a third of the frame in every shot.\n\nIMPACT LAW: every hit physically damages the location, and the damage grows with each hit: first rain or dust blasted outward in a ring, then surfaces cracking, then something breaking open, then a whole structure caving in. Debris, dust and water keep flying through the next shot.",
+    "timeline": []
+  },
+  {
+    "title": "01 Fight — Rooftop rain fight",
+    "section": "01 Fight — Rooftop rain fight",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "kling_4_5_preview",
+      "aspectRatio": "16:9",
+      "duration": "20"
+    },
+    "prompt": "[Generation Goal]\nGenerate a 20-second 2D Japanese anime fight sequence, 16:9, thirteen fast shots joined by hard cuts, in the style of the most intense episode of a high-budget shonen anime: blinding speed, extreme camera movement and destruction that escalates with every hit. A rainy night over the tiled rooftops and the lantern street of an old Japanese town: two original martial artists fight hand to hand. Hand-drawn sakuga animation: clean line art, flat colour, two-tone cel shading, painted night town; on ones for every strike; smear frames, afterimages, speed lines, 2-frame black-and-white impact frames.\n\nSPEED LAW: the fighters move faster than the eye: a dash across a whole roof takes a quarter of a second and leaves an afterimage streak; exchanges are 6 to 10 strikes per second. No slow motion anywhere, no speed ramping, no posing, no standoffs, no shot holds still. Every shot starts mid-strike and cuts at the moment of impact. The camera never stops moving: crash zooms, whip pans, fast orbits, low tracking along the ridge, the camera shakes on every hit. The fighters fill at least a third of the frame in every shot.\n\nIMPACT LAW: every hit physically damages the town, and the damage grows: rain blasted outward in a ring, roof tiles erupting in a wave along the ridge, a roof caving into a crater with snapping beams, a wooden water tank bursting, the stone street cracking into a crater, lantern strings ripped away by the wind of a punch, shop shutters buckling. Debris, dust and water keep flying through the next shot.\n\nFIGHTER A: a young man with short red-brown hair, a black sleeveless training top, bandaged forearms, dark trousers, barefoot. Red-brown belongs only to him.\nFIGHTER B: a young woman with a long white ponytail, a navy hakama-style wide trouser, a sleeveless white top, fingerless black gloves. White hair belongs only to her.\nBoth are unarmed and fight only with hands and feet. A starts on the left, B on the right.\n\nLocation: a dense old town of dark tiled roofs at night in heavy rain, wooden eaves, wooden water tanks on some roofs, strings of glowing red paper lanterns across a narrow stone street below, shops with metal shutters, a pagoda silhouette in the distance, lightning.\n\nFIRST FRAME: close medium shot on the ridge, A's punch already landing on B's crossed forearms, the rain around them blasted outward in a white ring, roof tiles under their feet jumping into the air, lightning flash behind. Lit pocket: the impact point.\n\nLIGHTING lock: blue night rain, red lantern glow from below, white lightning flashes; faces and bodies always clearly lit, never dark on dark.\n\n[Shot 1 — 0 to 1 s] The block holds for a split second, then a 2-frame black-and-white impact frame, and both fighters vanish into afterimage streaks.\n[Shot 2 — 1 to 2.5 s] HARD CUT. Low tracking shot along the ridge at full speed: the two streak side by side trading strikes while running, roof tiles kicked up in a wake behind each.\n[Shot 3 — 2.5 to 4 s] HARD CUT. Fast 360-degree orbit: a flurry of ten punches and blocks in one and a half seconds, every contact bursting rain into spray, afterimages of fists everywhere.\n[Shot 4 — 4 to 5.5 s] HARD CUT. B's spinning kick lands on A's guard: he is launched backward along the roof, his heels ploughing two trenches through the tiles, shards spraying off the eave into the street.\n[Shot 5 — 5.5 to 6.5 s] HARD CUT. Crash zoom into B's eyes as she leaps after him, rain streaking past her face.\n[Shot 6 — 6.5 to 8 s] HARD CUT. Camera low looking up: B drops an axe kick, A dodges by a hair, her heel smashes the roof and it caves into a crater, beams snapping, a column of tiles and dust erupting past the lens.\n[Shot 7 — 8 to 9 s] HARD CUT. Through the dust A answers with a rising uppercut-style palm strike to B's guard, launching her into the air.\n[Shot 8 — 9 to 10.5 s] HARD CUT. Whip pan following B through the air: she smashes back-first through a wooden rooftop water tank and the water explodes outward in a wall.\n[Shot 9 — 10.5 to 11.5 s] HARD CUT. Camera riding beside B: she kicks off a falling plank and fires back down at A like a bullet, water trailing off her.\n[Shot 10 — 11.5 to 13 s] HARD CUT. A drops into the lantern street to meet her: he lands, the stone road cracks into a crater and the puddles erupt in a ring of water; the camera whips up to B diving in.\n[Shot 11 — 13 to 15 s] HARD CUT. Street level, camera tracking backward fast as they fight down the street: a missed punch rips a whole lantern string away, a kick sends A into a metal shop shutter that buckles inward, he rebounds off it straight into another exchange.\n[Shot 12 — 15 to 17 s] HARD CUT. Side view: both throw a final punch, the fists collide; one black-and-white impact frame; a dome-shaped shockwave blasts the rain away, lanterns blown outward, tiles peeling off every roof around them in a ring.\n[Shot 13 — 17 to 20 s] HARD CUT. Medium shot: the shockwave throws them apart, both flip backward and land crouched on opposite rooftops, the tiles cracking under their feet, the rain falling again; instantly both launch at each other again and the video ends on that leap.\n\n[Maintain Consistency]\nExactly two fighters, both unarmed; same outfits and colours throughout. No hand seals, no energy beams, no glowing auras, no headbands, no symbols on clothing. No blood. The only cuts are the specified HARD CUTS. Night and rain in every frame. No on-screen text, no subtitles.\n\nAudio: fast taiko drums and heavy rain from the first frame; every strike a sharp crack, every block a heavy thud; tiles shattering, beams snapping, water tank bursting, stone cracking, metal shutter crunch; full silence for one beat after the fist collision, then a thunderclap and the drums return.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 1.0,
+        "direction": [],
+        "action": "The block holds for a split second, then a 2-frame black-and-white impact frame, and both fighters vanish into afterimage streaks"
+      },
+      {
+        "start": 1.0,
+        "end": 2.5,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "HARD CUT. Low tracking shot along the ridge at full speed: the two streak side by side trading strikes while running, roof tiles kicked up in a wake behind each"
+      },
+      {
+        "start": 2.5,
+        "end": 4.0,
+        "direction": [
+          "环绕"
+        ],
+        "action": "HARD CUT. Fast 360-degree orbit: a flurry of ten punches and blocks in one and a half seconds, every contact bursting rain into spray, afterimages of fists everywhere"
+      },
+      {
+        "start": 4.0,
+        "end": 5.5,
+        "direction": [
+          "后退"
+        ],
+        "action": "HARD CUT. B's spinning kick lands on A's guard: he is launched backward along the roof, his heels ploughing two trenches through the tiles, shards spraying off the eave into the street"
+      },
+      {
+        "start": 5.5,
+        "end": 6.5,
+        "direction": [],
+        "action": "HARD CUT. Crash zoom into B's eyes as she leaps after him, rain streaking past her face"
+      },
+      {
+        "start": 6.5,
+        "end": 8.0,
+        "direction": [],
+        "action": "HARD CUT. Camera low looking up: B drops an axe kick, A dodges by a hair, her heel smashes the roof and it caves into a crater, beams snapping, a column of tiles and dust erupting past the lens"
+      },
+      {
+        "start": 8.0,
+        "end": 9.0,
+        "direction": [],
+        "action": "HARD CUT. Through the dust A answers with a rising uppercut-style palm strike to B's guard, launching her into the air"
+      },
+      {
+        "start": 9.0,
+        "end": 10.5,
+        "direction": [
+          "跟拍",
+          "甩动"
+        ],
+        "action": "HARD CUT. Whip pan following B through the air: she smashes back-first through a wooden rooftop water tank and the water explodes outward in a wall"
+      },
+      {
+        "start": 10.5,
+        "end": 11.5,
+        "direction": [],
+        "action": "HARD CUT. Camera riding beside B: she kicks off a falling plank and fires back down at A like a bullet, water trailing off her"
+      },
+      {
+        "start": 11.5,
+        "end": 13.0,
+        "direction": [
+          "甩动"
+        ],
+        "action": "HARD CUT. A drops into the lantern street to meet her: he lands, the stone road cracks into a crater and the puddles erupt in a ring of water; the camera whips up to B diving in"
+      },
+      {
+        "start": 13.0,
+        "end": 15.0,
+        "direction": [
+          "跟拍",
+          "后退"
+        ],
+        "action": "HARD CUT. Street level, camera tracking backward fast as they fight down the street: a missed punch rips a whole lantern string away, a kick sends A into a metal shop shutter that buckles inward, he rebounds off it straight into another exchange"
+      },
+      {
+        "start": 15.0,
+        "end": 17.0,
+        "direction": [],
+        "action": "HARD CUT. Side view: both throw a final punch, the fists collide; one black-and-white impact frame; a dome-shaped shockwave blasts the rain away, lanterns blown outward, tiles peeling off every roof around them in a ring"
+      },
+      {
+        "start": 17.0,
+        "end": 20.0,
+        "direction": [
+          "中景",
+          "后退"
+        ],
+        "action": "HARD CUT. Medium shot: the shockwave throws them apart, both flip backward and land crouched on opposite rooftops, the tiles cracking under their feet, the rain falling again; instantly both launch at each other again and the video ends on that leap."
+      }
+    ]
+  },
+  {
+    "title": "02 Fight — Forest training duel",
+    "section": "02 Fight — Forest training duel",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "kling_4_5_preview",
+      "aspectRatio": "16:9",
+      "duration": "20"
+    },
+    "prompt": "[Generation Goal]\nGenerate a 20-second 2D Japanese anime fight sequence, 16:9, eight shots joined by hard cuts, in the style of a high-budget shonen anime action episode with extreme camera movement. Dusk in a forest of giant trees: two original shinobi-style rivals hold a training duel, chasing each other across the branches and clashing at full speed with wooden practice weapons. Hand-drawn sakuga animation: clean line art, flat colour, two-tone cel shading, painted forest; on twos with ones on the fastest moves; smear frames, afterimages, speed-line backgrounds during clashes, 2-frame black-and-white impact frames.\n\nCAMERA LANGUAGE: the camera never stops: it tracks sideways at full speed beside running fighters, whip-pans between them, orbits 360 degrees around mid-air clashes, dives and climbs with jumps, uses a dolly zoom on the eyes, and rides along the tip of a swinging staff. Every move is a clear curve, and the subject stays readable.\n\nFIGHTER A: a young woman with short teal hair, a cloth mask over the lower face, a dark grey sleeveless shinobi-style outfit, wrapped forearms; she fights with a long wooden staff. Teal belongs only to her.\nFIGHTER B: a tall man with a long black braid, a white sleeveless kimono-style top, dark trousers; he fights with a wooden practice sword. White belongs only to him.\nA is always on the left, B on the right.\n\nLocation: an ancient forest of giant cedar trees with thick horizontal branches high above the ground, low golden dusk light through the trunks, falling leaves.\n\nFIRST FRAME: extreme close-up of A's eyes opening in the shadow of a branch on the left third, a single leaf falling in the blurred foreground. Lit pocket: one ray of gold light across her eyes.\n\nLIGHTING lock: low golden dusk rays between the trunks, deep blue-green shadows; faces always catch a ray of light.\n\n[Shot 1 — 0 to 2 s] Extreme close-up: A's eyes open; the leaf drifts past.\n[Shot 2 — 2 to 5 s] HARD CUT. Camera tracking sideways at full speed: A and B sprint along parallel branches and leap from tree to tree, trunks whipping through the foreground.\n[Shot 3 — 5 to 7 s] HARD CUT. Whip pan to A: she swings the staff in a wide arc; the camera rides along the staff tip toward B, who blocks it with the wooden sword in a burst of bark chips and leaves.\n[Shot 4 — 7 to 10 s] HARD CUT. Both leap at each other; the camera orbits 360 degrees around them in mid-air as they clash three times, the background becoming abstract speed lines, one impact frame on each clash.\n[Shot 5 — 10 to 12 s] HARD CUT. B's sword pushes A off the branch; the camera dives with her; she flips and lands on a lower branch that bends deep, leaves exploding around her.\n[Shot 6 — 12 to 14.5 s] HARD CUT. Dolly zoom on A's eyes as B dives toward her from above, the forest stretching behind her.\n[Shot 7 — 14.5 to 17 s] HARD CUT. Low angle from the branch: they cross past each other in a single blur and land back to back. Silence. One beat. B's wooden sword cracks and falls in two pieces.\n[Shot 8 — 17 to 20 s] HARD CUT. Medium two-shot on the branch: B smiles and drops to one knee; A pulls down her mask, breathing hard; leaves falling in the gold light. Hold the last second.\n\n[Maintain Consistency]\nExactly two fighters; A has only her wooden staff, B only his wooden practice sword; same outfits and colours throughout. No hand seals, no energy blasts, no headbands, no symbols on clothing. The only cuts are the specified HARD CUTS. No blood. No on-screen text, no subtitles.\n\nAudio: no music until shot 4, then fast taiko drums and shamisen; branches creaking, wind of speed, the staff whooshing, sharp wooden knocks on each clash, leaves exploding, full silence in shot 7, then the crack of the wooden sword.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "direction": [
+          "特写"
+        ],
+        "action": "Extreme close-up: A's eyes open; the leaf drifts past"
+      },
+      {
+        "start": 2.0,
+        "end": 5.0,
+        "direction": [
+          "跟拍",
+          "甩动"
+        ],
+        "action": "HARD CUT. Camera tracking sideways at full speed: A and B sprint along parallel branches and leap from tree to tree, trunks whipping through the foreground"
+      },
+      {
+        "start": 5.0,
+        "end": 7.0,
+        "direction": [
+          "甩动"
+        ],
+        "action": "HARD CUT. Whip pan to A: she swings the staff in a wide arc; the camera rides along the staff tip toward B, who blocks it with the wooden sword in a burst of bark chips and leaves"
+      },
+      {
+        "start": 7.0,
+        "end": 10.0,
+        "direction": [
+          "环绕"
+        ],
+        "action": "HARD CUT. Both leap at each other; the camera orbits 360 degrees around them in mid-air as they clash three times, the background becoming abstract speed lines, one impact frame on each clash"
+      },
+      {
+        "start": 10.0,
+        "end": 12.0,
+        "direction": [],
+        "action": "HARD CUT. B's sword pushes A off the branch; the camera dives with her; she flips and lands on a lower branch that bends deep, leaves exploding around her"
+      },
+      {
+        "start": 12.0,
+        "end": 14.5,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "HARD CUT. Dolly zoom on A's eyes as B dives toward her from above, the forest stretching behind her"
+      },
+      {
+        "start": 14.5,
+        "end": 17.0,
+        "direction": [
+          "低机位"
+        ],
+        "action": "HARD CUT. Low angle from the branch: they cross past each other in a single blur and land back to back. Silence. One beat. B's wooden sword cracks and falls in two pieces"
+      },
+      {
+        "start": 17.0,
+        "end": 20.0,
+        "direction": [],
+        "action": "HARD CUT. Medium two-shot on the branch: B smiles and drops to one knee; A pulls down her mask, breathing hard; leaves falling in the gold light. Hold the last second."
+      }
+    ]
+  },
+  {
+    "title": "03 Racing — Night expressway",
+    "section": "03 Racing — Night expressway",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "kling_4_5_preview",
+      "aspectRatio": "16:9",
+      "duration": "20"
+    },
+    "prompt": "[Generation Goal]\nGenerate a 20-second 2D Japanese anime street-racing sequence, 16:9, thirteen fast shots joined by hard cuts. Night on Tokyo's elevated expressway: two classic Japanese sports cars tear through traffic at full speed, from a spiral ramp, through concrete-walled curves and a tunnel, onto the bayside straight. Relentless pace like the climax of a street-racing anime. Hand-drawn anime, sharp line art on the cars, flat colour with crisp specular highlights, painted night city, speed lines and light streaks, on ones for every pass.\n\nCAR A: a Bayside-blue Nissan Skyline GT-R R34-style coupe with round twin tail lights, bronze wheels and a tall rear wing, driven by a young woman with short white hair and a black bomber jacket. Blue belongs only to Car A.\nCAR B: a black Toyota Supra A80-style coupe with a big hoop rear wing and gold wheels, driven by a young man with sunglasses pushed up into black hair, red jacket. Gold belongs only to Car B.\nNo logos, no badges, no readable plates. Dense traffic: ordinary Japanese cars, taxis, buses and box trucks, each a different shape and colour, driving at a slow normal speed.\n\nSPEED LAW: everything happens at real-time speed or faster. No slow motion anywhere, no speed ramping, no shot holds still. Every shot starts in the middle of the action and cuts at its peak. The camera is always within one or two metres of the cars or the road surface, lamps, lane markers and walls whip past the lens, the camera shakes on every pass. The two race cars move at least three times faster than the traffic and pass it like it is parked.\n\nFIRST FRAME: camera 20 cm above the asphalt inside the spiral ramp, Car A already sideways in a drift filling the left half of the frame, sparks from the underbody, Car B's headlights a metre behind her bumper, orange lamps streaking. Lit pocket: the two pairs of headlights.\n\nLIGHTING lock: orange sodium lamps, white tunnel strips, green overhead signs with abstract pictograms only; the cars always clearly lit and readable, faces lit by the dashboard glow.\n\n[Shot 1 — 0 to 1.5 s] FPV drone diving down the spiral ramp right behind both cars, nose to tail in a drift, the concrete wall streaking past a metre from the lens, the camera banking with them.\n[Shot 2 — 1.5 to 2.5 s] HARD CUT. Extreme close-up of Car B's exhaust: a burst of flame on the upshift.\n[Shot 3 — 2.5 to 4 s] HARD CUT. Low camera on the merge lane among crawling trucks and taxis: both cars blast into the traffic three times faster than everything else, the wind of their pass rocking the camera.\n[Shot 4 — 4 to 5 s] HARD CUT. Camera at mirror height: Car A threads between a bus and a box truck with a hand's width on each side, the bus's side panel filling the left of the frame.\n[Shot 5 — 5 to 6.5 s] HARD CUT. Camera mounted on Car A's door: the concrete wall a hand's width away, her rear wing tip kisses it and a long fan of sparks sprays past the lens.\n[Shot 6 — 6.5 to 7.5 s] HARD CUT. Interior, one beat only: her hand slams the shifter up a gear, the tachometer needle snaps to the red.\n[Shot 7 — 7.5 to 9 s] HARD CUT. Tunnel, camera locked low on the centre line: both cars rip past the lens on either side at once, white tunnel strips strobing, paper litter swirling in their wake.\n[Shot 8 — 9 to 10.5 s] HARD CUT. Side tracking shot at wheel height: Car B dives into the painted chevron zone with two wheels on the rumble strip and passes Car A, a taxi flashing past between them and the lens.\n[Shot 9 — 10.5 to 11.5 s] HARD CUT. Close on Car A's front wheel over an expansion joint: the car lands, sparks burst from the underbody.\n[Shot 10 — 11.5 to 13.5 s] HARD CUT. FPV chase low behind both cars on the bayside straight: a truck swerves into their lane, the cars split around it, one left one right, and the camera flies through the gap between the truck and the wall.\n[Shot 11 — 13.5 to 15 s] HARD CUT. Side tracking at 1 m height: the two cars door to door, inches apart, city lights behind them stretched into speed lines.\n[Shot 12 — 15 to 16.5 s] HARD CUT. Camera on an overhead sign gantry looking straight down: the two cars shoot under it and cross the whole frame in half a second, leaving blue and gold light trails.\n[Shot 13 — 16.5 to 20 s] HARD CUT. Low roadside camera, a slow car pulling out ahead: Car A swerves around it at full speed, Car B follows through the same gap, both cars blast past the lens side by side and away down the straight, still accelerating when the video ends.\n\n[Maintain Consistency]\nExactly two sports cars, same designs and colours throughout; the drivers stay inside their own cars. The only cuts are the specified HARD CUTS. Night in every frame. No on-screen text, no subtitles.\n\nAudio: fast high-BPM synth racing track from the first frame. A high straight-six howl for Car A and a deep twin-turbo roar with blow-off whistles for Car B, rapid gear shifts, tyre squeal, truck air horn, spark scrape, tunnel roar, every pass a sharp whoosh.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 1.5,
+        "direction": [],
+        "action": "FPV drone diving down the spiral ramp right behind both cars, nose to tail in a drift, the concrete wall streaking past a metre from the lens, the camera banking with them"
+      },
+      {
+        "start": 1.5,
+        "end": 2.5,
+        "direction": [
+          "特写"
+        ],
+        "action": "HARD CUT. Extreme close-up of Car B's exhaust: a burst of flame on the upshift"
+      },
+      {
+        "start": 2.5,
+        "end": 4.0,
+        "direction": [],
+        "action": "HARD CUT. Low camera on the merge lane among crawling trucks and taxis: both cars blast into the traffic three times faster than everything else, the wind of their pass rocking the camera"
+      },
+      {
+        "start": 4.0,
+        "end": 5.0,
+        "direction": [],
+        "action": "HARD CUT. Camera at mirror height: Car A threads between a bus and a box truck with a hand's width on each side, the bus's side panel filling the left of the frame"
+      },
+      {
+        "start": 5.0,
+        "end": 6.5,
+        "direction": [],
+        "action": "HARD CUT. Camera mounted on Car A's door: the concrete wall a hand's width away, her rear wing tip kisses it and a long fan of sparks sprays past the lens"
+      },
+      {
+        "start": 6.5,
+        "end": 7.5,
+        "direction": [],
+        "action": "HARD CUT. Interior, one beat only: her hand slams the shifter up a gear, the tachometer needle snaps to the red"
+      },
+      {
+        "start": 7.5,
+        "end": 9.0,
+        "direction": [
+          "固定"
+        ],
+        "action": "HARD CUT. Tunnel, camera locked low on the centre line: both cars rip past the lens on either side at once, white tunnel strips strobing, paper litter swirling in their wake"
+      },
+      {
+        "start": 9.0,
+        "end": 10.5,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "HARD CUT. Side tracking shot at wheel height: Car B dives into the painted chevron zone with two wheels on the rumble strip and passes Car A, a taxi flashing past between them and the lens"
+      },
+      {
+        "start": 10.5,
+        "end": 11.5,
+        "direction": [],
+        "action": "HARD CUT. Close on Car A's front wheel over an expansion joint: the car lands, sparks burst from the underbody"
+      },
+      {
+        "start": 11.5,
+        "end": 13.5,
+        "direction": [],
+        "action": "HARD CUT. FPV chase low behind both cars on the bayside straight: a truck swerves into their lane, the cars split around it, one left one right, and the camera flies through the gap between the truck and the wall"
+      },
+      {
+        "start": 13.5,
+        "end": 15.0,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "HARD CUT. Side tracking at 1 m height: the two cars door to door, inches apart, city lights behind them stretched into speed lines"
+      },
+      {
+        "start": 15.0,
+        "end": 16.5,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "HARD CUT. Camera on an overhead sign gantry looking straight down: the two cars shoot under it and cross the whole frame in half a second, leaving blue and gold light trails"
+      },
+      {
+        "start": 16.5,
+        "end": 20.0,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "HARD CUT. Low roadside camera, a slow car pulling out ahead: Car A swerves around it at full speed, Car B follows through the same gap, both cars blast past the lens side by side and away down the straight, still accelerating when the video ends."
+      }
+    ]
+  },
+  {
+    "title": "04 Racing — Touge tandem drift",
+    "section": "04 Racing — Touge tandem drift",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "kling_4_5_preview",
+      "aspectRatio": "16:9",
+      "duration": "20"
+    },
+    "prompt": "[Generation Goal]\nGenerate a 20-second 2D Japanese anime drift sequence, 16:9, fourteen fast shots joined by hard cuts. Night on a narrow mountain pass in Japan: an aggressive tandem drift battle, the chase car glued to the lead car's door through every corner, drift fans with flashlights behind the guard rail. Relentless pace like the climax of a drift anime. Hand-drawn anime, sharp line art, flat colour with crisp highlights, painted night cedar forest, white tyre smoke, on ones for every flick.\n\nCAR A (lead): a pearl-white Nissan Silvia S15-style coupe with a low body kit, sharp narrow headlights and a big rear wing, driven by a woman with a black ponytail and a white racing jacket. White belongs only to Car A.\nCAR B (chase): a dark-green Toyota Chaser JZX100-style four-door drift sedan, lowered, with bronze wheels and a small boot spoiler, driven by a man with a buzz cut and a green jacket. Green belongs only to Car B.\nNo logos, no badges, no readable plates.\n\nLocation: a two-lane mountain pass through cedar forest, low steel guard rails, white edge lines, a few streetlamps, a hairpin at the bottom with a wide gravel apron. About eight drift fans behind the guard rail, each a different age, height, jacket colour and pose, some with flashlights, one filming on a phone.\n\nSPEED LAW: everything happens at real-time speed or faster. No slow motion anywhere, no speed ramping, no shot holds still. Every shot starts in the middle of a drift and cuts at its peak. The camera stays within one or two metres of the cars, guard rails, trees and edge lines whip past the lens, the camera shakes with every flick. The smoke is thick but the cars always stay sharp and fully readable through it; the smoke trails behind the cars, it never hides them.\n\nFIRST FRAME: low camera on the apex of a right-hander, Car A already fully sideways filling the left half of the frame, smoke pouring toward the lens, Car B's headlights a hand's width from her door. Lit pocket: Car B's headlights.\n\nLIGHTING lock: deep night, headlights cutting through smoke, red tail lights, streetlamps; the cars always clearly lit, faces lit by dashboard glow.\n\n[Shot 1 — 0 to 1.5 s] Camera at bumper height sliding sideways with both cars through the right-hander, door to door, full angle.\n[Shot 2 — 1.5 to 2.5 s] HARD CUT. Close on Car B's front bumper an inch from Car A's door; it taps the door and a puff of smoke bursts between them.\n[Shot 3 — 2.5 to 4 s] HARD CUT. FPV drone diving from above the treetops straight down into the next corner, catching both cars as they flick from right to left at the same instant.\n[Shot 4 — 4 to 5 s] HARD CUT. Extreme close-up of Car A's rear tyre shredding smoke, gravel flicking off the edge line at the lens.\n[Shot 5 — 5 to 6.5 s] HARD CUT. Camera on the guard rail among the fans: Car A's rear bumper sweeps past the rail with a finger's gap, the smoke blast hits the fans, flashlights swing, they lean back.\n[Shot 6 — 6.5 to 7.5 s] HARD CUT. Interior, one beat only: Car B's hands crossing fast as he countersteers.\n[Shot 7 — 7.5 to 9 s] HARD CUT. Camera low facing uphill: a small white kei truck coming up the pass; Car A drifts past on its left and Car B on its right at the same moment, smoke wrapping the truck.\n[Shot 8 — 9 to 10.5 s] HARD CUT. Camera 5 m above the road, racing along with the cars through S-bends: they snake left-right-left perfectly mirrored, two smoke ribbons weaving.\n[Shot 9 — 10.5 to 11.5 s] HARD CUT. Side tracking at door height: Car B swaps to the inside line, the two cars sliding in parallel, doors centimetres apart.\n[Shot 10 — 11.5 to 13 s] HARD CUT. Low camera at the hairpin entry: both cars brake late, flick, and enter the hairpin at a huge angle, the smoke wall hits the lens.\n[Shot 11 — 13 to 14 s] HARD CUT. Among the fans: flashlight beams slash through the smoke, a cap blows off, a phone tracks the cars.\n[Shot 12 — 14 to 16 s] HARD CUT. Gravel apron, camera at ground level: Car A spins a full 360-degree donut in one and a half seconds while Car B circles around her in a wider donut the other way, gravel spraying in two rings.\n[Shot 13 — 16 to 17.5 s] HARD CUT. Drone rising fast straight up over the apron: two interlocking smoke circles, headlights carving through.\n[Shot 14 — 17.5 to 20 s] HARD CUT. Low camera at the exit: both cars snap out of the donuts and blast past the lens sideways, side by side, into the next corner, still drifting when the video ends.\n\n[Maintain Consistency]\nExactly two drift cars, one kei truck, about eight fans; same designs and colours throughout. The only cuts are the specified HARD CUTS. Night in every frame. No on-screen text, no subtitles.\n\nAudio: fast high-BPM synth racing track from the first frame. A sharp turbo four-cylinder for Car A and a deep straight-six for Car B, blow-off whistles, long tyre screams, gravel spraying, the fans cheering, one short kei-truck horn, every flick a whoosh.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 1.5,
+        "direction": [],
+        "action": "Camera at bumper height sliding sideways with both cars through the right-hander, door to door, full angle"
+      },
+      {
+        "start": 1.5,
+        "end": 2.5,
+        "direction": [],
+        "action": "HARD CUT. Close on Car B's front bumper an inch from Car A's door; it taps the door and a puff of smoke bursts between them"
+      },
+      {
+        "start": 2.5,
+        "end": 4.0,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "HARD CUT. FPV drone diving from above the treetops straight down into the next corner, catching both cars as they flick from right to left at the same instant"
+      },
+      {
+        "start": 4.0,
+        "end": 5.0,
+        "direction": [
+          "特写"
+        ],
+        "action": "HARD CUT. Extreme close-up of Car A's rear tyre shredding smoke, gravel flicking off the edge line at the lens"
+      },
+      {
+        "start": 5.0,
+        "end": 6.5,
+        "direction": [],
+        "action": "HARD CUT. Camera on the guard rail among the fans: Car A's rear bumper sweeps past the rail with a finger's gap, the smoke blast hits the fans, flashlights swing, they lean back"
+      },
+      {
+        "start": 6.5,
+        "end": 7.5,
+        "direction": [],
+        "action": "HARD CUT. Interior, one beat only: Car B's hands crossing fast as he countersteers"
+      },
+      {
+        "start": 7.5,
+        "end": 9.0,
+        "direction": [],
+        "action": "HARD CUT. Camera low facing uphill: a small white kei truck coming up the pass; Car A drifts past on its left and Car B on its right at the same moment, smoke wrapping the truck"
+      },
+      {
+        "start": 9.0,
+        "end": 10.5,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "HARD CUT. Camera 5 m above the road, racing along with the cars through S-bends: they snake left-right-left perfectly mirrored, two smoke ribbons weaving"
+      },
+      {
+        "start": 10.5,
+        "end": 11.5,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "HARD CUT. Side tracking at door height: Car B swaps to the inside line, the two cars sliding in parallel, doors centimetres apart"
+      },
+      {
+        "start": 11.5,
+        "end": 13.0,
+        "direction": [],
+        "action": "HARD CUT. Low camera at the hairpin entry: both cars brake late, flick, and enter the hairpin at a huge angle, the smoke wall hits the lens"
+      },
+      {
+        "start": 13.0,
+        "end": 14.0,
+        "direction": [],
+        "action": "HARD CUT. Among the fans: flashlight beams slash through the smoke, a cap blows off, a phone tracks the cars"
+      },
+      {
+        "start": 14.0,
+        "end": 16.0,
+        "direction": [
+          "低机位",
+          "环绕"
+        ],
+        "action": "HARD CUT. Gravel apron, camera at ground level: Car A spins a full 360-degree donut in one and a half seconds while Car B circles around her in a wider donut the other way, gravel spraying in two rings"
+      },
+      {
+        "start": 16.0,
+        "end": 17.5,
+        "direction": [
+          "环绕"
+        ],
+        "action": "HARD CUT. Drone rising fast straight up over the apron: two interlocking smoke circles, headlights carving through"
+      },
+      {
+        "start": 17.5,
+        "end": 20.0,
+        "direction": [],
+        "action": "HARD CUT. Low camera at the exit: both cars snap out of the donuts and blast past the lens sideways, side by side, into the next corner, still drifting when the video ends."
+      }
+    ]
+  },
+  {
+    "title": "05 Romance — First snow",
+    "section": "05 Romance — First snow",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "kling_4_5_preview",
+      "aspectRatio": "16:9",
+      "duration": "20"
+    },
+    "prompt": "SCENE CONTEXT\n20-second hand-drawn 2D Japanese anime romance. First snow of the year falls on a private garden of a Kyoto estate at night. He has been away for a long time; she did not know he was coming back today. Characters: HARU and AOI. Tone: quiet, warm, small gestures, no extras.\n\nCHARACTERS\nAOI: woman about 24, long straight black hair, cream cashmere coat over a dark green turtleneck, a thin gold necklace, bare hands. HARU: man about 26, short dark hair, charcoal wool overcoat, a black scarf, a small travel bag over one shoulder.\n\nLOCATION MAP\nA private Japanese garden behind a large modern Kyoto villa of dark wood and glass. A stone path crosses a small arched wooden bridge over a koi pond. Stone lanterns glow warm along the path. Behind the bridge: a tall glass wall of the villa, lit gold from inside. A single red maple, still holding a few leaves, leans over the pond. Only these two people exist in the scene.\n\nFIRST FRAME\nCOMPOSITION: the message is that she is waiting without knowing for whom. Camera at 1.2 m, 63°, three-quarter view, snow falling toward the lens. AOI on the left third on the bridge, face turned up, one bare hand held out to catch the first snowflake; the gold villa glass fills the right two thirds, soft and blurred; one red maple leaf in the blurred foreground. Lit pocket: her face lit warm by a stone lantern. Contrast pair: warm vs cold.\n\nOPTICS\nGarden views at 63°. Close-ups at 47° with shallow depth of field. One wide at 84°.\n\nSHOTS\n0:00–0:03 AOI on the bridge catches a snowflake on her fingertip; it melts. She smiles to herself.\n0:03–0:06 Close-up, 47°: footsteps crunch softly in fresh snow behind her. Her smile fades into a held breath; she does not turn yet. The shot ends as her eyes widen.\n0:06–0:09 Wide, 84°, camera low by the pond: HARU stands at the end of the stone path on the right third, the bag sliding from his shoulder into the snow. She turns slowly on the left third.\n0:09–0:12 Medium two-shot from the side, both in profile, a long held silence. He says quietly in Japanese: 「ただいま。」 Her lips tremble.\n0:12–0:15 Close on their hands: he takes off his black scarf and wraps it around her bare hands, slowly, twice. Her fingers close on his.\n0:15–0:17 Close-up of AOI on the right third, eyes wet, a small laugh breaking through. She says in Japanese: 「遅いよ。」\n0:17–0:20 Wide from across the pond, 63°, locked: the two of them close together on the arched bridge on the left third, snow thickening, the gold glass behind them, their reflection in the dark pond. Hold the last second.\n\nPHYSICS\nSnowflakes fall slowly and unevenly, some sticking to hair and coat. Breath shows as small white clouds. The scarf is soft and heavy.\n\nLIGHTING\nLock: deep blue night, warm gold from the lanterns and the villa glass; faces lit warm from one side and cool from the other.\n\nAUDIO\nThe only music is a soft solo piano that enters at 0:09, after his line, and grows gently to the end. Before that: falling snow, a distant koi splash, crunching footsteps, a bag dropping into snow.\n\nSTYLE\nFeature-film quality hand-drawn 2D anime. Clean line art with a living line weight, cel shading in two tones plus one thin rim light, rich painted backgrounds with depth and soft haze. Animated on twos, gentle and unhurried, small precise acting.\n\nQUALITY\nStable faces, hair and outfits from the first frame to the last, clean hands with five fingers, consistent colours, consistent screen direction.\n\nPOSITIVE CONSTRAINTS\nThe first frame is already beautiful and complete. Every frame is asymmetric: the subject sits on a third, a blurred foreground element gives depth. Each character keeps exactly the described look. Every spoken line is in Japanese, and there are only the two lines written above. Shots are joined by soft hard cuts. No text, no subtitles.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [],
+        "action": "AOI on the bridge catches a snowflake on her fingertip; it melts. She smiles to herself"
+      },
+      {
+        "start": 3.0,
+        "end": 6.0,
+        "direction": [
+          "特写"
+        ],
+        "action": "Close-up, 47°: footsteps crunch softly in fresh snow behind her. Her smile fades into a held breath; she does not turn yet. The shot ends as her eyes widen"
+      },
+      {
+        "start": 6.0,
+        "end": 9.0,
+        "direction": [
+          "远景"
+        ],
+        "action": "Wide, 84°, camera low by the pond: HARU stands at the end of the stone path on the right third, the bag sliding from his shoulder into the snow. She turns slowly on the left third"
+      },
+      {
+        "start": 9.0,
+        "end": 12.0,
+        "direction": [],
+        "action": "Medium two-shot from the side, both in profile, a long held silence. He says quietly in Japanese: 「ただいま。」 Her lips tremble"
+      },
+      {
+        "start": 12.0,
+        "end": 15.0,
+        "direction": [],
+        "action": "Close on their hands: he takes off his black scarf and wraps it around her bare hands, slowly, twice. Her fingers close on his"
+      },
+      {
+        "start": 15.0,
+        "end": 17.0,
+        "direction": [
+          "特写"
+        ],
+        "action": "Close-up of AOI on the right third, eyes wet, a small laugh breaking through. She says in Japanese: 「遅いよ。」"
+      },
+      {
+        "start": 17.0,
+        "end": 20.0,
+        "direction": [
+          "固定"
+        ],
+        "action": "Wide from across the pond, 63°, locked: the two of them close together on the arched bridge on the left third, snow thickening, the gold glass behind them, their reflection in the dark pond. Hold the last second."
+      }
+    ]
+  },
+  {
+    "title": "06 Romance — Senko sparkler",
+    "section": "06 Romance — Senko sparkler",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "kling_4_5_preview",
+      "aspectRatio": "16:9",
+      "duration": "20"
+    },
+    "prompt": "STYLE: feature-film quality hand-drawn 2D Japanese anime, clean line art, flat colours, two-tone cel shading, painted night backgrounds with soft glow. Animated on twos, gentle, small precise acting. Palette: deep navy night, warm orange sparks, soft pink and gold fireworks. 16:9. No text, no subtitles.\n\nCHARACTERS: YUNA — woman about 23, long dark hair pinned up with a gold hairpin, a white yukata with pale blue morning-glory flowers, a navy obi. SORA — man about 25, short black hair, a charcoal-grey yukata, sleeves rolled once. Only these two people exist in the scene.\n\nLOCATION: the open aft deck of a sleek private yacht anchored in a quiet bay at night, teak deck, low white sofa, a bucket of water, a lit city skyline far across the water. Fireworks bloom over the bay.\n\nGEOGRAPHY: YUNA sits on the left, SORA on the right, both facing the sea.\n\n0.0-3.0s Close-up, 47°, very low: a single senko hanabi sparkler held in YUNA's fingers, its tiny orange ball fizzing and throwing delicate branching sparks; a firework blooms soft and out of focus in the background.\n\n3.0-6.0s Medium two-shot from the side, 63°: both crouched at the deck rail, each holding a sparkler. A breeze comes; YUNA's spark trembles. SORA cups his hand around her sparkler without a word.\n\n6.0-9.0s Close-up on their hands, 47°: his hand shielding the tiny flame, her fingers steady again, the orange light glowing on both their skin. The shot ends as she looks up at him.\n\n9.0-12.0s Close-up of YUNA on the left third, lit orange from below and pink from a firework above, looking at him instead of the fireworks.\n\n12.0-15.0s Close-up of SORA on the right third, still watching the sparkler, he notices her look and smiles without turning.\n\n15.0-17.5s Extreme close-up: the glowing ball swells, trembles, and drops into the dark water below with a tiny hiss.\n\n17.5-20.0s Wide from behind, 84°, locked: the two of them small on the left third of the deck, shoulders touching, the bay and the skyline on the right, one large gold firework opening above them and its reflection on the water. Hold the last second.\n\nAUDIO: no dialogue. Soft fizzing of the sparklers, small waves against the hull, distant muffled fireworks booms, a soft koto melody that enters at 9.0s; the tiny hiss of the spark hitting the water, one beat of silence, then the big firework boom.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [
+          "特写"
+        ],
+        "action": "Close-up, 47°, very low: a single senko hanabi sparkler held in YUNA's fingers, its tiny orange ball fizzing and throwing delicate branching sparks; a firework blooms soft and out of focus in the background"
+      },
+      {
+        "start": 3.0,
+        "end": 6.0,
+        "direction": [],
+        "action": "Medium two-shot from the side, 63°: both crouched at the deck rail, each holding a sparkler. A breeze comes; YUNA's spark trembles. SORA cups his hand around her sparkler without a word"
+      },
+      {
+        "start": 6.0,
+        "end": 9.0,
+        "direction": [
+          "特写"
+        ],
+        "action": "Close-up on their hands, 47°: his hand shielding the tiny flame, her fingers steady again, the orange light glowing on both their skin. The shot ends as she looks up at him"
+      },
+      {
+        "start": 9.0,
+        "end": 12.0,
+        "direction": [
+          "特写",
+          "俯视线索"
+        ],
+        "action": "Close-up of YUNA on the left third, lit orange from below and pink from a firework above, looking at him instead of the fireworks"
+      },
+      {
+        "start": 12.0,
+        "end": 15.0,
+        "direction": [
+          "特写"
+        ],
+        "action": "Close-up of SORA on the right third, still watching the sparkler, he notices her look and smiles without turning"
+      },
+      {
+        "start": 15.0,
+        "end": 17.5,
+        "direction": [
+          "特写"
+        ],
+        "action": "Extreme close-up: the glowing ball swells, trembles, and drops into the dark water below with a tiny hiss"
+      },
+      {
+        "start": 17.5,
+        "end": 20.0,
+        "direction": [
+          "固定",
+          "俯视线索"
+        ],
+        "action": "Wide from behind, 84°, locked: the two of them small on the left third of the deck, shoulders touching, the bay and the skyline on the right, one large gold firework opening above them and its reflection on the water. Hold the last second."
+      }
+    ]
+  },
+  {
+    "title": "07 Sports — Streetball 1v1",
+    "section": "07 Sports — Streetball 1v1",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "kling_4_5_preview",
+      "aspectRatio": "16:9",
+      "duration": "20"
+    },
+    "prompt": "[Generation Goal]\nGenerate a 20-second 2D Japanese anime streetball sequence, 16:9, eight shots joined by hard cuts. Night at an outdoor basketball court under an elevated train line in Tokyo: one-on-one, game point, a small quick guard against a tall defender. Every shot shows one move. Hand-drawn anime, clean line art, flat colour, two-tone cel shading, painted backgrounds, on twos with ones on the fastest moves, smear frames on the dribble, squash and stretch on the ball, 2-frame black-and-white impact frames.\n\nGUARD: a 17-year-old girl, short, messy black bob, an oversized orange jersey over a white T-shirt, black shorts, white sneakers. Orange belongs only to her.\nDEFENDER: an 18-year-old boy, very tall, long arms, a purple jersey, a white headband, braided hair. Purple belongs only to him.\n\nLocation: a fenced asphalt court with one chain-net hoop, painted lines worn, a row of glowing vending machines along the fence, the steel elevated rail track overhead with trains passing, a convenience store glowing across the street. Five friends watch from the fence: each a different height, outfit and pose.\n\nFIRST FRAME: camera on the asphalt at ball height, 47°: the ball pounding the court in the foreground on the left third, her sneakers behind it, the defender's long legs blurred on the right, a train's lit windows streaking overhead. Lit pocket: the ball under the court light.\n\nLIGHTING lock: one white court floodlight, warm vending-machine glow, train windows flashing across everything as they pass; faces always readable.\n\n[Shot 1 — 0 to 2.5 s] Low close-up: she dribbles between her legs, the ball squashing on each bounce.\n[Shot 2 — 2.5 to 5 s] HARD CUT. Medium, camera circling: a crossover so fast the ball becomes a smear; the defender bites, his ankles twist, he stumbles.\n[Shot 3 — 5 to 7.5 s] HARD CUT. Low from behind her: she spins past him; he recovers with one huge stride.\n[Shot 4 — 7.5 to 10 s] HARD CUT. Side view: she drives and leaps; he leaps higher, his long arm rising to block.\n[Shot 5 — 10 to 12.5 s] HARD CUT. Slow motion, camera orbiting under them in the air: she pulls the ball down under his arm and switches hands in mid-air; one 2-frame impact flash.\n[Shot 6 — 12.5 to 15 s] HARD CUT. Close-up on the rim, held still: the ball rolls around the rim once, twice, a train roaring overhead, then drops through the chain net. Hold for one beat.\n[Shot 7 — 15 to 17.5 s] HARD CUT. Medium shot at the fence: the friends explode, shouting and shaking the fence, each reacting differently.\n[Shot 8 — 17.5 to 20 s] HARD CUT. Medium two-shot: the defender sits on the court laughing; she offers her hand and pulls him up. Hold the last second.\n\n[Maintain Consistency]\nExactly one ball, two players and five friends; same outfits and colours throughout. The only cuts are the specified HARD CUTS. No numbers on jerseys, no on-screen text, no subtitles.\n\nAudio: no music. Ball bouncing hard on asphalt, sneaker squeaks, breathing, the train rumbling overhead, the chain net rattling, friends shouting, one line in Japanese from a friend: 「入ったー！」",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 2.5,
+        "direction": [
+          "特写"
+        ],
+        "action": "Low close-up: she dribbles between her legs, the ball squashing on each bounce"
+      },
+      {
+        "start": 2.5,
+        "end": 5.0,
+        "direction": [
+          "环绕"
+        ],
+        "action": "HARD CUT. Medium, camera circling: a crossover so fast the ball becomes a smear; the defender bites, his ankles twist, he stumbles"
+      },
+      {
+        "start": 5.0,
+        "end": 7.5,
+        "direction": [],
+        "action": "HARD CUT. Low from behind her: she spins past him; he recovers with one huge stride"
+      },
+      {
+        "start": 7.5,
+        "end": 10.0,
+        "direction": [],
+        "action": "HARD CUT. Side view: she drives and leaps; he leaps higher, his long arm rising to block"
+      },
+      {
+        "start": 10.0,
+        "end": 12.5,
+        "direction": [
+          "环绕"
+        ],
+        "action": "HARD CUT. Slow motion, camera orbiting under them in the air: she pulls the ball down under his arm and switches hands in mid-air; one 2-frame impact flash"
+      },
+      {
+        "start": 12.5,
+        "end": 15.0,
+        "direction": [
+          "特写",
+          "俯视线索"
+        ],
+        "action": "HARD CUT. Close-up on the rim, held still: the ball rolls around the rim once, twice, a train roaring overhead, then drops through the chain net. Hold for one beat"
+      },
+      {
+        "start": 15.0,
+        "end": 17.5,
+        "direction": [
+          "中景"
+        ],
+        "action": "HARD CUT. Medium shot at the fence: the friends explode, shouting and shaking the fence, each reacting differently"
+      },
+      {
+        "start": 17.5,
+        "end": 20.0,
+        "direction": [],
+        "action": "HARD CUT. Medium two-shot: the defender sits on the court laughing; she offers her hand and pulls him up. Hold the last second."
+      }
+    ]
+  },
+  {
+    "title": "08 Sports — One-take rooftop parkour",
+    "section": "08 Sports — One-take rooftop parkour",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "kling_4_5_preview",
+      "aspectRatio": "16:9",
+      "duration": "20"
+    },
+    "prompt": "[Generation Goal]\nGenerate a 20-second 2D Japanese anime parkour sequence, 16:9, filmed as ONE CONTINUOUS TAKE: a single unbroken camera move from the first frame to the last, no cuts, no edits, no scene changes, no fades. Sunrise over a dense Tokyo neighbourhood: two friendly traceurs, both skilled athletes, race each other across the rooftops to the last roof facing the sun, and the camera flies with them the whole way like a handheld FPV drone operator running and jumping alongside. Hand-drawn anime, clean line art, flat colour, two-tone cel shading, painted backgrounds with morning haze, on ones for the fastest moves, smear frames on limbs.\n\nRUNNER A: a young woman, short silver hair, a yellow windbreaker, black joggers, grey shoes. Yellow belongs only to her.\nRUNNER B: a young man, curly black hair, a teal hoodie with the sleeves pushed up, loose black track pants. Teal belongs only to him.\n\nLocation: low and mid-rise rooftops packed together: air-conditioner units, water tanks, laundry lines, satellite dishes, rusty railings, signboards with abstract pictograms only, narrow gaps between buildings, one sloped tiled roof, a train line far below. The sun rises at the far end, always ahead of them.\n\nONE-TAKE LAW: the camera never cuts and never jumps; it travels continuously through space, always 1 to 3 metres from the runners, weaving around them, flying over gaps with them, dipping under obstacles and rising over them. The runners never leave the frame for more than half a second. Everything happens at real-time speed: no slow motion, no speed ramping, no pauses, the camera never stops moving.\n\nFIRST FRAME: camera 0.3 m above the rooftop, right behind Runner A's heels as she sprints toward the parapet, Runner B a step behind on the right, the gap and the orange sun ahead. Lit pocket: the sun.\n\nLIGHTING lock: warm low sunrise from the front, long shadows behind the runners, faces lit warm whenever the camera swings around to the front.\n\n[0 to 3 s] The camera chases low behind them; she pushes off the parapet and jumps the gap, he follows; the camera flies over the gap with them, the street far below sliding under the lens.\n[3 to 6 s] The camera continues without a cut, swinging out to their left side: both kong-vault over a row of air-conditioner units, hands slapping the metal, the camera skimming over the units right beside them.\n[6 to 9 s] The camera continues, rising as he wall-runs two steps up to a higher roof and pulls himself over; she climbs beside him; the camera crests the wall with them.\n[9 to 12 s] The camera continues, racing alongside as she leaps a wide gap and cat-leaps onto the far ledge, feet against the wall; the camera dips below the ledge to look up at her climbing, then rises again.\n[12 to 15 s] The camera continues, swinging ahead of them to face them: both slide down a sloped tiled roof side by side toward the lens, tiles rattling, the camera backing away just ahead of their feet, then ducking under a laundry line as they do.\n[15 to 18 s] The camera continues, whipping around behind them: both sprint and leap the last gap toward the sun, the camera flying through the air right behind them, and they land in forward rolls on the final rooftop.\n[18 to 20 s] The camera continues in one smooth orbit around them without stopping: they pop up from the roll, laughing and out of breath, and bump fists against the sun.\n\n[Maintain Consistency]\nExactly two runners, no one else on the roofs; same outfits and colours throughout. One continuous take with no cuts. No on-screen text, no subtitles.\n\nAudio: no music. Shoes slapping concrete, hands on metal, wind rushing past the camera, breathing, tiles rattling, a distant train, the city waking up, crows, their laughter at the end.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "The camera chases low behind them; she pushes off the parapet and jumps the gap, he follows; the camera flies over the gap with them, the street far below sliding under the lens"
+      },
+      {
+        "start": 3.0,
+        "end": 6.0,
+        "direction": [],
+        "action": "The camera continues without a cut, swinging out to their left side: both kong-vault over a row of air-conditioner units, hands slapping the metal, the camera skimming over the units right beside them"
+      },
+      {
+        "start": 6.0,
+        "end": 9.0,
+        "direction": [],
+        "action": "The camera continues, rising as he wall-runs two steps up to a higher roof and pulls himself over; she climbs beside him; the camera crests the wall with them"
+      },
+      {
+        "start": 9.0,
+        "end": 12.0,
+        "direction": [],
+        "action": "The camera continues, racing alongside as she leaps a wide gap and cat-leaps onto the far ledge, feet against the wall; the camera dips below the ledge to look up at her climbing, then rises again"
+      },
+      {
+        "start": 12.0,
+        "end": 15.0,
+        "direction": [],
+        "action": "The camera continues, swinging ahead of them to face them: both slide down a sloped tiled roof side by side toward the lens, tiles rattling, the camera backing away just ahead of their feet, then ducking under a laundry line as they do"
+      },
+      {
+        "start": 15.0,
+        "end": 18.0,
+        "direction": [
+          "甩动"
+        ],
+        "action": "The camera continues, whipping around behind them: both sprint and leap the last gap toward the sun, the camera flying through the air right behind them, and they land in forward rolls on the final rooftop"
+      },
+      {
+        "start": 18.0,
+        "end": 20.0,
+        "direction": [
+          "环绕"
+        ],
+        "action": "The camera continues in one smooth orbit around them without stopping: they pop up from the roll, laughing and out of breath, and bump fists against the sun."
+      }
+    ]
+  }
+]

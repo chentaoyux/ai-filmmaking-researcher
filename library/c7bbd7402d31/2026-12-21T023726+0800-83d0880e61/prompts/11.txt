@@ -1,0 +1,22 @@
+① MATERIALS
+The whole film is a photorealistic live-action creature film shot on a real practical underwater set: every character is a real physical creature built from real sea materials and dressed in real clothes, photographed with real cinema lenses, natural film grain, realistic night light. Every character, prop and location looks exactly like its reference in every shot.
+CAST: @leo — the retired killer, wet and wounded. @squid — the bored manager of the hotel. @hunter and @eyepatch — killers sitting in the lobby.
+PROPS: @gold_coin — the hotel coin. @desk_bell — the brass bell on the reception desk. @snail_toy — in @leo's hand.
+LOCATIONS: @hotel_lobby — the lobby with the reception desk.
+
+② CONCEPT LINE
+@leo walks into the hotel for killers, pays with a gold coin; the manager welcomes him, and the killers in the lobby can only watch because no one may kill inside.
+
+③ TIMELINE (13 s, HARD CUT between every shot)
+0.0–2.0 — SHOT 1. 24mm wide from behind a marble column in @hotel_lobby, the column edge blurred in the foreground, handheld drift; @leo walks across the checkered floor dripping water, leaving wet footprints, the porthole window glowing blue behind him.
+2.0–3.6 — SHOT 2. 85mm close-up of @squid behind the reception desk, handheld, slight sway; he does not look up from his ledger, his eyes half-closed.
+3.6–5.2 — SHOT 3. 100mm macro of the desk top, handheld; @leo's hand places @gold_coin on the polished wood and slides it forward; @squid's white-gloved hand covers it. Sound: a heavy metallic click of the coin.
+5.2–7.8 — SHOT 4. 50mm over @leo's shoulder onto @squid, handheld; @squid finally lifts his tired eyes. @squid: "Welcome back, Mister Wick. No business on hotel grounds."
+7.8–9.6 — SHOT 5. 85mm across the lobby through the leather armchairs, handheld push-in; @hunter and @eyepatch sit with drinks in the lounge, both slowly turn their heads toward @leo, their hands frozen on their glasses.
+9.6–11.2 — SHOT 6. 50mm medium of @leo at the desk, handheld, the operator steps left; @leo glances at the killers over his shoulder without fear, rain water dripping from his hair.
+11.2–13.0 — SHOT 7. 35mm low angle at the desk, @desk_bell in the foreground, handheld; @squid places a brass room key on the desk and taps @desk_bell once with one finger. Sound: a single clear ring of the bell.
+
+④ GLOBAL LOCK
+CAMERA: every shot is filmed by one operator holding the camera by hand on his shoulder; in every frame the image moves — steps, sways, breathing, small reframings — like a raw handheld documentary on a real set. Subjects sit in the left or right third at diagonal angles.
+VOICES: @squid — male, 50s, native American English, flat nasal bored voice, slow, perfectly polite and cold. Everyone else stays silent.
+Dialogue language: American English. Speech starts at 0.5 s of its shot. The soundtrack is only room tone, footsteps, dripping water, the coin, the bell and dialogue. Every surface is clean of lettering.

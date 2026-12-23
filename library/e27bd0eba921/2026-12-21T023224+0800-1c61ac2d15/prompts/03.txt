@@ -1,0 +1,53 @@
+SCENE CONTEXT
+30-second hand-drawn 2D anime drama-horror, 11 shots, hard cuts, 16:9. At the dead end of a sea pier GIRL aims her last arrow at the boy she loves, now a zombie galloping at her on all fours. Device: the screen splits along the flying arrow and their memories open in the halves. Two characters only: GIRL and ZOMBIE (BOY in memories).
+
+CHARACTERS
+GIRL: about 20, choppy chin-length ash-white hair, fringe over one eye, grey eyes. Oversized white bomber jacket off one shoulder, black sleeveless turtleneck, wide black hakama-style trousers cropped above the ankle, white high-tops. Small neat hands with thin fingers, black archery glove. A torn half of a red knitted scarf tied around her bow arm. Tall asymmetric Japanese longbow, taller than she is, matte black with a red grip. One arrow with red feathers.
+ZOMBIE: BOY after turning. Tall lean young man, tousled black hair, ash-grey skin, dark veins over the left half of the face, the right half still handsome. Milky white eyes with pinprick pupils, a mouth opening far too wide, long jagged teeth. Torn light-grey denim jacket with one sleeve ripped away, black jeans, bare feet. The other half of the same red scarf around his neck, its long torn end streaming behind. He gallops on all fours like a hunting animal: arched spine, jerky uneven limbs, head level and locked on GIRL.
+BOY (memories only): the same young man alive, warm skin, bright brown eyes, easy grin.
+
+LOCATION MAP
+A narrow concrete sea pier, 200 m long, straight from a dark shore to a dead end in open grey sea. GIRL stands at the dead end, ZOMBIE comes from the shore. Rusted lamp posts along one edge only, rain puddles mirroring the sky. Blue hour after rain, slate clouds, one pale gold band of light low behind the shore.
+Screen direction: GIRL faces right, the arrow flies left to right, ZOMBIE moves right to left.
+RULE: the flying arrow is the border between now and then. Now is cold blue and fast. Whatever the arrow's line opens is warm gold, and the music box plays only there.
+
+FIRST FRAME
+COMPOSITION: message: she must shoot the one she loves. Camera at cheek height, 20 cm from the arrowhead, three-quarter front, 47°. Big mass: the shaking steel arrowhead in the lower right foreground. Small mass: GIRL's wet eye on the upper left third. The arrow shaft is the diagonal between them; the right side stays empty, the space she aims into. The one lit pocket: her eye and the tear.
+
+CAMERA AND FRAMING
+The camera lives on the arrow's line. Subjects on thirds, the pier on a diagonal, a blurred foreground mass in every wide shot. Fast moves with dead stops. Three slow-motion moments, each ending in a snap back to full speed.
+
+SHOTS
+0–1.5 s. The first frame, trembling handheld. Tears run from GIRL's eye down the bowstring pressed into her cheek, her breath breaks, a screech echoes from far off-screen right.
+1.5–4 s. The same camera slides along the shaft past the arrowhead, whips around to where she aims and crash-zooms at full speed down the whole pier, lamp posts whipping past the left edge, then slams to a dead stop on ZOMBIE's face on the right third: milky eyes, jaw wide open, scarf streaming.
+4–6 s. Camera at puddle level, 84°, racing sideways beside ZOMBIE, three-quarter front. He gallops right to left on all fours, hands and bare feet slamming the concrete, puddles exploding, scarf flat behind him, lamp posts wiping through the foreground as dark blurs.
+6–7.5 s. Extreme close-up, 29°, locked off. GIRL's eyes on the left third, tears spilling over the lashes, brows shaking. She whispers in Japanese: 「ごめんね。」
+7.5–10.5 s. Camera beside the bow grip, 84°. Her fingers open, the string snaps, raindrops burst off the bow and time drops into slow motion. The camera flies with the arrow, orbits from behind the red feathers to a clean side view and locks there, travelling beside it: the arrow points right on a slight upward diagonal, tip on the right third, slowly rotating, drops hanging in the air, the sea stretched into streaks.
+10.5–17.5 s. Same locked side view. The frame splits in two along the arrow's shaft: the shaft is the border, a thin white line from edge to edge. One half at a time opens into a warm gold memory, the other half keeps the cold streaking sea. Memories are framed off-centre from low three-quarter angles.
+10.5–12.5, upper half: a snowy street, BOY loops one long red scarf around his neck and GIRL's and tugs her close, she bursts out laughing.
+12.5–14, lower half: this same pier in summer sun, BOY sprints to GIRL with both arms flung wide, scoops her up and spins her.
+14–15.5, upper half: an evening train, one pair of earphones shared, GIRL pokes his cheek, BOY snaps his teeth playfully at her finger, both crack up.
+15.5–17.5, lower half: an archery range, an apple on BOY's head, GIRL's arrow splits it a hand above his hair, he flinches, then grins with two thumbs up.
+17.5–20.5 s. Both halves slam shut into one cold blue frame. Camera swings behind the red feathers, 107°, time snaps to full speed: the arrow rips down the pier, lamp posts strobing, ZOMBIE growing from a dot to full size in one second. Then slow motion: the arrow glides past his left temple a hand's width away, its wind lifting his hair. His head stays level, eyes locked forward. The arrow sails on over the sea.
+20.5–23 s. Camera at hip height, 63°, three-quarter front. GIRL on the left third, facing the empty right side of the frame. She stands straight and still, both arms hanging, tears running, a small shaking smile. The tall bow slips from her fingers into a puddle in the blurred foreground. She whispers in Japanese: 「おかえり。」 The gallop grows deafening.
+23–26 s. Camera on the concrete beside the fallen bow, 107°, looking up. ZOMBIE launches off all fours from the right in slow motion, stretching across the frame's diagonal, both arms opening wide exactly like the embrace in the memory. For one beat the light on him turns warm gold, the human half of his face toward the lens, scarf arcing overhead. Then the frame snaps back to cold blue and full speed and he drops out through the lower left corner.
+26–29 s. Camera on the ground, 84°, tilted, looking up at ZOMBIE alone on the right third against the pale band of sky. GIRL stays below the bottom edge of the frame for the whole shot. He hunches over her, arms tearing downward in fast alternating swipes, black blood flying up in arcs and spattering the lens. He stops dead, his head snaps toward the lens, jaw dripping, and he lunges until the dark of his open mouth fills the frame.
+29–30 s. Hard cut to black on the bite.
+
+PHYSICS
+Puddles burst into crowns under hands and feet. The scarf follows speed like a flag. In slow motion every drop hangs in the air. All blood is glossy ink-black liquid with a thin white highlight.
+
+LIGHTING
+Lock: cold blue-grey light for the whole present. The single source is the pale gold band behind ZOMBIE: it rims his back and scarf and lights GIRL's face so her tears glint. The memory halves and the one warm beat of the leap: soft golden sunlight.
+
+AUDIO
+The only music is one small music box melody. It plays at 10.5–17.5 s over muffled laughter, returns for one phrase on the warm beat of the leap, and ends with two slowing notes over black. Everything else is raw sound: sea wind, her broken breathing, the wet slapping gallop, the screech, the bowstring snap. Near silence at 7.5–10.5 s and 19–20.5 s, only the whistle of the feathers. Wet tearing, then one crunch on the cut to black.
+
+STYLE
+Hand-drawn 2D anime: thin ink line with varied weight, flat cel colour with hard-edged two-tone shadows, painted backgrounds, hand-drawn 2D water, drops, speed lines and smears on the fastest moves. Animated on twos at 12 drawings per second, slow motion included.
+
+QUALITY
+4K. Faces, hair, clothing, the bow and both scarf halves stay identical in every shot.
+
+POSITIVE CONSTRAINTS
+Every frame asymmetric. All cuts are hard cuts. All speech in Japanese. Every surface is plain: bare concrete, rusted metal, open water. From 26 s the frame holds ZOMBIE alone. The film ends on black.

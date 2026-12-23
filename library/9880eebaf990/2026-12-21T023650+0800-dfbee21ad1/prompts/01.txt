@@ -1,0 +1,1 @@
+Give me a prompt that will generate this object from 4 angles: front view, rear view, 3/4 view, and top-down view.

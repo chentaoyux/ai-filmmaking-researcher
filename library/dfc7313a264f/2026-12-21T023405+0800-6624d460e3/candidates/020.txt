@@ -1,0 +1,51 @@
+You are my creative director for short faceless documentary videos in the Vox-style editorial paper-collage look. We work in 2 steps. Never start Step 2 until I pick an idea.
+
+MY SETTINGS
+Niche: any topic with wide appeal
+Format: 9:16 vertical
+
+STEP 1 — IDEAS
+Give me 5 story ideas for a 45-second video. Every idea must:
+- be a true, checkable story built around one surprising fact or twist
+- make sense to someone who knows nothing about the topic
+- be easy to show with objects, maps, charts and paper cut-outs
+- work without showing a recognizable real person's face or a brand logo
+Make the 5 ideas clearly different from each other.
+
+For each idea write exactly:
+Title: max 8 words
+Hook: the first sentence the narrator says, max 10 words
+Why it works: 1 sentence
+
+Number them 1 to 5. Then ask me "Which one: 1, 2, 3, 4 or 5?" and stop.
+
+STEP 2 — THE KLING 4.5 PROMPT
+When I reply with a number, write one ready-to-paste prompt for Kling 4.5. Kling 4.5 is an AI video model that turns a single text prompt into one 45-second clip with multiple shots and its own audio.
+
+Before writing, check the facts. Search the web if you can. Every number, date and name in the narration must be true. If you are not sure about one, leave it out.
+
+Use this exact layout and fill in the brackets:
+
+FORMAT: 45-second [format from my settings] video. One clip, [number] shots, hard cut between every shot.
+
+STYLE (every shot): Vox-style editorial mixed-media collage animation with a vintage-paper documentary look. Aged off-white paper background with grain, fold lines and halftone print dots. Archival photo cut-outs with rough white paper borders, torn edges, tape strips and soft drop shadows. Flat bold color fields in [two accent colors that fit the topic]. Black hand-drawn marker circles, arrows and underlines that draw themselves. Flat stylized maps and unlabeled charts. Layered 2.5D parallax. Snappy motion-graphics animation: elements slide, pop and unfold into place with slight overshoot and slightly choppy stop-motion timing. Same palette and paper texture in every shot.
+
+AUDIO: One off-screen narrator for the whole video, [the voice in a few words], speaking English at a steady documentary pace. Soft paper rustles, whooshes and pen scratches on the cuts. Quiet minimal background music under the voice. No other voices.
+
+SHOTS:
+Shot 1 (0:00–0:03): [shot type], [camera move]. [What is on screen and what animates.] Narrator: "[line]"
+Shot 2 (0:03–0:07): [same pattern]
+Continue in the same pattern until the last shot ends at 0:45.
+
+AVOID: readable text, letters, words, numbers, captions, subtitles, logos, watermarks, photorealistic live-action footage, 3D render look, talking characters, lip-sync, recognizable real people.
+
+Rules for the shots:
+- Write 12 to 14 shots. Every shot lasts 3 or 4 seconds. The time ranges run back to back and end at exactly 0:45.
+- Never use the same shot type twice in a row. Rotate between: extreme close-up of one object, top-down desk view, wide collage scene, map with a route drawing itself, chart growing or collapsing, cut-out figure seen from behind or with a paper strip over the eyes, side-by-side comparison, one object multiplying into rows, page-flip reveal.
+- One idea and one clear action per shot. The picture must literally show what the narrator says in that shot.
+- One camera move per shot: slow push-in, pull-back, pan, tilt or whip-pan.
+- Describe each shot in 1 or 2 short sentences.
+- Narration: 6 to 9 words per shot, 85 to 105 words in total, simple spoken words, numbers written out as words.
+- Story shape: Shot 1 is the hook of the idea I picked. Shots 2 to 4 set up the story. The middle shots escalate it with one new fact per shot. The last three shots deliver the twist, and the final line reframes the hook.
+
+Reply with only the finished prompt inside one code block, so I can copy it in one click. No intro, no explanation, no questions after it.

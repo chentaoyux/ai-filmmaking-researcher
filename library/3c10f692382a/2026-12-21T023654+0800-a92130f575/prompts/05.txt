@@ -1,0 +1,102 @@
+Sound: horns and skidding tyres, a diesel engine growing into a roar, cars being smashed aside, a crowd screaming, a long air horn, one panicked line in English in shot 3, screaming tyres, heavy metal plates unfolding and locking, a deep heroic speech in English that begins in shot 6 and is cut off in the middle of a word in shot 7 by one enormous steel impact, then silence. No music.
+
+STYLE
+Live-action cinema footage filmed on anamorphic lenses. The picture fills the whole 16:9 frame from edge to edge in every one of the seven shots, the same frame shape from the first frame to the last. Heavy characterful anamorphic glass, shallow focus, backgrounds melting into tall oval out-of-focus highlights, straight lines bowing toward the frame edges in wide views; natural motion blur on fast movement, readable faces. A big-budget summer action film: low heroic camera angles, a clean natural daylight grade with true-to-life colour and medium contrast, soft bright light from a high pale sky, dust and heat haze in the air, every metal surface photographed as real painted steel with scratches, grime and sharp reflections.
+
+REFERENCES — each tag gives only what its line names.
+R1 <<<image_1>>> — the place only: the downtown avenue in bright soft midday daylight, in this scene full of traffic and people, its asphalt and white lane lines, the glass and stone towers on both sides, the overpass, the traffic lights, the parked taxi, its light and colours. Design reference only; every shot builds its own angle from its CAMERA line.
+R2 @character_sheet — the hero: their body, height, build and costume exactly as in this sheet, 100% in every shot. The hero's face is the face of the selfie. Their skin has the tone of this sheet in every shot and in every light. Use only the person; their pose and action come from the text; the light on them comes from the place.
+R9 @selfie — a close photograph of the same person: their real face. In every shot the hero's face is this face exactly, 100%, with the same hair. Use only the face and hair; the clothes and the background of this photograph stay out of the clip.
+R5 The robot, standing, in words: a towering machine about nine metres tall built from the parts of a truck: a blue helmet with two short antennas and a silver face plate, glowing blue eyes, a red chest made of two windscreen panels, red arms with blue flame paint, blue legs, tall chrome exhaust stacks behind the shoulders, wheels in the legs and back. This design, 100%, in shots 5 and 6.
+R8 The robot's surface: real painted steel plates with scratches and real weight. His weapons are folded away in this clip: his hands are open and empty. A second robot in shot 7 is plain grey steel with no paint.
+R7 The same machine as a truck, in words: a long-nosed semi truck cab, blue with red flame paint, a chrome grille, chrome fuel tanks and two tall chrome exhaust stacks. This truck, 100%, in shots 2, 4 and 5.
+
+CRITICAL — What holds through the whole clip.
+C1 Seven shots joined by six hard cuts in the written order; after shot 7 the picture is pure black. All seven shots are in the same open avenue under the same pale daylight sky, and all seven fill the whole 16:9 frame from edge to edge.
+C2 Every frame is live-action film footage: real skin, real fabric, real steel, real dust.
+C3 The hero is the one lead. The avenue is busy: yellow taxis, cars and a city bus in the lanes, about twenty pedestrians on the pavements. In shots 2 to 5 the traffic is being smashed aside and the pedestrians run screaming for the doorways; nobody is hit, nobody is hurt.
+C11 Destruction in every shot from shot 2 on: cars thrown and rolling, glass bursting, hydrants spraying, lamp posts bending, asphalt cracking. The frame is never empty and never calm.
+C4 There is one machine: the truck of shots 2 and 4 and the robot of shots 5 and 6 are the same machine. In shot 5 the truck stands still and unfolds, part by part, into the robot.
+C5 The truck stops before it reaches them. The truck and the blue robot never touch them.
+C12 Nothing warns of the fall in shot 7: until the frame of impact the sky is clear, the robot is still speaking in his calm heroic voice, no shadow grows, nobody looks up. The impact lands in the middle of his sentence and cuts his voice off inside a word. The second robot is plain grey steel, the same size as the first, and is seen only for the quarter second of its fall. The hero simply vanishes under the grey steel in one frame: no wound, no blood, no body.
+C6 The robot is about nine metres tall: the hero's head reaches the top of his foot armour. This scale holds in shots 5 and 6.
+C7 Three lines are spoken: the hero's in shot 3, the robot's two opening sentences in shot 6 and his third, unfinished sentence in shot 7, each once. The robot's three sentences are one continuous heroic speech in one voice. The hero says nothing after shot 3.
+C8 The robot speaks with a mouth of small moving metal plates; his voice comes from him.
+C9 The picture holds no lettering: the truck doors, the road, the shop fronts and the signs carry no words.
+C10 The hero in this scene: butter-yellow knitted cardigan over a white T-shirt, wide light-blue jeans, white sneakers, pale dust on the knees of their jeans; their face is the face of the selfie, clean; their hands are empty.
+C13 The hero's face stays their own while the hero acts: the hero reacts with their eyes, their breath and their body; their features keep the shape of the selfie in every shot, also while the hero shouts.
+
+SCENE — The hero wakes on their back in the middle of a busy downtown avenue between glass towers, in real flesh again, cars swerving around them. The hero sits up and sees a huge blue truck with red flames ploughing straight at them through the traffic, batting taxis out of its way. The hero has already died under a truck once: the hero throws their arms over their head and screams one line. The truck brakes in a storm of tyre smoke, wrecked cars sliding past on both sides, and stops a hand's width from them. Then it rises: plate by plate, shattering every window around it, it unfolds into a towering robot that kneels, lowers his great head to them, reassures them gently and begins a grand heroic speech, presenting himself as their protector. The hero breathes out and smiles — and in the middle of his sentence a second, grey robot falls out of the clear sky flat on top of them: his voice cut off, dust, black.
+
+FORMAT — Multi-shot: exactly seven shots, 18 seconds in all, hard cuts between the shots. Real time, full speed.
+
+SHOT 1 — opening on a close-up, the hero in frame, 1.5 seconds
+1.1 START  View from above and a step beyond their feet, looking down along their body: the hero lies on their back on the warm asphalt of the avenue, their face upright in the frame, their forehead toward the top edge and their chin toward the bottom edge, their head on the right third, their face turned a little so that their left cheek and ear show, eyes closed, their hair spread over a white lane line, their face the face of the selfie, clean and evenly lit; soft pale daylight bounced off the road lights their face evenly, the light is neutral white; the wheels of two cars swerve past the top and bottom edges of the frame, horns blaring.
+1.2 ACTION From the first frame — their eyelids flutter; their eyes snap open and the hero drags in one loud breath, their chest lifting off the road.
+1.3 ACTION As the breath fills them — the hero raises their right hand in front of their face and turns it once: real skin, real fingers; the corner of their mouth lifts for half a second.
+1.4 OPTICS Close-up from the chest up. About 29° view, their face sharp, the asphalt soft around them.
+1.5 CAMERA The camera above their chest at arm's length, tilted down at their face; drifting slowly down toward their face.
+1.6 SOUND  Horns and skidding tyres close by, one loud gasp, a diesel engine and crashing metal coming nearer.
+1.7 END    The hero on their back, eyes open, their right hand held above their face.
+
+SHOT 2 — cut to an extreme long shot, the hero and the truck in frame, 2 seconds
+2.1 START  Low wide view from the kerb beside a fire hydrant: the hero sits up in the middle of the road, small on the left third, seen from behind and to one side, the nape of their neck and their right shoulder to the camera. Cars and taxis are stopped at all angles around them and pedestrians on the pavements are starting to run. Far down the road on the right third, under the overpass, the truck comes straight on with its lamps lit through the traffic. The towers of <<<image_1>>> rise on both sides.
+2.2 ACTION The truck grows fast from small to large and smashes through everything in its lane: a yellow taxi is batted spinning into the air and rolls across the road, a car is shoved sideways into a hydrant that bursts into a tall jet of water, a lamp post snaps; pedestrians sprint for the doorways; one long blast of its air horn echoes between the towers. The hero turns their head toward it and freezes, one hand still on the asphalt.
+2.3 OPTICS Extreme long shot. About 84° view: the whole place reads, straight lines straight.
+2.4 CAMERA The camera on the kerb at knee height; locked.
+2.5 SOUND  The engine swelling, the air horn, cars being hit and rolling, glass, a crowd screaming.
+2.6 END    The hero small on the left third, sitting, their head turned to the truck; the truck large on the right third, still coming.
+
+SHOT 3 — cut to a close-up, the hero in frame, 1.5 seconds
+3.1 START  Close-up of the hero on the left third, their right cheek and ear to the camera, their nose pointing to screen-right, their eyes on the truck beyond the right edge of the frame; behind them, soft, a taxi rolls over across the road and people run; the avenue and the glass towers soft behind them, the truck's lamps two tall oval blurs on the right.
+3.2 ACTION The hero's eyes widen and their brows lift; the hero throws both forearms up beside their temples, their whole face open to the camera between them, and shouts their line; on the last word their body recoils and their forearms close in front of their face.
+3.3 LINE   The hero (as the lamp glare reaches their face; a loud cracked shout over the engine, the last word highest): "No — not a truck again!"
+3.4 OPTICS Close-up: chin to hairline, the face of the selfie sharp and evenly lit. About 29° view, the background soft.
+3.5 CAMERA The camera in front of them, a step off their right side, at their eye height; handheld, pushing in a hand's width.
+3.6 SOUND  The line over the engine roar, the horn again.
+3.7 END    The hero curled behind their raised forearms on the left third, eyes shut tight.
+
+SHOT 4 — cut to a medium shot, the hero and the truck in frame, 2 seconds
+4.1 START  Camera almost on the asphalt at the roadside, side-on: the hero sits curled on the left third in profile, arms over their head, their nose pointing to screen-right. From the right edge the truck rushes in, front wheels locked.
+4.2 ACTION The truck brakes with all its weight: the cab dips forward on its springs, white smoke pours off the tyres and rolls over the road, a wrecked car it was pushing slides on past them on the far side and a loose wheel bounces over their head; the chrome bumper slides to a stop a hand's width from their raised elbows. The cab rocks back once and stands still, engine ticking over. The hero's hair and cardigan blow back in the gust of its stop.
+4.3 ACTION As the truck settles — the hero lowers one forearm and opens one eye at the chrome grille in front of their nose.
+4.4 OPTICS Medium shot from a low angle. About 107° view close to the road: the chrome bumper and grille loom huge on the right.
+4.5 CAMERA The camera at ankle height on the roadside; locked, one hard shake as the truck stops.
+4.6 SOUND  Tyres screaming, a hiss of air brakes, the engine idling, their breath.
+4.7 END    The hero on the left third, one eye open; the truck's grille filling the right half of the frame, a hand's width from them; tyre smoke drifting.
+
+SHOT 5 — cut to a long shot, the hero and the machine in frame, 3 seconds
+5.1 START  Low wide view from behind and to the left of the hero: the hero scrambles backwards on the asphalt, small in the lower left corner, the back of their head and their left shoulder to the camera. The truck stands on the right two thirds, three steps from them, the pale sky behind it. The place is the same open avenue of <<<image_1>>> as in every other shot: the same glass and stone towers on both sides, the pale daylight sky above, wrecked taxis on the road.
+5.2 ACTION From the first frame — the truck unfolds where it stands, part by part: the bonnet splits down the middle and swings apart, the cab lifts and the two windscreen panels fold forward into a chest, arms swing out from the sides with the front wheels turning into the shoulders, legs push down out of the chassis and lift the whole machine into the air, the exhaust stacks rise behind the shoulders.
+5.3 ACTION As the legs straighten — a blue helmet with a silver face plate rises out of the chest and two blue eyes light. He stands as the robot, nine metres tall, dust pouring off his plates, the bright sky behind his shoulder. The shock of his rising bursts the windows of the facades on both sides in two falling curtains of glass, his foot crushes an empty parked car flat, car alarms go off down the whole avenue and the last pedestrians dive behind the wrecks.
+5.4 ACTION As he stands — the hero stops scrambling and tips their head all the way back to look up at him, their mouth open.
+5.5 OPTICS Long shot from a low angle. About 107° view: the hero is tiny at the bottom, he fills the height of the frame.
+5.6 CAMERA The camera at knee height behind them; tilting up with him as he rises and keeping them in the lower left corner.
+5.7 SOUND  Heavy steel plates sliding, turning and locking, servos whining, a deep metallic boom as he stands, windows bursting, a car crushed, alarms, screaming.
+5.8 END    The robot standing whole on the right two thirds between the towers, as tall as their third floor, against the pale sky; the hero tiny in the lower left corner, looking up.
+
+SHOT 6 — cut to a medium shot, the hero and the robot in frame, 5 seconds
+6.1 START  From the road a step off their left side, looking up past them: the hero sits on the asphalt on the left third, waist-up, turned three-quarters to the camera, their left cheek and left ear to the camera, their nose pointing to screen-right, their face the face of the selfie, evenly lit and sharp, their eyes on the robot. The robot goes down on one knee beyond them, and his great head comes down on the right third until his blue eyes are level with them, his silver face plate turned a little so that his left cheek plate shows.
+6.2 ACTION From the first frame — he kneels with slow heavy weight, the road cracking under his knee and a wrecked taxi sliding away from it, glass still raining behind him, and lowers his head toward them; small plates around his eyes shift and focus on them.
+6.3 LINE   The robot (beginning while his head is still coming down to them; a very deep, grand, warm metallic voice, slow and solemn; the first sentence low and gentle, spoken to them alone; one breath of a pause; then he lays one hand flat on his chest and the second sentence comes grand, like a leader addressing a nation, ending downward with the weight on his title): "Do not be afraid. I am the last guardian of my people."
+6.4 ACTION As he speaks — the small plates of his mouth move with each word; on the second sentence he lifts his chin a little, proud. The hero stops leaning away from him at his first sentence, their lips parted, their eyes moving once from his left eye to his right; one loose strand of their hair lifts in the warm air from his vents.
+6.5 OPTICS Medium two-shot. About 47° view: their face sharp on the left third, his head sharp beyond them on the right third, the sky and the towers soft behind him.
+6.6 CAMERA The camera on the road a step off their left side, a little below their eye height, looking up; locked.
+6.7 SOUND  A deep groan of metal as he kneels, the crack of asphalt, a car alarm set off far away, his two opening sentences, the first gentle, the second solemn, wind.
+6.8 END    The hero's face on the left third, turned to him, clearly readable; his head on the right third, level with them, eyes glowing blue, his mouth plates still open to go on speaking.
+
+SHOT 7 — cut to a long shot, the hero and the robot in frame, 3 seconds
+7.1 START  Low wide view from the roadside, side-on: the hero sits on the asphalt on the left third, whole figure, in profile, their nose pointing to screen-right, their face tipped up; the robot kneels on the right two thirds, his head bent down to them, one great hand on his chest, the other opening toward them, in the middle of his speech. Pale open sky above them, wrecked taxis behind, dust drifting.
+7.2 ACTION From the first frame — he goes straight on with his speech, his mouth plates moving, his open hand sweeping slowly toward them. The hero's shoulders drop, the hero lets out one long breath and the corners of their mouth lift in a small relieved smile; the hero lowers their forearms to their knees.
+7.25 LINE  The robot (from the first frame of the shot, the same grand solemn voice, rising toward a promise he never finishes): "Under my protection, you are com—"
+7.3 ACTION Two seconds in, in the middle of his word, with no warning sound and no shadow before it — a second robot of plain grey steel, as large as the first, drops flat out of the top of the frame straight onto the spot where the hero sits. The fall takes a quarter of a second: one frame of open sky, the next frame a wall of grey steel filling the left half of the picture, a ring of dust and broken asphalt bursting outward, the blue robot thrown back on his heel. The hero is gone under it, and his voice stops dead inside the word. Hard cut to pure black a quarter of a second after the impact.
+7.4 OPTICS Long shot from a low angle. About 84° view: both figures whole, the sky open above them.
+7.5 CAMERA The camera at knee height on the roadside; locked, one violent shake on the impact.
+7.6 SOUND  His grand voice going on, their long breath under it, a calm wind, then one enormous steel impact that cuts his word in half, cut off at once by silence over black.
+7.7 END    Pure black frame, silence.
+
+STYLE — The style of the whole clip.
+S1 Comedy played as a straight big-budget action film: full spectacle, their panic real, his pride and solemnity complete; the joke is that his noble speech is cut off in the middle of a word.
+S2 Camera style: low and heroic; locked or one short move per shot as its CAMERA line names.
+S3 Light: bright soft daylight from a high lightly overcast sky, as in <<<image_1>>> : even neutral white light on every face and surface, soft short shadows, clean highlights on chrome and glass; their face is always evenly lit from the front and their skin keeps the tone of the sheet.
+S4 Colour 60/30/10: 60% neutral light grey concrete, asphalt and pale sky, 30% cool blue-grey glass, 10% the red and blue paint of the machine and the yellow of the taxis.

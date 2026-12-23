@@ -1,0 +1,6 @@
+Write me an anime prompt for Kling 4.5 (text to video, 30 seconds): a fire vs ice fight in an abandoned swimming hall.
+Structure it in blocks: SCENE CONTEXT, CHARACTERS, LOCATION MAP, FIRST FRAME, CAMERA LIFE, SHOTS, PHYSICS, LIGHTING, AUDIO, STYLE, QUALITY.
+Describe each character down to the hair and the clothes so they stay the same in every shot.
+Split the fight into timed shots of 2 to 4 seconds and give the camera one clear move per shot.
+Lock a hand-drawn 2D anime style with cel shading, two coloured light sources, and a sound design with a silence before the biggest hit.
+Write everything as what should be there, never as what to avoid.

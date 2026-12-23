@@ -1,0 +1,61 @@
+ACTIVE REFERENCES
+Error while loadingthe media...@Image 1 is the gunner, the girl with the bazooka: her face, goggles, earrings, hair, body proportions, outfit and blue mechanical arms 100% match this sheet. She wears the orange cropped jacket over the white bodysuit in every shot and carries the bazooka instead of the pistol.
+Error while loadingthe media...
+Error while loadingthe media...@Image 2 is the car: the lime-green retro two-door muscle coupe with quad round headlights, chrome bumpers, hood scoop, tan interior and chrome wheels. The reference shows the car with its roof on: that is its state only until 6.3s. From 6.3s to the end take everything from this reference except the roof.
+Error while loadingthe media...
+Error while loadingthe media...@Image 3 is the street: colorful billboard-covered white buildings, pink blossom trees on the rooftops, floating balloons, white crosswalks and a deep cobalt sky. It sets the street layout, buildings, colors and light.
+Error while loadingthe media...
+Error while loadingthe media...@Image 4 is the monster: the skull head, the bubble hump in blue, teal and rusty orange, the gigantic orange arm with the big claw, the thin orange arm and the blue patterned legs. 100% matches the reference.
+Error while loadingthe media...
+Error while loadingthe media...@Image 5 is the driver, the girl at the wheel: her face, hair, body and outfit 100% match this reference.
+Error while loadingthe media...
+The bazooka: a thick sunflower-yellow launch tube with a black flared blast cone at the rear, a black rubber shoulder rest, a yellow pistol grip, a black charge cassette on its side with four rectangular indicator bars and three small red switches.
+The rocket: a short stubby rocket with a pointed nose cone at the front and tail fins around a single exhaust nozzle at the back. Its flame and smoke come only out of that rear nozzle and stream backward. It flies nose-first.
+
+@Video 1 · 52s is a coarse blockout reference. It provides only motion paths, subject blocking, camera position, camera movement, camera shake, focus changes, the cuts and the slow motion of its last shot. All appearance, materials and scenery come from the references above. From its 21.0-23.2s section take only the camera, the braking car and the gunner's jump off the hood; do not take the monster's arm sweep, the gunner's tuck and roll, or the slowdown of that section.
+
+The yellow cylinder with two black eye dots in @Video 1 · 52s is the driver from Error while loadingthe media...@Image 5.
+Error while loadingthe media...
+The blue cylinder with two black eye dots is the gunner from Error while loadingthe media...@Image 1.
+Error while loadingthe media...
+The red box car is the car from Error while loadingthe media...@Image 2; the red slab that flies off it is its roof, gone for the rest of the video.
+Error while loadingthe media...
+The dark green tube is the bazooka; its four green bars are the charge indicator.
+The purple blocks with two yellow eye marks are the monster from Error while loadingthe media...@Image 4. He keeps his full body in every shot; the blockout shows his arms only at the moments they act.
+Error while loadingthe media...
+The small white dart is the rocket, its pointed end is the nose; the orange sphere is a fireball; the grey boxes are the buildings of the street from Error while loadingthe media...@Image 3.
+Error while loadingthe media...
+
+SEATING (fixed for the whole video)
+The car is left-hand drive. The driver from Error while loadingthe media...@Image 5 sits in the left front seat behind the steering wheel in every shot and always has a hand on the wheel; only she drives. The gunner from Error while loadingthe media...@Image 1 sits in the right front passenger seat until 18.9s, then climbs out over the right side onto the hood. When the camera looks into the cabin from the front, the driver and the wheel appear on screen-right and the gunner on screen-left.
+Error while loadingthe media...
+Error while loadingthe media...
+
+CAR STATE (one change, no way back)
+0-6.3s: the car has its roof, as in Error while loadingthe media...@Image 2.
+Error while loadingthe media...
+6.3s to the end: the same car is an open-top car. The roof panel, the rear window and the side-window frames are torn away; the windshield in its frame stays; short jagged pillar stubs stand behind the doors. From every angle, near or far, the tan seats and the heads and shoulders of both girls show above the doors against the street and the sky, their hair whipping in the wind. The torn-off roof stays behind on the road and is out of the video for good.
+
+SPEED
+Full speed until the cut at 23.2s. Shot 10, from 23.2s to the last frame, is entirely in slow motion: the gunner, the monster, the rocket, hair, smoke and fire all move at the same slow speed, and the picture stays slow to the end.
+
+The monster catches up with the speeding car by running along the building walls and leaping from one side of the street to the other, then tears the roof off the car; the girls turn the car around and charge him, the gunner leaps off the car at him, and in the last shot, in slow motion, she shoots him in the mouth. Keep the blocking, the handheld camera with its jolts and small punch-ins and the cuts from @Video 1 · 52s. The cuts follow a steady 130 BPM pulse. Every shot opens slightly soft and snaps sharp within a few frames. Until 23.2s the characters move with snappy pose-to-pose timing: a pose holds, then snaps to the next; the car, the camera and all travel stay smooth. In the slow-motion shot all motion is continuous and floating.
+Each segment is one continuous shot; the only cuts are the 9 hard cuts of @Video 1 · 52s, at 3.7, 6.1, 6.9, 7.6, 10.4, 15.0, 18.9, 20.5 and 23.2 seconds.
+
+Dialogue language: American English.
+
+Shot 1, 0-3.7s. Camera high above the rooftops, travelling with the car and looking back down the winding street. The car weaves at the bottom of the frame. The monster chases it along the building walls, zigzagging from one side of the street to the other. At 0.9s he lands on the right-hand wall and sprints along the facade, body sideways to the ground, feet and claws pounding the wall. He pushes off, sails across the street, lands on the left-hand wall at 3.2s, runs on along it and pushes off again back toward the right. With every crossing he is closer to the car.
+Shot 2, 3.7-6.1s. Camera on the trunk of the car, looking back and up. The monster drops out of the sky at the lens and at 6.0s slams onto the road right behind the bumper, arms spread, jaws open in a roar, too big for the frame.
+Shot 3, 6.1-6.9s. Camera travels beside the left side of the car, the driver's side. At 6.3s his arm rakes across the car and tears the roof off in one piece; the roof spins away over his shoulder and out of frame, leaving the cabin open to the sky. Both girls duck down in their seats, eyes screwed shut, mouths open in a scream: the gunner with both arms over her head, the driver with one arm over her head and the other hand locked on the wheel.
+Shot 4, 6.9-7.6s. Camera looks straight down into the roofless cabin, nothing between the lens and the girls, the car's hood at the top of the frame: the driver in the left seat at the wheel, the gunner in the right seat. The two girls uncurl and stare up, hair blown flat, chests heaving, the gunner clutching the bazooka to her chest.
+Shot 5, 7.6-10.4s. Camera on the dashboard, close on the driver behind the wheel, the gunner soft beside her on screen-left. No roof above them: open sky and passing rooftops behind their heads, wind tearing at the driver's hair. Her panting stops. Her eyes leave the mirror and lock forward, brows drop, jaw sets, nostrils flare; she speaks low and flat in American English: {I've got a plan. One shot.} The camera punches in on the last two words.
+Shot 6, 10.4-15.0s. Camera high over the avenue, looking back at the corner. The roofless car slides hard left through the corner and tears up the avenue toward camera; from above, the open cabin, the tan seats and both girls' heads are in plain view. At 12.3s the monster overshoots and crashes into the corner building behind it. The car passes under the camera, which whips round to follow it away.
+Shot 7, 15.0-18.9s. Hard cut at 15.0s to a new camera on the asphalt, very low. The roofless car charges at the camera, at 16.6s spins half a turn around it with smoking tyres, and accelerates back the way it came, toward the monster at the far end of the avenue; both girls' heads and whipping hair show above the doors the whole time. The car is still driving away toward the monster when the shot ends: hard cut at 18.9s.
+Shot 8, 18.9-20.5s. After the hard cut, a new camera low at the front right fender, looking up. The gunner has climbed out of the open cabin onto the hood, while the driver stays at the wheel behind the windshield, her head and shoulders against the open sky. The gunner stands up into the wind, bazooka on her left shoulder, chin down, eyes narrowed to slits, lips pressed in a thin line, one slow breath out. At 19.7s the four charge bars light up green. At 20.3s the camera snaps forward and the focus jumps to the monster filling the street.
+Shot 9, 20.5-23.2s. Camera low and side-on. Full speed for the whole shot. The roofless car brakes hard, nose dipping, tyres smoking, the driver still gripping the wheel. The gunner crouches on the hood, springs off it and flies up and forward at the monster in one clean straight arc, rising to the height of his head, the bazooka on her shoulder levelling at his mouth. The monster keeps charging at her, jaws opening in a roar, his arms low at his sides. The shot ends with her in mid-air in front of his face: hard cut at 23.2s.
+Shot 10, 23.2-29.0s. Hard cut into slow motion. Flat side profile from a distance, the camera almost still. The whole shot is in slow motion, to the last frame. The monster on the left, jaws opening wide in a slow roar. The gunner hangs in the air on the right, face perfectly calm, one eye shut, hair floating, the barrel a straight line into his mouth, the green charge bars glowing. At 25.8s her finger squeezes the trigger: the muzzle flash swells slowly, the rocket slides out of the barrel nose-first with the flame at its tail and glides across the gap into his open mouth, while his jaws and arms keep moving at the same slow speed. Fire blooms slowly inside his mouth, his head tips back, the recoil drifts her backwards. End on that frame, fully lit, still in slow motion.
+
+CONTINUITY
+Keep both girls, the monster, the car and the bazooka identical in every shot. The right rear fender of the car is scorched black from the earlier blast for the whole video. The car has its roof only until 6.3s; from 6.3s to the last frame it is the open, roofless car in every shot and from every angle, and the roof never comes back. The driver stays behind the wheel in the left seat for the whole video. The gunner is inside the car in the right seat until 18.9s. The charge bars on the bazooka are dark until 19.7s and lit from 19.7s until the shot at 25.8s. Full speed until the cut at 23.2s; slow motion from 23.2s to the last frame for the gunner, the monster and the rocket alike.
+
+<engine roar> <concrete impacts> <metal tearing> <tyre squeal> <bazooka shot> <explosion> <monster roar> Dialogue and sound effects only, the line spoken in American English; the soundtrack stays clean of music and the frame stays clean of subtitles.

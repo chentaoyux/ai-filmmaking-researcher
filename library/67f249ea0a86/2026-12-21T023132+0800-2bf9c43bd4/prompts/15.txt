@@ -1,0 +1,1 @@
+In Play mode I walk up to the lobby portal, but I can’t start a dungeon. Use the screenshot and Studio Output to trace what happens from the interaction to the room transition. Identify the first step that fails. Make the smallest fix you can, then test starting a run, returning to the lobby and starting a second run. Tell me what changed and what you verified.

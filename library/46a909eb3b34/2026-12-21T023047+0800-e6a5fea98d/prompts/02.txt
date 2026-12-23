@@ -1,0 +1,143 @@
+SCENE CONTEXT
+Flying, chasing camera and fast cuts, hand-drawn 2D anime. A 40-second dream chase in 14 shots, 16:9, with a story: on a night tram the wind steals a sleeping woman's red scarf; she chases it out of the window and through three worlds that should not connect, a red sky of broken mirror, a city hanging upside down and a blank sheet of paper, until her own reflection hands it back. One woman, one scarf, each shot leads into the next. Sound effects only. The clip ends on her reflection in the cracked tram window at dawn, winking.
+
+ACTIVE REFERENCES
+Text only. One character, her mirror image and one object, drawn the same in every shot:
+THE WOMAN — about thirty; wavy dark plum hair to the shoulders, parted on the side, grey-violet eyes, a soft face. A beige trench coat worn open, a black top, a short red skirt, black tights, black mid-heel shoes.
+THE REFLECTION — THE WOMAN's own mirror image, the same face and clothes, seen only inside glass.
+THE SCARF — one long red knitted scarf with fringed ends. Loose in the air it moves by itself, a red ribbon swimming ahead of her, always just out of reach until SHOT 9.
+
+SPATIAL LAYOUT
+Four places in this order. One: an empty night tram, red bench seats along both walls, brass poles, warm amber lamps, black windows with passing city lights; THE WOMAN's seat is by a window on the right. Two: a bottomless deep red sky full of large drifting mirror shards and gold sparks. Three: a huge crowded city of ochre and rust buildings hanging from the top of the frame, roofs pointing down, a floor of white cloud at the bottom. Four: a blank white sheet of paper where pencil drawings appear. The chase always runs from the left of the frame toward the right: THE SCARF ahead on the right, THE WOMAN behind it on the left.
+First frame: the inside of the tram seen along the aisle, lamps lit, THE WOMAN asleep on the right with her temple against the window, the upper pane open, one end of THE SCARF already lifting toward the opening.
+
+LIGHTING
+Each place has one light. Tram at night: warm amber lamps from above, black outside. Red sky: a deep red glow from everywhere, white and gold glints on the glass. Hanging city: soft cream daylight, warm ochre shadows. Paper: flat white, with the woman and the scarf in full colour. Tram at dawn: pale pink light through the windows.
+
+SHOT STRUCTURE
+14 shots, real speed, cut times as written. The camera chases: it flies behind her, beside her and ahead of her, banks with every jump and rolls a half turn once, in SHOT 7; each CAMERA line names its move. Every change of place happens inside a shot: through a cracked sky, through a shard, through drained colour, through a mirror. Sound effects only, no speech, no subtitles.
+
+SHOT 1 (0–3s)
+In this shot: THE WOMAN asleep by the window on the right, legs crossed, THE SCARF loose around her neck; the upper window pane open above her head.
+CAMERA: at seated eye height in the aisle, travelling fast along the tram toward her; it reaches a medium close-up of her at 2.0s, still moving at the cut.
+0.0s — red seats and brass poles rush past; the end of THE SCARF lifts in the draught.
+1.5s — THE SCARF slides off her neck and snakes out through the open pane.
+2.2s — her eyes open; her hand snatches at it and closes on air.
+Light: amber lamps, city lights sliding across the black glass.
+
+SHOT 2 (3–5.5s)
+In this shot: the outside of the moving tram at night; THE WOMAN leaning out of the open window, hair blown back; THE SCARF in the air ahead of her at the right; city lights far below.
+CAMERA: outside, flying beside the tram at window height, a body-length from her; at 4.8s it swings ahead of her and looks back at her face.
+3.0s — she leans out to the waist, arm stretched; THE SCARF dances a hand's width beyond her fingers.
+4.0s — she climbs onto the sill, one knee, then both feet.
+4.8s — she jumps after it, coat spreading.
+Light: amber from the windows on her back, night blue ahead.
+
+SHOT 3 (5.5–8s)
+In this shot: THE WOMAN in the air, arm stretched toward the right; THE SCARF just ahead of her hand; the night sky in front of them.
+CAMERA: flying close behind her right shoulder, carried forward through the opening at 6.8s.
+5.5s — her fingertips reach past THE SCARF's fringe and touch the night sky.
+6.2s — the sky cracks in a white star at her fingertip.
+6.8s — the whole night bursts into triangular mirror shards; behind them is a deep red sky, and she falls through.
+Light: night blue breaking into red, hard white glints on the edges of the glass.
+
+SHOT 4 (8–11.5s)
+In this shot: THE WOMAN, whole figure, running and jumping across large drifting mirror shards; THE SCARF swimming ahead at the right between the shards.
+CAMERA: flying behind her at shoulder height, about 90° view, banking with each jump and arriving half a beat after her.
+8.0s — she lands on a wide shard; it tips under her weight and she runs up its slope.
+9.0s — in exactly three jumps she crosses three shards, each one dropping away behind her.
+10.5s — the next shard is too far; she leaps anyway, arms forward.
+Light: deep red, gold sparks streaming past, glints on the glass.
+
+SHOT 5 (11.5–13.5s)
+In this shot: THE WOMAN's face in profile, turned toward the right of the frame, hair streaming back; one large shard passing beyond her with THE REFLECTION in it.
+CAMERA: close-up level with her eyes, flying beside her.
+11.5s — her eyes are fixed ahead, brows down, breath through the nose.
+12.2s — in the passing shard THE REFLECTION runs beside her and looks straight at her, laughing.
+13.0s — THE REFLECTION points ahead; the shard drops away below the frame.
+Light: red glow on her skin, a white glint crossing the shard.
+
+SHOT 6 (13.5–16s)
+In this shot: the largest shard at the right, taller than she is, a pale daylight city inside it; THE SCARF slipping into it; THE WOMAN diving after it from the left.
+CAMERA: flying behind her feet; at 15.0s it dives head first through the shard after her.
+13.5s — THE SCARF slips into the bright shard and is gone.
+14.3s — she dives at the shard, arms first.
+15.0s — she passes through; the red is gone and cream daylight fills the frame.
+Light: red turning to cream daylight inside the outline of the shard.
+
+SHOT 7 (16–19.5s)
+In this shot: the hanging city, packed ochre and rust buildings hanging from the top of the frame, roofs downward, white cloud along the bottom; THE WOMAN small, falling between the roofs; THE SCARF below her at the right; washing lines strung between the buildings.
+CAMERA: very wide, falling with her; from 17.5s the whole frame rolls a half turn around her as she swings, until the city is upright and the roofs are ground under her.
+16.0s — she drops out of the bright air between the hanging roofs.
+17.0s — her hands catch a washing line; white sheets jump on it.
+17.5s — she swings round the line in one full arc while the city turns over around her.
+18.8s — she lets go and lands running on a tiled roof; the city is upright now and the white cloud is a ceiling far above.
+Light: cream daylight, warm shadows between the buildings.
+
+SHOT 8 (19.5–23.5s)
+In this shot: THE WOMAN sprinting across rooftops from left to right; THE SCARF ahead at the right, threading through lines of white sheets; chimneys, water tanks, antennas.
+CAMERA: side view at her shoulder height, racing beside her; at 22.0s it swings round in front of her and runs backward ahead of her face.
+19.5s — she sprints along a roof ridge, coat flying.
+20.5s — she jumps a gap between two buildings and lands on a sloping roof, sliding down the tiles on her heels.
+22.0s — THE SCARF threads through a row of white sheets; she bursts through a sheet after it, face first toward the lens.
+23.0s — the roof ends just ahead of her and she runs faster.
+Light: cream daylight, white sheets flaring bright.
+
+SHOT 9 (23.5–26s)
+In this shot: THE WOMAN in the air off the last roof edge, body at full stretch; the fringed end of THE SCARF just above her hand; the cream sky behind.
+CAMERA: under her, looking steeply up from below the roof edge, turning a little with her flight.
+23.5s — she leaps from the edge, arm reaching.
+24.3s — her hand closes on the end of THE SCARF.
+24.8s — THE SCARF pulls taut and drags her forward; the colour drains out of the city from right to left and leaves white paper.
+Light: cream sky going to flat white; she and the scarf stay in full colour.
+
+SHOT 10 (26–30.5s)
+In this shot: a white paper world; THE SCARF stretched ahead of her into a long red brush line being painted across the paper; THE WOMAN running along the line, one hand on its end; pencil drawings rising from the paper beside it.
+CAMERA: very wide and high above her at 26.0s; it swoops down and by 28.5s flies close behind her shoulder along the red line.
+26.0s — the red line races across the white from left to right; she runs along it, small.
+27.5s — pencil-sketched bridges, stairways and towers draw themselves out of the paper where the line passes.
+28.5s — the line climbs and she runs up it, two steps at a time.
+29.8s — at the top the line runs into a tall mirror in a pencil-drawn frame.
+Light: flat white, pencil grey, her colours and the red line.
+
+SHOT 11 (30.5–33.5s)
+In this shot: THE WOMAN's back and right shoulder in the left foreground, the end of the red line slack in her hand; the tall mirror at the right; in it THE REFLECTION facing her, THE SCARF around its neck, the red line running through the glass to it.
+CAMERA: over her right shoulder at her shoulder height, stepping in toward the mirror until THE REFLECTION is a medium close-up at 33.0s.
+30.5s — she stops in front of the glass, breathing hard.
+31.5s — THE REFLECTION smiles and unwinds THE SCARF from its own neck.
+32.6s — THE REFLECTION offers the scarf toward the glass with one hand.
+Light: flat white around her, warm amber inside the mirror.
+
+SHOT 12 (33.5–36s)
+In this shot: two hands at the surface of the mirror: THE WOMAN's coming from the left with a beige coat cuff, THE REFLECTION's from the right inside the glass with the red wool of THE SCARF in it.
+CAMERA: extreme close-up level with the hands, pushing in.
+33.5s — THE REFLECTION's hand pushes the end of THE SCARF out through the glass; the glass ripples in rings around it.
+34.6s — THE WOMAN's fingers close on the red wool on her side.
+35.4s — the two fingertips touch through the glass.
+Light: amber from inside the mirror on both hands.
+
+SHOT 13 (36–37.5s)
+In this shot: the mirror and THE REFLECTION's smiling face behind the glass.
+CAMERA: close-up on the glass, thrown back a step by the burst at 37.0s.
+36.0s — a star of cracks jumps across the mirror from the touch.
+37.0s — the mirror and the white paper burst into shards of white light that fill the frame.
+Light: white.
+
+SHOT 14 (37.5–40s)
+In this shot: the tram at dawn; THE WOMAN in her seat on the right, THE SCARF around her neck; beside her the window with a star-shaped crack and THE REFLECTION in it.
+CAMERA: medium close-up at seated eye height, moving from her face to the cracked window and reaching it at 39.0s.
+37.5s — she wakes with a start, one hand on THE SCARF at her neck.
+38.5s — she breathes out and looks down at the red wool in her fingers.
+39.3s — in the cracked glass THE REFLECTION is still looking at the camera, and winks.
+Light: pale pink dawn, the amber lamps going out.
+
+SOUND
+Tram wheels and a low electric hum, wind through an open window, cloth snapping, glass cracking, glass bursting, heels ringing on glass, the wind of a fall, a washing line twanging, sheets flapping, heels on roof tiles, a brush stroke across paper, pencil scratching, hard breathing, glass rippling, one crack, a burst, tram wheels again, morning birds. No music.
+
+STYLE
+Hand-drawn 2D anime feature-film look: clean ink lines on the character with soft two-tone shading, richly painted detailed backgrounds, a warm palette of amber, gold, deep red and cream, a soft glow on the lights, fine film grain. The paper world is rough pencil sketch on white. Fast moves carry smeared drawings and speed lines; her face stays readable at every close-up.
+
+POSITIVE CONSTRAINTS
+Exactly one person: THE WOMAN, the same face, coat, red skirt and black shoes in every shot; every figure inside glass is THE REFLECTION.
+ONE red scarf: on her neck in SHOT 1, loose ahead of her until SHOT 9, in her hand from SHOT 9, a red line in SHOT 10, on THE REFLECTION in SHOT 11, on her neck in SHOT 14.
+The chase runs from left to right. Four places in this order: the night tram, the red sky of mirror shards, the hanging city, the white paper; then the tram at dawn.

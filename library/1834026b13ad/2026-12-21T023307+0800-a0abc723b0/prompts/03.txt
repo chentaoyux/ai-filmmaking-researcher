@@ -1,0 +1,12 @@
+Use Higgsfield MCP to build an editable 5-second blocking in Blender at 24 fps, 16:9. Use simple geometry and a keyed camera.
+
+Set a rough stone throne on a low stepped platform across an open courtyard. Keep a clear line between a green archer and a seated blue swordsman. Stand the katana point-down behind his left knee.
+
+0–1s. Frame the archer over his right shoulder. He draws to his chin and releases one arrow.
+1–2.4s. Launch past the bow and chase the arrow low from a slight three-quarter angle. Keep it just left of center as it climbs toward the swordsman.
+2.4–4s. Slow the action and the camera together. He grabs the katana with his right hand, blade down, and swings up. Split the arrow lengthwise on the edge. Send one half past his head and the other under his rising sword arm.
+4–5s. Resume full speed. Both halves stick into the throne. Settle close on his left side with him still seated and his sword high.
+
+Use one continuous camera path with a little shoulder movement. Check that both halves separate clearly on screen.
+
+Save arrow-tracking.blend and render a clean MP4 from the active camera with no overlays. Review the transitions frame by frame and return both files.

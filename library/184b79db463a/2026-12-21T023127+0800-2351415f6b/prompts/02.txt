@@ -1,0 +1,116 @@
+AUDIO RULE: NO MUSIC at any point — no score, no songs. No speech, no narration. Only the sound effects listed in AUDIO.
+
+RULE #1 — LATTICE GIRDERS IN A WHITE VOID. Every frame is one place: a boundless bright white void. Pure white covers 50–85 % of the frame; no horizon, floor, sky, haze or gradient. In the white hang black lattice girders at random angles and depths, each edged with one thin line of magenta #a045ad, yellow #b19a25, blue or green; between them float blank square signs and thin rings in lilac-blue line #8f94b8. Creatures are flat cel figures: one base colour, one darker hard-edged shadow tone, a red-orange outline #ac5322, nothing else. Never: dark cyberspace, neon grids, code rain, polished metal, 3D render, glow, lens flare, black outlines on characters, letters or digits.
+
+RULE #2 — ONE FIGHT, READABLE IN EVERY CUT. Two rivals fight for a small yellow crown, find out it sits on the head of a sleeping giant, lose to him one by one, beat him together — and the crown goes to somebody else. Every cut continues the previous action: same screen sides (THE BLUE BRAWLER on the left, THE GREEN FIGHTER on the right), same props, same damage. Hard cuts only, no slow motion. Views strictly side-on; the camera is locked or travels at constant speed — no zoom, no orbit, no shake. Every frame is a new drawn pose. Exactly two hits (SHOT 1 and SHOT 15) are marked by one pure black frame then one pure white frame; no other flash frames.
+
+FORMAT MODE: 30 seconds, 16:9, 18 shots, hard cuts, hand-drawn 2D cel animation.
+
+SCENE CONTEXT:
+THE BLUE BRAWLER — a stocky cobalt-blue brawler: square body, small dome head, two white dot eyes, short legs, two enormous round mitten fists as big as his head.
+THE GREEN FIGHTER — a slim lime-green fighter a head taller than THE BLUE BRAWLER: small triangular head, two white dot eyes, long legs, one flat ribbon tail twice her body length.
+THE GIANT — a raspberry-red colossus as tall as the frame: smooth dome head, two flat round white eyes, no mouth, barrel shoulders, thick arms, three-fingered hands. THE BLUE BRAWLER is the size of one of his eyes. Slow and heavy.
+THE CROWN — a plain flat yellow crown with three points, half as tall as THE BLUE BRAWLER.
+THE YELLOW CREATURE — a tiny round lemon-yellow creature, knee-high to THE BLUE BRAWLER, two dot eyes, two small feet.
+
+LIGHTING: flat, even, shadowless white. No light sources, no cast shadows; form only from each creature's single hard shadow tone.
+
+AUDIO: dry, close, hard cartoon effects: fist cracks, whooshes, the ribbon snapping like a whip, feet clanging on metal, a sign shattering like thin glass, a deep hollow bong, a low rumble, girders snapping, a long hissing deflation, a tiny "ting", small pattering steps. Short wordless grunts and gasps only.
+
+SHOT 1 (0.0–1.0s)
+Camera: locked, side-on close-up.
+Composition: white frame; a blue mitten fist from the left edge, a lime-green foot from the right, meeting dead centre.
+Action: they collide. One pure black frame, one pure white frame, then a ring of shock lines bursts from the contact point.
+
+SHOT 2 (1.0–2.5s)
+Camera: locked, side-on wide.
+Composition: a long black girder across the lower third; a raspberry-red mound rises through its middle like a small hill, THE CROWN on its top. THE BLUE BRAWLER far left, THE GREEN FIGHTER far right.
+Action: both skid backwards to opposite ends of the girder, stop, look up at the crown, then at each other.
+
+SHOT 3 (2.5–4.5s)
+Camera: side-on medium, travelling right with THE BLUE BRAWLER.
+Composition: THE BLUE BRAWLER running right, THE GREEN FIGHTER running left towards him, the red mound behind them.
+Action: they charge. THE BLUE BRAWLER throws a huge straight punch; THE GREEN FIGHTER slides under his arm and kicks his legs away. He flips and, mid-flip, his mitten clamps shut on the end of her ribbon tail.
+
+SHOT 4 (4.5–6.0s)
+Camera: locked, side-on wide.
+Composition: THE BLUE BRAWLER planted on the girder at left, THE GREEN FIGHTER on the end of her taut ribbon; a slanted girder and a lilac-blue ring upper right.
+Action: he lands, swings her round in one full circle and lets go. She flies up right, lands feet-first on the slanted girder, springs off, catches the ring and whips round it back towards him.
+
+SHOT 5 (6.0–7.0s)
+Camera: locked, side-on medium.
+Composition: THE BLUE BRAWLER at left holding a blank square sign as a shield; THE GREEN FIGHTER flying in from the right, leg straight.
+Action: her kick shatters the sign into flat white shards; both are thrown onto the red mound.
+
+SHOT 6 (7.0–8.5s)
+Camera: locked, side-on medium.
+Composition: the top of the red mound, THE CROWN in the centre, THE BLUE BRAWLER left, THE GREEN FIGHTER right.
+Action: both dive and grab the crown at the same instant. Tug of war: he pulls left with both mittens, she pulls right with both hands, ribbon wrapped round one point; their feet dig into the mound.
+
+SHOT 7 (8.5–9.5s)
+Camera: locked, side-on, framed lower.
+Composition: their feet at the top edge; the raspberry-red surface fills the rest.
+Action: two huge flat round white eyes slide open in the red surface and look up. Both freeze mid-pull and look down.
+
+SHOT 8 (9.5–12.5s)
+Camera: locked, side-on extreme wide.
+Composition: THE GIANT, facing right, fills the frame height; girders are thin sticks around him; the crown is a yellow speck on his dome with two dots hanging from it.
+Action: the mound was the top of his head. He rises from below the frame — head, shoulders, arms — snapping girders that spin away, and stands. He shakes his head once, hard: the two dots are flung off, THE BLUE BRAWLER down left, THE GREEN FIGHTER up right. The crown stays on.
+
+SHOT 9 (12.5–14.5s)
+Camera: locked, low side-on wide.
+Composition: the giant raspberry shin as a column at right; THE BLUE BRAWLER tiny on a girder at left.
+Action: THE BLUE BRAWLER lands, winds up, runs and hits the shin with his biggest punch. A deep hollow bong; nothing happens; his fist trembles. A three-fingered hand comes down and flicks him away to the left like a crumb.
+
+SHOT 10 (14.5–16.0s)
+Camera: side-on, travelling up along the arm with THE GREEN FIGHTER.
+Composition: THE GREEN FIGHTER running up the thick red arm; the dome and one eye ahead.
+Action: she spirals up the arm and kicks the cheek under the eye. The eye blinks once, slowly. Two giant hands clap shut on her; she slips out between the fingers, ribbon last.
+
+SHOT 11 (16.0–17.5s)
+Camera: side-on wide, travelling left with them.
+Composition: THE BLUE BRAWLER and THE GREEN FIGHTER running left side by side along a girder; the giant fist above and behind them at right.
+Action: the fist smashes down behind them three times; each blow breaks the girder into black pieces; they jump the gaps.
+
+SHOT 12 (17.5–19.0s)
+Camera: locked, side-on medium.
+Composition: a short girder; THE BLUE BRAWLER and THE GREEN FIGHTER back to back, panting; the red wall of THE GIANT's chest behind them.
+Action: they glance at each other, then up at the crown. She holds out the end of her ribbon; he slaps his mitten onto it and grips. Half a second of stillness — the only held pose before the end.
+
+SHOT 13 (19.0–21.0s)
+Camera: locked, side-on wide.
+Composition: THE BLUE BRAWLER low centre on the girder, THE GREEN FIGHTER on the end of the ribbon; THE GIANT's head upper right.
+Action: THE BLUE BRAWLER spins on the spot, swinging her round him three times, faster each turn, and hurls her straight up past the giant's face and out of the top of the frame.
+
+SHOT 14 (21.0–22.5s)
+Camera: side-on, travelling up along the arm with THE BLUE BRAWLER.
+Composition: THE BLUE BRAWLER running up the red arm from the left; above right, THE GREEN FIGHTER swinging round a lilac-blue ring.
+Action: THE BLUE BRAWLER sprints onto the shoulder and leaps. THE GREEN FIGHTER completes one turn round the ring and dives. They converge on the crown — he from the left, she from the right.
+
+SHOT 15 (22.5–23.5s)
+Camera: locked, side-on close.
+Composition: THE CROWN on the dome in the centre; THE BLUE BRAWLER's fist rising from the left, THE GREEN FIGHTER's foot from the right.
+Action: his uppercut and her rising kick strike under the rim of the crown at the same instant. One pure black frame, one pure white frame. The crown shoots straight up like a cork, leaving a small round hole in the dome.
+
+SHOT 16 (23.5–26.0s)
+Camera: locked, side-on extreme wide.
+Composition: the whole GIANT; a thin white jet rising from the hole in his dome.
+Action: air screams out. His eyes go flat and dull; he wrinkles, sags and shrinks like a punctured balloon, zigzagging down between the girders, until he is a raspberry blob the size of a fist. The blob lands on a girder, sprouts two tiny legs and scurries out of frame left.
+
+SHOT 17 (26.0–28.0s)
+Camera: side-on, travelling down with the crown.
+Composition: THE CROWN turning end over end in the centre of white; THE BLUE BRAWLER dropping in from the left, THE GREEN FIGHTER from the right.
+Action: both dive for it, arms stretched, miss it by a finger's width and crash head-on into each other.
+
+SHOT 18 (28.0–30.0s)
+Camera: locked, side-on wide.
+Composition: a girder across the lower third; THE YELLOW CREATURE walking right in the centre; THE BLUE BRAWLER and THE GREEN FIGHTER in a tangled heap at left.
+Action: the crown lands with a "ting" exactly on THE YELLOW CREATURE and covers him down to his feet. He stops, then walks on to the right, two small feet under the crown. THE BLUE BRAWLER and THE GREEN FIGHTER stare after him from the heap. Hold.
+
+PHYSICS: cartoon weight with real cause and effect: THE BLUE BRAWLER is heavy and hits hard, THE GREEN FIGHTER is light and fast, the ribbon pulls taut and snaps like a whip, girders ring like metal and break into rigid pieces, THE GIANT is hollow and slow and deflates only after the crown is knocked off. Drawn smears on the fastest moves, squash and stretch on impacts.
+
+STYLE: late-1990s hand-drawn 2D cel animation: flat fills, one hard shadow tone, red-orange outlines of slightly uneven hand-inked weight, fine film grain visible only on the white, never on dark areas. Bright, graphic, clean — white dominates every frame.
+
+QUALITY: crisp lines, stable designs and colours from shot to shot, consistent scale (THE BLUE BRAWLER = one eye of THE GIANT), correct finger counts, no morphing, no flicker, no blur except drawn smears.
+
+POSITIVE CONSTRAINTS: the background is bright white in every frame; every girder is black with one thin coloured edge; every sign is blank; each character keeps one colour — THE BLUE BRAWLER cobalt, THE GREEN FIGHTER lime, THE GIANT raspberry red, the crown and THE YELLOW CREATURE yellow; THE BLUE BRAWLER and THE GREEN FIGHTER keep the same size throughout; the crown stays on the dome from SHOT 2 to SHOT 15; the film ends on the held last pose.

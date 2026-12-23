@@ -1,0 +1,1 @@
+Use the Higgsfield MCP and turn our hero image into a looping Happy Wan video of our monster. He jumps up and lands back down in place, has subtle idle movement, and looks around a little. The spotlights on each side move up and down every so often. The smoke moves slightly. It should be a perfect loop to the image we have right now.

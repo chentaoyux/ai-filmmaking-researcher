@@ -1,0 +1,6 @@
+Utilise le MCP Higgsfield et Nano Banana 3 pour me proposer des concepts de landing page
+pour [votre marque], [votre activité], en partant de leur identité ([vos couleurs, matières,
+style]). Génère chaque section séparément, en 16:9 : [liste de vos sections]. Fais 3
+variantes par section, en suivant la direction artistique tirée des références. Le texte
+des titres doit déjà être intégré dans les images. Annonce-moi le coût en crédits avant
+de lancer.

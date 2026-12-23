@@ -1,0 +1,57 @@
+STYLE
+Hand-drawn Japanese 2D horror animation for adults, traditional ink and cel paint over richly painted indoor market backgrounds. The audience looks wherever the woman looks.
+- Backgrounds: meticulous fruit stalls, green crates, scuffed ivory ceiling panels, yellow lemons, faded orange awnings. Sickly green-yellow fluorescent tubes, deep petrol shadows under brows, a strip of dirty golden daylight behind the stalls. Rich blacks but readable faces. Soft background depth in dense crowds.
+- Characters: adult proportions. Tapered brown-black pen lines, heavy outer contours, hairline strokes at tear ducts, asymmetric cheekbones, tiny wet irises. Two crisp cel tones. Hair in solid hooked locks, creased cotton buckling over moving shoulders.
+- Effects: fluorescent glints on sweat. Thick flat vermilion blood in hooked sheets breaking into beads. Angular chips and sulphur-yellow sparks.
+- Impact frames: at the shutter strike use three successive single drawings: black hands on yellow, a white blade of light on red, red teeth on black. Return immediately to the scene.
+- Camera: compressed faces through passing shoulders. Abrupt corrective pans when bodies block the view. Hold the lens still through each intrusion. No digital zooms.
+- Animation: eye movements before head turns. Ordinary shoppers keep moving. Two-drawing explosive lunges, fully redrawn strides, shoulder counter-rotation, hair and fabric lag behind the body.
+16:9. One continuous 45-second scene. Crowded, suffocating, feverish. No text, no subtitles, no logos. No 3D. No freeze frames.
+
+RUNNER
+A 23-year-old woman with chin-length choppy black hair, uneven bangs, angular nose and hazel eyes. Faded rust-red crew-neck T-shirt, black jeans, silver hoop in her left ear. Holds a pink bag of lemons at a fruit stall. After the fall both her palms are scraped raw.
+
+PURSUER
+An impossibly tall thin man with wet black hair and a long folding neck. At a distance only a dark upright silhouette. Up close, inverted: bone-pale skin, huge lidless human eyes at different heights, pinprick pupils, a grin to both ears packed with tiny irregular teeth. Filthy white shirt, thin black tie. He gallops on the ceiling.
+
+SELLER
+A thickset fruit merchant of fifty with grey curls and a sunburned face. Blue apron over cream polo, pencil behind one ear. He offers coins. He ignores the monster and watches the spilled fruit with growing anger.
+
+GUARD
+A burly man of forty with a buzz cut, square chin and heavy eyebrows. Navy short-sleeve security uniform, steel watch, radio at his shoulder. He thinks he is breaking up a fight until he finally looks up.
+
+CROWD
+Adult shoppers in muted teal and beige summer clothes, baskets hooked over their elbows. One wears a tan coat. They keep haggling and complain when bumped. They watch RUNNER instead of looking up. Each holds a small plastic grocery bag.
+
+LOCATION
+A low-roofed Asian produce market at midday. One narrow aisle leads from a fruit stall to a sunlit exit with a steel roller shutter and a red pull cord.
+
+CAMERA RULE
+RUNNER looks right down the aisle, then left to SELLER. After the fall she flees right toward daylight. PURSUER follows overhead. The exit separates dark market on left from bright pavement on right. Keep the horizon upright.
+
+SHOT LIST
+[0-1]s Tight three-quarter close-up, 65mm: RUNNER looks down at her change. A wet double click. Her eyes dart RIGHT first, then her head turns. The pink bag rustles. No monster in frame.
+[1-2.6]s Compressed POV, 75mm, fixed: one abnormally tall motionless silhouette stands against the bright entrance above moving heads. The tan coat crosses. When it clears the same gap is EMPTY. Hold half a second.
+[2.6-3.5]s Close over RUNNER's shoulder, 35mm: she turns LEFT. Camera pans with her past the lemons into her view of SELLER behind the counter. Her hair clears the frame.
+[3.5-4.5]s Frontal chest-up, 45mm, still: SELLER alone casually extends a palm of coins. Shoppers pass behind him. One full second of ordinary business. No hint of anything above.
+[4.5-5.3]s SAME uninterrupted shot, 45mm: PURSUER's huge UPSIDE-DOWN face lashes DOWN from behind SELLER's left shoulder toward the lens in TWO FRAMES. Chin above eyes, hair swinging down. Grin fills right two-thirds. SELLER stays visible on left. No zoom.
+[5.3-7]s Side medium-wide, 28mm, recoil: RUNNER screams and falls backward into shoppers, both palms skidding on tile. The bag splits. Lemons scatter between shoes.
+[7-9]s Floor-level tracking, 24mm: RUNNER scrambles right on hands and knees through a thicket of legs. A pale hand lands where her head was and crushes a lemon flat.
+[9-11]s High oblique medium, 50mm: GUARD hauls RUNNER upright by her collar. She points frantically overhead. He pins her arms instead as baskets jostle them.
+[11-13]s Low wide, 20mm, tilt up: PURSUER crawls directly above the struggling pair, limbs bent backward against ceiling panels. Its swinging necktie brushes GUARD's cheek.
+[13-15]s Tight profile, 70mm, locked: GUARD follows the tie upward with his eyes. PURSUER's jaws shoot down into his shoulder in the same frame. Blood lashes across his radio.
+[15-17]s Side wide, 28mm, tilt up: PURSUER jerks GUARD bodily into the ceiling. His legs kick once and go limp. A red sheet spatters the shoppers below.
+[17-19.5]s Frontal tracking, 50mm: RUNNER bolts through the crush. Shoppers shove her back and film her; behind them the navy body drops onto a crate.
+[19.5-22]s Running POV, 24mm: RUNNER sights the red shutter cord at the bright exit. A packed trolley rolls across her path. Her hands slam onto its steel handle.
+[22-24.5]s Lateral wide, 32mm, fast pan: RUNNER rams the trolley into PURSUER as it lands between her and the exit. Its spine bends over the basket; oranges burst across the aisle.
+[24.5-26.5]s Close over the handle, 45mm: RUNNER leans over the apparently empty basket. PURSUER's grinning face punches UP through the oranges at her nose, jaws snapping. No cut or warning.
+[26.5-29]s Top-down wide, 28mm: RUNNER tips the trolley hard onto PURSUER and vaults past the spinning wheels to the street side of the threshold. The red cord swings within reach.
+[29-31]s Tight low angle, 70mm: RUNNER catches the red cord with both scraped hands. Hold a breath. A white hand creeps out under the trolley as the wheels slow.
+[31-33]s Side wide, 32mm, fixed: RUNNER yanks down. PURSUER lunges under the falling shutter. Steel shears off its reaching fingers in a red burst. Three impact drawings. Shutter hits ground.
+[33-36.5]s Extreme wide, 28mm, motionless: RUNNER kneels alone on bright pavement outside the sealed market. Blood threads beneath the steel. A loose shopping bag drifts past. Nothing follows.
+[36.5-39]s Low close-up, 65mm: RUNNER exhales. A familiar palm of coins enters beside her face. She slowly looks up as a drop of sweat leaves her jaw.
+[39-42]s Eye-level medium, 45mm, matching the first sale: SELLER stands outside the sealed shutter offering her change. Same blue apron. He slowly turns his head upside down while his shoulders stay level. Coins slide off his palm.
+[42-45]s Reverse wide, 28mm, slow retreat: RUNNER backs into the entire CROWD already waiting on the pavement. Every head is upside down, wearing the same pale grin. Bodies upright, grocery bags swaying. Hold on her trapped among them.
+
+AUDIO
+Dense market voices, scales clattering, a restless electronic pulse. Two wet clicks from the right before her eyes move. No warning silence. Coins tap, then a violent bone crack on the first face. Panicked shoes, competing voices, radio squawk cut short by a bite. Wheels shriek under double clicks. Strip down to a spinning axle before the shutter slams. Near silence outside. The same coins again. End with dozens of tiny double clicks in stereo.

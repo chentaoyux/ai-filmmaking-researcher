@@ -1,0 +1,41 @@
+A multi-shot scene of four shots from a live action feature film, 22 seconds, 21:9, joined by hard cuts. A small-town police sergeant questions the night radio host across a desk. The host has just admitted that the woman telephoned his programme. The scene begins on the sergeant's first line and ends on the sergeant's face. Polite, slow and threatening. Not a trailer, not a music video: no music at any point.
+
+LOOK
+Live action on 35 mm film. A small town in northern Finland, December 1989, the weeks when the sun does not rise. Visible living grain, soft orange halation around lamps, deep green-black shadows that keep their texture, the picture a little dark. Real worn places, real tired skin.
+
+REFERENCES
+<<<image_1>>> and <<<image_2>>> are the same man, the radio host. <<<image_1>>> is how he looks in this film: take his face, hair, stubble and every piece of clothing from it. <<<image_2>>> is a second look at his face and build only: ignore its clothes.
+<<<image_3>>> is the police sergeant: take his face, moustache and clothes from it. He is bare-headed and his grey fur hat lies on the desk. Ignore the grey background and the three-panel layout of all the sheets.
+<<<image_4>>> is the police office: use it for materials, colours, light and layout, never as a flat backdrop.
+
+GEOMETRY
+The sergeant sits behind the desk on the left of the frame and faces right. The radio host sits on the wooden visitor's chair on the right and faces left. The desk lamp stands on the desk between them. The window with the blinds is behind the desk. This never flips.
+
+LIGHT
+Only what is in the room: the green-shaded desk lamp, the cold green-white corridor light through the frosted door, the orange street lamp through the blinds. In every shot the desk lamp is between or behind the men and the camera stands on the dark side of the face, so the near cheek is in shadow and a thin warm line runs along the far cheek and the jaw. No light from the camera side, no fill on the front of the face.
+
+COLOUR
+Dull green and black as the ground, the warm pool of the lamp second, the orange bars of the window as the one accent.
+
+CAMERA
+Locked frames and very slow push-ins on 50 mm and 85 mm lenses, shallow focus, from the dark part of the room. Each man is shot in close-up past the dark shoulder of the other. There is no wide shot of the room at any point. No handheld, no floating.
+
+MOTION
+Real 24 frames a second, 180 degree shutter, normal speed throughout. No slow motion, no speed ramps, no ghosting, no duplicate hands.
+
+PERFORMANCE
+The sergeant. The cause: he has just learned that there may be a recording of her voice, and he wants it. He hides nothing: mild, patient, leaning back in his chair, working it out aloud as if it were good news. On his last line he is almost amused, and then the amusement drains away and he simply waits. He never blinks first.
+The radio host. The cause: he has the tape, and her mitten is in his pocket. How he hides it: one short answer and a still face. Where it leaks: the answer comes a beat too late, and his hand presses flat on his jacket pocket.
+Each line is spoken in the speaker's own close-up, lips moving with the words. Low voices, spoken English.
+
+SHOTS
+Shot 1, 0-8 s. Close-up on the sergeant past the radio host's dark shoulder, slow push in. The scene opens with him already speaking. He says, mildly, thinking it through: "So you're telling me she called you during the program? That means you have the recording?"
+Shot 2, 8-10.5 s. Detail below the edge of the desk. The radio host's hand lies pressed flat over his jacket pocket. The fingers tighten once.
+Shot 3, 10.5-15.5 s. Close-up on the radio host past the sergeant's dark shoulder, slow push in. A pause that lasts too long. His eyes go down to the desk, then back up. He says, flat and quiet: "The machine was off."
+Shot 4, 15.5-22 s. Close-up on the sergeant, tighter than before. He looks at the man for a long moment, the beginning of a smile under his moustache, and says, softly: "Do you really expect me to believe that?" He does not look away. The smile fades. He waits for an answer that does not come. Hold on his face to the end.
+
+SOUND
+In order: a tube humming in the corridor, a radiator ticking, the sergeant's first line, a chair creaking once, a long silence, the radio host's one line, a longer silence, the sergeant's last line, then only the radiator. Two voices only, three lines.
+
+RULES
+Nobody looks into the lens. No text on screen, no subtitles, nothing readable on the map or the folders. No badges or lettering on the uniform. No wide shot: the scene ends on the sergeant's close-up. 1989: no mobile phones, no flat screens. The sergeant is always on the left and the radio host on the right. Faces, hair and clothes stay the same in every shot. Light rule for every shot: the camera is in the dark, the lamp is between or behind the men. No music.

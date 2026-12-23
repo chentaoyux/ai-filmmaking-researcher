@@ -1,0 +1,48 @@
+[
+  {
+    "title": "1. Sell a complete UGC ad",
+    "section": "1. Sell a complete UGC ad",
+    "review": "Bring: product photos + audience + one verified benefit + offer.\nDeliver: a vertical ad with a creator, demonstration, close-ups and a CTA.\n\nSee the output: switch between the product reel and concept commercial below. These are Muse Video 2.0 examples from Higgsfield’s guide.\n\nTry it with your product",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3J8egTBv01laD2iBflanb76hRKr/2c0383dc-8e90-4c1f-a679-344890f0a115.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "WATCH THE FORMAT. RECREATE THE IDEA.\nConcept commercial\nProduct reel\n0:00 / 0:00\n\nGuide example: a rough speaker concept becomes a finished astronaut-helmet product, then a hands-on close-up.\n\nUsing Higgsfield MCP and Muse Video 2.0, make a 15-second vertical concept-to-product commercial. Start with a rough foam speaker prototype on a desk, wires and marker lines visible. Cut to an astronaut-helmet speaker with a reflective gold visor and a glowing base. Show a sound-wave animation on the visor, then a hand lifting the finished speaker toward the camera. Keep its design consistent.\n\nConnect MCP\nCopy prompt\nRecreate in Claude",
+    "params": {},
+    "prompt": "Using Higgsfield MCP and Muse Video 2.0, turn my product photo into a 15-second vertical UGC ad. Ask for my audience, verified benefit and offer. Plan a creator hook, product close-up, demonstration and closing CTA. Natural phone footage and conversational dialogue; keep the packaging consistent. Show the script, then generate after I approve.",
+    "timeline": []
+  },
+  {
+    "title": "2. Turn a reference into an ad package",
+    "section": "2. Turn a reference into an ad package",
+    "review": "Bring: a reference video + your product photo + brief.\nDeliver: a new ad with the reference’s hook structure, pacing and shot rhythm.\n\nThen offer three formats for the same product: an unboxing, a podcast-style ad and a commercial. Approve each script before generation.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Higgsfield MCP and Muse Video 2.0 to develop three 15-second ads for my product: an unboxing, a podcast-style conversation and a commercial. Analyze my reference’s hook, timing and transitions. Create new scripts and presenters using only my brief’s claims. Show the three shot lists; generate each only after I approve it.",
+    "timeline": []
+  },
+  {
+    "title": "3. Turn it into a monthly service",
+    "section": "3. Turn it into a monthly service",
+    "review": "Bring: a connected Meta Ads account, or an Ads Manager export plus the ad videos. Include spend, purchases, video-view metrics and your target cost per purchase.\n\nReview → change one thing → test against the previous winner.\n\n- People skip the opening → try three new hooks.\n- Viewers leave halfway through → tighten the middle.\n- People watch but do not buy → inspect the offer and landing page.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Review my Meta ads from the last 14 days using my connected account or uploaded export. Which ads drive purchases, and where do viewers drop off? Rank them by cost per purchase alongside spend and purchase counts. Compare with my target CPA of [amount]. Propose three new hooks or a tighter edit for the strongest candidate. Flag missing data. Show scripts before generating with Muse Video 2.0 through Higgsfield MCP.",
+    "timeline": []
+  },
+  {
+    "title": "3. Turn it into a monthly service",
+    "section": "3. Turn it into a monthly service",
+    "review": "Bring: a connected Meta Ads account, or an Ads Manager export plus the ad videos. Include spend, purchases, video-view metrics and your target cost per purchase.\n\nReview → change one thing → test against the previous winner.\n\n- People skip the opening → try three new hooks.\n- Viewers leave halfway through → tighten the middle.\n- People watch but do not buy → inspect the offer and landing page.\n\nPrepare the test. Review it before it goes live.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Prepare a seven-day test: two approved new ads versus my previous winner. Confirm the Meta account, audience and budget with me. Create a paused test only after approval; do not activate it. If direct campaign tools are unavailable, give me Ads Manager setup steps. After I share results, compare cost per purchase, record what we learned and propose the next batch. Ask before changing any spend.",
+    "timeline": []
+  }
+]

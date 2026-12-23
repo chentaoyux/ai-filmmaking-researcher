@@ -1,0 +1,7 @@
+Render the bend through the tracked camera as a video with the same length, frame rate and resolution as my clip.
+
+Render only the background: the grey city, the river and the trees. Leave out me and the motorcycle. No grid, no helper objects.
+
+Match the depth of field of my footage, so the background is as soft or as sharp as in the real shot.
+
+Then make a preview with my original footage of me and the motorcycle on top of the blockout, so I can check the timing.

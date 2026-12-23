@@ -1,0 +1,11 @@
+I want people on the first screen. Grab 4 people in our clothes from the previous steps or create new ones. Stand them in a row and make each one turn all the way around when I move the mouse over them. You can use Happywan for this too. Next to the person I pick, list what they’re wearing with prices, and add a "wear this fit" button.
+
+Then add a wardrobe with five shelves: head, top, bottom, feet and bags. I click a piece and it goes into my outfit, and the total changes as I swap pieces.
+
+Move the 360 product view lower on the page.
+
+At the very bottom, put a jacket with a zipper that opens as I scroll, with the footer inside.
+
+Add a welcome popup: leave your email, get ten percent off. Make the checkout a popup too.
+
+And host the website using Higgsfield. Still a demo, so no payments.

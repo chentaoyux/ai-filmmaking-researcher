@@ -1,0 +1,2 @@
+Use the approved A-pose with a supported Higgsfield image-to-3D model. Start around 1.80 m and 8,000 triangles if supported. Enable rigging and export a GLB. Check the animation library for a run, kick, slide tackle, jump, celebration and keeper dive. Quote the costs before generating anything.
+In UE5, import one skeletal mesh. Put compatible animation clips on that skeleton without duplicating the mesh. Compare the player against a 1 m cube. Play the run, kick and dive in slow motion. Check foot sliding, ball contact and the keeper’s landing before making the squad.

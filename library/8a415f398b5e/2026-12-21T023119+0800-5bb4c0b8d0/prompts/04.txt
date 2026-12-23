@@ -1,0 +1,31 @@
+[Generation Goal]
+Generate a 20-second 2D Japanese anime street-racing sequence, 16:9, thirteen fast shots joined by hard cuts. Night on Tokyo's elevated expressway: two classic Japanese sports cars tear through traffic at full speed, from a spiral ramp, through concrete-walled curves and a tunnel, onto the bayside straight. Relentless pace like the climax of a street-racing anime. Hand-drawn anime, sharp line art on the cars, flat colour with crisp specular highlights, painted night city, speed lines and light streaks, on ones for every pass.
+
+CAR A: a Bayside-blue Nissan Skyline GT-R R34-style coupe with round twin tail lights, bronze wheels and a tall rear wing, driven by a young woman with short white hair and a black bomber jacket. Blue belongs only to Car A.
+CAR B: a black Toyota Supra A80-style coupe with a big hoop rear wing and gold wheels, driven by a young man with sunglasses pushed up into black hair, red jacket. Gold belongs only to Car B.
+No logos, no badges, no readable plates. Dense traffic: ordinary Japanese cars, taxis, buses and box trucks, each a different shape and colour, driving at a slow normal speed.
+
+SPEED LAW: everything happens at real-time speed or faster. No slow motion anywhere, no speed ramping, no shot holds still. Every shot starts in the middle of the action and cuts at its peak. The camera is always within one or two metres of the cars or the road surface, lamps, lane markers and walls whip past the lens, the camera shakes on every pass. The two race cars move at least three times faster than the traffic and pass it like it is parked.
+
+FIRST FRAME: camera 20 cm above the asphalt inside the spiral ramp, Car A already sideways in a drift filling the left half of the frame, sparks from the underbody, Car B's headlights a metre behind her bumper, orange lamps streaking. Lit pocket: the two pairs of headlights.
+
+LIGHTING lock: orange sodium lamps, white tunnel strips, green overhead signs with abstract pictograms only; the cars always clearly lit and readable, faces lit by the dashboard glow.
+
+[Shot 1 — 0 to 1.5 s] FPV drone diving down the spiral ramp right behind both cars, nose to tail in a drift, the concrete wall streaking past a metre from the lens, the camera banking with them.
+[Shot 2 — 1.5 to 2.5 s] HARD CUT. Extreme close-up of Car B's exhaust: a burst of flame on the upshift.
+[Shot 3 — 2.5 to 4 s] HARD CUT. Low camera on the merge lane among crawling trucks and taxis: both cars blast into the traffic three times faster than everything else, the wind of their pass rocking the camera.
+[Shot 4 — 4 to 5 s] HARD CUT. Camera at mirror height: Car A threads between a bus and a box truck with a hand's width on each side, the bus's side panel filling the left of the frame.
+[Shot 5 — 5 to 6.5 s] HARD CUT. Camera mounted on Car A's door: the concrete wall a hand's width away, her rear wing tip kisses it and a long fan of sparks sprays past the lens.
+[Shot 6 — 6.5 to 7.5 s] HARD CUT. Interior, one beat only: her hand slams the shifter up a gear, the tachometer needle snaps to the red.
+[Shot 7 — 7.5 to 9 s] HARD CUT. Tunnel, camera locked low on the centre line: both cars rip past the lens on either side at once, white tunnel strips strobing, paper litter swirling in their wake.
+[Shot 8 — 9 to 10.5 s] HARD CUT. Side tracking shot at wheel height: Car B dives into the painted chevron zone with two wheels on the rumble strip and passes Car A, a taxi flashing past between them and the lens.
+[Shot 9 — 10.5 to 11.5 s] HARD CUT. Close on Car A's front wheel over an expansion joint: the car lands, sparks burst from the underbody.
+[Shot 10 — 11.5 to 13.5 s] HARD CUT. FPV chase low behind both cars on the bayside straight: a truck swerves into their lane, the cars split around it, one left one right, and the camera flies through the gap between the truck and the wall.
+[Shot 11 — 13.5 to 15 s] HARD CUT. Side tracking at 1 m height: the two cars door to door, inches apart, city lights behind them stretched into speed lines.
+[Shot 12 — 15 to 16.5 s] HARD CUT. Camera on an overhead sign gantry looking straight down: the two cars shoot under it and cross the whole frame in half a second, leaving blue and gold light trails.
+[Shot 13 — 16.5 to 20 s] HARD CUT. Low roadside camera, a slow car pulling out ahead: Car A swerves around it at full speed, Car B follows through the same gap, both cars blast past the lens side by side and away down the straight, still accelerating when the video ends.
+
+[Maintain Consistency]
+Exactly two sports cars, same designs and colours throughout; the drivers stay inside their own cars. The only cuts are the specified HARD CUTS. Night in every frame. No on-screen text, no subtitles.
+
+Audio: fast high-BPM synth racing track from the first frame. A high straight-six howl for Car A and a deep twin-turbo roar with blow-off whistles for Car B, rapid gear shifts, tyre squeal, truck air horn, spark scrape, tunnel roar, every pass a sharp whoosh.

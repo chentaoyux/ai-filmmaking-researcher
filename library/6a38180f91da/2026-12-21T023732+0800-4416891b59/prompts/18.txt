@@ -1,0 +1,24 @@
+9:16. 4 SECONDS. ONE SINGLE CONTINUOUS SHOT, NO CUTS. Real footage from a real film camera, real life caught by a film crew, never an advertisement. NO MUSIC. Nobody speaks.
+
+THE SHOT IN ONE LINE: The green front door swings open, and there, in the snowy night, stands the father in his camouflage army uniform and patrol cap, his rucksack on his back, a few snowflakes on his shoulders.
+
+=== HARD REQUIREMENTS ===
+1. HIS FACE AND HIS UNIFORM ARE EXACTLY THOSE OF <<<image_1>>>. EXACTLY ONE man. No flags, no text, no badges, no weapons.
+2. THE DOOR OPENS INWARD, hinges on the LEFT, pushed open by the father himself from outside: he is coming home, nobody inside opens it.
+3. HE SMILES WITH CLOSED LIPS, his eyes wet but no tears running. He does NOT look into the lens: he looks past the camera into the living room, searching for his son.
+
+REFERENCES
+<<<image_1>>> = THE FATHER. The only source of his face, his hair, his uniform and his rucksack, 100% the same in every frame. Take ONLY the person, the clothes and the rucksack. TAKE NOTHING ELSE - not the grey backdrop, not the three panels, not the light.
+<<<image_2>>> = THE PLACE AND ITS LIGHT: the short hall and the dark-green front door of the living room, and the snowy street outside. It defines the world, NOT the framing: the camera position is our own.
+
+THE CAMERA: in the living room, at the eye height of the boy on the window seat, looking across the room down the short hall at the door; shoulder-held, breathing a little, never on a tripod.
+
+WHAT HAPPENS: 0.0-1.0s: the closed green door, the wreath, a dark shape behind the small glass pane, the brass handle turns. 1.0-2.0s: he pushes the door open inward; cold air and a few snowflakes blow in. 2.0-4.0s: he stands upright on the doorstep, a proud soldier, the rucksack on his back, a few snowflakes on his cap and shoulders, the lit snowy street behind him. He looks into the room, finds his son, and his face slowly breaks into a moved smile. He slips the rucksack off his shoulders and lets it drop to the ground.
+
+LIGHT - ONLY WHAT IS ALREADY IN THE PLACE: warm gold from the room on his face and front, cold blue night and golden Christmas lights of the street behind him. His face is NOT brighter than the door frame next to him.
+
+REALISM: real heavy cotton, real snow melting, real wood, breath in the cold, natural film grain.
+
+SOUND, REAL SOUND ONLY: the click of the lock, the door creaking open, cold wind, snow tapping off his boots. NO MUSIC.
+
+NEGATIVE: no scruffy or homeless look, no stubble, no navy or dress uniform, no missing cap; no flags, no text, no badges, no medals, no weapons, no helmet, no open mouth, no tears running, no looking into the lens, no second person outside, no studio light, no slow motion, no cut, no logos.

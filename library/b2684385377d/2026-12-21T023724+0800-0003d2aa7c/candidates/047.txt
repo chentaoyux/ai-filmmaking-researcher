@@ -1,0 +1,3 @@
+Here are our release notes: [PASTE OR ATTACH]. Pick the three changes from the last month that users would actually care about, and write one short line for each about the outcome, not the feature.
+
+Then make a 15 second reel of me (headshot, room photo and voice attached): three hard cuts, one per change, each with a big on-screen label naming the outcome, and '[VERSION NUMBER]' in the corner. Captions as I speak.

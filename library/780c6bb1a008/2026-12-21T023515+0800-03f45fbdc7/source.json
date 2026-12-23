@@ -1,0 +1,147 @@
+{
+  "url": "https://higgsfield.ai/@quentiniai/blogs/freellmapi-claude-code",
+  "title": "FreeLLMAPI : Claude Code branché sur des centaines de modèles gratuits",
+  "blocks": [
+    {
+      "k": "P",
+      "t": "Un développeur a publié sur GitHub FreeLLMAPI : un outil qui branche Claude Code sur des centaines de modèles d'IA gratuits, derrière une seule adresse. En additionnant toutes les offres gratuites, le projet estime le total à environ 10 milliards de tokens par mois. Et quand un modèle atteint sa limite, il bascule tout seul sur le suivant, sans couper ta session.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3NWvRB16fKt7oQQtETOL2zR45Fd%2F1ff70f43-5f26-4582-b9d0-bb8bff0edb44.jpg&w=1280&q=85",
+          "alt": "freellm-body.jpg"
+        }
+      ]
+    },
+    {
+      "k": "P",
+      "t": "\n",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Ce que ça fait vraiment",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Il regroupe 87 fournisseurs gratuits (Google AI Studio, Groq, OpenRouter, Mistral…) et plus de 700 familles de modèles : Gemini, Mistral, Qwen, DeepSeek, GLM et d'autres.\n- Quand un modèle est à sa limite, il passe au meilleur modèle encore disponible.\n- Avant de changer, il laisse une note de passation au nouveau modèle pour qu'il reprenne là où tu en étais.\n- Ce n'est pas le modèle Claude qui devient gratuit : c'est l'outil Claude Code qui tourne avec d'autres modèles gratuits.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Ce qu'il te faut",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Docker installé sur ton ordinateur\n- Claude Code\n- Un compte gratuit chez les fournisseurs que tu veux utiliser, pour récupérer leurs clés",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Étape 1 : installe FreeLLMAPI",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Le dépôt : github.com/tashfeenahmed/freellmapi",
+      "links": [
+        "https://github.com/tashfeenahmed/freellmapi"
+      ],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Dans un terminal :",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "CODE",
+      "t": "curl -fsSL https://freellmapi.co/install.sh | bash",
+      "links": [
+        "https://freellmapi.co/install.sh"
+      ],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Étape 2 : ajoute tes clés gratuites",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Ouvre http://localhost:3001 et colle tes clés (Google AI Studio, Groq, OpenRouter, Mistral…) dans l'onglet Keys. Plus tu ajoutes de fournisseurs, plus tu as de tokens gratuits. L'outil te donne ensuite une clé unique qui les regroupe toutes.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Étape 3 : branche Claude Code dessus",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "CODE",
+      "t": "npx freellmapi setup-claude --url http://localhost:3001 --api-key TA_CLÉ_UNIFIÉE",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Relance Claude Code : il passe maintenant par tes modèles gratuits.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "À savoir avant de l'utiliser",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- C'est fait pour tester et pour un usage perso, pas pour un vrai produit.\n- Tes messages partent directement chez les fournisseurs que tu actives. Sur certaines offres gratuites, comme celle de Gemini, ils peuvent servir à améliorer leurs modèles : n'y mets jamais de données sensibles.\n- La qualité baisse en fin de journée quand les meilleurs modèles ont atteint leur quota.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Bonus : les visuels, eux, ne passent pas par là",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Les modèles gratuits écrivent du code et du texte, pas tes images ni tes vidéos. Pour ça, branche Higgsfield dans Claude Code : Claude génère les visuels de ton projet dans la même session. Ou crée-les directement sur Higgsfield.",
+      "links": [
+        "https://higgsfield.ai/mcp?tab=claude-code&fpr=quentin-iai",
+        "https://higgsfield.ai/?fpr=quentin-iai"
+      ],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Plus d'outils comme celui-ci sur Instagram : @quentin.iai",
+      "links": [
+        "https://www.instagram.com/quentin.iai/"
+      ],
+      "media": []
+    }
+  ]
+}

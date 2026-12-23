@@ -1,0 +1,86 @@
+AUDIO RULE: Sound effects and ambience only. No background music, no subtitles, no speech.
+
+RULE #1 - BRUSH, BLACK INK AND GREY WASH ON WHITE PAPER IS LAW: The whole film is hand-painted 2D animation in black ink and grey ink wash on white, slightly crumpled paper, painted with a soft round brush. Every frame contains only black, white and soft greys. People and objects have bold, wet, slightly uneven black brush outlines. Inside the outlines the shapes are flat: faces and hands are bare white paper, clothes are washes of grey ink with darker brush streaks, hair is solid black, and every OGRE is dense black ink with streaky dry-brush strokes. Everything is painted in broad strokes and big simple shapes. Every cut throws a burst of black ink spatter across the white paper, and the spatter STAYS on the paper from shot to shot, so the picture grows blacker with every cut until SHOT 11.
+
+RULE #2 - ONE BRIDGE, ONE LAW: Everything happens on one narrow plank bridge over a gorge. THE SWORDSMAN comes from the LEFT, THE OGRE from the RIGHT. THE OGRE only wants to pass: in SHOT 1 it makes way for him, and he cuts it anyway. The law of the film: every OGRE that is cut in two becomes two whole OGRES, each half the size, and never dies. The numbers only grow: 1 in SHOT 1, 2 in SHOT 2, 4 in SHOT 3, 16 by the end of SHOT 4, dozens in SHOT 6, hundreds in SHOT 8. The swarm only answers the sword: it surges when the blade is raised and stops when it is lowered (SHOT 9). When the sword is dropped in SHOT 10, they all flow back into one. Every shot starts exactly where the previous shot ended. Cause first, then effect. THE BUNDLE lies on the planks from SHOT 1 to SHOT 12. No text, letters, signs or emblems.
+
+FORMAT MODE: Multi-shot sequence, 13 shots, hard cuts, total 30 seconds, 16:9, hand-painted 2D animation in black, white and grey. Each painting is held for 2 or 3 frames, so the brush strokes shimmer slightly. Close-ups with big clear faces alternate with very wide shots.
+
+SCENE CONTEXT: Old Japan, a mountain pass. THE BRIDGE: a long, narrow bridge of planks and thick ropes, wide enough for one, hanging over a gorge; the gorge and the sky are the bare white paper with a little pale grey mist; black twisted pines on the two cliffs; far away one cone-shaped mountain in pale grey wash. THE SWORDSMAN: a lean, weathered man of fifty in a wide straw hat, a patched kimono in grey wash, a dark sash and straw sandals; his face is a long hollow-cheeked shape of bare white paper with one-stroke brows, narrow eyes, an old scar across the nose and a thin hard mouth; black hair tied in a knot. He carries one long sword. THE OGRE: a huge naked ogre shaped like a fat man, three times his height, with short bowed legs and a round belly; skin of dense black ink with broad streaky dry-brush strokes; two short blunt horns; a face like a mask in grey wash - a fleshy nose, a heavy brow, two round white eyes with small black pupils that never blink, and a mouth far too wide, full of big square white teeth; a rag of grey cloth round its hips. Every smaller OGRE is an exact copy of it. THE BUNDLE: a small cloth bundle tied to a stick, which THE OGRE carries over its shoulder like a traveller.
+
+LIGHTING: Flat light without cast shadows. White is the paper, black is the ink, grey is ink thinned with water.
+
+AUDIO: Sound effects only: wind in the gorge, ropes creaking, planks knocking, a sword leaving its scabbard, one long wet rip, heavy splashes, two wet pops, a double roar, quick sandals on wood, the blade whistling again and again, more and more small voices grunting and squeaking, teeth snapping, cloth tearing, his hard breathing, a swarm rustling like a million beetles, the whole swarm roaring up and falling silent, twice, a sword whistling down into the gorge with no sound of it landing, a long soft sucking of water running together, huge slow footsteps on planks, wind.
+
+SHOT 1 (0.0-2.5) - THE CUT
+Camera: Locked side view of the middle of the bridge, medium wide.
+Composition: THE SWORDSMAN at left, hand on the hilt; THE OGRE at right, towering, THE BUNDLE on its stick over its shoulder; white paper all around.
+Action: They meet. THE OGRE stops, bows its head and presses its huge body back against the rope to let him pass. He does not pass. One held beat. He draws and cuts upward in one stroke: THE OGRE splits from the crown of its head to its hips, and a huge burst of black ink flies across the paper. The bundle drops onto the planks.
+
+SHOT 2 (2.5-4.5) - TWO
+Camera: The same view, locked.
+Composition: The two halves standing at right; he at left with the blade still raised.
+Action: The halves sway. Each one swells with a wet pop and fills out into a whole OGRE, half the size of the first, still taller than he is. Two identical faces turn to him. Both roar.
+
+SHOT 3 (4.5-6.5) - FOUR
+Camera: Side view, locked.
+Composition: He at left; the two OGRES rushing at him along the planks.
+Action: He cuts them both through the waist in one level sweep. Four pieces fall - and four OGRES of his own height stand up. A second burst of black lands on the paper beside the first.
+
+SHOT 4 (6.5-9.5) - SIXTEEN
+Camera: Side view, tracking back with him as he gives ground to the left.
+Composition: He in the centre, turning; OGRES in front of him and climbing the ropes around him.
+Action: He whirls: a cut downward, a cut backward, a cut across - every stroke splits an OGRE and every piece stands up again, smaller: eight chest-high, then sixteen waist-high. One of them tears the straw hat off his head. The bridge sags and swings. Black spatter covers a third of the paper.
+
+SHOT 5 (9.5-11.5)
+Camera: Close on his face, locked.
+Composition: His long white face, black spatter across one cheek; behind his shoulder small black hands closing on his sleeve and his hair.
+Action: His hard grin goes out. His eyes move left and right, counting.
+
+SHOT 6 (11.5-14.5) - THE SWARM
+Camera: Wide side view, locked.
+Composition: The bridge black with dozens of knee-high OGRES; he in the middle of them.
+Action: They climb him: they bite his calves, hang on his sash, drag his sword arm down by the sleeve. He hacks blindly to left and right, and every blow only makes more of them, smaller and faster.
+
+SHOT 7 (14.5-16.5)
+Camera: Close, low, locked.
+Composition: He on his knees among them, the blade held high; hand-sized OGRES all over his back and shoulders.
+Action: One sinks its square teeth into his ear; black runs down his white neck. Three bite down on the blade and hold it. Others tear the sleeve off his arm. He cannot lift the sword.
+
+SHOT 8 (16.5-19.0) - HUNDREDS
+Camera: Extreme wide, locked.
+Composition: The whole gorge: the long bridge, both cliffs and the pines crawling with hundreds of thumb-sized OGRES like ants; the paper is almost black with spatter; in the middle of the bridge his small white face and one white arm, buried to the chest.
+Action: The swarm pours over the ropes and along the planks. The bridge hangs low under the weight.
+
+SHOT 9 (19.0-21.5) - THE SWORD
+Camera: Medium close, low, locked.
+Composition: He on his knees in the middle of the swarm, buried to the chest, his sword arm free above the black bodies; hundreds of small round white eyes turned to the blade.
+Action: He raises the sword: the whole swarm surges up at him, teeth bared, one black wave. He lowers it: they stop dead, every one of them, and wait. He raises it again: they surge again. He lowers it: they stop. He looks at the blade.
+
+SHOT 10 (21.5-23.5)
+Camera: Close on his hand, then looking straight down from the bridge.
+Composition: His hand on the hilt among black bodies; below it the white gorge.
+Action: His fingers open. The sword slides out, turns over and falls, smaller and smaller, into the white mist. No sound of it landing.
+
+SHOT 11 (23.5-26.0) - ONE
+Camera: Extreme wide, the same view as SHOT 8, locked.
+Composition: The gorge and the bridge covered with OGRES; the paper almost black.
+Action: Every OGRE stops and lets go. Then they run together like drops of ink: two into one, twice the size, and again, and again, flowing along the planks toward the right, and all the black spatter runs off the paper after them - until one OGRE, whole and huge, stands at the right of the bridge on bare white paper. Only he stays spattered with black.
+
+SHOT 12 (26.0-28.0)
+Camera: Side view of the middle of the bridge, exactly the framing of SHOT 1, locked.
+Composition: THE OGRE at right; he on his knees at left, hatless, one sleeve gone, one ear torn, spattered with black, empty-handed; THE BUNDLE on the planks between them.
+Action: THE OGRE picks up its bundle and shoulders it. Then, exactly as in SHOT 1, it bows its head and presses itself back against the rope to let him pass. He gets to his feet.
+
+SHOT 13 (28.0-30.0)
+Camera: CALM wide side view, locked.
+Composition: The long bridge on white paper; black pines at both ends; the far mountain.
+Action: This time he walks past THE OGRE and on to the right, without looking back. THE OGRE walks on to the left with its bundle, the planks bouncing under it. Two figures going opposite ways. Hold.
+
+PHYSICS: Weight and consequence. The big OGRE is slow and heavy and the bridge sags under it; the smaller they get, the faster they move. A cut is a wind-up, one stroke, a burst of ink, and the pieces standing up again. The bridge swings with every blow. He tires: by SHOT 6 he is slow and breathing hard.
+
+STYLE: A hand-painted ink-wash picture book that moves. Bold black brush outlines with a wet, slightly uneven edge, thick on the figures and thin on the far cliffs. Flat white faces with a few simple painted features, large, clear and expressive like painted masks. Clothes are washes of grey ink with visible streaks of a drier brush and darker blotches where the ink pooled. The OGRES are deep black with grey streaks of the brush, their teeth white blocks with a black outline. The paper is white with soft creases. Fast movement leaves a few broad dry-brush streaks; every cut throws black ink spatter that stays on the paper.
+
+QUALITY: A sharp reproduction of real ink and wash on paper: deep matte black, clean white, soft even greys, visible brush strokes, readable silhouettes in every pose. THE SWORDSMAN keeps the same face and proportions; every OGRE, at every size, has the same horns, eyes and teeth.
+
+POSITIVE CONSTRAINTS: Brush, black ink, grey wash and white paper in every frame, all in one hand. One bridge. One swordsman, from the left. Every cut makes two whole ogres out of one, and no ogre ever dies. The paper grows blacker from SHOT 1 to SHOT 10 and is clean white again at the end of SHOT 11; the black stays only on him. The sword is in his hand from SHOT 1 to SHOT 10 and is gone afterwards. THE OGRE makes way in SHOT 1 and again in SHOT 12. Nobody is lifted or carried. The film ends with one ogre and one man walking away in opposite directions along the bridge.

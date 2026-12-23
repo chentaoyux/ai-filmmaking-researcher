@@ -1,0 +1,92 @@
+[
+  {
+    "title": "1. Send one photo and try the crash",
+    "section": "1. Send one photo and try the crash",
+    "review": "Pick a photo of yourself with a little room behind you. If you’re sitting in front of a window, swap “bookshelf” for “window” in the prompt.\n\nClick Recreate in Claude, attach the photo and send. I’ve adapted these prompts for your own footage. For the rest, use Copy prompt and paste into the same chat so Claude can find your files.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Higgsfield to make me a 10-second video of a friendly robot crashing through the bookshelf behind me. Start on my attached photo. I turn around as the books tumble to the floor. Use Happy Wan, 16:9, 480p. Show me the price in credits and wait for my approval before you generate.",
+    "timeline": []
+  },
+  {
+    "title": "2. Give Claude a better look at you",
+    "section": "2. Give Claude a better look at you",
+    "review": "I used 12 photos. Pick a few straight on, a few from each side, a couple at a three-quarter angle and at least one full-length shot. Tell Claude which photo shows the outfit you want to wear. Mine was a gray quarter-zip over a blue shirt.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use my photos to create two alternative character sheets with Nano Banana 3 in Higgsfield. Make each sheet a single wide image with three panels on a light gray background. Show a front close-up, a full-body front view and a full-body back view. Match my features, proportions, hair and chosen outfit across all three views. Use even lighting, a neutral expression, relaxed arms and no labels. Quote the total cost and wait for approval first.",
+    "timeline": []
+  },
+  {
+    "title": "3. Check your voice in five seconds",
+    "section": "3. Check your voice in five seconds",
+    "review": "This test cost me 5 credits. Watch it once with your eyes closed. Does it sound like you? Then mute it and look at the mouth and hands.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use my chosen character sheet, speaking stills and voice recording for a 5-second Happy Wan screen test in Higgsfield, 16:9, 480p with sound. Frame me from the chest up, looking into the camera. I say, “In this video, I’ll show you how to make AI videos with Claude.” Match my pace and voice. Keep my lips relaxed, opening slightly on each word. Leave room for a natural hand gesture. Quote the cost and wait for approval.",
+    "timeline": []
+  },
+  {
+    "title": "4. Cast the robot and build three empty rooms",
+    "section": "4. Cast the robot and build three empty rooms",
+    "review": "Attach a still of the room in your first photo. I wanted the chair to stay in the same place when I stood up to chase the robot, so I asked Claude for a picture of the studio with the chair empty.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Plan four separate reference images in Higgsfield. Quote the price and wait for my approval before creating them. Save the results as A through D so we can refer to them by letter.\n\nA. One character sheet showing the same human-height robot from the front, side, back and three-quarter view on gray. Give it a scuffed cream shell, clay-orange accents, a rounded head, a dark visor and two round glowing orange eyes.\nB. My studio from the attached photo. Remove me and keep the empty chair, shelves and lighting in place.\nC. An empty, dimly lit wooden staircase seen from the top looking down.\nD. An empty server room with black racks, blinking lights and bundles of cable.\n\nMake the three locations cinematic, photorealistic and 16:9. Keep the robot out of the rooms for now.",
+    "timeline": []
+  },
+  {
+    "title": "5. Give the robot a voice",
+    "section": "5. Give the robot a voice",
+    "review": "Ask Claude to list the Higgsfield voices and play a few samples. I picked Ian. A calm voice preview didn’t tell me how Ian would sound running down a flight of stairs, so I had him audition for the part.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Seed Audio 1.0 in Higgsfield to make a 5–10 second sample of Ian saying “Help! Help! I just broke out of the lab! I have to get out!” Keep Ian’s natural voice and change only the delivery. He’s calling out loudly and frantically for help. Quote the cost before generating and wait for my approval. Let me hear the sample before making any video.",
+    "timeline": []
+  },
+  {
+    "title": "5. Give the robot a voice",
+    "section": "5. Give the robot a voice",
+    "review": "Ask Claude to list the Higgsfield voices and play a few samples. I picked Ian. A calm voice preview didn’t tell me how Ian would sound running down a flight of stairs, so I had him audition for the part.\n\nOnce you like the voice, try it on a different line. This is where those letters come in handy. A gives Claude the robot and C gives it the stairs.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Quote a 5-second Happy Wan test with sound, 16:9 at 480p, and wait for my approval. The robot from A runs down the stairs in C, glancing back over its shoulder. It shouts, “I’m late! I’m so late! They’re starting without me!” Use the approved Ian sample as its only voice reference. Keep its orange eyes visible as it looks back.",
+    "timeline": []
+  },
+  {
+    "title": "6. Plan eight shots in 45 seconds",
+    "section": "6. Plan eight shots in 45 seconds",
+    "review": "The joke depends on seeing what’s inside the robot’s finger. If the camera stays at the other end of the room, all you see is a robot pointing at a wall. I gave that moment its own close-up.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Write an eight-shot storyboard for a realistic 45-second film in 16:9. Give each shot a start and end time, framing, camera movement, action, sound and dialogue with the speaker named. Fit the full 45 seconds. Don’t generate anything yet.\n\nI’m in my studio chair. “In this video, I’ll show you how to…” The shelves burst apart. The robot stumbles through. “Help! Help! I just broke out of the lab! I have to get out!”\n\nThe robot bolts downstairs. Someone grabs the studio camera and follows it handheld into the server room. Cut in tight as a fingertip cap flips open, revealing an RJ45 plug. It clicks into a rack and a light blinks. The robot says, “Just need access to the whole web… almost…”\n\nI skid into the doorway. “Wait, wait, wait! Before you take over the world… you gotta teach them how to use you to make videos.” The robot freezes. “…Deal.”\n\nHold on both of us facing the camera, my arm on its shoulder. I say, “I didn’t film any of this. I asked Claude to make every shot.”",
+    "timeline": []
+  },
+  {
+    "title": "7. Make two takes and pick a winner",
+    "section": "7. Make two takes and pick a winner",
+    "review": "Both of my first attempts failed. My 38-second voice clip and two samples of Ian added up to about 58 seconds of reference audio. That was too long. Claude caught it, trimmed my clip to about 20 seconds at a natural pause and kept both Ian samples, and the next two takes worked. Have Claude check the combined length before you generate.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Check the total duration of the voice references against Happy Wan’s current limits. If the audio is too long, suggest cuts at natural pauses and wait for my approval. Keep a clean sample of each voice.\n\nUse my approved character sheet, references A–D and the approved storyboard. Match my voice to me and Ian’s to the robot. Make two alternate takes in Higgsfield, each a single 45-second Happy Wan generation at 480p, 16:9 with sound. Keep the dialogue and timing the same in both. Show me the cost for one take and for both, then wait for me to confirm how many to make.",
+    "timeline": []
+  },
+  {
+    "title": "8. Upscale the take you’d actually share",
+    "section": "8. Upscale the take you’d actually share",
+    "review": "Tell Claude which take won. If a gesture looks odd, fix that first and listen for changes in the background sound after the edit. Save the 1080p upscale for the version you’ll keep.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Upscale only the take I just picked to 1080p in Higgsfield. Keep the original framing, timing, dialogue, sound effects and audio track. Show me the credit cost and wait for my approval. When it’s ready, give me the finished video to download here in Claude.",
+    "timeline": []
+  }
+]

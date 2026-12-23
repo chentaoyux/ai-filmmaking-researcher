@@ -1,0 +1,6 @@
+/scene-pass-refine Write a scene.
+
+Story goal: [what your hero is fighting for across the whole story]
+Genre: [e.g. horror western, thriller]
+What happens: [the scene in one or two lines]
+Characters: [who's in it, and what each one wants]

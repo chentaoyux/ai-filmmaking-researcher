@@ -1,0 +1,11 @@
+Use Higgsfield MCP to build an editable 18-second blocking in Blender at 24 fps, 16:9. Use simple geometry and a keyed camera.
+
+Stage three six-second scenes. Give each person a single upright block with a black face marker. Keep the hero pink in every scene. Leave out limbs and handheld props. Use a red car with a working door and a parked plane.
+
+0–6s. Follow the hero walking past the bank columns and curved counter. Orbit 180 degrees across his front, from one profile to the other.
+6–12s. Match his size and direction on the street. Orbit around his back as he approaches the car. Move the driver onto the sidewalk, pause for the bag toss, put the hero inside and drive away.
+12–18s. In the hangar, start behind the woman. Track the hero walking from the car, reach a side-on two-shot, then finish over his shoulder. Leave time for the bag drop.
+
+Travel to camera right at one steady angular speed throughout. Let a dark pier and a sliding door fill the frame at 6 and 12 seconds to hide the scene changes.
+
+Save heist-orbit.blend and render a clean MP4 from the active camera with no overlays. Review the transitions frame by frame and return both files.

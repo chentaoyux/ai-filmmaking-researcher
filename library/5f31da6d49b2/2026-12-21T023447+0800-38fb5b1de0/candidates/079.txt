@@ -1,0 +1,10 @@
+Run the 480p draft. When it's done, pull one frame from the middle of every shot onto a sheet,
+next to the same frame from the grey box.
+
+For each shot tell me:
+- Does the camera match the grey box?
+- Is everything the right size?
+- Is anything wrong: extra limbs, a wrong colour, the reference photo copied in place of the action, black bars?
+
+Then give me one fix for each broken shot: a change to the prompt, a better reference image,
+or a change to the grey box. Don't rerun anything until I pick.

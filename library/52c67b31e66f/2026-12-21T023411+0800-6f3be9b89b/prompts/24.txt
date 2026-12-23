@@ -1,0 +1,23 @@
+① MATERIALS
+The whole film is a photorealistic live-action creature film shot on a real practical underwater set: every character is a real physical creature built from real sea materials and dressed in real clothes, photographed with real cinema lenses, natural film grain, realistic night light. Every character, prop and location looks exactly like its reference in every shot.
+CAST: @boss — the crime boss. @hunter, @dutchman, @manray, @eyepatch and @stitches — hired killers across the town. @leo — the retired killer.
+PROPS: @shell_phone — the killers' phones showing the bounty on @leo; each killer holds his own one. @burger_car — @leo's car. @snail_toy — it hangs from the rear-view mirror of @burger_car.
+LOCATIONS: @office — the boss's office. @doorway — @hunter's rainy doorway. @shipwreck — @dutchman's sunken ship. @warehouse — @manray's weapons warehouse. @dock — the rainy dock of @eyepatch and @stitches.
+WEATHER: a heavy night downpour in every outdoor shot.
+
+② CONCEPT LINE
+The boss puts a million on @leo's head; across the town every killer looks up from his phone; @leo drives away in the rain with his snail's toy on the mirror.
+
+③ TIMELINE (12 s, HARD CUT between every shot)
+0.0–2.2 — SHOT 1. 50mm medium three-quarter of @boss at his desk in @office, handheld slow push-in, the green desk lamp in the foreground. He speaks into the receiver, then slams it down onto the phone with his claw. @boss: "One million dollars. For his head."
+2.2–3.6 — SHOT 2. 100mm macro close-up of @shell_phone in @hunter's black-gloved hand, handheld; the screen lights up with the bounty on @leo and the phone buzzes in his palm. Sound: a sharp phone buzz.
+3.6–5.0 — SHOT 3. 85mm close-up of @hunter in @doorway, rain pouring off the arch behind him, handheld, the operator leans in; he slowly lifts his eyes from the phone, the screen glow reflected in his sunglasses.
+5.0–6.2 — SHOT 4. 50mm medium of @dutchman on the deck of @shipwreck in the green fog, handheld sway; a buzzing @shell_phone in his hand, he lifts his glowing eyes.
+6.2–7.4 — SHOT 5. 50mm medium low angle of @manray in @warehouse, handheld; his @shell_phone buzzes on a crate and rattles against the wood, he turns his head and his eyes narrow.
+7.4–8.8 — SHOT 6. 35mm medium on @dock in the downpour, handheld, the operator steps sideways; @eyepatch and @stitches both look down at their buzzing phones, then up at each other.
+8.8–12.0 — SHOT 7. 35mm from the passenger seat inside @burger_car, handheld sway, rain streaming down the glass canopy and city lights sliding past. @leo drives in silence; @snail_toy swings gently on the rear-view mirror in the foreground. Sound: rain on the roof, the engine humming, wipers beating.
+
+④ GLOBAL LOCK
+CAMERA: every shot is filmed from the operator's shoulder with a visible constant sway and slight shake; the image moves in every frame — steps, sways, breathing, small reframings — like a raw handheld documentary on a real set. Subjects sit in the left or right third at diagonal angles.
+VOICES: @boss — male, 60s, native American English, deep gravelly voice, slow, heavy and cold. Everyone else stays silent.
+Dialogue language: American English. Speech starts at 0.5 s of its shot. The soundtrack is only rain, phone buzzes, the engine, wipers and dialogue. The only lettering is "$1,000,000" on the phone screens.

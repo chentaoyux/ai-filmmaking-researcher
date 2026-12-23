@@ -1,0 +1,1 @@
+Keep the approved design. Compare the bad section with the reference. Check each mesh’s scale, the texture aspect ratio and how the paint maps onto the surface. Fix one section and show a before and after from the same camera. Reuse that fix only on pieces with the same issue.

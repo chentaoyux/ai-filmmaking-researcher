@@ -1,0 +1,16 @@
+Use Higgsfield MCP to make a 30-second previz in Blender, 21:9, 24 fps. Shoot it as one continuous handheld documentary take with medium shots and close-ups, a slow shake and a tilted horizon.
+
+The host travels through the locations of our films by stepping through portals and talks to the camera along the way. The operator walks backward in front of him, pans to the local characters and back, and goes through the portals with him.
+
+Build everything from simple blocks. Use rigid dummies that slide over the floor and turn as one piece. Keep their arms and legs still. The portals are ragged holes in the air with a white edge and a violet band. Show the next location through each opening.
+
+1. Arena Zero. Red sand, stone walls and stands. Start on Grakh, a huge horned warrior with an axe. A portal opens beside him with an office inside it. The host walks out toward the camera. Grakh follows, then runs. Pan to Grakh once and back to the host.
+2. Back through a second portal into the great hall of MORK, with pillars, torches and a wrecked feast. The host walks out after the camera. Grakh swings his axe, the axe sticks in the portal, the portal snaps shut and the blade drops to the floor.
+3. The host stops and speaks to camera. Pan left to Bjorn, a heavyset bearded man in a mustard tunic by a torch. Step closer to him, then return to the host as he walks on.
+4. The host stops on solid floor and jumps. Only then does a narrow portal open under him. He drops through it. The camera dives in after him and lands.
+5. The white sci-fi corridor of Oneiric sits three metres below the hall. A small pink guard stands next to the host. Show the guard in close-up, then the host. Follow the guard as he runs to a wall panel and hits a red button, then come back to the host.
+6. The last portal opens behind the host, with the office inside it again. He takes two steps backward into the office, and the portal closes.
+
+Build the office as a real room. Face us with a pale wall bearing a dark squiggle. Place a wooden desk with a monitor along the wall and a window on the right. Keep the floor level with ours.
+
+Save it as a new .blend file and render an MP4.

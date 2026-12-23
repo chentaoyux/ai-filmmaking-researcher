@@ -1,0 +1,9 @@
+References: @char_doll_host is DOLL, the host. @char_sega_90s is SEGA. @char_hustler_90s is HUSTLER. @loc_field_sega is the studio.
+
+The super prize of a real 1989 prime-time TV game show "FIELD OF PROMPTS" in the studio from @loc_field_sega, 4:3, 15 s. Shot exactly like a real late-80s TV broadcast: the camera is a heavy 1980s studio tube video camera, recorded to analog videotape, soft video image, bright highlights blooming and smearing with comet trails, slight colour bleed, warm skin, saturated pinks and teals. The sound is real 1980s TV audio: mono, recorded through the studio mics onto tape, with light tape hiss and a slightly boxy room tone, the live studio audience. No music. No subtitles.
+DOLL has a high squeaky, slightly creepy voice. SEGA is calm, low voice. HUSTLER is loud and cocky.
+
+@char_doll_host DOLL: "Super prize! Where can you try it?"
+@char_sega_90s SEGA spins the drum: "Higgsfield."
+The board opens HIGGSFIELD, confetti, the audience cheers, @char_hustler_90s HUSTLER bangs the drum in rage.
+@char_sega_90s SEGA to the camera: "Comment 44 and I'll send you the link to try MUSE Video 2 on Higgsfield for free."

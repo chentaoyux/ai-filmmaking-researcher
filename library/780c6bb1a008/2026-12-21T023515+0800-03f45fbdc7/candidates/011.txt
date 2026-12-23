@@ -1,0 +1,1 @@
+curl -fsSL https://freellmapi.co/install.sh | bash

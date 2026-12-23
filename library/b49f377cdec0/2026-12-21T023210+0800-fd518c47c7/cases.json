@@ -1,0 +1,162 @@
+[
+  {
+    "title": "Set the ground rules",
+    "section": "1. Walk out of the tunnel",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use the football-game-art skill if it’s enabled. Start with the setup check only. Check which parts of my UE5 project and which Higgsfield tools you can access. If you can’t edit Unreal, give me the steps to do it and ask for a screenshot.\nUse Higgsfield for art, sound and video. Invent the players, clubs, crests and sponsors. Save each approved reference, setting and cost. Before every paid generation, quote the credit cost and wait for my approval. Work one step at a time.",
+    "timeline": []
+  },
+  {
+    "title": "Block out the ground",
+    "section": "1. Walk out of the tunnel",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "In a new test level, build a plain gray football stadium from simple shapes. Use a 105 × 68 m pitch as a starting point. Include a player tunnel, touchlines, stepped stands and space for dugouts. Add a human-sized placeholder. Show me the walk out of the tunnel and a high sideline view. Stop before adding art.",
+    "timeline": []
+  },
+  {
+    "title": "Turn the screenshot into a reference",
+    "section": "2. Get one section of the stands right",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Take a clean screenshot from pitch level facing the main stand or ask me to attach it. Use it in Higgsfield to propose one finished stadium image. Keep the pitch, stand heights, camera and tunnel opening in place. Add blue and yellow seating, glass dugouts, hospitality boxes and floodlights. Keep the seats visible. Show me the result before making any pieces.",
+    "timeline": []
+  },
+  {
+    "title": "Build a reusable stadium kit",
+    "section": "2. Get one section of the stands right",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use the approved image to plan separate pieces for one row of seats, stairs, a rail, one glass dugout, a box, a floodlight and a strip of fictional ads. Show dimensions and any generation costs first. Assemble one test section in Unreal. Inspect it from the tunnel and the broadcast camera. Once I approve it, repeat the section around the pitch using instances where practical.",
+    "timeline": []
+  },
+  {
+    "title": "Repair one bad section",
+    "section": "2. Get one section of the stands right",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Keep the approved design. Compare the bad section with the reference. Check each mesh’s scale, the texture aspect ratio and how the paint maps onto the surface. Fix one section and show a before and after from the same camera. Reuse that fix only on pieces with the same issue.",
+    "timeline": []
+  },
+  {
+    "title": "Test a shot",
+    "section": "3. Score a goal before you build a squad",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Give one controllable mannequin a ball and add two goals. Implement dribbling, aim, shooting, a goal-line check and a reset. Use a high sideline camera that follows play smoothly. Test one shot inside the post and one just wide. Only the first should count, and it should count once.",
+    "timeline": []
+  },
+  {
+    "title": "Make the goal feel real",
+    "section": "3. Score a goal before you build a squad",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Add close-up blades of grass that fade to a cheaper surface at broadcast distance. Make the net flex where the ball hits, settle and reset. Add a pitch-side camera, a VAR monitor, water bottles and a photographer’s long lens outside the field of play. Show a low replay and check that the props don’t affect ball collisions.",
+    "timeline": []
+  },
+  {
+    "title": "Play 11v11 on a controller",
+    "section": "3. Score a goal before you build a squad",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Build two teams of ten outfield mannequins and one goalkeeper each. Add formations, marking, a keeper who tracks the ball, a match clock, live score and kickoffs. Map movement, aim, short pass, lob, through ball, shot, player switch and slide tackle to a gamepad. Show me the buttons. Keep keyboard controls available. Let me play a minute before changing the models.",
+    "timeline": []
+  },
+  {
+    "title": "Design both clubs and one player",
+    "section": "4. Make one player who can actually kick",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Design two fictional clubs with original crests, front and back kit views and distinct goalkeeper colors. Use blue shirts with yellow shorts for the home team and white shirts with black shorts for the visitors.\nFor the base model, make one fictional adult footballer in a strict A-pose. Front view, full body, fingers clear of the hips, boots visible, flat light, plain light gray background, no ball. Use different solid colors for the shirt, trim, shorts and socks so I can recolor them later.",
+    "timeline": []
+  },
+  {
+    "title": "Rig one model and check the animations",
+    "section": "4. Make one player who can actually kick",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use the approved A-pose with a supported Higgsfield image-to-3D model. Start around 1.80 m and 8,000 triangles if supported. Enable rigging and export a GLB. Check the animation library for a run, kick, slide tackle, jump, celebration and keeper dive. Quote the costs before generating anything.\nIn UE5, import one skeletal mesh. Put compatible animation clips on that skeleton without duplicating the mesh. Compare the player against a 1 m cube. Play the run, kick and dive in slow motion. Check foot sliding, ball contact and the keeper’s landing before making the squad.",
+    "timeline": []
+  },
+  {
+    "title": "Fill the pitch and the stands",
+    "section": "4. Make one player who can actually kick",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Keep the tested skeleton. Vary haircuts, faces and skin tones across both squads. Apply the approved kits and check team colors at broadcast distance.\nFor the crowd, make a few different fictional supporters in both club colours as low-poly 3D models with a skeleton and a cheer. Place copies seat by seat, mix them so neighbours don't match, and make sure they all face the pitch. Have the home or away fans stand and raise their arms when their team scores. Check the stands from the broadcast camera for obvious repeats.",
+    "timeline": []
+  },
+  {
+    "title": "5. Tell Claude exactly why you lost the ball",
+    "section": "5. Tell Claude exactly why you lost the ball",
+    "review": "Short passes worked. Long ones kept missing my teammates, and when I lobbed the ball I had no idea where to run. Here’s the feedback I’d give Claude.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Keep the short pass unchanged. For long passes, use my aim and power to choose a teammate, then lead their run. For a lob, draw a small ring at the predicted first landing point and clear it on contact. Add a standing tackle that needs good timing and range. Test a moving receiver, a cross-field lob and a missed tackle.",
+    "timeline": []
+  },
+  {
+    "title": "6. Make the whistle sound like football",
+    "section": "6. Make the whistle sound like football",
+    "review": "The first whistle sounded like a basketball shoe. The full-time whistle sounded like a tennis match. Claude can’t hear, so I listened and picked. When the sound model kept missing, Claude had Higgsfield make short videos of a referee blowing a whistle, a boot kicking a ball and a ball hitting the net, and kept only the sound. That’s when it finally sounded like football.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "List every sound event in the match: kick-off whistle, full-time whistle, pass, shot, net, post, crowd loop, goal roar and groan. Quote the cost, then make a few options for each one and put them on one page where I can listen and pick. Describe the sound itself in every prompt and never name another sport.\nIf the sound model keeps getting it wrong, use Happy Wan instead: make short clips of the real thing (a referee blowing one whistle blast, a boot striking a ball, a ball hitting the net) and keep only their audio.\nFor the commentary, audition a few voices on one goal call first. I want a fast, excited football commentator who screams the goals. Make the full set of lines in the voice I pick and keep one goal call for the trailer. Trigger the chosen sounds in Unreal and test that one goal produces one call over the crowd.",
+    "timeline": []
+  },
+  {
+    "title": "7. Try my three challenges",
+    "section": "7. Try my three challenges",
+    "review": "Can you string passes together? Can you score from a through ball? Can you win a penalty shootout?",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Add a penalty mode where I alternate between taking the kick and controlling the keeper. Start with five kicks each, allow an early win if the other team can’t catch up, then play sudden death in pairs. Test a save, a miss off the post and a tie after five. Separately, give me switches for night lighting, rain, wet pitch reflections and a first-person camera. Keep the day setup intact.",
+    "timeline": []
+  },
+  {
+    "title": "Plan the four shots",
+    "section": "8. Turn the match into a trailer",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Take four clean screenshots of my game: the stadium wide, a player close, a shot on goal and the crowd. Plan a 30-second trailer as a timed shot list with the camera, the action and the sound for each shot. For example:\nOpen high over the floodlit stadium at night.\nThe players walk out of the tunnel.\nA run, a strike and the ball hitting the net.\nThe crowd as the goal call peaks.\nShow me the references, chosen commentary take and shot list. Stop here for review.",
+    "timeline": []
+  },
+  {
+    "title": "Generate the approved cut",
+    "section": "8. Turn the match into a trailer",
+    "review": "",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Happy Wan through Higgsfield for one continuous trailer generation with the approved shot list. Use my stadium and match screenshots, player reference and chosen commentary audio. Preserve the stadium, kit colors and player appearance throughout. Make it a video game reveal trailer with Unreal Engine game graphics, not live action: quick cuts, trailer music and the commentator screaming the goal. No text, captions, score overlay or end card.\nTarget 1080p, 16:9 and sound on. Confirm which inputs and settings the model supports, show the credit cost and wait for my approval before generating. If an input is unsupported, explain the alternative first.",
+    "timeline": []
+  }
+]

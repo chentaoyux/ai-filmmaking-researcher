@@ -1,0 +1,101 @@
+AUDIO RULE: NO MUSIC at any point — no score, no songs. No speech, no narration. Only the sound effects listed in AUDIO.
+
+RULE #1 — LATTICE GIRDERS IN A WHITE VOID. Every frame is one place: a boundless bright white void. Pure white covers 50–85 % of the frame; no horizon, floor, sky, haze or gradient. In the white hang black lattice girders at random angles and depths, each edged with one thin line of magenta #a045ad, yellow #b19a25, blue or green; between them float blank square signs and thin rings in lilac-blue line #8f94b8. Creatures are richly designed hand-drawn cel figures with many parts — plates, horns, spines, claws, straps — but painted simply: flat base colours, one darker hard-edged shadow tone, a red-orange outline #ac5322. Never: dark cyberspace, neon grids, code rain, polished metal, 3D render, glow, lens flare, black outlines on characters, letters or digits.
+
+RULE #2 — ONE FIGHT, ONE CIRCLE. A one-armed challenger climbs a four-armed tyrant, cuts off its arms one by one and takes its head — then puts on its mask, sits on its throne and becomes the next tyrant; and the next challenger is already coming. Every cut continues the previous action: THE CHALLENGER attacks from the LEFT, THE TYRANT sits on the RIGHT. Hard cuts only, no slow motion. Views side-on except SHOT 14; the camera is locked or travels at constant speed — no zoom, no orbit, no shake. Every frame is a new drawn pose. All liquid is flat opaque black, never red. Exactly two hits (SHOT 1 and SHOT 10) are marked by one pure black frame then one pure white frame; no other flash frames.
+
+FORMAT MODE: 30 seconds, 16:9, 15 shots, hard cuts, hand-drawn 2D cel animation.
+
+SCENE CONTEXT:
+THE CHALLENGER — a lean, long-limbed warrior in teal armour #1f8f8a: a long-snouted helmet with two swept-back horns and one narrow yellow visor slit, layered shoulder plates, a ragged white scarf, backward-bending legs with three-toed boots; one long curved blade. He loses one arm in SHOT 1 and fights one-armed to the end.
+THE TYRANT — a colossal four-armed giant in deep plum-violet plate, seated; THE CHALLENGER is no bigger than one of its fingers. Instead of a face it wears THE MASK; round its neck a collar of long pale spines; the arms are plated and edged with spikes. Three hands hold weapons: a huge square hammer, a hooked chain, a barbed spear; the fourth holds a cleaver.
+THE MASK — a long bone-white mask with two narrow eye slits and two branching antlers.
+THE THRONE — a seat of bent black girders radiating like the legs of a spider, on top of a hill of helmets, armour and broken blades of old challengers in every colour.
+THE NEW CHALLENGER — a tiny orange challenger in the same kind of horned helmet.
+
+LIGHTING: flat, even, shadowless white. No light sources, no cast shadows; form only from each creature's single hard shadow tone.
+
+AUDIO: dry, close, hard effects: a huge blade whistling down, feet clanging on girders, a girder bursting, plates grinding, the curved blade ringing, heavy limbs crashing down through girders, a chain rattling and snapping taut, a spear punching through metal, a low roar behind a mask, one second of silence, a hollow mask knocking on metal, hard breathing, armour creaking as it stretches, four fists closing, one small pair of feet landing.
+
+SHOT 1 (0.0–1.5s)
+Camera: locked, side-on medium.
+Composition: THE CHALLENGER running to the right along a slanted girder, two-armed, blade drawn; the edge of a colossal cleaver entering at the top right corner.
+Action: the cleaver comes down across the frame — one pure black frame, one pure white frame. One of his arms spins away; flat black sprays. He skids on one knee, rises and runs on, the blade in his remaining hand.
+
+SHOT 2 (1.5–3.5s)
+Camera: locked, side-on extreme wide.
+Composition: at right THE TYRANT on THE THRONE on top of the hill of helmets, as high as the frame, four arms spread: hammer, hooked chain, barbed spear, cleaver; at far left THE CHALLENGER, tiny, one-armed, on a girder.
+Action: he does not stop. THE TYRANT lifts the hammer.
+
+SHOT 3 (3.5–5.0s)
+Camera: locked, side-on wide.
+Composition: THE CHALLENGER on a girder at left; the plated fist with the hammer coming in from the right.
+Action: the hammer smashes the girder into black pieces. He jumps through the debris and lands on the hammer arm.
+
+SHOT 4 (5.0–6.5s)
+Camera: side-on, travelling up along the arm with him.
+Composition: the violet arm as a slope across the frame, plates and spikes sliding past; he sprints up it.
+Action: one stroke at the elbow — one smear frame. A flat black burst; the forearm with the hammer drops away and takes two girders with it.
+
+SHOT 5 (6.5–7.5s)
+Camera: locked, side-on medium.
+Composition: he stands on the stump; the hooked chain whipping in from the upper left.
+Action: the hook slams down where he stood. He is already in the air above it.
+
+SHOT 6 (7.5–9.5s)
+Camera: side-on wide, travelling right with him.
+Composition: the chain pulled taut across the whole frame like a rope; at its right end the fist that holds it.
+Action: he lands on the chain and sprints along it to the fist. One stroke at the wrist: the fist falls with the chain still in it.
+
+SHOT 7 (9.5–11.5s)
+Camera: locked, side-on medium.
+Composition: he drops onto a girder at left; the barbed spear thrusting in from the right.
+Action: the spear goes through his side and pins him to the girder; flat black runs down the metal. He does not fall. He cuts the shaft off in front of his chest.
+
+SHOT 8 (11.5–13.0s)
+Camera: locked, side-on wide.
+Composition: the third arm stretched out to the left, the broken spear in its fist; he running along the shaft and up the arm toward the spined collar.
+Action: one stroke at the shoulder — one smear frame, a wide black fan. The arm drops.
+
+SHOT 9 (13.0–15.0s)
+Camera: locked, side-on wide.
+Composition: the head and chest of THE TYRANT at right: THE MASK, the antlers, the collar of spines; he small on the shoulder at left, bleeding black.
+Action: THE MASK turns to him. The last hand raises the cleaver. He runs up the collar, spine to spine.
+
+SHOT 10 (15.0–16.0s)
+Camera: locked, side-on close.
+Composition: he in the air at left, blade drawn back; the neck under THE MASK at right.
+Action: pose held 4 frames; one smear frame; one pure black frame, one pure white frame.
+
+SHOT 11 (16.0–17.5s)
+Camera: locked, close.
+Composition: THE MASK alone on pure white.
+Action: it turns slowly as it falls, flat black drops trailing after it.
+
+SHOT 12 (17.5–20.5s)
+Camera: locked, side-on extreme wide — the framing of SHOT 2.
+Composition: the headless body on THE THRONE on the hill of helmets; the girder at far left.
+Action: the body sags; the cleaver slides out of the last hand; black runs down over the helmets. He drops onto the girder at left. THE MASK lands on the same girder, in front of him, with a hollow knock.
+
+SHOT 13 (20.5–24.5s)
+Camera: locked, side-on close.
+Composition: he in profile at left, large, breathing hard, black on his armour; THE MASK lying on the girder at right.
+Action: he looks at the throne. He looks at THE MASK. He picks it up with his one hand, turns it round and puts it on over his helmet.
+
+SHOT 14 (24.5–28.0s)
+Camera: locked, front view, strictly symmetrical.
+Composition: the empty THRONE in the centre, black girders radiating from it; he climbs up and sits, small, THE MASK on his face.
+Action: he grows. The teal darkens to plum-violet; the antlers spread; a collar of spines pushes out; a new arm tears out of the stump and two more out of his sides. Four fists close. He fills the throne.
+
+SHOT 15 (28.0–30.0s)
+Camera: locked, side-on extreme wide — the framing of SHOT 2.
+Composition: the new TYRANT on THE THRONE at right; on top of the hill of helmets one teal horned helmet; the girder at far left, empty.
+Action: a tiny orange figure in a horned helmet lands on the girder and draws a blade. THE MASK turns to it. Hold.
+
+PHYSICS: weight and scale: THE TYRANT is slow and enormous — girders snap under every blow; THE CHALLENGER is light and exact — every stroke is a wind-up, one smear frame, a result. Cut limbs fall as rigid pieces. Black liquid moves as flat graphic shapes — bursts, fans, drops — thick and opaque.
+
+STYLE: late-1990s hand-drawn 2D cel animation: detailed creature designs, flat fills, one hard shadow tone, red-orange outlines of slightly uneven hand-inked weight, fine film grain visible only on the white, never on dark areas. Bright, graphic, clean — white dominates every frame.
+
+QUALITY: crisp lines; every part of each design — horns, visor, scarf, plates, spines, antlers — stays in place and in the same colour from shot to shot; consistent scale; he has one arm in every shot from SHOT 2 to SHOT 13; no morphing except the growth in SHOT 14; no flicker, no blur except drawn smears.
+
+POSITIVE CONSTRAINTS: the background is bright white in every frame; every girder is black with one thin coloured edge; every sign is blank; THE CHALLENGER is teal, THE TYRANT plum-violet, THE MASK bone-white; all liquid is black, nothing is red. The arms fall in this order: hammer (SHOT 4), chain (SHOT 6), spear (SHOT 8); the head in SHOT 10. He puts THE MASK on in SHOT 13 and becomes the next tyrant in SHOT 14. The film ends in the framing of SHOT 2 with a new small challenger at far left.

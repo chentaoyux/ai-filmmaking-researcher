@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Step 2. Or make your start frame on Higgsfield",
+    "section": "4. Draft first, then 1080p",
+    "review": "No Claude? Do it by hand. Kling 4.5 starts on the exact picture you give it, so the start frame sets the character, the place and the style of the whole video. Here's mine ⤵️ You can save it, or make your own with the prompt below.\n\nTap Recreate. It opens Nano Banana 3 at 4:3\nWant your own style? Upload a style picture and add \"Match the art style of @Image 1\"\nGenerate a few and keep the one you like most",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3GK0MOJ0kGj4Sncd7p3TdnvKo2O%2F7890d7ed-70c4-44de-b72f-5fc415173bee.jpg&w=1280&q=85",
+        "alt": "04-frame-1.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Hand-drawn 2D anime still, 4:3. A young man with short messy black hair, a torn white T-shirt and white bandages on his hands throws a punch at the camera. His right fist is big in the foreground and burns with bright cyan fire. His left fist guards his face and his teeth are clenched. Behind him: a rooftop railing and city lights at night. Deep blue night with a soft purple glow and glowing sparks. Clean line art, soft cel shading. No text.",
+    "timeline": []
+  },
+  {
+    "title": "Step 3. The prompt formula",
+    "section": "4. Draft first, then 1080p",
+    "review": "For the video prompt I followed this guide: Pika's Kling 4.5 Preview prompt guide. Its formula goes in this order: the story, the timed beats, the look, the rules, then what to avoid.\n\nThree rules from the guide that matter most here:\n\n- Set the length and shape in the settings, not in the prompt. Writing \"25 seconds\" or \"4:3\" in the prompt does nothing\n- With a start frame, describe only what moves. The picture already sets the person, the place and the look. Anyone who isn't in the picture, like my ink giant, gets described once, in full\n- One main action per beat, and say how each beat ends\n\nHere's the formula as a template ⬇️\n\nReplace every [bracket] with your own scene\nAdd or remove beats so they add up to your duration\nTap Recreate, open the Frames tab and upload your start frame",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "[Who], [where], [doing what]: [the whole story in one sentence].\n\n0–[x]s: [shot size and camera move]. [One main action]. [How the beat ends].\n[x]–[y]s: [next camera move]. [One main action]. [How the beat ends].\n[y]–[end]s: [closing shot]. [One main action]. [The final image].\n\nLook: [style, light, colour, texture].\nRules: [one continuous shot, no cuts]. [What stays the same all the way].\nAvoid: [the few things that must not appear].",
+    "timeline": []
+  },
+  {
+    "title": "Step 4. My prompt, in the formula",
+    "section": "4. Draft first, then 1080p",
+    "review": "Here's my take ⤵️ 25 seconds, straight out of Kling 4.5.\n\nThe style switch lands at about 13 seconds. I ran it a few times and kept my favourite.\n\nKling 4.5 Preview · Frames · 4:3 · 25 s · 1080p · 62.5 credits\n\nTap Recreate, then open the Frames tab\nPut your start frame in Start frame\nStart with 480p Draft\nCheck the credits on the button, then tap Generate",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3GK0MOJ0kGj4Sncd7p3TdnvKo2O/6dc3eb91-b540-4fc2-8927-5b0c11b64f2a.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "The young man from the start frame fights the ink giant on a wet city rooftop at night: he lands the first punch, gets thrown around, bursts through a comic panel into a black-and-white ink world and wins with one last punch. The ink giant is twice his height, made of shiny black liquid ink that drips as it moves, with a smooth round head with no mouth, a cluster of glowing purple eyes, long arms with hooked claws and four whip-like tentacles on its back.\n\n0–2s: Close-up, the camera swings to the side. His burning right fist hits the ink giant in the face. A ring of ink bursts out in slow motion and hangs in the air.\n2–5s: Medium shot, handheld. The ink giant catches his fist in its claw and throws him across the rooftop. He slides through the puddles and stops near the railing.\n5–9s: Low angle from the ground. He runs back in, and the ink giant grabs his ankle with a tentacle and slams him down. The concrete cracks under him.\n9–12s: Wide shot. The ink giant swings three ink blades with glowing purple edges. The last one knocks him back onto one knee.\n12–14s: The picture splits into three comic panels with thick black borders. He bursts out through the middle panel, and black ink lines spread across the frame until everything is black-and-white ink.\n14–17s: Tracking shot. He flies at the ink giant and hits its chest with a cyan palm strike. Cyan light floods through its body.\n17–19s: Low angle. The ink giant throws him into the railing. The railing bends.\n19–21s: He kicks off the bent railing and flies back at the ink giant, trailing cyan fire.\n21–23s: Close-up from the ink giant's view. He punches straight at the camera. The frame flashes cyan.\n23–25s: Low angle, the camera rises. The ink giant collapses into a puddle of ink with two purple eyes. He stands up under the full moon, fire still burning on his fist.\n\nLook: until 12s, hand-drawn colour anime like the start frame, a deep blue night, glowing cyan fire and the purple glow of the giant's eyes. From 14s, black-and-white ink manga with bold brush and pen lines, screentone and paper texture. Only his cyan fire and the ink giant's purple eyes and attacks keep their colour.\nRules: one continuous shot, no cuts. The young man looks the same as in the start frame all the way. The ink giant keeps the same shape and purple eyes.\nAvoid: background music, extra people, blood, a mouth or teeth on the giant, subtitles or on-screen text.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "direction": [
+          "特写"
+        ],
+        "action": "Close-up, the camera swings to the side. His burning right fist hits the ink giant in the face. A ring of ink bursts out in slow motion and hangs in the air"
+      },
+      {
+        "start": 2.0,
+        "end": 5.0,
+        "direction": [
+          "中景",
+          "手持"
+        ],
+        "action": "Medium shot, handheld. The ink giant catches his fist in its claw and throws him across the rooftop. He slides through the puddles and stops near the railing"
+      },
+      {
+        "start": 5.0,
+        "end": 9.0,
+        "direction": [
+          "低机位"
+        ],
+        "action": "Low angle from the ground. He runs back in, and the ink giant grabs his ankle with a tentacle and slams him down. The concrete cracks under him"
+      },
+      {
+        "start": 9.0,
+        "end": 12.0,
+        "direction": [
+          "远景"
+        ],
+        "action": "Wide shot. The ink giant swings three ink blades with glowing purple edges. The last one knocks him back onto one knee"
+      },
+      {
+        "start": 12.0,
+        "end": 14.0,
+        "direction": [],
+        "action": "The picture splits into three comic panels with thick black borders. He bursts out through the middle panel, and black ink lines spread across the frame until everything is black-and-white ink"
+      },
+      {
+        "start": 14.0,
+        "end": 17.0,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "Tracking shot. He flies at the ink giant and hits its chest with a cyan palm strike. Cyan light floods through its body"
+      },
+      {
+        "start": 17.0,
+        "end": 19.0,
+        "direction": [
+          "低机位"
+        ],
+        "action": "Low angle. The ink giant throws him into the railing. The railing bends"
+      },
+      {
+        "start": 19.0,
+        "end": 21.0,
+        "direction": [],
+        "action": "He kicks off the bent railing and flies back at the ink giant, trailing cyan fire"
+      },
+      {
+        "start": 21.0,
+        "end": 23.0,
+        "direction": [
+          "特写"
+        ],
+        "action": "Close-up from the ink giant's view. He punches straight at the camera. The frame flashes cyan"
+      },
+      {
+        "start": 23.0,
+        "end": 25.0,
+        "direction": [
+          "低机位"
+        ],
+        "action": "Low angle, the camera rises. The ink giant collapses into a puddle of ink with two purple eyes. He stands up under the full moon, fire still burning on his fist."
+      }
+    ]
+  }
+]

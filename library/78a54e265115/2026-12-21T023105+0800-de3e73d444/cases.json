@@ -1,0 +1,196 @@
+[
+  {
+    "title": "STEP 1 — Creating the Master Reference",
+    "section": "STEP 1 — Creating the Master Reference",
+    "review": "Every cinematic sequence needs a strong visual foundation.\n\nBefore experimenting with different camera angles, I created a master reference image that established the character's identity, wardrobe, environment and lighting.\n\nI chose a rainy Tokyo alley because it contains several recognizable visual elements that make continuity easier to evaluate.\n\n- Warm red lanterns on the left.\n- A blue vending machine on the right.\n- Wet asphalt with neon reflections.\n- A distinctive black overcoat.\n- Wet hair and recognizable facial features.\n\nThese details became my visual continuity checkpoints throughout the entire experiment.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2Fa3f8fb50-eb1e-4c6d-a09e-653396ad7f2d.jpg&w=1280&q=85",
+        "alt": "ANA_PLAN.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "4k"
+    },
+    "prompt": "Create an ultra-photorealistic cinematic film still of a\n38-year-old male detective standing alone in a narrow\nTokyo alley at night after heavy rainfall.\n\nCHARACTER:\nA handsome but rugged Japanese male detective, angular\nfacial structure, defined jawline, slightly messy wet\nblack hair, subtle stubble, tired expressive dark brown\neyes, a small distinctive scar above his left eyebrow.\nNatural skin pores and realistic facial imperfections.\n\nWARDROBE:\nLong black wool trench coat, dark charcoal button-up\nshirt, black trousers, worn black leather shoes.\nNo hat, no glasses, no umbrella, no accessories.\n\nENVIRONMENT:\nA narrow atmospheric Tokyo alley with authentic\nJapanese storefronts, warm red neon signs on the left,\ncool cyan neon lights on the right, wet asphalt,\nrealistic puddle reflections, subtle atmospheric mist\nand light rainfall. No other people.\n\nCOMPOSITION:\nEye-level camera, medium full shot, framed from\nthe knees upward. The character stands facing the\ncamera, positioned centrally, both arms relaxed\nnaturally beside his body. His face is clearly visible\nand evenly readable. Neutral serious expression.\n\nCINEMATOGRAPHY:\nShot on ARRI Alexa 35, 50mm cinema lens, T2.8,\nrealistic cinematic lighting, subtle film grain,\nnatural highlight roll-off, rich contrast, physically\naccurate reflections, realistic depth of field.\n\nHigh-end live-action psychological thriller aesthetic.\nAuthentic photographic realism.\n\nNo CGI appearance, no illustration, no artificial\nplastic skin, no exaggerated neon, no excessive fog,\nno motion blur, no text overlays, no watermark,\nno split screen, no collage.\n\nSingle cinematic photograph. 16:9 aspect ratio.",
+    "timeline": []
+  },
+  {
+    "title": "STEP 2 — Wide Shot",
+    "section": "STEP 2 — Wide Shot",
+    "review": "Lens Reference: 24mm | Camera Position: Eye Level\n\nThe wide shot establishes the relationship between the character and the environment.\n\nFor this composition, I wanted to communicate isolation and loneliness by making the detective appear smaller within the surrounding architecture.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2Fd1d26a24-9196-42ae-9b89-276c586cbcc6.jpg&w=1280&q=85",
+        "alt": "GENEL_PLAN.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "4k"
+    },
+    "prompt": "Use the uploaded image as the absolute visual reference.\n\nRecreate the exact same cinematic moment from a\nsignificantly more distant camera position.\n\nCAMERA:\nExtreme wide establishing shot.\n24mm cinematic lens.\nEye-level camera positioned approximately 15 meters\naway from the character, looking straight down\nthe same alley.\n\nThe character must appear small within the environment,\noccupying approximately 18-22% of the total frame height.\n\nShow the entire body from head to shoes, with extensive\nvisible foreground, surrounding architecture,\nupper building floors and the depth of the alley.\n\nSTRICT CONTINUITY:\nPreserve the exact same man, facial identity,\nwet hairstyle, facial hair, age, body proportions,\nblack overcoat, black shirt and trousers.\n\nKeep the character standing in the exact same\nphysical position with the same neutral expression,\nsame posture and arms resting naturally.\n\nPreserve the original Japanese storefronts,\nred lanterns on the left, blue vending machine\non the right, overhead electrical cables,\nwet asphalt and existing neon reflections.\n\nNaturally extend the existing environment beyond\nthe original frame boundaries.\n\nMaintain the exact same time of night, weather,\nlighting direction, exposure and cinematic color grading.\n\nOnly the camera position and focal length change.\nThe character does not move.\n\nUltra-photorealistic live-action cinematic photography.\nRealistic spatial perspective and natural proportions.\n\nNo additional people, no vehicles, no costume changes,\nno environmental redesign, no artificial CGI appearance,\nno collage, no split screen, no text overlays.\n\nSingle cinematic frame, 16:9 aspect ratio.",
+    "timeline": []
+  },
+  {
+    "title": "STEP 3 — Medium Shot",
+    "section": "STEP 3 — Medium Shot",
+    "review": "Lens Reference: 65mm | Camera Position: Eye Level\n\nThe medium shot creates a stronger connection between the audience and the character while maintaining enough environmental context to establish the location.\n\nThis framing is particularly useful for dialogue scenes, character introductions and emotional storytelling.\n\nFor this generation, I wanted to bring the camera closer without changing the detective's facial expression, posture or clothing.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2F083f70a4-a9e7-4d6a-a182-6f386a0a1e15.jpg&w=1280&q=85",
+        "alt": "BEL_PLAN.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "4k"
+    },
+    "prompt": "Use the uploaded image as the absolute visual reference.\n\nRecreate the exact same cinematic moment using a\ncloser camera position.\n\nCAMERA AND FRAMING:\nMedium shot, strictly framed from the waist upward.\nEye-level camera, 65mm cinematic lens.\nThe character occupies approximately 80% of the\nvertical frame.\nCentered symmetrical composition.\nNatural cinematic headroom.\nBoth shoulders and upper torso clearly visible.\n\nCHARACTER CONTINUITY:\nPreserve the exact same facial identity, facial bone\nstructure, eyes, nose, jawline, wet black hairstyle,\nfacial hair, skin texture, age and expression.\n\nMaintain the identical black overcoat, black shirt,\nwet fabric texture and body proportions.\n\nENVIRONMENT CONTINUITY:\nPreserve the same Japanese alley, red illuminated\nlanterns on the left, blue vending machine on the right,\nexisting architecture and neon lighting.\n\nBackground naturally becomes slightly softer due\nto the closer camera position and optical depth of field.\n\nMaintain the original lighting direction, exposure,\ncolor grading, weather and time of night.\n\nThe character remains completely stationary.\nDo not change his pose or facial expression.\n\nOnly the camera distance and focal length change.\n\nUltra-photorealistic live-action cinema photography,\nARRI Alexa 35 aesthetic, realistic skin pores,\nsubtle film grain, physically accurate lighting.\n\nNo facial redesign, no new characters, no additional\nobjects, no artificial skin smoothing, no CGI,\nno collage, no split screen.\n\nSingle cinematic photograph, 16:9 aspect ratio.",
+    "timeline": []
+  },
+  {
+    "title": "STEP 4 — Close-Up",
+    "section": "STEP 4 — Close-Up",
+    "review": "Lens Reference: 85mm | Camera Position: Eye Level\n\nThis is where character consistency becomes particularly important.\n\nA close-up reveals subtle differences in facial anatomy, skin texture, hairstyle and expression that may go unnoticed in wider compositions.\n\nMy goal was to preserve the detective's identity while creating a more intimate connection with the audience.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2Fbd3ac6a8-6ac3-4f7e-aac9-87793fe2c774.jpg&w=1280&q=85",
+        "alt": "YAKIN_PLAN.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "4k"
+    },
+    "prompt": "Use the uploaded image as the absolute and primary\nidentity reference.\n\nRecreate the exact same cinematic moment as an\nintimate cinematic CLOSE-UP portrait.\n\nCAMERA AND FRAMING:\n85mm cinematic portrait lens, eye-level camera.\nFrame from the top of the head to just below\nthe collarbones.\nThe face occupies approximately 70-80% of\nthe vertical frame.\nMinimal headroom, centered composition.\nBoth eyes looking directly toward the camera.\n\nSTRICT FACIAL IDENTITY LOCK:\nPreserve the exact same man from the reference.\nIdentical facial bone structure, eye shape,\neyebrows, nose, lips, jawline, cheekbones,\nfacial hair, age and skin complexion.\n\nPreserve the exact wet hairstyle, including\nindividual strands falling across his forehead.\n\nMaintain his original serious expression.\nNo beautification, no facial reconstruction,\nno artificial skin smoothing.\n\nMICRO DETAILS:\nRealistic skin pores, subtle facial imperfections,\nnatural moisture on the skin, individual beard\nhairs and tiny rain droplets on his hair and coat.\n\nENVIRONMENT:\nThe exact same Japanese alley remains behind him.\nWarm red lantern bokeh on the left.\nCool cyan neon bokeh on the right.\nNaturally shallow optical depth of field.\n\nMaintain the original lighting direction,\nfacial shadows, exposure and cinematic color grading.\n\nOnly the camera distance and focal length change.\nThe character remains completely stationary.\n\nUltra-photorealistic live-action cinematography.\nARRI Alexa 35, 85mm lens, T2.8, subtle film grain.\n\nNo identity changes, no exaggerated expressions,\nno CGI, no additional people, no collage,\nno artificial background replacement.\n\nSingle cinematic frame, 16:9.",
+    "timeline": []
+  },
+  {
+    "title": "STEP 5 — Extreme Close-Up",
+    "section": "STEP 5 — Extreme Close-Up",
+    "review": "Lens Reference: 135mm Macro | Camera Position: Eye Level\n\nAn extreme close-up is one of the most powerful techniques for creating psychological tension.\n\nA character's eyes can communicate fear, determination, suspicion or uncertainty without a single word of dialogue.\n\nFor this shot, I wanted to eliminate almost every environmental distraction and direct the audience's attention entirely toward the detective's eyes.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2F61b1268d-8b85-443c-9a9a-98ab19c3af5f.jpg&w=1280&q=85",
+        "alt": "COK_YAKIN_PLAN.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "4k"
+    },
+    "prompt": "Use the uploaded image as the absolute facial\nidentity reference.\n\nCreate an EXTREME CLOSE-UP cinematic shot of\nthe exact same man's eyes.\n\nCAMERA AND FRAMING:\n135mm cinematic macro lens.\nEye-level camera, perfectly frontal composition.\nBoth eyes must be clearly visible and dominate\nthe entire widescreen frame.\n\nThe upper frame boundary cuts through the forehead.\nThe lower frame boundary cuts through the upper nose.\nThe eyebrows, eyes, surrounding skin and upper\nbridge of the nose fill the entire composition.\n\nThe mouth, chin, ears, neck, shoulders and clothing\nmust remain completely outside the frame.\n\nSTRICT IDENTITY PRESERVATION:\nPreserve the exact same eye shape, eye spacing,\ndark brown iris color, eyelids, eyebrows,\nfacial structure, age and skin complexion.\n\nMaintain the original serious and intense expression.\nThe character looks directly into the camera.\n\nMICRO DETAILS:\nExtremely realistic skin pores, individual eyebrow\nhairs, natural eyelashes, subtle wrinkles,\ntiny moisture droplets, realistic iris textures\nand physically accurate corneal reflections.\n\nPreserve the original warm red neon illumination\nfrom the left and subtle cyan illumination\nfrom the right, with delicate natural reflections\ninside the eyes.\n\nBoth eyes remain sharply focused.\nNatural optical depth of field.\n\nMaintain the exact original cinematic color grading,\nlighting direction, exposure and atmosphere.\n\nUltra-photorealistic live-action cinematography.\nARRI Alexa 35 aesthetic, subtle organic film grain,\nrealistic human skin and natural imperfections.\n\nNo face redesign, no beauty retouching,\nno artificial eye enhancement, no glowing eyes,\nno exaggerated emotions, no CGI, no visible\nbackground, no full face, no portrait framing.\n\nSingle cinematic frame, 16:9 aspect ratio.",
+    "timeline": []
+  },
+  {
+    "title": "\nSTEP 6 — Low Angle Shot",
+    "section": "\nSTEP 6 — Low Angle Shot",
+    "review": "Lens Reference: 28mm | Camera Height: 35cm\n\nCamera placement can dramatically change how an audience perceives a character.\n\nBy positioning the camera close to the ground and directing it upward, I wanted to create a stronger sense of authority, dominance and psychological pressure.\n\nThe challenge was maintaining the detective's original posture and gaze while changing the camera perspective.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2F8474d391-8b29-4e52-9892-5d46d06ccc99.jpg&w=1280&q=85",
+        "alt": "ALT_ACI.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "4k"
+    },
+    "prompt": "Use the uploaded image as the absolute visual\nand character identity reference.\n\nRecreate the exact same cinematic moment from\na dramatically LOWER CAMERA POSITION.\n\nCAMERA AND FRAMING:\nStrong cinematic LOW ANGLE SHOT.\nCamera positioned approximately 35 centimeters\nabove the wet asphalt, looking upward toward\nthe character at a 25-degree angle.\n\n28mm cinematic wide-angle lens.\n\nFrame the character from approximately the knees\nupward, making him appear visually powerful\nand dominant within the composition.\n\nThe upper floors of the buildings, overhead\nelectrical cables, neon signs and dark night sky\nmust become more visible due to the low perspective.\n\nArchitectural vertical lines naturally converge\ntoward the top of the frame.\n\nSTRICT CHARACTER CONTINUITY:\nPreserve the exact same facial identity, age,\nwet black hairstyle, beard, black overcoat,\nblack shirt and body proportions.\n\nThe character remains standing in the exact\nsame physical position with his arms relaxed.\n\nKeep his head upright and his gaze directed\nstraight ahead at the original eye level.\nHe must NOT look down toward the camera.\n\nENVIRONMENT CONTINUITY:\nPreserve the exact same Japanese alley,\nred lanterns on the left, blue vending machine\non the right and original building architecture.\n\nMaintain the same wet surfaces, nighttime lighting,\nneon colors, exposure and cinematic color grading.\n\nOnly the camera position and perspective change.\nThe character and environment remain stationary.\n\nUltra-photorealistic live-action cinematography,\nARRI Alexa 35 aesthetic, realistic optical\nperspective, natural shadows and subtle film grain.\n\nNo eye-level perspective, no high angle,\nno fisheye distortion, no exaggerated anatomy,\nno facial redesign, no additional characters,\nno costume changes, no collage.\n\nSingle cinematic photograph, 16:9 aspect ratio.",
+    "timeline": []
+  },
+  {
+    "title": "STEP 7 — High Angle Shot",
+    "section": "STEP 7 — High Angle Shot",
+    "review": "Lens Reference: 35mm | Camera Height: 4 Meters\n\nFor this composition, I wanted to explore the opposite emotional effect.\n\nBy elevating the camera and looking downward, the detective appears more isolated within his surroundings.\n\nThe wet pavement, reflections and surrounding architecture become more prominent, changing the visual relationship between the character and the environment.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2F7c6dc8f6-c80a-4c29-a6d1-55c265e219b0.jpg&w=1280&q=85",
+        "alt": "UST_ACI.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "4k"
+    },
+    "prompt": "Use the uploaded image as the absolute visual\nand character identity reference.\n\nRecreate the exact same cinematic moment from\na significantly elevated camera position.\n\nCAMERA AND FRAMING:\nStrong cinematic HIGH ANGLE SHOT.\nCamera positioned approximately 4 meters above\nthe ground, looking downward at a 40-degree angle\ntoward the character.\n\n35mm cinematic lens.\n\nThe character is centered in the composition,\nwith his entire body visible from head to shoes.\n\nThe wet asphalt, puddles, pavement textures\nand colorful neon reflections dominate\nthe background and surrounding composition.\n\nThe tops of his head and shoulders are naturally\nvisible from the elevated perspective.\n\nSTRICT CHARACTER CONTINUITY:\nPreserve the exact same facial identity, age,\nwet black hairstyle, facial hair, black overcoat,\nblack shirt, trousers and body proportions.\n\nThe character remains completely stationary\nin his original physical position.\n\nHis head remains upright, looking straight ahead\nat the original horizontal eye level.\n\nHe must NOT look up toward the camera.\nBoth arms remain naturally relaxed.\n\nENVIRONMENT CONTINUITY:\nPreserve the exact same Japanese alley,\nred lanterns on the left, blue vending machine\non the right, storefronts and architecture.\n\nMaintain identical nighttime lighting,\nwet surfaces, atmospheric conditions,\nneon reflections and cinematic color grading.\n\nOnly the camera height and viewing angle change.\n\nUltra-photorealistic live-action cinematography,\nARRI Alexa 35 aesthetic, physically accurate\nperspective, realistic shadows and subtle film grain.\n\nNo eye-level perspective, no low angle,\nno vertical bird's-eye view, no fisheye distortion,\nno facial redesign, no additional characters,\nno costume changes, no collage.\n\nSingle cinematic photograph, 16:9 aspect ratio.",
+    "timeline": []
+  },
+  {
+    "title": "STEP 8 — Over-the-Shoulder Shot",
+    "section": "STEP 8 — Over-the-Shoulder Shot",
+    "review": "Lens Reference: 50mm | Camera Position: Behind the Character\n\nThis was one of the most technically challenging shots in the experiment.\n\nUntil this point, the original reference image provided visual information about the environment behind the detective.\n\nMoving the camera behind him introduced an entirely different challenge.\n\nThe AI had to reconstruct an area that was never visible in the original reference image.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2F77b12257-9f60-40f3-9204-f11719e32a91.jpg&w=1280&q=85",
+        "alt": "OMUZ_USTU.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "4k"
+    },
+    "prompt": "Use the uploaded image as the absolute character\nand environment reference.\n\nRecreate the exact same cinematic moment from\nan OVER-THE-SHOULDER camera perspective.\n\nCAMERA AND FRAMING:\nPosition the camera behind the character,\nslightly above his right shoulder.\n\nEye-level cinematic perspective, 50mm lens.\n\nThe back of the character's head, neck and right\nshoulder occupy the left third of the foreground.\n\nThe camera looks forward over his right shoulder\ntoward the opposite end of the Japanese alley.\n\nThe character's face must NOT be visible.\n\nThe foreground shoulder is slightly out of focus,\nwhile the alley ahead remains sharply focused.\n\nSTRICT CHARACTER CONTINUITY:\nPreserve the identical wet black hairstyle,\nhair length, head shape, black wool overcoat,\ncollar design, wet fabric texture and proportions.\n\nThe character remains completely stationary.\nHe does not turn around or look back.\nHis original body orientation remains unchanged.\n\nENVIRONMENT CONTINUITY:\nNaturally reconstruct the previously unseen\nopposite end of the same Japanese alley.\n\nMaintain architectural consistency, authentic\nJapanese storefronts, neon signs, electrical cables,\nwet pavement and realistic puddle reflections.\n\nRespect the reversed camera perspective and\nthe established physical positions of light sources.\n\nMaintain the same nighttime atmosphere,\nweather, exposure and cinematic color grading.\n\nUltra-photorealistic live-action cinematography,\nARRI Alexa 35 aesthetic, realistic optical depth\nof field, subtle film grain.\n\nNo additional people, no visible face,\nno character rotation, no costume changes,\nno duplicated character, no split screen.\n\nSingle cinematic photograph, 16:9 aspect ratio.",
+    "timeline": []
+  },
+  {
+    "title": "STEP 9 — Dutch Angle",
+    "section": "STEP 9 — Dutch Angle",
+    "review": "Lens Reference: 35mm | Camera Roll: 25°\n\nThe Dutch angle is one of my favorite cinematography techniques for psychological storytelling.\n\nBy rotating the camera around its optical axis, filmmakers can introduce discomfort, instability and uncertainty into an otherwise ordinary composition.\n\nFor the final image, I wanted to create psychological tension while preserving the detective's original performance.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3I5m7hSnM89IJmaCzhj07ELCS7S%2F45773941-aeb1-49e4-9891-b69d10fd36d1.jpg&w=1280&q=85",
+        "alt": "DUTCH_ANGLE.jpg"
+      }
+    ],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "4k"
+    },
+    "prompt": "Use the uploaded image as the absolute visual\nand character identity reference.\n\nRecreate the exact same cinematic moment using\na dramatic cinematic DUTCH ANGLE.\n\nCAMERA AND COMPOSITION:\nRotate the camera 25 degrees clockwise around\nits optical axis, creating a clearly tilted horizon.\n\nEye-level camera position.\n35mm cinematic lens.\nMedium full shot, framing the character from\nthe knees upward.\n\nThe entire environment must appear diagonally\ntilted, including buildings, storefronts, electrical\ncables, neon signs and the wet street.\n\nCreate a strong psychological thriller atmosphere\nthrough camera composition alone.\n\nThe character remains physically upright relative\nto the ground. He does not lean his body or head.\n\nOnly the camera rolls.\n\nSTRICT CHARACTER CONTINUITY:\nPreserve the exact same facial identity, age,\nwet hairstyle, facial hair, expression, black\novercoat, black shirt and body proportions.\n\nMaintain the original standing position,\nrelaxed arms and forward-facing gaze.\n\nENVIRONMENT CONTINUITY:\nPreserve the identical Japanese alley,\nred lanterns on the left, blue vending machine\non the right, wet asphalt and neon reflections.\n\nMaintain the original lighting direction,\nexposure, nighttime atmosphere and color grading.\n\nNaturally extend the image boundaries to fill\nthe rotated composition without black corners.\n\nUltra-photorealistic live-action cinematography,\nARRI Alexa 35 aesthetic, realistic optical\nperspective, subtle organic film grain.\n\nNo straight horizon, no character leaning,\nno head tilting, no architectural deformation,\nno facial redesign, no additional people,\nno fisheye distortion, no black borders.\n\nSingle cinematic photograph, 16:9 aspect ratio.",
+    "timeline": []
+  },
+  {
+    "title": "BONUS — My Reusable Character Continuity Prompt",
+    "section": "BONUS — My Reusable Character Continuity Prompt",
+    "review": "I created this reusable prompt template specifically for maintaining visual continuity across different cinematic compositions.\n\nYou can adapt it to your own characters, environments and storytelling projects.\n\nAdd it to your existing camera prompts and customize the details according to your needs.",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9",
+      "resolution": "4k"
+    },
+    "prompt": "Use the uploaded image as the primary character\nand environment reference.\n\nCHARACTER IDENTITY:\nPreserve the original facial identity,\nfacial bone structure, eye shape, nose,\nlips, jawline, skin complexion, age,\nhairstyle and distinctive physical features.\n\nMaintain natural skin texture, realistic\nhuman anatomy and original body proportions.\n\nWARDROBE CONTINUITY:\nPreserve the exact clothing design,\nfabric materials, textures, colors,\naccessories and existing clothing details.\n\nENVIRONMENT CONTINUITY:\nMaintain the established architectural layout,\nphysical object positions, environmental\nlandmarks and spatial relationships.\n\nPreserve the original time of day,\nweather conditions and atmospheric details.\n\nLIGHTING CONTINUITY:\nMaintain the original lighting direction,\ncolor temperature, exposure, shadow intensity,\nreflections and cinematic color grading.\n\nCAMERA CONTROL:\nOnly modify the camera position, viewing angle,\nfocal length and framing explicitly requested\nin the accompanying shot description.\n\nThe character remains in the original\nphysical position unless otherwise specified.\n\nMaintain the original facial expression,\nbody posture and direction of gaze.\n\nVISUAL QUALITY:\nUltra-photorealistic live-action cinematography,\nphysically believable perspective,\nnatural optical depth of field,\nrealistic skin details and subtle film grain.\n\nRESTRICTIONS:\nNo unnecessary character redesign.\nNo unwanted wardrobe modifications.\nNo unexpected environmental changes.\nNo additional characters.\nNo duplicated subjects.\nNo artificial facial smoothing.\nNo anatomical distortion.\nNo unwanted text or watermarks.\n\nDeliver a single cinematic image with\nconsistent visual identity.",
+    "timeline": []
+  }
+]

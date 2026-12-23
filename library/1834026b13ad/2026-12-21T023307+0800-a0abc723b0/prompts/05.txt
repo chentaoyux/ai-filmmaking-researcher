@@ -1,0 +1,11 @@
+Use Higgsfield MCP to build an editable 39-second blocking in Blender at 24 fps, 16:9. Use simple geometry and a keyed camera.
+
+Build a continuous flight through a castle, an underground hall and a jagged chasm. Use plain gray shapes for the sets. Reserve color for characters and effects.
+
+0–9s. Start on the spire under heavy clouds. Pull back past two giant columns to reveal the long staircase, drop down the rock face and fly through the pointed arch.
+9–14s. Skim above rows of bowing figures. Slow at a healer with a cauldron. He turns to the cliff and casts a spell. Fly over his shoulder.
+14–22s. Fall among branching roots reaching through open air. Arrive directly above a glowing circle. A white, armless figure already lies inside. The root tips touch him.
+22–31s. Descend smoothly to a frontal view as he sits up beside a small energy sphere. Pull back as he springs to his feet. Keep him standing.
+31–39s. Rush toward his face, swing behind his back and return low in front. Draw bright rays inward until they disappear into his body. Close a cocoon around him, then burst it outward past the lens. End wide as he floats above the circle.
+
+Save awakening.blend and render a clean MP4 from the active camera with no overlays. Review the transitions frame by frame and return both files.

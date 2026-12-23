@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Filmmaking Researcher"
+  short_description: "追踪 Higgsfield 社区原文，归档提示词、镜头参数与案例缺陷，生成中文影视研究周报"
+  default_prompt: "使用 $ai-filmmaking-researcher 检查 Higgsfield 新增文章，更新知识库和中文技术周报。"

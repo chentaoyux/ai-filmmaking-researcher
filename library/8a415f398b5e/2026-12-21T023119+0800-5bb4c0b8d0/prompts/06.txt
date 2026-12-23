@@ -1,0 +1,41 @@
+SCENE CONTEXT
+20-second hand-drawn 2D Japanese anime romance. First snow of the year falls on a private garden of a Kyoto estate at night. He has been away for a long time; she did not know he was coming back today. Characters: HARU and AOI. Tone: quiet, warm, small gestures, no extras.
+
+CHARACTERS
+AOI: woman about 24, long straight black hair, cream cashmere coat over a dark green turtleneck, a thin gold necklace, bare hands. HARU: man about 26, short dark hair, charcoal wool overcoat, a black scarf, a small travel bag over one shoulder.
+
+LOCATION MAP
+A private Japanese garden behind a large modern Kyoto villa of dark wood and glass. A stone path crosses a small arched wooden bridge over a koi pond. Stone lanterns glow warm along the path. Behind the bridge: a tall glass wall of the villa, lit gold from inside. A single red maple, still holding a few leaves, leans over the pond. Only these two people exist in the scene.
+
+FIRST FRAME
+COMPOSITION: the message is that she is waiting without knowing for whom. Camera at 1.2 m, 63°, three-quarter view, snow falling toward the lens. AOI on the left third on the bridge, face turned up, one bare hand held out to catch the first snowflake; the gold villa glass fills the right two thirds, soft and blurred; one red maple leaf in the blurred foreground. Lit pocket: her face lit warm by a stone lantern. Contrast pair: warm vs cold.
+
+OPTICS
+Garden views at 63°. Close-ups at 47° with shallow depth of field. One wide at 84°.
+
+SHOTS
+0:00–0:03 AOI on the bridge catches a snowflake on her fingertip; it melts. She smiles to herself.
+0:03–0:06 Close-up, 47°: footsteps crunch softly in fresh snow behind her. Her smile fades into a held breath; she does not turn yet. The shot ends as her eyes widen.
+0:06–0:09 Wide, 84°, camera low by the pond: HARU stands at the end of the stone path on the right third, the bag sliding from his shoulder into the snow. She turns slowly on the left third.
+0:09–0:12 Medium two-shot from the side, both in profile, a long held silence. He says quietly in Japanese: 「ただいま。」 Her lips tremble.
+0:12–0:15 Close on their hands: he takes off his black scarf and wraps it around her bare hands, slowly, twice. Her fingers close on his.
+0:15–0:17 Close-up of AOI on the right third, eyes wet, a small laugh breaking through. She says in Japanese: 「遅いよ。」
+0:17–0:20 Wide from across the pond, 63°, locked: the two of them close together on the arched bridge on the left third, snow thickening, the gold glass behind them, their reflection in the dark pond. Hold the last second.
+
+PHYSICS
+Snowflakes fall slowly and unevenly, some sticking to hair and coat. Breath shows as small white clouds. The scarf is soft and heavy.
+
+LIGHTING
+Lock: deep blue night, warm gold from the lanterns and the villa glass; faces lit warm from one side and cool from the other.
+
+AUDIO
+The only music is a soft solo piano that enters at 0:09, after his line, and grows gently to the end. Before that: falling snow, a distant koi splash, crunching footsteps, a bag dropping into snow.
+
+STYLE
+Feature-film quality hand-drawn 2D anime. Clean line art with a living line weight, cel shading in two tones plus one thin rim light, rich painted backgrounds with depth and soft haze. Animated on twos, gentle and unhurried, small precise acting.
+
+QUALITY
+Stable faces, hair and outfits from the first frame to the last, clean hands with five fingers, consistent colours, consistent screen direction.
+
+POSITIVE CONSTRAINTS
+The first frame is already beautiful and complete. Every frame is asymmetric: the subject sits on a third, a blurred foreground element gives depth. Each character keeps exactly the described look. Every spoken line is in Japanese, and there are only the two lines written above. Shots are joined by soft hard cuts. No text, no subtitles.

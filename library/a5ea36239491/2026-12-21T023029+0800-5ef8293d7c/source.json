@@ -1,0 +1,483 @@
+{
+  "url": "https://higgsfield.ai/@sanjii/blogs/muse-video-2-the-reel-editing-prompt-a-whole-marketing-team-in-claude",
+  "title": "Muse Video 2: The Reel Editing Prompt + A Whole Marketing Team in Claude",
+  "blocks": [
+    {
+      "k": "H2",
+      "t": "Before You Start",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Editing is the part of content that eats your evenings: the cuts, the captions, the motion graphics. Muse Video 2 on Higgsfield does all three from one reference Reel and one prompt.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This post gives you both things from the video:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Part 1: the exact editing prompt, plus a step-by-step plan to edit your first Reel.\n- Part 2: the setup that puts a whole marketing team in your laptop. Claude plans, edits and prepares your videos every day while you manage the strategy.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "What you need: a Higgsfield plan, your raw footage and one Reel whose editing style you like. For Part 2, add a Claude account and the skill below. The skill writes the plans, video prompts and captions for you.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Download the Claude Skill",
+      "links": [
+        "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/0e0187b7-1707-46b6-a71f-eaf3f1674f6c.zip"
+      ],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Part 1 — Edit a Reel With One Reference and One Prompt",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Step 1 — Find a reference Reel",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "That is the whole prep. Find one Reel whose edit you love: the pacing, the captions, the motion graphics. You don't have to describe the style in words, because the reference shows Muse Video 2 what you want.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Trim the reference to its best 8–12 seconds and keep your own footage under 18 seconds: Muse Video 2 takes up to 30 seconds of video per run. The prompt copies only the pacing and look of the reference, never its footage, words or music.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Step 2 — Run the editing prompt",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "MEDIA",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "VIDEO",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/1ef6e4e0-aa80-41d5-9509-319d1b5ca90f.mp4",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "k": "P",
+      "t": "What it does: Turns your raw clip into a finished 9:16 Reel in the style of the reference: tight cuts, word-by-word captions, punch-in zooms and motion graphics.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Run it in: Muse Video 2 on Higgsfield. Attach the reference first and your footage second.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "PROMPT",
+      "t": "Edit my raw footage into a finished vertical Reel.\n\nVIDEO 1 (first attached video) = STYLE REFERENCE. Copy only its edit: cut rhythm, shot length, punch-in zooms, transitions, caption style and position, motion graphics, colour grade, energy. Do not copy its people, footage, words, logos or music.\n\nVIDEO 2 (second attached video) = MY RAW FOOTAGE. Keep the speaker's face, voice, words and lip sync exactly as recorded. Do not add or change anything that is said.\n\nEdit VIDEO 2 in the style of VIDEO 1:\n1. CUTS: remove silences, filler words and dead air. Match the reference's shot length and cut on the rhythm of the speech.\n2. HOOK: the first 2 seconds open on the strongest line, with a big caption and a fast punch-in.\n3. FRAMING: punch in on key words, smooth push-ins between cuts, the way the reference does it.\n4. CAPTIONS: word-by-word captions of the exact spoken words, in the reference's font weight, size, colour and position. Highlight one key word per line. Keep all text clear of the top 12% and bottom 20% of the frame.\n5. MOTION GRAPHICS: add the same kind of animated elements the reference uses (pop-ups, arrows, counters, inserts), only where they support what is being said.\n6. SOUND: original voice clean and upfront, subtle whooshes on transitions, no new music.\n7. COLOUR: match the reference grade.\n\nOutput: 9:16 vertical, no extra logos, no invented text.",
+      "links": [],
+      "media": [],
+      "params": {
+        "videoModel": "muse_video_2_0"
+      }
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Step 3 — Finish a longer Reel",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "What it does: Edits the next part of your footage in the identical style, so the parts cut together as one Reel. In Part 2, Claude does this splitting and joining for you.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Run it in: Muse Video 2 on Higgsfield, once for every extra 18 seconds, with the same reference attached first.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "PROMPT",
+      "t": "Same job as the previous part. VIDEO 1 is the same style reference. VIDEO 2 is the next part of my raw footage. Keep the identical caption style, colour grade, zoom style and pacing as the previous part so the parts cut together as one Reel. Start on the first spoken word: no intro, no hook card, no repeated text.",
+      "links": [],
+      "media": [],
+      "params": {
+        "videoModel": "muse_video_2_0"
+      }
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Step 4 — Fix one detail without redoing the edit",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "What it does: Changes a single thing in a finished clip, such as a caption colour or a typo, and leaves everything else untouched.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Run it in: Muse Video 2 on Higgsfield, in video edit mode, with only the finished clip attached.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "PROMPT",
+      "t": "Keep this video exactly as it is: the same cuts, timing, speaker, voice and captions. Change only this: [one fix, for example: make the captions yellow and move them 10% higher].",
+      "links": [],
+      "media": [],
+      "params": {
+        "videoModel": "muse_video_2_0"
+      }
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "What it costs",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Muse Video 2 costs about 1 credit per second of finished video, so a full 80-second Reel is about 80 credits. On the Plus plan, with 1,200 credits a month, that is 15 edited Reels every month. See the plans",
+      "links": [
+        "https://higgsfield.ai/pricing"
+      ],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Part 2 — The Whole Marketing Team in Claude",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Part 1 is one Reel by hand. In Part 2, Claude runs the whole loop through the Higgsfield connector: ideas, edits, captions and posting prep. You approve, it works.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Step 1 — Connect Higgsfield to Claude",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "CONNECT HIGGSFIELD TO CLAUDE\n\nMCP connector. Do this once.\n\n1\nGo to Claude → Customize\nIn Claude Desktop or on claude.ai, go to Customize → Connectors.\n2\nAdd a custom connector\nName it Higgsfield and paste the link:\nhttps://mcp.higgsfield.ai/mcp\n3\nConnect and sign in\nClick Add → Connect and sign in with your Higgsfield account.\nAdd Higgsfield in Claude",
+      "links": [
+        "https://mcp.higgsfield.ai/mcp",
+        "https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Higgsfield&connectorUrl=https%3A%2F%2Fmcp.higgsfield.ai%2Fmcp"
+      ],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/be2c4.svg",
+          "alt": ""
+        },
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/54ec6.svg",
+          "alt": ""
+        },
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/39792.svg",
+          "alt": ""
+        },
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/07bf8.svg",
+          "alt": ""
+        },
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/mcp/connect-tutorials/20261110/claude-install-poster.webp",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "k": "P",
+      "t": "Test it by asking Claude: \"What is my Higgsfield credit balance?\" If you get a number back, you are connected.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Step 2 — Install the skill",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Download the Claude Skill, then in Claude open Customize → Skills, press + and upload the file.",
+      "links": [
+        "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/0e0187b7-1707-46b6-a71f-eaf3f1674f6c.zip"
+      ],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The skill is your team's playbook. It tells Claude how to plan your videos, how to prompt Muse Video 2, how to check every result and how to prepare each post.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Step 3 — Brief your team once",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "MEDIA",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/55c6f0ad-a803-4dfb-897a-7c83e63c7107.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "k": "P",
+      "t": "What it does: Gives Claude your niche, audience and style. You get back a plan for today's videos with the total credit cost, before anything is spent.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Run it in: Claude, with the Higgsfield connector on and your footage and reference Reel attached.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "CODE",
+      "t": "Use the muse-content-factory skill.\nMy brand:\n\nNiche: [what you post about]\nAudience: [who you want to reach]\nGoal: [followers, leads, sales or UGC deals]\nTone: [for example: direct, friendly, no jargon]\nPlatforms: TikTok and Instagram Reels\nI attached my raw footage and one reference Reel whose editing style I want.\nPlan today's 3 vertical videos. For each one give me the hook, the outline and which footage it uses. Show the total credit cost and wait for my go before you generate anything.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "CONNECT HIGGSFIELD MCP IN CLAUDE\n\nThen recreate the workflow\n\nConnect MCP",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/be2c4.svg",
+          "alt": ""
+        },
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/54ec6.svg",
+          "alt": ""
+        },
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/39792.svg",
+          "alt": ""
+        },
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/07bf8.svg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Step 4 — Run it every day",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "MEDIA",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "VIDEO",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/1ef6e4e0-aa80-41d5-9509-319d1b5ca90f.mp4",
+          "alt": ""
+        },
+        {
+          "type": "VIDEO",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/98a6407a-9785-4f70-a470-a56b3940e047.mp4",
+          "alt": ""
+        },
+        {
+          "type": "VIDEO",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/99c04d27-b806-4245-b288-825bd95eef05.mp4",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "k": "P",
+      "t": "What it does: Makes today's three videos with Muse Video 2, writes a caption and hashtags for each one and prepares them as TikTok drafts. You approve every post before it goes live.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "ASIDE",
+      "t": "Run it in: Claude, same chat. Send it each morning, or ask Claude to run it for you on a daily schedule.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "\n",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "CODE",
+      "t": "Run the content factory for today.\nMake 3 vertical videos with Muse Video 2 on Higgsfield, edited to match my reference Reel. Stay under [90] credits. For each video write a caption and 3-5 hashtags, check the result and prepare it as a TikTok draft. Show me all 3 for approval. Do not post anything publicly without my OK.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "\n",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Your team, in one chat:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Strategist: picks the topics and hooks for your niche.\n- Editor: cuts, captions and animates with Muse Video 2.\n- Copywriter: writes the caption and hashtags for every video.\n- Publisher: prepares each TikTok post for your approval. For Instagram you get the file and the caption, ready to post.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Three 30-second videos a day is about 90 credits a day, so choose a plan that covers your month. See the plans",
+      "links": [
+        "https://higgsfield.ai/pricing"
+      ],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Ready To Make Your Own?",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Start with one Reel: pick a reference, paste the editing prompt and watch Muse Video 2 do the cuts, captions and motion graphics. When you want new videos every day, connect Claude, upload the skill and send the brief.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Download the Claude Skill",
+      "links": [
+        "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/0e0187b7-1707-46b6-a71f-eaf3f1674f6c.zip"
+      ],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "EDIT YOUR NEXT REEL WITH MUSE VIDEO 2\nTry it now",
+      "links": [
+        "https://higgsfield.ai/ab/rcixwx"
+      ],
+      "media": []
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Video prompt, part 1",
+    "section": "Video prompt, part 1",
+    "review": "MUSE Video 2, References, 4:3, 30 s, with sound. Four elements in this order: @char_doll_host, @char_sega_90s, @char_hustler_90s, @loc_field_sega.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "References: @char_doll_host is DOLL, the host. @char_sega_90s is SEGA. @char_hustler_90s is HUSTLER. @loc_field_sega is the studio.\n\nA real 1989 prime-time TV game show \"FIELD OF PROMPTS\" in the studio from @loc_field_sega, 4:3, 30 s. Shot exactly like a real late-80s TV broadcast: the camera is a heavy 1980s studio tube video camera, recorded to analog videotape, soft video image, bright highlights blooming and smearing with comet trails, slight colour bleed, warm skin, saturated pinks and teals. The sound is real 1980s TV audio: mono, recorded through the studio mics onto tape, with light tape hiss and a slightly boxy room tone, the live studio audience. No music. No subtitles.\nThe game: the host asks, a contestant spins the big drum with his hand, then answers, and the letters open on the board. DOLL has a high squeaky, slightly creepy voice. SEGA is calm, low voice. HUSTLER is loud and cocky.\n\n@char_doll_host DOLL: \"Welcome to Field of Prompts! How do you save credits?\"\n@char_hustler_90s HUSTLER spins the drum: \"8K! Ultra! Masterpiece!\"\n@char_doll_host DOLL giggles: \"Wrong!\"\n@char_sega_90s SEGA spins the drum: \"Draft. Generate in 480p first, then upscale.\"\nThe board opens DRAFT.\n@char_doll_host DOLL: \"Correct! The most creative AI video model?\"\n@char_hustler_90s HUSTLER sulks, silent.\n@char_sega_90s SEGA spins the drum: \"MUSE Video 2.\"\nThe board opens MUSE, the audience claps.",
+    "timeline": []
+  },
+  {
+    "title": "Video prompt, part 2: the super prize",
+    "section": "Video prompt, part 2: the super prize",
+    "review": "MUSE Video 2, References, 4:3, 15 s, with sound. The same four elements in the same order.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "References: @char_doll_host is DOLL, the host. @char_sega_90s is SEGA. @char_hustler_90s is HUSTLER. @loc_field_sega is the studio.\n\nThe super prize of a real 1989 prime-time TV game show \"FIELD OF PROMPTS\" in the studio from @loc_field_sega, 4:3, 15 s. Shot exactly like a real late-80s TV broadcast: the camera is a heavy 1980s studio tube video camera, recorded to analog videotape, soft video image, bright highlights blooming and smearing with comet trails, slight colour bleed, warm skin, saturated pinks and teals. The sound is real 1980s TV audio: mono, recorded through the studio mics onto tape, with light tape hiss and a slightly boxy room tone, the live studio audience. No music. No subtitles.\nDOLL has a high squeaky, slightly creepy voice. SEGA is calm, low voice. HUSTLER is loud and cocky.\n\n@char_doll_host DOLL: \"Super prize! Where can you try it?\"\n@char_sega_90s SEGA spins the drum: \"Higgsfield.\"\nThe board opens HIGGSFIELD, confetti, the audience cheers, @char_hustler_90s HUSTLER bangs the drum in rage.\n@char_sega_90s SEGA to the camera: \"Comment 44 and I'll send you the link to try MUSE Video 2 on Higgsfield for free.\"",
+    "timeline": []
+  },
+  {
+    "title": "Studio prompt",
+    "section": "Studio prompt",
+    "review": "Nano Banana Pro, 16:9, no references.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "A real 1996 prime-time TV game show studio, empty before the taping, photographed as a real broadcast set built from 90s materials. In the centre, on the left third, a big round drum-table at waist height, about four metres across, its top in glossy laminate divided into colour sectors in teal, hot pink, yellow, purple and orange with big vinyl-sticker numbers 100, 250, 500, 750, 1000 and one black sector with the white word SLOP; a chrome arrow pointer on the rim and three small player stands with big red plastic buttons around the edge. Behind it a long letter board of twelve blank white square tiles in a chrome frame, lit from inside. Above it a curved neon tube sign \"FIELD OF PROMPTS\" in pink and gold. On the right third, a host podium of pink-grey terrazzo with a smoked-acrylic front and a chrome microphone.\n90s set materials everywhere: glass-block walls glowing with coloured light, Memphis-style wall panels with black-and-white squiggles, teal triangles and yellow dots, chrome tube trusses with par-can lights, a wall of stacked CRT televisions showing colour bars, purple carpet with a confetti pattern on the floor, mirrored disco strips on the edges of the stage. Dark tiered audience seats rise behind, empty. Warm tungsten spotlights through light haze mixed with pink and teal gels.\nShot from a high three-quarter angle from the audience, 35mm lens, nothing symmetrical. Late 90s broadcast video look: slightly soft, warm saturated colours, faint VHS grain and gentle bloom on the lights. No people, no text except \"FIELD OF PROMPTS\", \"SLOP\" and the numbers.",
+    "timeline": []
+  },
+  {
+    "title": "Restyling me for the 90s",
+    "section": "Restyling me for the 90s",
+    "review": "Nano Banana Pro, 16:9, one reference: my usual character sheet as @char_sega_1.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "References: @char_sega_1 is SEGA: keep his face, age, build and skin exactly, only the clothes and hair change.\nA casting photo session of SEGA dressed and styled as a confident TV quiz contestant from 1996, recreated by a film costume and hair department in real fabrics, already worn, nothing new or perfect. Hair: no cap, a 90s curtain haircut with a middle part, medium length, soft volume, a little hair gel shine. Glasses: small thin rectangular metal frames from the 90s. Outfit: an oversized slate-grey double-breasted blazer with wide soft shoulders, a cream ribbed turtleneck, high-waisted pleated charcoal trousers with a slight break, a brown leather belt, worn brown penny loafers, a chunky steel watch.\nPhotographed for real on a film set: full-frame camera, 85mm f/2 for the portrait, 50mm for the full-body views, soft window light from the left, true colours, low contrast, fine film grain. Natural skin, not over-sharpened. Neutral calm expression, mouth closed, no smile.\nLayout: 16:9 character sheet on a painted mid-grey studio backdrop #808080, soft shadow on the floor, no text, no labels, no borders. Left 40% of the width: a close-up portrait of face and shoulders in three-quarter view, eyes slightly off camera. Right: three full-body views of the same man standing loosely, weight on one leg, feet fully visible: front, three-quarter side and back. In the three full-body views the face is softly blurred out and unreadable, like a privacy blur; the face is shown only in the portrait.\nExactly the same person and outfit in all four views.\nNegative: cap, hat, smile, grin, teeth, sharp readable faces in the full-body views, 3D render, CGI, plastic skin, HDR, symmetrical face, T-pose, modern streetwear, logos, text, watermark, extra people, cropped feet.",
+    "timeline": []
+  },
+  {
+    "title": "Restyling the hustler for the 90s",
+    "section": "Restyling the hustler for the 90s",
+    "review": "Nano Banana Pro, 16:9, one reference: his usual sheet as @char_hustler_sega.",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "References: @char_hustler_sega is THE HUSTLER: keep his face, age, build and skin exactly, only the clothes and hair change.\nA casting photo session of THE HUSTLER dressed and styled as a loud, show-off TV quiz contestant from 1996, recreated by a film costume and hair department in real fabrics, already worn, nothing new or perfect. Hair: 90s spiky gelled hair with bleached frosted tips, wet-look gel. No glasses, no cap. Outfit: a shiny nylon windbreaker tracksuit in colour blocks of teal, purple and hot pink with a zig-zag panel across the chest, the jacket half open over a white tank top, a chunky fake-gold rope chain, a big fake-gold watch, a pager clipped to the waistband, chunky white platform sneakers.\nPhotographed for real on a film set: full-frame camera, 85mm f/2 for the portrait, 50mm for the full-body views, soft window light from the left, true colours, low contrast, fine film grain. Natural skin, not over-sharpened. Neutral expression, mouth closed, no smile.\nLayout: 16:9 character sheet on a painted mid-grey studio backdrop #808080, soft shadow on the floor, no text, no labels, no borders. Left 40% of the width: a close-up portrait of face and shoulders in three-quarter view, eyes slightly off camera. Right: three full-body views of the same man standing loosely, weight on one leg, feet fully visible: front, three-quarter side and back. In the three full-body views the face is softly blurred out and unreadable, like a privacy blur; the face is shown only in the portrait.\nExactly the same person and outfit in all four views.\nNegative: glasses, cap, smile, grin, teeth, sharp readable faces in the full-body views, 3D render, CGI, plastic skin, HDR, symmetrical face, T-pose, modern streetwear, brand logos, text, watermark, extra people, cropped feet.",
+    "timeline": []
+  }
+]

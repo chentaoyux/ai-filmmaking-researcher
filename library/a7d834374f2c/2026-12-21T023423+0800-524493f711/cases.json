@@ -1,0 +1,67 @@
+[
+  {
+    "title": "The template",
+    "section": "",
+    "review": "Replace every [bracket] with your own idea\nUpload your character first, then your place, creature or product. They become Image 1 and Image 2\nDelete any line you don't need\nTap Recreate, then Generate",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "[One sentence: who, where, what happens, the style and the main camera move.]\n\nREFERENCES\nImage 1: [Name]'s face, hair and outfit. Ignore the background.\nImage 2: [the place / creature / product]. Ignore anything else in it.\n\nSCENE: [place, time of day, weather]. [1-2 things around them]. Light: [where it comes from]. [The mood].\nCHARACTERS: [Name]: [outfit, attitude], [where they stand in the frame]. [Second character]: [look], [where they stand].\n\nSHOTS\n0-3 seconds: [shot size and camera move]. [The first action, already happening]. [Facial expression]. Sound: [effect].\n3-7 seconds: [shot size and camera move]. [The next action]. [Name]'s line ([emotion], [language]): {[exact line]}\n7-10 seconds: [At 7s, cut to … / the camera keeps moving …]. [How it ends]. Last frame: [what we see]. Sound: [effect].\n\nBackground music: [style, or none].\nKeep [Name]'s face, hair and outfit and the place the same throughout. No duplicates, no subtitles, no on-screen text.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [],
+        "action": "seconds: [shot size and camera move]. [The first action, already happening]. [Facial expression]. Sound: [effect"
+      },
+      {
+        "start": 3.0,
+        "end": 7.0,
+        "direction": [],
+        "action": "seconds: [shot size and camera move]. [The next action]. [Name]'s line ([emotion], [language]): {[exact line]}"
+      },
+      {
+        "start": 7.0,
+        "end": 10.0,
+        "direction": [],
+        "action": "seconds: [At 7s, cut to … / the camera keeps moving …]. [How it ends]. Last frame: [what we see]. Sound: [effect]."
+      }
+    ]
+  },
+  {
+    "title": "An example like my Reel",
+    "section": "",
+    "review": "The template filled in with the opening of my Reel ⬇️\n\nSeedance 2.6 · Image 1 = your face · Image 2 = your creature · 16:9 · 10 s · 720p · 80 credits\n\nUpload your face first, then your creature\nTap Recreate, then Generate",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "A kung-fu comedy: I fight a giant toad over the last soup dumpling on a mountain temple terrace, handheld cinematic camera with fast push-ins.\n\nREFERENCES\nImage 1: my face, hair and black coat. Ignore the background.\nImage 2: the toad's face, skin and red robe. Ignore the background.\n\nSCENE: a mountain temple terrace at midday, a low stone table with two small bowls. Light: hard sun from above and behind. Tense but funny.\nCHARACTERS: Me: long black coat, calm and cocky, left of the table. The toad: as big as a car, red robe, smug, right of the table.\n\nSHOTS\n0-3 seconds: Low-angle close-up on the table. My chopsticks and the toad's chopsticks grab the same dumpling and pull. The toad narrows its eyes. Sound: a low croak.\n3-6 seconds: Fast pull-back to a wide shot. The toad yanks the dumpling away, I kick the stone table up and the dumpling flies into the air. Sound: stone cracking.\n6-10 seconds: The camera follows the dumpling up, then pushes in on my face. I catch it, land and grin. My line (smug, English): {Mine.} Last frame: me holding the dumpling up to the lens.\n\nBackground music: fast kung-fu drums.\nKeep my face and coat, and the toad's face and robe, the same throughout. No duplicates, no subtitles, no on-screen text.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [
+          "低机位",
+          "特写"
+        ],
+        "action": "seconds: Low-angle close-up on the table. My chopsticks and the toad's chopsticks grab the same dumpling and pull. The toad narrows its eyes. Sound: a low croak"
+      },
+      {
+        "start": 3.0,
+        "end": 6.0,
+        "direction": [
+          "远景"
+        ],
+        "action": "seconds: Fast pull-back to a wide shot. The toad yanks the dumpling away, I kick the stone table up and the dumpling flies into the air. Sound: stone cracking"
+      },
+      {
+        "start": 6.0,
+        "end": 10.0,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "seconds: The camera follows the dumpling up, then pushes in on my face. I catch it, land and grin. My line (smug, English): {Mine.} Last frame: me holding the dumpling up to the lens."
+      }
+    ]
+  }
+]

@@ -1,0 +1,49 @@
+A multi-shot scene of ten shots from a live action feature film, 30 seconds, 21:9, joined by hard cuts. On a snowy night a woman drives along a road ploughed across a frozen lake while a dark car chases her. The dark car rams her from behind. Her car is thrown forward out of control and hits a man walking on the ice. She gets out, sees what has happened, sees the driver of the other car step out, and runs away into the dark in sheer terror. No one speaks. Not a trailer, not a music video: no music at any point.
+
+LOOK
+Live action on 35 mm film. A small town in northern Finland, December 1989, the weeks when the sun does not rise. Visible living grain, soft halation around headlights, deep blue-black shadows that keep their texture, the picture dark. Heavy snow falls through every beam of light. Real cold: breath smokes.
+
+REFERENCES
+<<<image_1>>> is the woman: take her face, ash-blonde hair with the short crooked fringe, green duffel coat, cream scarf and bright red wool mittens from it.
+<<<image_2>>> is the police sergeant, the driver of the dark car: take his face, grey moustache, navy parka and grey fur hat from it. He wears the fur hat. Ignore the grey background and the three-panel layout of both sheets.
+<<<image_3>>> shows her car and the lake: the faded mustard saloon and the frozen lake with the forest shoreline. Use it for the car and the place only. This scene happens at night in falling snow, so ignore the daylight in the picture.
+
+CAST AND VEHICLES
+The woman drives the mustard car and is alone in it. The sergeant drives a large dark saloon with black windows and is alone in it. The third person is an ice fisherman: an old man in a heavy grey coat and a cap with ear flaps, walking along the ice road pulling a small wooden sledge, with a lit paraffin lantern in his hand. No lettering or badges can be read on any car.
+
+GEOMETRY
+The ice road is a straight white lane ploughed across the lake, marked by thin poles, with low snowbanks on both sides. Both cars travel in the same direction. The mustard car is in front. The dark car is always behind it, never beside it and never in front. The fisherman is far ahead on the road, walking in the same direction with his back to the cars. After the impact the order along the road is: the dark car, then the mustard car, then the man lying on the ice in the mustard car's headlights. When the woman runs, she runs off the road to the side, into the dark, away from all of it.
+
+LIGHT
+Only what is there: the two pairs of headlights, red tail lights on snow, the weak green glow of her dashboard, the small warm flame of the lantern. Everything else is black. Faces are lit from behind or from the side by headlights, and the camera is on the dark side.
+
+COLOUR
+Black and blue-white snow as the ground, headlight white second, the red of her mittens as the one accent.
+
+CAMERA
+One handheld operator on a 21 mm lens, inside the cars and low on the ice, shaken by the cars. Shots 7 and 10 are locked and still.
+
+MOTION
+Real 24 frames a second, 180 degree shutter, real speed. Cars have weight and there is no grip: on ice a car that is hit keeps sliding and cannot stop. No slow motion, no speed ramps, no ghosting, no morphing cars.
+
+PERFORMANCE
+The woman. The cause: she is being hunted, and then in one second she has hit a man. She cannot hide anything. Panic first, then a frozen moment of disbelief with both mittens over her mouth, then pure flight.
+The sergeant. He does it on purpose and without hurry. When he steps out he is calm, a heavy black shape, and he does not chase her.
+
+SHOTS
+Shot 1, 0-3 s. From the back seat of her car. Her red mittens tight on the steering wheel, the ice road and the poles in her headlights, snow streaming at the windscreen. The cabin floods white from behind.
+Shot 2, 3-5.5 s. Close on her rear-view mirror. Her wide eyes, lit white. The headlights behind fill the mirror completely.
+Shot 3, 5.5-8 s. Low on the ice beside the road. The dark car's front bumper slams into the back of the mustard car. A tail lamp bursts. The mustard car lurches forward and its tail swings out.
+Shot 4, 8-10.5 s. Inside her car, close on her from the passenger seat. She is thrown back in her seat, fighting the wheel, the car sliding sideways, both feet on the brake.
+Shot 5, 10.5-13 s. Through her windscreen. In the sliding headlights, close ahead, an old man pulling a sledge turns round, lantern raised, one arm coming up.
+Shot 6, 13-15 s. Close-up on her face. She screams. A heavy thud shakes the car. The car stops. The impact itself is not shown.
+Shot 7, 15-18.5 s. Wide, low and still, from the snowbank. Two cars stopped on the ice road in falling snow. In the mustard car's headlights a dark shape lies still on the ice beside an overturned sledge. The lantern lies on its side, still burning. Nothing moves.
+Shot 8, 18.5-22 s. Close on her, standing beside her open door, both red mittens pressed over her mouth, breath tearing out between them. Behind her, out of focus, the door of the dark car opens.
+Shot 9, 22-25 s. Past her shoulder. The heavy man in the fur hat steps out into his own headlights, a black shape. He looks at the body on the ice, then slowly turns his head toward her.
+Shot 10, 25-30 s. Wide and still, from far out on the dark ice. She turns and runs off the road into the darkness, straight toward the camera, slips on bare ice and falls on both hands, gets up and runs on past the lens. One red mitten stays behind on the snow. Far behind it, the two cars, and the black shape of the man standing in the headlights, not following. Hold on the mitten.
+
+SOUND
+In order: her engine straining, wipers, her fast breathing, a heavier engine closing, the crunch of metal on metal and breaking glass, tyres hissing uselessly on ice, her scream, one heavy thud, then sudden quiet: an engine ticking, wind, falling snow. A car door opening. Her breath through wool. Slow heavy boots on snow. Then her running feet, a fall, and her feet again, fading. No words.
+
+RULES
+Nobody looks into the lens. No text on screen, no subtitles, no readable number plates or badges. The impact with the man is never shown and there is no blood: he is only a dark shape lying still. Two cars only, and the dark car is always behind the mustard car. The sergeant never runs and never touches her. Faces, hair and clothes stay the same in every shot. One red mitten is left on the ice, the other stays on her hand. No music.

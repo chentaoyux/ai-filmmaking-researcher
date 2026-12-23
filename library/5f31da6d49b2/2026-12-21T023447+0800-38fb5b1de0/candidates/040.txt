@@ -1,0 +1,5 @@
+Notes on the animatic:
+1. Shot [N]: [WHAT'S WRONG, AND WHAT YOU WANT INSTEAD].
+2. [THING] reads as [A BOX / TOO SMALL / UNCLEAR]. Rebuild it so it reads as [WHAT IT IS].
+
+Keep the old video as v1, re-render, check the new frames yourself, and add what you changed to NOTES.md.

@@ -1,0 +1,2 @@
+Keep the tested skeleton. Vary haircuts, faces and skin tones across both squads. Apply the approved kits and check team colors at broadcast distance.
+For the crowd, make a few different fictional supporters in both club colours as low-poly 3D models with a skeleton and a cheer. Place copies seat by seat, mix them so neighbours don't match, and make sure they all face the pitch. Have the home or away fans stand and raise their arms when their team scores. Check the stands from the broadcast camera for obvious repeats.

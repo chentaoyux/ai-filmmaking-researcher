@@ -1,0 +1,2499 @@
+{
+  "counts": {
+    "articles": 148,
+    "prompts": 673,
+    "with_prompts": 95,
+    "unknown_params": 245,
+    "videos": 424,
+    "images": 796,
+    "audio": 1,
+    "timeline": 1612,
+    "dual": 146,
+    "warning_blocks": 43,
+    "warning_articles": 21,
+    "candidates": 161,
+    "characters": 3512176
+  },
+  "items": [
+    {
+      "no": 1,
+      "title": "Free Higgsfield Skills for Live Workshop Practice",
+      "author": "@adilinthewildtempo",
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+      "folder": "ccc17e4ac6d8/2026-12-21T023026+0800-c96deefc69",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 1826,
+      "prompts": 0,
+      "videos": 0,
+      "images": 4,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 2,
+      "title": "GPT Astra 6.3 + Blender Is The Best Way To Make AI Videos (Full Tutorial)",
+      "author": "@adilinthewildtempo",
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/gpt-astra-6-3-blender-is-the-best-way-to-make-ai-videos-full-tutorial",
+      "folder": "1834026b13ad/2026-12-21T023307+0800-a0abc723b0",
+      "candidates": 0,
+      "dual": 7,
+      "characters": 26347,
+      "prompts": 14,
+      "videos": 21,
+      "images": 56,
+      "timeline": 64,
+      "flags": [
+        "双版本 2,4,6,8,10,12,14"
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Is Meta's New AI Model a Game Changer? (Muse Video 2)",
+      "author": "@adilinthewildtempo",
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/is-metas-new-ai-model-a-game-changer-muse-video-2",
+      "folder": "268c8235e723/2026-12-21T023255+0800-c975fef594",
+      "candidates": 0,
+      "dual": 3,
+      "characters": 112689,
+      "prompts": 13,
+      "videos": 13,
+      "images": 0,
+      "timeline": 33,
+      "flags": [
+        "双版本 3,4,6"
+      ]
+    },
+    {
+      "no": 4,
+      "title": "ITOKIRI: Every Final Prompt Behind Our Kling 4.5 Anime",
+      "author": "@adilinthewildtempo",
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/itokiri-every-final-prompt-behind-our-kling-4-5-anime",
+      "folder": "d6c1fc74e560/2026-12-21T023026+0800-74dbe3eed9",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 296340,
+      "prompts": 15,
+      "videos": 15,
+      "images": 4,
+      "timeline": 153,
+      "flags": [
+        "时长待核 1",
+        "时长待核 2",
+        "时长待核 3",
+        "时长待核 4",
+        "时长待核 5",
+        "时长待核 6",
+        "时长待核 8",
+        "时长待核 9",
+        "时长待核 12",
+        "时长待核 13",
+        "时长待核 14",
+        "时长待核 15"
+      ]
+    },
+    {
+      "no": 5,
+      "title": "How to Make Your Own Anime Fight Scene with One Prompt Using Anime Studio",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/anime-studio-i-m-a-courier-in-an-anime",
+      "folder": "d0580d37a7dd/2026-12-21T023026+0800-7609d58226",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 12882,
+      "prompts": 1,
+      "videos": 1,
+      "images": 0,
+      "timeline": 24,
+      "flags": []
+    },
+    {
+      "no": 6,
+      "title": "Muse Video 2: The Reel Editing Prompt + A Whole Marketing Team in Claude",
+      "author": "@sanjii",
+      "url": "https://higgsfield.ai/@sanjii/blogs/muse-video-2-the-reel-editing-prompt-a-whole-marketing-team-in-claude",
+      "folder": "a5ea36239491/2026-12-21T023029+0800-5ef8293d7c",
+      "candidates": 2,
+      "dual": 0,
+      "characters": 7427,
+      "prompts": 3,
+      "videos": 4,
+      "images": 10,
+      "timeline": 0,
+      "flags": [
+        "正文候选 2"
+      ]
+    },
+    {
+      "no": 7,
+      "title": "Anime Studio: How to Make Your Own Anime Fight Scene With One Prompt",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/anime-studio-how-to-make-your-own-anime-with-one-prompt",
+      "folder": "7aa00ea64f21/2026-12-21T023033+0800-3f8d651d6e",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 20272,
+      "prompts": 1,
+      "videos": 1,
+      "images": 5,
+      "timeline": 24,
+      "flags": []
+    },
+    {
+      "no": 8,
+      "title": "Kling 4.5 is insane with animations",
+      "author": "@tudormorari",
+      "url": "https://higgsfield.ai/@tudormorari/blogs/kling-4-5-is-insane-with-animations",
+      "folder": "45a58d0ba4e4/2026-12-21T023032+0800-f3be19abf2",
+      "candidates": 1,
+      "dual": 0,
+      "characters": 9793,
+      "prompts": 1,
+      "videos": 0,
+      "images": 0,
+      "timeline": 9,
+      "flags": [
+        "正文候选 1",
+        "时长待核 1"
+      ]
+    },
+    {
+      "no": 9,
+      "title": "Teleport yourself everywhere",
+      "author": "@dash_directed",
+      "url": "https://higgsfield.ai/@dash_directed/blogs/teleport-yourself-everywhere",
+      "folder": "46573f798cb0/2026-12-21T023305+0800-a9c10dfb32",
+      "candidates": 0,
+      "dual": 8,
+      "characters": 34211,
+      "prompts": 10,
+      "videos": 7,
+      "images": 7,
+      "timeline": 0,
+      "flags": [
+        "双版本 1,2,3,4,5,6,7,9"
+      ]
+    },
+    {
+      "no": 10,
+      "title": "How to Turn Yourself Into an Anime With Claude and Anime Studio (Prompt + Skill)",
+      "author": "@sanjii",
+      "url": "https://higgsfield.ai/@sanjii/blogs/how-to-turn-yourself-into-an-anime-with-claude-and-anime-studio-prompt-skill",
+      "folder": "6a107fa2a968/2026-12-21T023035+0800-60731c31f2",
+      "candidates": 3,
+      "dual": 0,
+      "characters": 11826,
+      "prompts": 1,
+      "videos": 3,
+      "images": 15,
+      "timeline": 0,
+      "flags": [
+        "正文候选 3"
+      ]
+    },
+    {
+      "no": 11,
+      "title": "Muse Video 2 first look: my short film KAAMOS, every prompt",
+      "author": "@thomas_lundstrom",
+      "url": "https://higgsfield.ai/@thomas_lundstrom/blogs/muse-video-2-first-look-my-short-film-kaamos-every-prompt",
+      "folder": "61f747c90826/2026-12-21T023319+0800-bdf74cb7ea",
+      "candidates": 0,
+      "dual": 6,
+      "characters": 84727,
+      "prompts": 15,
+      "videos": 1,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 70,76",
+        "双版本 10,11,12,13,14,15"
+      ]
+    },
+    {
+      "no": 12,
+      "title": "Meta's New AI Video Model: 8 Animation Tests",
+      "author": "@higgsfield.studio",
+      "url": "https://higgsfield.ai/@higgsfield.studio/blogs/meta-s-new-ai-video-model-8-animation-tests",
+      "folder": "3066299e372a/2026-12-21T023318+0800-926f8367bb",
+      "candidates": 8,
+      "dual": 3,
+      "characters": 93468,
+      "prompts": 8,
+      "videos": 8,
+      "images": 4,
+      "timeline": 42,
+      "flags": [
+        "双版本 3,4,5",
+        "正文候选 8"
+      ]
+    },
+    {
+      "no": 13,
+      "title": "The Paper Nightmare",
+      "author": "@tudormorari",
+      "url": "https://higgsfield.ai/@tudormorari/blogs/the-paper-nightmare",
+      "folder": "ee58f2db45ef/2026-12-21T023039+0800-d7782eb997",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 8915,
+      "prompts": 1,
+      "videos": 0,
+      "images": 0,
+      "timeline": 9,
+      "flags": []
+    },
+    {
+      "no": 14,
+      "title": "Why Your AI Videos Don't Look Real: 3 Mistakes and One Skill to Fix Them",
+      "author": "@adilinthewildtempo",
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/why-your-ai-videos-don-t-look-real-3-mistakes-and-one-skill-to-fix-them",
+      "folder": "25c583209bbf/2026-12-21T023326+0800-bdfe813272",
+      "candidates": 3,
+      "dual": 3,
+      "characters": 48459,
+      "prompts": 3,
+      "videos": 3,
+      "images": 10,
+      "timeline": 7,
+      "flags": [
+        "双版本 1,2,3",
+        "正文候选 3"
+      ]
+    },
+    {
+      "no": 15,
+      "title": "How I Turned a Calendar into a Sunrise in One 10-Second Shot",
+      "author": "@rubenslightning_mvp",
+      "url": "https://higgsfield.ai/@rubenslightning_mvp/blogs/how-i-turned-a-calendar-into-a-sunrise-in-one-10-second-shot",
+      "folder": "3179fd1a8ff2/2026-12-21T023046+0800-282f0f629f",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 2261,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 16,
+      "title": "Cómo crear tu primera animación con Higgsfield Kling 4.5",
+      "author": "@cicino1919",
+      "url": "https://higgsfield.ai/@cicino1919/blogs/c-mo-crear-tu-primera-animaci-n-con-higgsfield-kling-4-5",
+      "folder": "46a909eb3b34/2026-12-21T023047+0800-e6a5fea98d",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 30638,
+      "prompts": 2,
+      "videos": 2,
+      "images": 0,
+      "timeline": 30,
+      "flags": []
+    },
+    {
+      "no": 17,
+      "title": "AI Animation Tutorial: Full Scene Breakdown",
+      "author": "@higgsfield.studio",
+      "url": "https://higgsfield.ai/@higgsfield.studio/blogs/ai-animation-tutorial-full-scene-breakdown",
+      "folder": "49d1c1e8bed3/2026-12-21T023330+0800-2ffefd868b",
+      "candidates": 0,
+      "dual": 5,
+      "characters": 97332,
+      "prompts": 14,
+      "videos": 6,
+      "images": 9,
+      "timeline": 3,
+      "flags": [
+        "双版本 10,11,12,13,14",
+        "时长待核 13"
+      ]
+    },
+    {
+      "no": 18,
+      "title": "Build a Roblox Game in 2 Hours With Claude: Every Prompt + Both Skills",
+      "author": "@sanjii",
+      "url": "https://higgsfield.ai/@sanjii/blogs/build-a-roblox-game-in-2-hours-with-claude-every-prompt-both-skills",
+      "folder": "ecc80acef537/2026-12-21T023050+0800-11812d9002",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 17537,
+      "prompts": 16,
+      "videos": 0,
+      "images": 5,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 19,
+      "title": "How I Rebuilt Times Square in Blender and Unreal Engine 5 With AI",
+      "author": "@unrealsensei",
+      "url": "https://higgsfield.ai/@unrealsensei/blogs/how-i-rebuilt-times-square-in-blender-and-unreal-engine-5-with-ai",
+      "folder": "e7e7c579521e/2026-12-21T023053+0800-ed9dea49a7",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 9742,
+      "prompts": 8,
+      "videos": 0,
+      "images": 10,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 20,
+      "title": "Higgsfield AI Filmmaking Pipeline: The Masterclass Breakdown",
+      "author": "@mat_consultinglab",
+      "url": "https://higgsfield.ai/@mat_consultinglab/blogs/higgsfield-ai-filmmaking-pipeline-the-masterclass-breakdown",
+      "folder": "f9b38219a7c3/2026-12-21T023054+0800-e3459d7573",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 13761,
+      "prompts": 0,
+      "videos": 0,
+      "images": 26,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 21,
+      "title": "The Cat Saviour",
+      "author": "@tudormorari",
+      "url": "https://higgsfield.ai/@tudormorari/blogs/the-cat-saviour",
+      "folder": "8c3af50fdaaa/2026-12-21T023057+0800-d12ed9efcf",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 9951,
+      "prompts": 1,
+      "videos": 0,
+      "images": 0,
+      "timeline": 9,
+      "flags": []
+    },
+    {
+      "no": 22,
+      "title": "My Kling 4.5 AI Animation Workflow + Prompts",
+      "author": "@drawingbear_beta",
+      "url": "https://higgsfield.ai/@drawingbear_beta/blogs/my-kling-4-5-ai-animation-workflow-prompts",
+      "folder": "c4e977a3bbc3/2026-12-21T023059+0800-e1352c28ff",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 16295,
+      "prompts": 6,
+      "videos": 4,
+      "images": 1,
+      "timeline": 29,
+      "flags": []
+    },
+    {
+      "no": 23,
+      "title": "Kling 4.5 manga fight: my workflow and prompts",
+      "author": "@kentdhani",
+      "url": "https://higgsfield.ai/@kentdhani/blogs/kling-4-5-manga-fight-my-workflow-and-prompts",
+      "folder": "f4a72efdda14/2026-12-21T023103+0800-07b9f62f56",
+      "candidates": 6,
+      "dual": 0,
+      "characters": 7979,
+      "prompts": 3,
+      "videos": 2,
+      "images": 1,
+      "timeline": 10,
+      "flags": [
+        "正文候选 6"
+      ]
+    },
+    {
+      "no": 24,
+      "title": "Kling 4.5: New Benchmark for AI Animation",
+      "author": "@higgsfield.studio",
+      "url": "https://higgsfield.ai/@higgsfield.studio/blogs/kling-4-5-anime-claude",
+      "folder": "801f87460f66/2026-12-21T023101+0800-00b39ec2ed",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 4320,
+      "prompts": 1,
+      "videos": 1,
+      "images": 5,
+      "timeline": 9,
+      "flags": []
+    },
+    {
+      "no": 25,
+      "title": "One Image, 9 Cinematic Shots: How I Maintained Character Consistency with Nano Banana",
+      "author": "@mgurayd34",
+      "url": "https://higgsfield.ai/@mgurayd34/blogs/one-image-9-cinematic-shots-how-i-maintained-character-consistency-with-nano-banana",
+      "folder": "78a54e265115/2026-12-21T023105+0800-de3e73d444",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 33675,
+      "prompts": 10,
+      "videos": 0,
+      "images": 11,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 26,
+      "title": "Look Perfect with Muse Video 2",
+      "author": "@dash_directed",
+      "url": "https://higgsfield.ai/@dash_directed/blogs/look-perfect-with-muse-video-2",
+      "folder": "43f3493ad25f/2026-12-21T023339+0800-1edb731cb0",
+      "candidates": 0,
+      "dual": 8,
+      "characters": 24282,
+      "prompts": 9,
+      "videos": 6,
+      "images": 15,
+      "timeline": 0,
+      "flags": [
+        "双版本 1,2,3,4,5,6,7,8"
+      ]
+    },
+    {
+      "no": 27,
+      "title": "So erstellst du deine erste Animation mit Higgsfield Kling 4.5",
+      "author": "@cicino1919",
+      "url": "https://higgsfield.ai/@cicino1919/blogs/so-erstellst-du-deine-erste-animation-mit-higgsfield-kling-4-5",
+      "folder": "70d4a76b0c84/2026-12-21T023110+0800-73599aecd6",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 30838,
+      "prompts": 2,
+      "videos": 2,
+      "images": 0,
+      "timeline": 30,
+      "flags": []
+    },
+    {
+      "no": 28,
+      "title": "How to Make and Sell Motion Design With ChatGPT Astra 6.3 (Prompt + Skill)",
+      "author": "@sanjii",
+      "url": "https://higgsfield.ai/@sanjii/blogs/how-to-make-and-sell-motion-design-with-chatgpt-astra-6-3-prompt-skill",
+      "folder": "2ea81e8d4c46/2026-12-21T023341+0800-ac059c7fd7",
+      "candidates": 4,
+      "dual": 0,
+      "characters": 11540,
+      "prompts": 0,
+      "videos": 2,
+      "images": 8,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 8,17,28",
+        "正文候选 4",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 29,
+      "title": "How to Bring Cartoon Characters Into Your Real Life With HappyWan 4K",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-bring-cartoon-characters-into-your-real-life-with-happywan-4k",
+      "folder": "694160f7c5fb/2026-12-21T023112+0800-aea6795b14",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 12321,
+      "prompts": 4,
+      "videos": 5,
+      "images": 0,
+      "timeline": 11,
+      "flags": []
+    },
+    {
+      "no": 30,
+      "title": "I Made a Full Anime With Claude and Anime Studio (Brief + Prompts)",
+      "author": "@sanjii",
+      "url": "https://higgsfield.ai/@sanjii/blogs/i-made-a-full-anime-with-claude-and-anime-studio-brief-prompts",
+      "folder": "d8f05e313131/2026-12-21T023117+0800-fb0a291c1c",
+      "candidates": 1,
+      "dual": 0,
+      "characters": 17724,
+      "prompts": 4,
+      "videos": 4,
+      "images": 27,
+      "timeline": 0,
+      "flags": [
+        "正文候选 1"
+      ]
+    },
+    {
+      "no": 31,
+      "title": "Be Careful What You Wish For",
+      "author": "@otguiraof",
+      "url": "https://higgsfield.ai/@otguiraof/blogs/be-careful-what-you-wish-for",
+      "folder": "107d8f9f4f7c/2026-12-21T023834+0800-6f9c2e4956",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 4175,
+      "prompts": 0,
+      "videos": 0,
+      "images": 2,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 9,15",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 32,
+      "title": "Is Kling 4.5 The Best Model For Anime? 8 Text-to-Video Tests With Every Prompt",
+      "author": "@dyyhoangaiker",
+      "url": "https://higgsfield.ai/@dyyhoangaiker/blogs/is-kling-4-5-the-best-model-for-anime-8-text-to-video-tests-with-every-prompt",
+      "folder": "8a415f398b5e/2026-12-21T023119+0800-5bb4c0b8d0",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 39798,
+      "prompts": 9,
+      "videos": 0,
+      "images": 0,
+      "timeline": 77,
+      "flags": []
+    },
+    {
+      "no": 33,
+      "title": "How to Make an Anime With AI in 3 Steps (Claude + Anime Studio)",
+      "author": "@sanjii",
+      "url": "https://higgsfield.ai/@sanjii/blogs/how-to-make-an-anime-with-ai-in-3-steps-claude-anime-studio",
+      "folder": "588a62905a6d/2026-12-21T023119+0800-0c2fcc9cd4",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 8136,
+      "prompts": 3,
+      "videos": 2,
+      "images": 13,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 34,
+      "title": "Kaye is a Movie Director",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/kaye-is-a-movie-director",
+      "folder": "20e21a88e57a/2026-12-21T023123+0800-d2fde78e7a",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 14362,
+      "prompts": 5,
+      "videos": 6,
+      "images": 0,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 35,
+      "title": "Nostalgic Cartoons",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/nostalgic-cartoons",
+      "folder": "428724b85518/2026-12-21T023348+0800-1b8a42f93a",
+      "candidates": 0,
+      "dual": 1,
+      "characters": 5717,
+      "prompts": 1,
+      "videos": 4,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "双版本 1"
+      ]
+    },
+    {
+      "no": 36,
+      "title": "How to Create Animated Short Films with Higgsfield Kling 4.5",
+      "author": "@adilinthewildtempo",
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/13-animated-short-films-here-s-how-we-prompted-every-shot",
+      "folder": "184b79db463a/2026-12-21T023127+0800-2351415f6b",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 147908,
+      "prompts": 13,
+      "videos": 13,
+      "images": 0,
+      "timeline": 188,
+      "flags": [
+        "时长待核 1",
+        "时长待核 4",
+        "时长待核 9",
+        "时长待核 12"
+      ]
+    },
+    {
+      "no": 37,
+      "title": "How To Make an Insane AI Short Drama in 30 Minutes",
+      "author": "@adilinthewildtempo",
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/how-to-make-an-insane-ai-short-drama-in-30-minutes",
+      "folder": "7998c93b2507/2026-12-21T023126+0800-0ca76dba0b",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 11430,
+      "prompts": 4,
+      "videos": 4,
+      "images": 9,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 38,
+      "title": "How I Built a Roblox Dungeon Crawler With Claude and Higgsfield",
+      "author": "@thedevking",
+      "url": "https://higgsfield.ai/@thedevking/blogs/how-i-built-a-roblox-dungeon-crawler-with-claude-and-higgsfield",
+      "folder": "67f249ea0a86/2026-12-21T023132+0800-2bf9c43bd4",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 14585,
+      "prompts": 20,
+      "videos": 0,
+      "images": 11,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 39,
+      "title": "Kling 4.5 Preview prompt guide",
+      "author": "@dash_directed",
+      "url": "https://higgsfield.ai/@dash_directed/blogs/kling-4-5-preview-prompt-guide",
+      "folder": "c4576e72a46a/2026-12-21T023132+0800-e1f18ee46c",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 14431,
+      "prompts": 2,
+      "videos": 0,
+      "images": 0,
+      "timeline": 16,
+      "flags": []
+    },
+    {
+      "no": 40,
+      "title": "How to Save AI Credits on Animation",
+      "author": "@higgsfield.studio",
+      "url": "https://higgsfield.ai/@higgsfield.studio/blogs/how-to-save-ai-credits-on-animation",
+      "folder": "bc2214f82d26/2026-12-21T023359+0800-fc0c5a907a",
+      "candidates": 0,
+      "dual": 3,
+      "characters": 72874,
+      "prompts": 13,
+      "videos": 29,
+      "images": 31,
+      "timeline": 1,
+      "flags": [
+        "双版本 10,11,13",
+        "时长待核 11"
+      ]
+    },
+    {
+      "no": 41,
+      "title": "How I Made a 45-Second Cinematic AI Film for $0",
+      "author": "@mgurayd34",
+      "url": "https://higgsfield.ai/@mgurayd34/blogs/how-i-made-a-45-second-cinematic-ai-film-for-0",
+      "folder": "f3971c4b0a29/2026-12-21T023845+0800-f5c86d73a2",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 2392,
+      "prompts": 0,
+      "videos": 0,
+      "images": 9,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 5",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 42,
+      "title": "How to Make Vox-Style Animation With ChatGPT and Kling 4.5: Full Workflow + Prompt",
+      "author": "@sanjii",
+      "url": "https://higgsfield.ai/@sanjii/blogs/how-to-make-vox-style-animation-with-chatgpt-and-kling-4-5-full-workflow-prompt",
+      "folder": "dfc7313a264f/2026-12-21T023405+0800-6624d460e3",
+      "candidates": 1,
+      "dual": 0,
+      "characters": 13019,
+      "prompts": 1,
+      "videos": 0,
+      "images": 1,
+      "timeline": 13,
+      "flags": [
+        "媒体缺口 26,37",
+        "正文候选 1"
+      ]
+    },
+    {
+      "no": 43,
+      "title": "Laptop struggling with Blender? How I planned shots with ChatGPT on my phone",
+      "author": "@jawidiqbalanwar",
+      "url": "https://higgsfield.ai/@jawidiqbalanwar/blogs/laptop-struggling-with-blender-how-i-planned-shots-with-chatgpt-on-my-phone",
+      "folder": "f87e5a16cf6e/2026-12-21T023139+0800-dc7241295e",
+      "candidates": 1,
+      "dual": 0,
+      "characters": 17942,
+      "prompts": 0,
+      "videos": 8,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "正文候选 1",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 44,
+      "title": "The Shadow Fight",
+      "author": "@tudormorari",
+      "url": "https://higgsfield.ai/@tudormorari/blogs/the-shadow-fight",
+      "folder": "2162f65ac923/2026-12-21T023202+0800-fa78c731ac",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 10416,
+      "prompts": 1,
+      "videos": 0,
+      "images": 0,
+      "timeline": 9,
+      "flags": []
+    },
+    {
+      "no": 45,
+      "title": "Bob Wick 2: the Retired Sponge Hitman Wants His Snail Back, Made in Five Happy Wan Generations",
+      "author": "@sega_cut",
+      "url": "https://higgsfield.ai/@sega_cut/blogs/bob-wick-2-the-retired-sponge-hitman-wants-his-snail-back-made-in-five-happy-wan-generations",
+      "folder": "52c67b31e66f/2026-12-21T023411+0800-6f3be9b89b",
+      "candidates": 0,
+      "dual": 10,
+      "characters": 47035,
+      "prompts": 24,
+      "videos": 1,
+      "images": 1,
+      "timeline": 34,
+      "flags": [
+        "双版本 1,2,3,4,5,6,7,8,10,11"
+      ]
+    },
+    {
+      "no": 46,
+      "title": "How I Built an 11v11 Football Game in Unreal Engine 5 With Claude and Higgsfield",
+      "author": "@tikoco",
+      "url": "https://higgsfield.ai/@tikoco/blogs/how-i-built-an-11v11-football-game-in-unreal-engine-5-with-claude-and-higgsfield",
+      "folder": "b49f377cdec0/2026-12-21T023210+0800-fd518c47c7",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 12356,
+      "prompts": 16,
+      "videos": 1,
+      "images": 13,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 47,
+      "title": "How to Step Through a Door Into Your Dreams With Muse Video 2.0",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-step-through-a-door-into-your-dreams-with-muse-video-2-0",
+      "folder": "67ea99bae047/2026-12-21T023416+0800-16a9861da5",
+      "candidates": 0,
+      "dual": 5,
+      "characters": 39992,
+      "prompts": 6,
+      "videos": 6,
+      "images": 2,
+      "timeline": 9,
+      "flags": [
+        "双版本 2,3,4,5,6"
+      ]
+    },
+    {
+      "no": 48,
+      "title": "ONE BUTTON: how I made a 48-hour film where pixels turn real",
+      "author": "@rozaliyaka",
+      "url": "https://higgsfield.ai/@rozaliyaka/blogs/one-button-pixels-turn-real",
+      "folder": "935042789b3f/2026-12-21T023209+0800-bb1fde6f2f",
+      "candidates": 3,
+      "dual": 0,
+      "characters": 8128,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "正文候选 3",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 49,
+      "title": "How to Star in Your Own Anime With Kling 4.5",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-star-in-your-own-anime-with-kling-4-5",
+      "folder": "cb9e854dacdd/2026-12-21T023418+0800-f094f864c7",
+      "candidates": 0,
+      "dual": 1,
+      "characters": 20466,
+      "prompts": 2,
+      "videos": 1,
+      "images": 1,
+      "timeline": 21,
+      "flags": [
+        "双版本 1"
+      ]
+    },
+    {
+      "no": 50,
+      "title": "Bob Wick 2: the Clay Hitman Comes for the Boss's Son and Gets a Million-Dollar Bounty, Made in Five Seedance 2.5 Generations",
+      "author": "@victorian_beluga_super",
+      "url": "https://higgsfield.ai/@victorian_beluga_super/blogs/bob-wick-2-the-clay-hitman-comes-for-the-boss-s-son-and-gets-a-million-dollar-bounty-made-in-five-seedance-2-5-generations",
+      "folder": "9197a5f91df5/2026-12-21T023426+0800-d28d6fa515",
+      "candidates": 0,
+      "dual": 9,
+      "characters": 48321,
+      "prompts": 24,
+      "videos": 1,
+      "images": 1,
+      "timeline": 34,
+      "flags": [
+        "双版本 1,2,3,4,5,6,7,8,11"
+      ]
+    },
+    {
+      "no": 51,
+      "title": "\"How I Turned Sales Experience Into Stories with Higgsfield.\"",
+      "author": "@orwaalnoaimi",
+      "url": "https://higgsfield.ai/@orwaalnoaimi/blogs/how-i-turned-sales-experience-into-stories-with-higgsfield",
+      "folder": "be8c72d783b2/2026-12-21T023427+0800-5839be1a6b",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 2464,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 17",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 52,
+      "title": "HOW TO MAKE AI VIDEOS WITH MUSE VIDEO 2: 2 FREE CHATGPT SKILLS THAT SAVE YOUR CREDITS",
+      "author": "@mrmiro",
+      "url": "https://higgsfield.ai/@mrmiro/blogs/how-to-make-ai-videos-with-muse-video-2-2-free-chatgpt-skills-that-save-your-credits",
+      "folder": "99faf29bca41/2026-12-21T023217+0800-fd6c6c0d88",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 7851,
+      "prompts": 0,
+      "videos": 0,
+      "images": 3,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 53,
+      "title": "LMKS Creator Guide — The Fold: Bend a City with Claude, Blender & Higgsfield",
+      "author": "@lmks",
+      "url": "https://higgsfield.ai/@lmks/blogs/the-fold-guide",
+      "folder": "0a0f89e24675/2026-12-21T023220+0800-7ccf7f31ce",
+      "candidates": 4,
+      "dual": 0,
+      "characters": 11801,
+      "prompts": 1,
+      "videos": 3,
+      "images": 7,
+      "timeline": 0,
+      "flags": [
+        "正文候选 4"
+      ]
+    },
+    {
+      "no": 54,
+      "title": "How to make anime with Higgsfield Anime Studio",
+      "author": "@adilinthewildtempo",
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/how-to-make-anime-with-higgsfield-anime-studio",
+      "folder": "e27bd0eba921/2026-12-21T023224+0800-1c61ac2d15",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 92247,
+      "prompts": 9,
+      "videos": 7,
+      "images": 0,
+      "timeline": 114,
+      "flags": []
+    },
+    {
+      "no": 55,
+      "title": "How I built a playable online MMO with 49 billion AI tokens",
+      "author": "@stefan_3d_ai",
+      "url": "https://higgsfield.ai/@stefan_3d_ai/blogs/how-i-built-a-playable-online-mmo-with-49-billion-ai-tokens",
+      "folder": "81d3247974bc/2026-12-21T023225+0800-bd20973e1a",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 8457,
+      "prompts": 0,
+      "videos": 12,
+      "images": 8,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 56,
+      "title": "How to Make a Pokemon AI Video With Kling 4.5: Full Workflow",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-make-a-pokemon-ai-video-with-kling-4-5-full-workflow",
+      "folder": "17ff01ea72d8/2026-12-21T023225+0800-c128e0f855",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 118950,
+      "prompts": 14,
+      "videos": 8,
+      "images": 1,
+      "timeline": 60,
+      "flags": []
+    },
+    {
+      "no": 57,
+      "title": "I Completed Higgsfield Academy — It Was Easier Than I Expected!",
+      "author": "@mgurayd34",
+      "url": "https://higgsfield.ai/@mgurayd34/blogs/i-completed-higgsfield-academy-it-was-easier-than-i-expected",
+      "folder": "a9698500227b/2026-12-21T023232+0800-7904aba7de",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 3907,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 58,
+      "title": "Why Your Plot Twist Isn't Working & How to Fix it (Free Claude Skill)",
+      "author": "@curtisgray",
+      "url": "https://higgsfield.ai/@curtisgray/blogs/why-your-plot-twist-isn-t-working-how-to-fix-it-free-claude-skill",
+      "folder": "b9c1a7c1539e/2026-12-21T023231+0800-6e273b9efb",
+      "candidates": 3,
+      "dual": 0,
+      "characters": 10454,
+      "prompts": 0,
+      "videos": 0,
+      "images": 1,
+      "timeline": 0,
+      "flags": [
+        "正文候选 3",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 59,
+      "title": "Keeping One Face Consistent from Portrait to Motion",
+      "author": "@dreamfield",
+      "url": "https://higgsfield.ai/@dreamfield/blogs/keeping-one-face-consistent-from-portrait-to-motion",
+      "folder": "081f15bf7761/2026-12-21T023232+0800-4a4941e3ee",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 2078,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 60,
+      "title": "Subway Fight: every prompt behind my 15-second Kling 4.5 anime fight",
+      "author": "@gvsser",
+      "url": "https://higgsfield.ai/@gvsser/blogs/subway-fight-every-prompt-behind-my-15-second-kling-4-5-anime-fight",
+      "folder": "57033debff99/2026-12-21T023232+0800-6664637f88",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 10832,
+      "prompts": 3,
+      "videos": 0,
+      "images": 0,
+      "timeline": 9,
+      "flags": []
+    },
+    {
+      "no": 61,
+      "title": "Kling 4.5 Anime in Real Life: How to Meet a Giant Pikachu in Tokyo",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/kling-4-5-anime-in-real-life-how-to-meet-a-giant-pikachu-in-tokyo",
+      "folder": "ef36096b12e6/2026-12-21T023243+0800-1a6ff9942c",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 116435,
+      "prompts": 14,
+      "videos": 9,
+      "images": 1,
+      "timeline": 60,
+      "flags": []
+    },
+    {
+      "no": 62,
+      "title": "How to build an animated agency website with Claude and Higgsfield",
+      "author": "@kyleslyf",
+      "url": "https://higgsfield.ai/@kyleslyf/blogs/how-to-build-an-animated-agency-website-with-claude-and-higgsfield",
+      "folder": "2b6d302550cd/2026-12-21T023644+0800-a75be8226c",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 41901,
+      "prompts": 22,
+      "videos": 2,
+      "images": 11,
+      "timeline": 13,
+      "flags": [
+        "媒体缺口 32,48,64,73,76,87,96,113,122,127"
+      ]
+    },
+    {
+      "no": 63,
+      "title": "Making MA'AM: a 90-second drama built in 48 hours",
+      "author": "@designer0",
+      "url": "https://higgsfield.ai/@designer0/blogs/making-maam",
+      "folder": "2e20b43a558f/2026-12-21T023648+0800-d77a539200",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 5043,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 9,26",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 64,
+      "title": "Turn a family photo into an anime squad with Isekai",
+      "author": "@sia",
+      "url": "https://higgsfield.ai/@sia/blogs/turn-a-family-photo-into-an-anime-squad-with-isekai",
+      "folder": "16d6dee4dd41/2026-12-21T023243+0800-f2d2bd9ec5",
+      "candidates": 1,
+      "dual": 0,
+      "characters": 3365,
+      "prompts": 0,
+      "videos": 1,
+      "images": 22,
+      "timeline": 0,
+      "flags": [
+        "正文候选 1",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 65,
+      "title": "GAISEKAI: how I made an 87-second anime trailer with a story, and what it cost",
+      "author": "@jehred1990",
+      "url": "https://higgsfield.ai/@jehred1990/blogs/gaisekai-how-i-made-an-87-second-anime-trailer-with-a-story-and-what-it-cost",
+      "folder": "d38d338b6aac/2026-12-21T023246+0800-f73a1e4e1d",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 7784,
+      "prompts": 0,
+      "videos": 0,
+      "images": 6,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 66,
+      "title": "MUSE VIDEO 2: a IA mais criativa do mercado (guia completo + 30 prompts)",
+      "author": "@chamadegui",
+      "url": "https://higgsfield.ai/@chamadegui/blogs/muse-video-2-a-ia-mais-criativa-do-mercado-guia-completo-30-prompts",
+      "folder": "503884fb539e/2026-12-21T023251+0800-c52b7c6e24",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 32628,
+      "prompts": 20,
+      "videos": 30,
+      "images": 5,
+      "timeline": 10,
+      "flags": []
+    },
+    {
+      "no": 67,
+      "title": "How to Make a Faceless 3D Explainer Short in 3 Steps (Every Prompt Included)",
+      "author": "@sanjii",
+      "url": "https://higgsfield.ai/@sanjii/blogs/how-to-make-a-faceless-3d-explainer-short-in-3-steps-every-prompt-included",
+      "folder": "99d40e6daeae/2026-12-21T023252+0800-5f6205555e",
+      "candidates": 1,
+      "dual": 0,
+      "characters": 18468,
+      "prompts": 2,
+      "videos": 6,
+      "images": 0,
+      "timeline": 12,
+      "flags": [
+        "正文候选 1"
+      ]
+    },
+    {
+      "no": 68,
+      "title": "Make Your Own AI Anime in 5 Minutes: The Workflow",
+      "author": "@davidho",
+      "url": "https://higgsfield.ai/@davidho/blogs/make-your-own-ai-anime-in-5-minutes-the-workflow",
+      "folder": "e1cb66af7e02/2026-12-21T023649+0800-d06c0464c4",
+      "candidates": 1,
+      "dual": 0,
+      "characters": 7499,
+      "prompts": 7,
+      "videos": 0,
+      "images": 13,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 12,17,22,27,45",
+        "正文候选 1"
+      ]
+    },
+    {
+      "no": 69,
+      "title": "How to Make Better AI Videos Without Wasting Your Credits",
+      "author": "@youtubeteam",
+      "url": "https://higgsfield.ai/@youtubeteam/blogs/how-to-make-better-ai-videos-without-wasting-your-credits",
+      "folder": "1106ad72b754/2026-12-21T023254+0800-2e14f620a9",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 21239,
+      "prompts": 1,
+      "videos": 3,
+      "images": 7,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 70,
+      "title": "I Made a 45-Second AI Commercial for $31 Instead of $460 (Full Workflow)",
+      "author": "@sanjii",
+      "url": "https://higgsfield.ai/@sanjii/blogs/i-made-a-45-second-ai-commercial-for-31-instead-of-460-full-workflow",
+      "folder": "9880eebaf990/2026-12-21T023650+0800-dfbee21ad1",
+      "candidates": 4,
+      "dual": 2,
+      "characters": 32424,
+      "prompts": 8,
+      "videos": 12,
+      "images": 2,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 22,28,33",
+        "双版本 7,8",
+        "正文候选 4"
+      ]
+    },
+    {
+      "no": 71,
+      "title": "How to Wake Up in Different Universes With HappyWan 4K",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-wake-up-in-an-anime-an-action-movie-and-a-noir-film-with-happywan-4k",
+      "folder": "3c10f692382a/2026-12-21T023654+0800-a92130f575",
+      "candidates": 0,
+      "dual": 4,
+      "characters": 94505,
+      "prompts": 7,
+      "videos": 6,
+      "images": 2,
+      "timeline": 0,
+      "flags": [
+        "双版本 3,5,6,7"
+      ]
+    },
+    {
+      "no": 72,
+      "title": "How to Prompt an Anime Sword Fight in Kling 4.5 — Arcs, Speed Ramps and Ultra-Wide Lenses in Words",
+      "author": "@shion_movie_creator",
+      "url": "https://higgsfield.ai/@shion_movie_creator/blogs/night-en",
+      "folder": "8856f26ac7a4/2026-12-21T023303+0800-c3379366f0",
+      "candidates": 6,
+      "dual": 0,
+      "characters": 26957,
+      "prompts": 0,
+      "videos": 0,
+      "images": 6,
+      "timeline": 0,
+      "flags": [
+        "正文候选 6",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 73,
+      "title": "Kaye is Stuck in a Loop",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/kaye-is-stuck-in-a-loop",
+      "folder": "16a42926a4ca/2026-12-21T023654+0800-9b3fd3f1fd",
+      "candidates": 0,
+      "dual": 1,
+      "characters": 8484,
+      "prompts": 1,
+      "videos": 4,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "双版本 1"
+      ]
+    },
+    {
+      "no": 74,
+      "title": "Did the Camera Move? Two HappyWan Tests with One Chair",
+      "author": "@dreamfield",
+      "url": "https://higgsfield.ai/@dreamfield/blogs/did-the-camera-move-two-happywan-tests-with-one-chair",
+      "folder": "b6ace013b6bb/2026-12-21T023310+0800-dcc45e73e6",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 2199,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 75,
+      "title": "How I Made ORIGAMI POP with Kling 4.5",
+      "author": "@agrooo",
+      "url": "https://higgsfield.ai/@agrooo/blogs/how-i-made-origami-pop-with-kling-4-5",
+      "folder": "62de5e73daad/2026-12-21T023309+0800-eaa252a7c6",
+      "candidates": 7,
+      "dual": 0,
+      "characters": 25863,
+      "prompts": 0,
+      "videos": 0,
+      "images": 4,
+      "timeline": 0,
+      "flags": [
+        "正文候选 7",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 76,
+      "title": "Muse Video 2: me coloquei em 12 cenas, do jornal ao boxe (todos os prompts) · I put myself in 12 scenes, from news anchor to boxer (all prompts)",
+      "author": "@teruo-yukoyama",
+      "url": "https://higgsfield.ai/@teruo-yukoyama/blogs/muse-video-2-me-coloquei-em-12-cenas-do-jornal-ao-boxe-todos-os-prompts-i-put-myself-in-12-scenes-from-news-anchor-to-boxer-all-prompts",
+      "folder": "0b35bad67914/2026-12-21T023318+0800-64b740cfd3",
+      "candidates": 14,
+      "dual": 0,
+      "characters": 15364,
+      "prompts": 0,
+      "videos": 0,
+      "images": 5,
+      "timeline": 0,
+      "flags": [
+        "正文候选 14",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 77,
+      "title": "THE LAST TALISMAN: How I Made an 89-Second Sakuga Anime with Kling 4.5 Reference Mode (Full Fight Prompt Inside)",
+      "author": "@crowey",
+      "url": "https://higgsfield.ai/@crowey/blogs/the-last-talisman-sakuga-anime-kling-4-5-reference-mode",
+      "folder": "af8637a66dc6/2026-12-21T023905+0800-73500d4c01",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 17556,
+      "prompts": 1,
+      "videos": 0,
+      "images": 15,
+      "timeline": 3,
+      "flags": [
+        "媒体缺口 3"
+      ]
+    },
+    {
+      "no": 78,
+      "title": "How I Turned Claude Code Into an Ad Agency for FeedHive",
+      "author": "@simonhoiberg",
+      "url": "https://higgsfield.ai/@simonhoiberg/blogs/how-i-turned-claude-code-into-an-ad-agency-for-feedhive",
+      "folder": "8266d9139c58/2026-12-21T023316+0800-53335b9cf6",
+      "candidates": 1,
+      "dual": 0,
+      "characters": 10272,
+      "prompts": 10,
+      "videos": 0,
+      "images": 10,
+      "timeline": 0,
+      "flags": [
+        "正文候选 1"
+      ]
+    },
+    {
+      "no": 79,
+      "title": "Two Faces, One Valley: Building a Five-Second Scene in HappyWan",
+      "author": "@dreamfield",
+      "url": "https://higgsfield.ai/@dreamfield/blogs/two-faces-one-valley-building-a-five-second-scene-in-happywan",
+      "folder": "8ed99d9f1c4a/2026-12-21T023659+0800-4bbd14919e",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 3049,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 6,12",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 80,
+      "title": "Animations Prompts",
+      "author": "@otakuu7",
+      "url": "https://higgsfield.ai/@otakuu7/blogs/animations-prompts",
+      "folder": "aa639042ae99/2026-12-21T023321+0800-a334b3c658",
+      "candidates": 2,
+      "dual": 0,
+      "characters": 39532,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "正文候选 2",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 81,
+      "title": "Be the main Character",
+      "author": "@dash_directed",
+      "url": "https://higgsfield.ai/@dash_directed/blogs/be-the-main-character",
+      "folder": "88896e279831/2026-12-21T023658+0800-2cddc4d47e",
+      "candidates": 0,
+      "dual": 9,
+      "characters": 53333,
+      "prompts": 18,
+      "videos": 0,
+      "images": 20,
+      "timeline": 19,
+      "flags": [
+        "双版本 1,2,3,4,5,6,7,8,9"
+      ]
+    },
+    {
+      "no": 82,
+      "title": "CORRE: How I Made a 1-Minute AI Commercial with Seedance 2.6 (Full Breakdown + Every Prompt)",
+      "author": "@brunobenetti",
+      "url": "https://higgsfield.ai/@brunobenetti/blogs/corre-ai-commercial-seedance-2-6-every-prompt",
+      "folder": "967dc1297dfa/2026-12-21T023700+0800-3b15668337",
+      "candidates": 0,
+      "dual": 4,
+      "characters": 32303,
+      "prompts": 22,
+      "videos": 5,
+      "images": 18,
+      "timeline": 34,
+      "flags": [
+        "双版本 19,20,21,22"
+      ]
+    },
+    {
+      "no": 83,
+      "title": "The Future of AI Video Creation",
+      "author": "@paintingbear1812",
+      "url": "https://higgsfield.ai/@paintingbear1812/blogs/the-future-of-ai-video-creation",
+      "folder": "451ca227a2f5/2026-12-21T023327+0800-e93cf2fb81",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 2152,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 84,
+      "title": "How to Make AI Product Commercials in Under 10 Minutes (Muse Video 2.0 + ChatGPT)",
+      "author": "@drawingbear_beta",
+      "url": "https://higgsfield.ai/@drawingbear_beta/blogs/how-to-make-ai-product-commercials-in-under-10-minutes-muse-video-2-0-chatgpt",
+      "folder": "7a96bc097609/2026-12-21T023329+0800-15c0e04e58",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 16961,
+      "prompts": 4,
+      "videos": 0,
+      "images": 1,
+      "timeline": 22,
+      "flags": []
+    },
+    {
+      "no": 85,
+      "title": "Meta Just Changed AI Ads: 3 Ways to Build a Creative Service",
+      "author": "@davidho",
+      "url": "https://higgsfield.ai/@davidho/blogs/meta-just-changed-ai-ads-3-ways-to-build-a-creative-service",
+      "folder": "d50b20b42121/2026-12-21T023335+0800-cf3011a6a8",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 4102,
+      "prompts": 4,
+      "videos": 1,
+      "images": 4,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 86,
+      "title": "How to Make Your First AI Video With Claude",
+      "author": "@david_dewinter",
+      "url": "https://higgsfield.ai/@david_dewinter/blogs/how-to-make-your-first-ai-video-with-claude",
+      "folder": "1e28e22cb662/2026-12-21T023335+0800-cf8c088ca4",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 9872,
+      "prompts": 9,
+      "videos": 0,
+      "images": 13,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 87,
+      "title": "SUDO aus Cyberlane – vom Entwurf zum Rig",
+      "author": "@themorpheus",
+      "url": "https://higgsfield.ai/@themorpheus/blogs/sudo-aus-cyberlane-vom-entwurf-zum-rig",
+      "folder": "22dab5089c15/2026-12-21T023336+0800-91700f5cd4",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 7167,
+      "prompts": 0,
+      "videos": 1,
+      "images": 9,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 88,
+      "title": "Kaye in Naruto",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/kaye-in-naruto",
+      "folder": "7568f21e754c/2026-12-21T023703+0800-2e4bd55474",
+      "candidates": 0,
+      "dual": 1,
+      "characters": 6277,
+      "prompts": 1,
+      "videos": 5,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "双版本 1"
+      ]
+    },
+    {
+      "no": 89,
+      "title": "HappyWan Build a Brand Marketing Package: From Logo to Product Ads",
+      "author": "@adilinthewildtempo",
+      "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/build-a-brand-marketing-package-with-ai-from-logo-to-product-ads",
+      "folder": "69c37ffe2fea/2026-12-21T023346+0800-266e0e4def",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 66431,
+      "prompts": 24,
+      "videos": 10,
+      "images": 53,
+      "timeline": 33,
+      "flags": []
+    },
+    {
+      "no": 90,
+      "title": "The MUSE Video 2 prompt guide",
+      "author": "@kentdhani",
+      "url": "https://higgsfield.ai/@kentdhani/blogs/the-muse-video-2-prompt-guide",
+      "folder": "ceef5ed7a603/2026-12-21T023343+0800-e32ddb2d14",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 3307,
+      "prompts": 2,
+      "videos": 1,
+      "images": 1,
+      "timeline": 6,
+      "flags": []
+    },
+    {
+      "no": 91,
+      "title": "How to Put Yourself Inside Your Favorite Childhood Games",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-put-yourself-inside-your-favorite-childhood-games",
+      "folder": "144b3213dd60/2026-12-21T023706+0800-9761f5d491",
+      "candidates": 0,
+      "dual": 7,
+      "characters": 15870,
+      "prompts": 7,
+      "videos": 14,
+      "images": 2,
+      "timeline": 0,
+      "flags": [
+        "双版本 1,2,3,4,5,6,7"
+      ]
+    },
+    {
+      "no": 92,
+      "title": "How I made PIKA-DON: a 90-second hand-drawn anime drama with Kling 4.5",
+      "author": "@impressionistcake1557",
+      "url": "https://higgsfield.ai/@impressionistcake1557/blogs/how-i-made-pika-don-a-90-second-hand-drawn-anime-drama-with-kling-4-5",
+      "folder": "eac8aceaeed8/2026-12-21T023344+0800-34a06347f0",
+      "candidates": 1,
+      "dual": 0,
+      "characters": 5516,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "正文候选 1",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 93,
+      "title": "How to Make a Full AI Video in One Claude Chat",
+      "author": "@flow_creative_123",
+      "url": "https://higgsfield.ai/@flow_creative_123/blogs/how-to-make-better-ai-videos-without-wasting-your-credits-mcp",
+      "folder": "c571f7517e14/2026-12-21T023350+0800-b9f1381ba1",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 17576,
+      "prompts": 1,
+      "videos": 1,
+      "images": 6,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 94,
+      "title": "How I fixed a train that changed between two Kling 4.5 shots",
+      "author": "@imsemoo294",
+      "url": "https://higgsfield.ai/@imsemoo294/blogs/the-last-stitch-kling-4-5-train-continuity",
+      "folder": "5a446f579505/2026-12-21T023352+0800-52adbf4edc",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 2478,
+      "prompts": 0,
+      "videos": 0,
+      "images": 1,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 95,
+      "title": "Why Your AI Film Feels Like a Slideshow (And the Two Words That Fix It)",
+      "author": "@curtisgray",
+      "url": "https://higgsfield.ai/@curtisgray/blogs/why-your-ai-film-feels-like-a-slideshow-and-the-two-words-that-fix-it",
+      "folder": "cb2fa25ca5c2/2026-12-21T023353+0800-87cdb270bf",
+      "candidates": 1,
+      "dual": 0,
+      "characters": 11814,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "正文候选 1",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 96,
+      "title": "I Made a 45-Second Anime Duel in One Kling 4.5 Prompt (Prompt Inside)",
+      "author": "@fishfishff",
+      "url": "https://higgsfield.ai/@fishfishff/blogs/i-made-a-45-second-anime-duel-in-one-kling-4-5-prompt-prompt-inside",
+      "folder": "db4c3c59e072/2026-12-21T023927+0800-72b8b404f8",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 3038,
+      "prompts": 1,
+      "videos": 0,
+      "images": 2,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 1"
+      ]
+    },
+    {
+      "no": 97,
+      "title": "How I Created Cinematic AI Visuals for $0",
+      "author": "@mgurayd34",
+      "url": "https://higgsfield.ai/@mgurayd34/blogs/how-i-created-cinematic-ai-visuals-for-0",
+      "folder": "b0a545b63407/2026-12-21T023357+0800-ba396bbe5f",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 1599,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 98,
+      "title": "Make Gravity Duel with Kling 4.5",
+      "author": "@sia",
+      "url": "https://higgsfield.ai/@sia/blogs/make-gravity-duel-with-kling-4-5",
+      "folder": "90be5ebd23ef/2026-12-21T023401+0800-caccc2fa46",
+      "candidates": 18,
+      "dual": 0,
+      "characters": 33569,
+      "prompts": 0,
+      "videos": 2,
+      "images": 46,
+      "timeline": 0,
+      "flags": [
+        "正文候选 18",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 99,
+      "title": "Meus Projetos",
+      "author": "@brosgamer",
+      "url": "https://higgsfield.ai/@brosgamer/blogs/meus-projetos",
+      "folder": "a5334cc5e62c/2026-12-21T023913+0800-6094e7175e",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 950,
+      "prompts": 0,
+      "videos": 0,
+      "images": 2,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 1",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 100,
+      "title": "Muse Image 2 on Higgsfield: 100 Film Locations From Five Reference Frames",
+      "author": "@dosymzhan",
+      "url": "https://higgsfield.ai/@dosymzhan/blogs/muse-image-2-on-higgsfield-100-film-locations-from-five-reference-frames",
+      "folder": "bcaa56760364/2026-12-21T023405+0800-304dcaa38e",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 7274,
+      "prompts": 3,
+      "videos": 1,
+      "images": 7,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 101,
+      "title": "How to Become a Fruit Ninja",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-become-a-fruit-ninja",
+      "folder": "ba2784ef5cb6/2026-12-21T023406+0800-f076d8954f",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 12779,
+      "prompts": 2,
+      "videos": 1,
+      "images": 1,
+      "timeline": 15,
+      "flags": []
+    },
+    {
+      "no": 102,
+      "title": "Muse Video 2 Designs the Whole Show: Fighting Game, Street Race, Talk Show and 90s VHS From One Prompt Each",
+      "author": "@sega_cut",
+      "url": "https://higgsfield.ai/@sega_cut/blogs/muse-video-2-tv-formats-fighting-game-vhs",
+      "folder": "22b41c3f87a8/2026-12-21T023412+0800-fd40f194d6",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 11425,
+      "prompts": 6,
+      "videos": 1,
+      "images": 3,
+      "timeline": 6,
+      "flags": []
+    },
+    {
+      "no": 103,
+      "title": "LMKS Creator Skill — The Fold: Bend Your Own Shot with Claude",
+      "author": "@lmks",
+      "url": "https://higgsfield.ai/@lmks/blogs/the-fold-skill",
+      "folder": "6c1ea513c996/2026-12-21T023410+0800-da42af01a4",
+      "candidates": 1,
+      "dual": 0,
+      "characters": 3366,
+      "prompts": 0,
+      "videos": 1,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "正文候选 1",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 104,
+      "title": "How I Preserved Temporal Continuity Beyond the Frame Using Only a Prompt",
+      "author": "@abdullahw",
+      "url": "https://higgsfield.ai/@abdullahw/blogs/how-i-preserved-temporal-continuity-beyond-the-frame-using-only-a-prompt",
+      "folder": "e2648f7446e7/2026-12-21T023417+0800-154575cdd3",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 24284,
+      "prompts": 0,
+      "videos": 3,
+      "images": 3,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 105,
+      "title": "I took my son into World of Warcraft: how I made a 3:30 AI film (full prompts)",
+      "author": "@kiwuuu",
+      "url": "https://higgsfield.ai/@kiwuuu/blogs/wow-in-real-life-with-my-son",
+      "folder": "017e698739b5/2026-12-21T023912+0800-941ac8c9f5",
+      "candidates": 0,
+      "dual": 2,
+      "characters": 20911,
+      "prompts": 3,
+      "videos": 0,
+      "images": 2,
+      "timeline": 31,
+      "flags": [
+        "媒体缺口 3",
+        "双版本 1,3"
+      ]
+    },
+    {
+      "no": 106,
+      "title": "The Last Flower — How I Made a Robot Feel Human in 10 Seconds",
+      "author": "@metarynth",
+      "url": "https://higgsfield.ai/@metarynth/blogs/the-last-flower-how-i-made-a-robot-feel-human-in-10-seconds",
+      "folder": "c4514cb43ac4/2026-12-21T023418+0800-afc98d1125",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 2561,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 107,
+      "title": "I Made a 46-Second Anime Where the World Shifts From Green to Gold to Red, With Kling 4.5 Preview",
+      "author": "@okihiro",
+      "url": "https://higgsfield.ai/@okihiro/blogs/i-made-a-46-second-anime-where-the-world-shifts-from-green-to-gold-to-red-with-kling-4-5-preview",
+      "folder": "01d7efefbbba/2026-12-21T023936+0800-d9b98cecbf",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 6570,
+      "prompts": 0,
+      "videos": 0,
+      "images": 3,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 9",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 108,
+      "title": "Seedance 2.6 prompt template guideline",
+      "author": "@kentdhani",
+      "url": "https://higgsfield.ai/@kentdhani/blogs/seedance-2-6-prompt-template-guideline",
+      "folder": "a7d834374f2c/2026-12-21T023423+0800-524493f711",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 4690,
+      "prompts": 2,
+      "videos": 1,
+      "images": 0,
+      "timeline": 6,
+      "flags": []
+    },
+    {
+      "no": 109,
+      "title": "One boy, one dragon and 31 credits: How I made The Last Ember",
+      "author": "@aminprod",
+      "url": "https://higgsfield.ai/@aminprod/blogs/one-boy-one-dragon-and-31-credits-how-i-made-the-last-ember",
+      "folder": "577cbbbd03e8/2026-12-21T023717+0800-304545d7d5",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 6218,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 36",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 110,
+      "title": "MICHO, My Guardian at Dawn",
+      "author": "@yas1ne",
+      "url": "https://higgsfield.ai/@yas1ne/blogs/micho-my-guardian",
+      "folder": "3f1470eda4c9/2026-12-21T023432+0800-dfb430926d",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 10158,
+      "prompts": 7,
+      "videos": 2,
+      "images": 1,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 111,
+      "title": "Bob Wick 3: the Clay Sponge Hitman Checks Into the Continental, Made in Five Happy Wan Generations",
+      "author": "@victorian_beluga_super",
+      "url": "https://higgsfield.ai/@victorian_beluga_super/blogs/bob-wick-3-the-clay-sponge-hitman-checks-into-the-continental-made-in-five-happy-wan-generations",
+      "folder": "2dfe33bd9ad6/2026-12-21T023719+0800-b5032703d2",
+      "candidates": 0,
+      "dual": 2,
+      "characters": 28877,
+      "prompts": 13,
+      "videos": 1,
+      "images": 1,
+      "timeline": 35,
+      "flags": [
+        "双版本 1,2"
+      ]
+    },
+    {
+      "no": 112,
+      "title": "How I built a 26-second magical-realism short from references, not luck: the Blue Hour Candy Machine pipeline",
+      "author": "@aestivex",
+      "url": "https://higgsfield.ai/@aestivex/blogs/how-i-built-a-26-second-magical-realism-short-from-references-not-luck-the-blue-hour-candy-machine-pipeline",
+      "folder": "a4f11c686506/2026-12-21T023430+0800-0ff55e66a0",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 3687,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 113,
+      "title": "MOVING DAY: How I Made a 45-Second Anime in One Generation with Anime Studio (Every Prompt)",
+      "author": "@brunobenetti",
+      "url": "https://higgsfield.ai/@brunobenetti/blogs/moving-day-anime-studio-45-second-anime-every-prompt",
+      "folder": "2b4f2c70fb34/2026-12-21T023435+0800-dbaf4d8cf0",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 15421,
+      "prompts": 8,
+      "videos": 3,
+      "images": 6,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 114,
+      "title": "XIANXIA WORLD",
+      "author": "@shewanders",
+      "url": "https://higgsfield.ai/@shewanders/blogs/xianxia-world",
+      "folder": "880094190e41/2026-12-21T023435+0800-a17d4ab17f",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 9429,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 115,
+      "title": "Starting from zero on Higgsfield: how I turned two free video generations into a 9.2/10 short film",
+      "author": "@spool74films",
+      "url": "https://higgsfield.ai/@spool74films/blogs/starting-from-zero-on-higgsfield-how-i-turned-two-free-video-generations-into-a-9-2-10-short-film",
+      "folder": "4b284881ebd7/2026-12-21T023437+0800-814d0e4693",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 14303,
+      "prompts": 0,
+      "videos": 0,
+      "images": 1,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 116,
+      "title": "Tenshi vs. the Oni: The Full Prompt Structure Behind a 45-Second Kling 4.5 Fight",
+      "author": "@tenshiyar",
+      "url": "https://higgsfield.ai/@tenshiyar/blogs/tenshi-vs-the-oni-the-full-prompt-structure-behind-a-45-second-kling-4-5-fight",
+      "folder": "2f80b17b234a/2026-12-21T023920+0800-b604e7829d",
+      "candidates": 0,
+      "dual": 1,
+      "characters": 13561,
+      "prompts": 1,
+      "videos": 0,
+      "images": 2,
+      "timeline": 35,
+      "flags": [
+        "媒体缺口 3",
+        "双版本 1"
+      ]
+    },
+    {
+      "no": 117,
+      "title": "Making LEYAK: Balinese folk horror built on one green ring",
+      "author": "@ubaykors1",
+      "url": "https://higgsfield.ai/@ubaykors1/blogs/making-leyak-balinese-folk-horror-built-on-one-green-ring",
+      "folder": "19fcb58c26ed/2026-12-21T023441+0800-8ea632ca54",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 7109,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 118,
+      "title": "Fruit Ninja",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/fruit-ninja",
+      "folder": "7e021ca94c34/2026-12-21T023721+0800-bc107830d6",
+      "candidates": 0,
+      "dual": 1,
+      "characters": 4957,
+      "prompts": 1,
+      "videos": 4,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "双版本 1"
+      ]
+    },
+    {
+      "no": 119,
+      "title": "Forget Blender. ThreeJS + Claude Is The New AI Video Meta.",
+      "author": "@chaseai",
+      "url": "https://higgsfield.ai/@chaseai/blogs/forget-blender-threejs-claude-is-the-new-ai-video-meta",
+      "folder": "5f31da6d49b2/2026-12-21T023447+0800-38fb5b1de0",
+      "candidates": 9,
+      "dual": 0,
+      "characters": 63492,
+      "prompts": 0,
+      "videos": 4,
+      "images": 12,
+      "timeline": 0,
+      "flags": [
+        "正文候选 9",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 120,
+      "title": "HOW TO MAKE AI FOOTAGE LOOK LIKE BODYCAM, NOT A MOVIE",
+      "author": "@graphicchamp",
+      "url": "https://higgsfield.ai/@graphicchamp/blogs/bodycam-look-ai-footage",
+      "folder": "1b92d6e87ccd/2026-12-21T023725+0800-84c439bf79",
+      "candidates": 1,
+      "dual": 0,
+      "characters": 4057,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 17",
+        "正文候选 1",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 121,
+      "title": "You’re Sleeping on Claude's Video Upgrade (13 Ways to Actually Use It)",
+      "author": "@simonscrapes",
+      "url": "https://higgsfield.ai/@simonscrapes/blogs/claude-and-muse-video-upgrade-with-higgsfield-13-use-cases",
+      "folder": "b2684385377d/2026-12-21T023724+0800-0003d2aa7c",
+      "candidates": 30,
+      "dual": 0,
+      "characters": 15239,
+      "prompts": 0,
+      "videos": 25,
+      "images": 13,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 73",
+        "正文候选 30",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 122,
+      "title": "Bob Wick 3: the Sponge Hitman Checks Into the Continental, Made in Five Happy Wan Generations",
+      "author": "@sega_cut",
+      "url": "https://higgsfield.ai/@sega_cut/blogs/bob-wick-3-the-sponge-hitman-checks-into-the-continental-made-in-five-happy-wan-generations",
+      "folder": "c7bbd7402d31/2026-12-21T023726+0800-83d0880e61",
+      "candidates": 0,
+      "dual": 4,
+      "characters": 29538,
+      "prompts": 13,
+      "videos": 1,
+      "images": 1,
+      "timeline": 35,
+      "flags": [
+        "双版本 1,2,3,4"
+      ]
+    },
+    {
+      "no": 123,
+      "title": "Animate a portrait with Blender and Happy Wan",
+      "author": "@sia",
+      "url": "https://higgsfield.ai/@sia/blogs/animate-a-portrait-with-blender-and-happy-wan",
+      "folder": "18520c1115c0/2026-12-21T023455+0800-a0a9eff39d",
+      "candidates": 2,
+      "dual": 0,
+      "characters": 7773,
+      "prompts": 0,
+      "videos": 3,
+      "images": 30,
+      "timeline": 0,
+      "flags": [
+        "正文候选 2",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 124,
+      "title": "CAMERA SKILL — Free AI Cinematography & Camera Direction",
+      "author": "@ginjinrapid",
+      "url": "https://higgsfield.ai/@ginjinrapid/blogs/camera-skill-free-ai-directing-toolkit",
+      "folder": "77862b46c0a9/2026-12-21T023454+0800-c5b61b4837",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 11957,
+      "prompts": 0,
+      "videos": 0,
+      "images": 5,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 125,
+      "title": "VERA vs NINA: an anime fight in Kling 4.5, every prompt",
+      "author": "@russodev",
+      "url": "https://higgsfield.ai/@russodev/blogs/vera-vs-nina-an-anime-fight-in-kling-4-5-every-prompt",
+      "folder": "2fe5c8b59cc3/2026-12-21T023459+0800-3026933ce9",
+      "candidates": 7,
+      "dual": 0,
+      "characters": 15215,
+      "prompts": 0,
+      "videos": 1,
+      "images": 18,
+      "timeline": 0,
+      "flags": [
+        "正文候选 7",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 126,
+      "title": "Put Yourself Into a Comic Page: Muse Image 2 Is Now on Higgsfield",
+      "author": "@higgsfield.studio",
+      "url": "https://higgsfield.ai/@higgsfield.studio/blogs/put-yourself-into-a-comic-page-muse-image-2-is-now-on-higgsfield",
+      "folder": "392fab506ead/2026-12-21T023458+0800-9e1915eddc",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 4747,
+      "prompts": 2,
+      "videos": 0,
+      "images": 3,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 127,
+      "title": "Blocking Continuity for Realistic AI Video",
+      "author": "@skyzords",
+      "url": "https://higgsfield.ai/@skyzords/blogs/blocking-continuity-for-realistic-ai-video",
+      "folder": "718ea8df3f6b/2026-12-21T023502+0800-7a7988274a",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 3511,
+      "prompts": 0,
+      "videos": 0,
+      "images": 1,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 128,
+      "title": "How to Make an Anime Version of Yourself",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-make-an-anime-version-of-yourself",
+      "folder": "4a104023c67b/2026-12-21T023730+0800-c76518a071",
+      "candidates": 0,
+      "dual": 5,
+      "characters": 12679,
+      "prompts": 6,
+      "videos": 6,
+      "images": 1,
+      "timeline": 0,
+      "flags": [
+        "双版本 2,3,4,5,6"
+      ]
+    },
+    {
+      "no": 129,
+      "title": "He Asked Santa for Just One Thing (Seedance 2.5)",
+      "author": "@aikwartiertje",
+      "url": "https://higgsfield.ai/@aikwartiertje/blogs/he-asked-santa-for-just-one-thing-his-army-dad-back-for-x-mas",
+      "folder": "6a38180f91da/2026-12-21T023732+0800-4416891b59",
+      "candidates": 0,
+      "dual": 19,
+      "characters": 63997,
+      "prompts": 20,
+      "videos": 18,
+      "images": 11,
+      "timeline": 0,
+      "flags": [
+        "双版本 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20"
+      ]
+    },
+    {
+      "no": 130,
+      "title": "CONFETTI",
+      "author": "@sadiesfaction",
+      "url": "https://higgsfield.ai/@sadiesfaction/blogs/confetti",
+      "folder": "0b11d8b5aadb/2026-12-21T023507+0800-59e9447120",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 17579,
+      "prompts": 3,
+      "videos": 0,
+      "images": 0,
+      "timeline": 22,
+      "flags": []
+    },
+    {
+      "no": 131,
+      "title": "Childhood Games",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/childhood-games",
+      "folder": "e7c81663962f/2026-12-21T023732+0800-0189f8f453",
+      "candidates": 0,
+      "dual": 1,
+      "characters": 4250,
+      "prompts": 1,
+      "videos": 3,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "双版本 1"
+      ]
+    },
+    {
+      "no": 132,
+      "title": "Créer un site web ultra-premium avec Claude et Higgsfield (sans coder)",
+      "author": "@yassine-sdiri",
+      "url": "https://higgsfield.ai/@yassine-sdiri/blogs/creer-un-site-web-ultra-premium-avec-claude-et-higgsfield-sans-coder",
+      "folder": "9ebd222fccd3/2026-12-21T023509+0800-efe815a897",
+      "candidates": 4,
+      "dual": 0,
+      "characters": 4897,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "正文候选 4",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 133,
+      "title": "FreeLLMAPI : Claude Code branché sur des centaines de modèles gratuits",
+      "author": "@quentiniai",
+      "url": "https://higgsfield.ai/@quentiniai/blogs/freellmapi-claude-code",
+      "folder": "780c6bb1a008/2026-12-21T023515+0800-03f45fbdc7",
+      "candidates": 2,
+      "dual": 0,
+      "characters": 2371,
+      "prompts": 0,
+      "videos": 0,
+      "images": 1,
+      "timeline": 0,
+      "flags": [
+        "正文候选 2",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 134,
+      "title": "Muse 2.0 on Higgsfield: How to Use Meta's New Image and Video Models",
+      "author": "@slowjow",
+      "url": "https://higgsfield.ai/@slowjow/blogs/muse-2-0-on-higgsfield-how-to-use-meta-s-new-image-and-video-models",
+      "folder": "04c3fc60f7a3/2026-12-21T023519+0800-e7837aeee6",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 6468,
+      "prompts": 0,
+      "videos": 0,
+      "images": 1,
+      "timeline": 0,
+      "flags": [
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 135,
+      "title": "Bob Wick 5: the Clay Hitman Refuses the Council's Order and Gets Betrayed on the Roof, Made in Five Happy Wan Generations",
+      "author": "@victorian_beluga_super",
+      "url": "https://higgsfield.ai/@victorian_beluga_super/blogs/bob-wick-5-the-clay-hitman-refuses-the-council-s-order-and-gets-betrayed-on-the-roof-made-in-five-happy-wan-generations",
+      "folder": "e93f5a75906f/2026-12-21T023516+0800-130ad7f7f9",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 20430,
+      "prompts": 8,
+      "videos": 1,
+      "images": 1,
+      "timeline": 32,
+      "flags": []
+    },
+    {
+      "no": 136,
+      "title": "Put Yourself Into the Wizarding World With AI",
+      "author": "@rubyzip",
+      "url": "https://higgsfield.ai/@rubyzip/blogs/put-yourself-into-the-wizarding-world-with-ai",
+      "folder": "ed13159966e2/2026-12-21T023735+0800-80fc1e4d01",
+      "candidates": 0,
+      "dual": 3,
+      "characters": 43110,
+      "prompts": 3,
+      "videos": 2,
+      "images": 2,
+      "timeline": 25,
+      "flags": [
+        "双版本 1,2,3"
+      ]
+    },
+    {
+      "no": 137,
+      "title": "Why Your AI Videos Still Look Like AI (And How to Fix It)",
+      "author": "@blessedkina",
+      "url": "https://higgsfield.ai/@blessedkina/blogs/beyond-the-ai-look",
+      "folder": "debd0165542d/2026-12-21T023522+0800-711999e076",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 10496,
+      "prompts": 1,
+      "videos": 0,
+      "images": 9,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 138,
+      "title": "One Character, Three Views, One Look",
+      "author": "@muhidmedia",
+      "url": "https://higgsfield.ai/@muhidmedia/blogs/one-character-three-views-one-look",
+      "folder": "56f8a28b2f43/2026-12-21T023522+0800-dee0441018",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 3820,
+      "prompts": 1,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 139,
+      "title": "One Boxer vs Three Martial Arts: My 30-Second Anime Fight in Kling 4.5 (Full Prompt)",
+      "author": "@fatkhulife",
+      "url": "https://higgsfield.ai/@fatkhulife/blogs/anime-boxer-fight-kling-prompt",
+      "folder": "37156b148343/2026-12-21T023525+0800-afc14e9b6b",
+      "candidates": 1,
+      "dual": 0,
+      "characters": 10795,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "正文候选 1",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 140,
+      "title": "Kaye in an Anime",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/kaye-in-an-anime",
+      "folder": "3ac801b1ab06/2026-12-21T023529+0800-58ea4303ac",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 1478,
+      "prompts": 1,
+      "videos": 1,
+      "images": 0,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 141,
+      "title": "How I Kept a 30-Second MAGI-2 Scene in One Room",
+      "author": "@muhidmedia",
+      "url": "https://higgsfield.ai/@muhidmedia/blogs/how-i-kept-a-30-second-magi-2-scene-in-one-room",
+      "folder": "20ae6475508d/2026-12-21T023528+0800-e1a41ef248",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 3052,
+      "prompts": 2,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 142,
+      "title": "The Kling 4.5 Fight Prompt: How I Got a Broken Fight to Work",
+      "author": "@junoaven",
+      "url": "https://higgsfield.ai/@junoaven/blogs/the-kling-4-5-fight-prompt-how-i-got-a-broken-fight-to-work",
+      "folder": "f284460f8807/2026-12-21T023737+0800-0fd84f924b",
+      "candidates": 0,
+      "dual": 1,
+      "characters": 31365,
+      "prompts": 2,
+      "videos": 1,
+      "images": 1,
+      "timeline": 32,
+      "flags": [
+        "双版本 2"
+      ]
+    },
+    {
+      "no": 143,
+      "title": "How to make AI images that look like real photos",
+      "author": "@trulli",
+      "url": "https://higgsfield.ai/@trulli/blogs/how-to-make-ai-images-that-look-like-real-photos",
+      "folder": "4a48dd8e8df3/2026-12-21T023534+0800-14b98a060f",
+      "candidates": 7,
+      "dual": 0,
+      "characters": 10422,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "正文候选 7",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 144,
+      "title": "Six Signals and One Ensemble — Spending My Last Credits on BEACONWATCH",
+      "author": "@leopark",
+      "url": "https://higgsfield.ai/@leopark/blogs/six-signals-and-one-ensemble-spending-my-last-credits-on-beaconwatch",
+      "folder": "3bea8869cc6c/2026-12-21T023738+0800-37aedecfad",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 1207,
+      "prompts": 0,
+      "videos": 0,
+      "images": 0,
+      "timeline": 0,
+      "flags": [
+        "媒体缺口 9",
+        "无标准提示词块"
+      ]
+    },
+    {
+      "no": 145,
+      "title": "The Iceman Night",
+      "author": "@hamzz_creatives",
+      "url": "https://higgsfield.ai/@hamzz_creatives/blogs/the-iceman-night",
+      "folder": "e27379ff2a87/2026-12-21T023535+0800-dfdb6cea7f",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 20843,
+      "prompts": 1,
+      "videos": 1,
+      "images": 1,
+      "timeline": 9,
+      "flags": []
+    },
+    {
+      "no": 146,
+      "title": "How to Make Realistic AI Films: Dinosaurs in New York",
+      "author": "@kaye_creatives",
+      "url": "https://higgsfield.ai/@kaye_creatives/blogs/how-to-make-realistic-ai-films-dinosaurs-in-new-york",
+      "folder": "1457f6352f5c/2026-12-21T023742+0800-d6c8826e67",
+      "candidates": 0,
+      "dual": 7,
+      "characters": 67025,
+      "prompts": 20,
+      "videos": 7,
+      "images": 16,
+      "timeline": 0,
+      "flags": [
+        "双版本 8,10,12,14,16,18,20"
+      ]
+    },
+    {
+      "no": 147,
+      "title": "FIELD OF PROMPTS: a Creepy Doll Hosts a 1989 Wheel Game Show, Made in MUSE Video 2",
+      "author": "@sega_cut",
+      "url": "https://higgsfield.ai/@sega_cut/blogs/field-of-prompts-creepy-doll-game-show-muse-video-2",
+      "folder": "35830b315451/2026-12-21T023540+0800-f5ac4e14bf",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 11049,
+      "prompts": 5,
+      "videos": 1,
+      "images": 4,
+      "timeline": 0,
+      "flags": []
+    },
+    {
+      "no": 148,
+      "title": "Bob Wick: a Retired Sponge Hitman Gets Pulled Back In, Made in Five Happy Wan Generations",
+      "author": "@sega_cut",
+      "url": "https://higgsfield.ai/@sega_cut/blogs/bob-wick-a-retired-sponge-hitman-gets-pulled-back-in-made-in-five-happy-wan-generations",
+      "folder": "44b3b452358a/2026-12-21T023541+0800-e473d39baf",
+      "candidates": 0,
+      "dual": 0,
+      "characters": 44950,
+      "prompts": 15,
+      "videos": 1,
+      "images": 1,
+      "timeline": 36,
+      "flags": []
+    }
+  ]
+}

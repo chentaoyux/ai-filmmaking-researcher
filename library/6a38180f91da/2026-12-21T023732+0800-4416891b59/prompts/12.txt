@@ -1,0 +1,28 @@
+9:16. 5 SECONDS. ONE SINGLE CONTINUOUS SHOT, NO CUTS. Real footage from a real film camera, real life caught by a film crew, never an advertisement. NO MUSIC. Nobody speaks.
+
+THE SHOT IN ONE LINE: Seen from behind and above, Santa's flying sleigh glides over the snowy village, and from every house below a long river of small glowing letters rises up and flows INTO the big red sack at the back of the sleigh, where the elf holds it wide open.
+
+=== HARD REQUIREMENTS ===
+1. THE DIRECTION IS CRYSTAL CLEAR: the letters rise FROM the village BELOW, fly UP towards the sleigh and disappear INTO the open mouth of the red sack. Every letter goes IN. Nothing ever comes OUT of the sack.
+2. THE INSIDE OF THE SACK IS DARK. A letter only lights up the opening for a moment as it dives in and vanishes.
+3. THE LETTERS ARE SMALL GLOWING ENVELOPES, each the size of a hand, hundreds of them, forming ONE long curving river of warm light from the roofs below up to the sack, like a string of fireflies being pulled in.
+4. THE SACK VISIBLY GROWS: it starts half empty and limp, and by the end it is round, full and bulging.
+5. EXACTLY FOUR REAL REINDEER, one sleigh, one Santa at the front, one elf at the back. The elf is a grown woman of ordinary height.
+
+REFERENCES
+<<<image_1>>> = THE SLEIGH, with its red velvet sack. Take ONLY that. Not the grey backdrop, not the panels, not the light.
+<<<image_2>>> = SANTA, the driver at the front. Take ONLY that. Not the grey backdrop, not the panels, not the light.
+<<<image_3>>> = THE ELF at the back of the sleigh, holding the sack open with both mint mittens. Take ONLY her and her complete outfit: green cap with bell, two low buns with red ribbons, thin gold glasses, pointed elf ears. TAKE NOTHING ELSE.
+<<<image_4>>> = THE PLACE AND ITS LIGHT: the snowy village from the air at deep blue evening, golden windows and warm-white Christmas lights. It defines the world, NOT the framing: the camera position is our own.
+
+THE CAMERA: flying behind the sleigh and a little above it, like a camera on a second sleigh following it. The sleigh fills the upper half of the frame, seen from behind; the village lies far below in the lower half, so the river of letters can be seen climbing all the way from the roofs up to the sack. Steady, gently swaying with the flight, never a fast drone move.
+
+WHAT HAPPENS: 0.0-1.5s: the sleigh glides forward over the village; the elf at the back opens the red sack wide with both mittens; the first glowing letters lift off the roofs below. 1.5-4.0s: more and more letters rise from every street and join into one long glowing river that curves up behind the sleigh and pours into the open sack, one after the other, each one vanishing inside. 4.0-5.0s: the last letters slip in, the sack is round and full, the elf pulls the opening a little closer and looks over her shoulder at Santa.
+
+LIGHT - ONLY WHAT IS ALREADY IN THE PLACE: the deep blue evening sky, the golden village lights far below and the warm glow of the letters, which lights only what is close to them. The sleigh lanterns are off. The inside of the sack stays dark.
+
+REALISM: real weight of the sleigh, real reindeer muscles, real velvet, real snow, breath in the cold, natural film grain.
+
+SOUND, REAL SOUND ONLY: rushing wind, brass sleigh bells, reindeer hooves in the air, and a growing rustle of hundreds of paper envelopes flying past and sliding into velvet. NO MUSIC.
+
+NEGATIVE: no letters coming out of the sack, no glowing inside of the sack, no big white sheets of paper, no letters falling down, no letters flying away from the sleigh, no more than four reindeer, no glowing reindeer nose, no second sleigh in the frame, no second elf, no elf ears on Santa, no sparkles, no glitter trail, no magic dust, no fireworks, no daylight, no studio light, no slow motion, no cut, no cartoon, no text, no logos.

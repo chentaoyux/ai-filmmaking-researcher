@@ -1,0 +1,34 @@
+[Generation Goal]
+Generate a 20-second 2D Japanese anime drift sequence, 16:9, fourteen fast shots joined by hard cuts. Night on a narrow mountain pass in Japan: an aggressive tandem drift battle, the chase car glued to the lead car's door through every corner, drift fans with flashlights behind the guard rail. Relentless pace like the climax of a drift anime. Hand-drawn anime, sharp line art, flat colour with crisp highlights, painted night cedar forest, white tyre smoke, on ones for every flick.
+
+CAR A (lead): a pearl-white Nissan Silvia S15-style coupe with a low body kit, sharp narrow headlights and a big rear wing, driven by a woman with a black ponytail and a white racing jacket. White belongs only to Car A.
+CAR B (chase): a dark-green Toyota Chaser JZX100-style four-door drift sedan, lowered, with bronze wheels and a small boot spoiler, driven by a man with a buzz cut and a green jacket. Green belongs only to Car B.
+No logos, no badges, no readable plates.
+
+Location: a two-lane mountain pass through cedar forest, low steel guard rails, white edge lines, a few streetlamps, a hairpin at the bottom with a wide gravel apron. About eight drift fans behind the guard rail, each a different age, height, jacket colour and pose, some with flashlights, one filming on a phone.
+
+SPEED LAW: everything happens at real-time speed or faster. No slow motion anywhere, no speed ramping, no shot holds still. Every shot starts in the middle of a drift and cuts at its peak. The camera stays within one or two metres of the cars, guard rails, trees and edge lines whip past the lens, the camera shakes with every flick. The smoke is thick but the cars always stay sharp and fully readable through it; the smoke trails behind the cars, it never hides them.
+
+FIRST FRAME: low camera on the apex of a right-hander, Car A already fully sideways filling the left half of the frame, smoke pouring toward the lens, Car B's headlights a hand's width from her door. Lit pocket: Car B's headlights.
+
+LIGHTING lock: deep night, headlights cutting through smoke, red tail lights, streetlamps; the cars always clearly lit, faces lit by dashboard glow.
+
+[Shot 1 — 0 to 1.5 s] Camera at bumper height sliding sideways with both cars through the right-hander, door to door, full angle.
+[Shot 2 — 1.5 to 2.5 s] HARD CUT. Close on Car B's front bumper an inch from Car A's door; it taps the door and a puff of smoke bursts between them.
+[Shot 3 — 2.5 to 4 s] HARD CUT. FPV drone diving from above the treetops straight down into the next corner, catching both cars as they flick from right to left at the same instant.
+[Shot 4 — 4 to 5 s] HARD CUT. Extreme close-up of Car A's rear tyre shredding smoke, gravel flicking off the edge line at the lens.
+[Shot 5 — 5 to 6.5 s] HARD CUT. Camera on the guard rail among the fans: Car A's rear bumper sweeps past the rail with a finger's gap, the smoke blast hits the fans, flashlights swing, they lean back.
+[Shot 6 — 6.5 to 7.5 s] HARD CUT. Interior, one beat only: Car B's hands crossing fast as he countersteers.
+[Shot 7 — 7.5 to 9 s] HARD CUT. Camera low facing uphill: a small white kei truck coming up the pass; Car A drifts past on its left and Car B on its right at the same moment, smoke wrapping the truck.
+[Shot 8 — 9 to 10.5 s] HARD CUT. Camera 5 m above the road, racing along with the cars through S-bends: they snake left-right-left perfectly mirrored, two smoke ribbons weaving.
+[Shot 9 — 10.5 to 11.5 s] HARD CUT. Side tracking at door height: Car B swaps to the inside line, the two cars sliding in parallel, doors centimetres apart.
+[Shot 10 — 11.5 to 13 s] HARD CUT. Low camera at the hairpin entry: both cars brake late, flick, and enter the hairpin at a huge angle, the smoke wall hits the lens.
+[Shot 11 — 13 to 14 s] HARD CUT. Among the fans: flashlight beams slash through the smoke, a cap blows off, a phone tracks the cars.
+[Shot 12 — 14 to 16 s] HARD CUT. Gravel apron, camera at ground level: Car A spins a full 360-degree donut in one and a half seconds while Car B circles around her in a wider donut the other way, gravel spraying in two rings.
+[Shot 13 — 16 to 17.5 s] HARD CUT. Drone rising fast straight up over the apron: two interlocking smoke circles, headlights carving through.
+[Shot 14 — 17.5 to 20 s] HARD CUT. Low camera at the exit: both cars snap out of the donuts and blast past the lens sideways, side by side, into the next corner, still drifting when the video ends.
+
+[Maintain Consistency]
+Exactly two drift cars, one kei truck, about eight fans; same designs and colours throughout. The only cuts are the specified HARD CUTS. Night in every frame. No on-screen text, no subtitles.
+
+Audio: fast high-BPM synth racing track from the first frame. A sharp turbo four-cylinder for Car A and a deep straight-six for Car B, blow-off whistles, long tyre screams, gravel spraying, the fans cheering, one short kei-truck horn, every flick a whoosh.

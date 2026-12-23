@@ -1,0 +1,61 @@
+GLOBAL LOOK
+The father from @Image 1 (his mage sheet: face, full dark beard, real build, deep violet gold-trimmed mage robes, dark-wood staff with a floating violet crystal) and the son from @Image 2 (his rogue sheet: face, buzz cut, gap-toothed smile, about 7, charcoal leather jerkin, hood, two small black wooden daggers). Keep both faces exactly as in the references. Place: the square sewer arena from @Image 3: raised square platform of cracked brown stone, round iron grate with a rusty red rim in the centre, crate piles at the corners, black iron-grid walkways around it, a huge iron pipe in the vaulted ceiling, green and amber torchlight. Opponents: two tall adult rogues in matte black leather, black hoods and cloth masks, two short curved daggers each. Shot reference stills: @Image 4 to @Image 12, one per shot in order (shot 1 = @Image 4 ... shot 9 = @Image 12). Match each shot's composition, spell effect, lighting and costumes to its still, reframed for vertical 9:16; faces always come from @Image 1 and @Image 2. Live-action fantasy film made to feel like a fast arena game: real faces, real costumes, real wet stone, with bright glowing game-style spell effects, fast cuts, snap zooms and speed ramps. Shot on ARRI Alexa 65, Panavision Ultra Vista anamorphic lenses, Kodak Vision3 500T, fine grain, wet reflections. Vertical 9:16. No music. Every spell has its own punchy game sound.
+
+SHOT-BY-SHOT TIMELINE
+SHOT 1 (0:00-0:03): Gates open
+• Reference: @Image 4.
+• EFFECT: high crane looking down on the platform, 24mm, fast drop toward the floor.
+• Action: two iron grates clank open in opposite walls; father and son sprint out; the two masked rogues flicker out of thin air on the far side.
+• Exit: snap cut to the father.
+SHOT 2 (0:03-0:06): Frost barrier
+• Reference: @Image 5.
+• EFFECT: medium close-up on the father, 35mm, slow push.
+• Action: he slams his staff down and a shimmering shell of swirling pale-blue frost water wraps around his whole body like a bubble, ice crystals spinning inside it.
+• Sound: a liquid, watery whoosh and crystal shimmer as the barrier forms.
+• Exit: a rogue's dagger bounces off the barrier with a ring.
+SHOT 3 (0:06-0:09): Cheap shot
+• Reference: @Image 6.
+• EFFECT: low handheld at the son's height, 35mm, speed ramp to slow motion on the hit.
+• Action: the son fades out of a smoky shimmer right behind the first rogue and lands a fast jab to his side; the rogue freezes mid-step, golden stars spinning around his head.
+• Sound: a heavy punch thud, then a dizzy ringing.
+• Exit: snap back to normal speed.
+SHOT 4 (0:09-0:12): Snap zoom on the stun
+• Reference: @Image 7.
+• EFFECT: fast snap zoom into the son's face, 50mm, then whip pan to the dazed rogue.
+• Action: the son grins up at the frozen rogue, twirling his wooden dagger; the rogue sways, stars still circling.
+• Performance: the son says nothing, just a cheeky silent grin.
+• Exit: whip pan to the second rogue charging the father.
+SHOT 5 (0:12-0:16): Ice Block
+• Reference: @Image 8.
+• EFFECT: low wide, 24mm, then a slow orbit close-up.
+• Action: the second rogue throws a flurry of dagger strikes; the father locks himself inside a thick glowing block of solid blue ice, frost cracking across the stone around his feet; the daggers clang and spark off the ice.
+• Camera: orbits slowly around the ice block, the father's calm face visible inside.
+• Sound: deep ice crack and freeze, metal clangs on ice.
+• Exit: cracks spread through the block.
+SHOT 6 (0:16-0:19): Out of the ice
+• Reference: @Image 9.
+• EFFECT: extreme close-up, then wide, 35mm, speed ramp.
+• Action: the ice block bursts apart in a shower of glittering shards; the father steps out and swings his staff; a ring of frost blasts outward and freezes the rogue's feet to the floor.
+• Sound: shattering ice, frost blast boom.
+• Exit: the father levels his staff at the rogue.
+SHOT 7 (0:19-0:24): Arcane barrage
+• Reference: @Image 10.
+• EFFECT: over-the-shoulder behind the father, 24mm, then reverse close on the rogue.
+• Action: a rapid stream of bright violet arcane missiles streaks from the staff crystal and bursts on the rogue in violet sparkles; the rogue stumbles back each hit; the son tumbles in from the side and spins him dizzy again.
+• Dialogue (shouting): the father calls "Now!"
+• Sound: rapid missile whooshes and bright arcane pops.
+• Exit: both rogues sway together, dazed.
+SHOT 8 (0:24-0:27): The finisher
+• Reference: @Image 11.
+• EFFECT: low wide, 24mm, slow-motion orbit.
+• Action: the father raises his staff high inside a crackling column of violet lightning, robes and beard blowing; one huge violet bolt fires; both rogues drop their daggers, raise their hands in surrender and vanish in bursts of golden light.
+• Sound: lightning charge, huge arcane boom.
+• Exit: golden light drifts away.
+SHOT 9 (0:27-0:30): We won
+• Reference: @Image 12.
+• EFFECT: high crane rising off the platform, 24mm.
+• Action: the father lifts the son onto his shoulders; the son throws both arms in the air; the water from the ceiling pipe crashes down behind them in a white spray; a distant crowd cheers.
+• Dialogue (father, yelling, overjoyed, the son silent and cheering with his arms up): the father shouts "We won!"
+• Exit: hold on them cheering.
+Details: exactly nine shots, fast game pace. Family-friendly: no blood, no wounds; hits are flashes, sparkles, stars and stumbles; the rogues surrender and vanish. No text, no numbers, no logos, no game interface on screen.
+Sound: grate clank, watery frost barrier whoosh, punch thud and dizzy ring, ice freeze and clangs, ice shatter, missile whooshes, lightning boom, crowd cheer, the father's lines, the son never speaks, no music.

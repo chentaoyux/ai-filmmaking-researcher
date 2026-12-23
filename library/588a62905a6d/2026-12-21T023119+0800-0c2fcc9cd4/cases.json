@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Recreate Everything",
+    "section": "Recreate Everything",
+    "review": "What it does: This is the whole workflow in one brief. Claude designs the cast, the locations and the props, splits the story into 10 scenes, shows you the storyboard and the price, then generates, checks and stitches the film. Swap my story for yours and keep the structure.",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/ab5ed90e-6321-495a-8b82-c0fe83fb3c04.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "/anime-studio\n\nMake an original anime short film called \"Aya\". About 2 minutes, 16:9. If reference frames are attached, use them for the look only, not for the characters.\n\nSTORY\nA daughter has to stop her father, who has turned into a demon. She cannot bring herself to kill him.\n\n5 BEATS\n1. Action from second one. Night, a snowstorm, a mountain shrine. Aya is already charging the demon with her blade drawn. No title card, no establishing shot.\n2. A gut punch by a cut. From the cold blue night, hard cut to a warm memory: her father's hands carve a small wooden swallow while Aya, a child, watches.\n3. A middle with momentum. Three clashes, and each one changes something: first she only defends, then she cuts him, then the shrine catches fire and he breaks her guard. Between the clashes, short memories show who he was: he teaches her the sword on a pier at sunset, and carries her home on his back.\n4. The twist. On her knees in the fire, Aya stops holding back. Her eyes light up, and her strike takes the shape of a giant swallow made of blue lightning.\n5. The loop. The demon skin cracks and falls away, and her father looks at her one last time. End on a quiet memory of the two of them at the lake at dawn.\n\nCHARACTERS: one color, one silhouette and one detail each\n- Aya, the daughter: white. High ponytail of black curls, white headband, white quilted jacket. Detail: a wooden swallow on a cord, tied to her katana.\n- The demon, her father: red. A huge horned silhouette, twice her size, with a jagged black blade full of glowing red cracks. Detail: an X-shaped scar across his chest.\n- The father, in memories: the same man before the demon. Red kimono, red headband, a wooden training sword.\n- Aya as a child, in memories: white kimono, white headband, the same curls.\n- Second sheets for the last act: Aya wounded and covered in soot, the demon wounded.\n\nLOCATIONS, empty, no people\n- A mountain shrine at night in a snowstorm, lit by stone lanterns. The same shrine on fire. The same shrine after the fire.\n- A wooden hut on a pier by a lake: in summer, at sunset and at dawn.\n\nPROPS\n- The wooden swallow on a cord. Aya's katana, and the same katana charged with blue lightning. The demon's sword. The wooden training sword.\n\nDIRECTION\n- Style: Modern TV Anime, with heavy ink lines and film grain like 90s cel animation.\n- Color: the fight is cold blue against red. Each blade floods the frame with its own color: blue lightning for Aya, red fire for the demon. Memories are warm gold and sunset pink.\n- Genre: Fight for the clashes, Family for the memories.\n- Tempo: One take for the stance before a strike, Rapid for the exchange of blows.\n- Frame rate: 12.\n- Language: Japanese. One line per scene at most, 2 to 4 words, always on a pause and never on impact.\n- Music: no music inside the scenes. Add one track over the whole film at the end.\n\nHOW TO RUN IT\n1. First generate the character, location and prop sheets, and show them to me.\n2. Split the story into 10 scenes of 6 to 12 seconds. Attach the sheets as references to every scene.\n3. Show me the full storyboard and the total cost in credits. Do not generate any video until I say yes.\n4. Generate every scene as a 480p draft. Check each one against the storyboard, then show me the cut.\n5. Finalize in 1080p only the takes I approve, and stitch them into one film.",
+    "timeline": []
+  },
+  {
+    "title": "Step 2. Write a Brief, Not a One-Line Idea",
+    "section": "Step 2. Write a Brief, Not a One-Line Idea",
+    "review": "The picture looks great on the first try. The story is what falls apart. So the brief has three parts.\n\nFive beats. Action from second one. A gut punch in the first seconds, done with a cut. A middle where every clash changes something. One frame that flips the fight. A last frame that rhymes with the first.\n\nThe readability rule. One color, one silhouette and one detail per character. Aya is white, with a high ponytail and a wooden swallow on her sword. Her father is red, with a huge horned silhouette and an X-shaped scar on his chest. Claude draws the sheets first and attaches them to every scene, so faces stop morphing.\n\nDirector settings. Tempo: One take for a tense stance, Rapid for an exchange of blows. Frame rate: 12 or 8 instead of a smooth 24, for a hand-drawn feel. Genre: Fight for the clashes. Lines: Japanese, 2 to 4 words, one per scene, always on a pause.\n\nWhat it does: Builds your cast with the readability rule and generates the sheets before any video. Fill in the brackets.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/a19747fe-8272-4eb7-a7ec-5395764f939e.jpg",
+        "alt": "Aya"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/84f3ca67-8b3f-4854-b2c7-ea7b077cec65.jpg",
+        "alt": "The demon"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/38318263-8e2a-4752-b356-aed16dfe3761.jpg",
+        "alt": "Her father, in memories"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/3ea730fd-8708-41cb-819c-71de6c03b66c.jpg",
+        "alt": "Aya as a child"
+      }
+    ],
+    "caption": "Aya",
+    "params": {},
+    "prompt": "/anime-studio\n\nBefore any video, design my cast, locations and props, and show me the sheets.\n\nReadability rule: every character gets one color, one silhouette and one detail that nobody else has.\n\nCharacters:\n- [Name]: [color]. [Silhouette: body type and hair]. Detail: [one object or mark].\n- [Name]: [color]. [Silhouette: body type and hair]. Detail: [one object or mark].\n\nLocations, empty, no people: [place 1], [place 2].\nProps: [object 1], [object 2].\nStyle: Modern TV Anime, heavy ink lines, film grain.\n\nUse Anime Cast for the characters, Anime Locations for the places and Anime Props for the objects. Show me the price first and wait for my yes. If two characters could be confused in a fast fight, tell me and suggest a fix.",
+    "timeline": []
+  },
+  {
+    "title": "Step 3. Draft, Fix and Finalize",
+    "section": "Step 3. Draft, Fix and Finalize",
+    "review": "Never ask for the whole film in one generation. A single 45-second one-shot falls apart. Ask for 10 scenes of 6 to 12 seconds, and ask to see the plan and the credit cost before anything runs. Then say \"yes\".\n\n- Draft in 480p. A 10-second scene costs 10 credits. The take you love is upgraded to 1080p for 25 credits.\n- Fix in plain words. \"Reshoot scene 4.\" \"Make the ending longer.\" You reshoot one scene for 25 credits, not the whole film for 250.\n- One music track. It comes in on the first clash, lands on the final slash and dips under every line.\n\nWhat it does: Makes Claude review every draft before you pay for finals, then assemble the film with music.",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/804d0a6f-5125-45e5-9a8f-006a1455e73d.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "All scenes are done. Watch every draft and check it against the storyboard:\n- faces and outfits match the sheets\n- the action in every shot is readable\n- every spoken line is audible\n\nTell me which scenes fail and why, and ask before you pay for a new take.\n\nThen stitch the approved takes into one film with one music track. The music comes in on the first clash, the last beat lands on the final strike, and it dips under every line of dialogue.",
+    "timeline": []
+  }
+]

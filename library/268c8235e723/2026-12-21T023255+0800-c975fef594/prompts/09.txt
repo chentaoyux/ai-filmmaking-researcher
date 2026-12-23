@@ -1,0 +1,72 @@
+FORMAT
+15 seconds, one unbroken take, no cuts: two seconds of live action, then hand-drawn animation flown through by one drunk FPV camera.
+
+IDEA
+From outside he is a quiet man drawing in a dark room. The film blows that open and shows what is inside him: a whole world, and he is at home in it. For these fifteen seconds he is someone every artist would want to be: not a stuntman and not a victim, but the calm source of everything on screen.
+
+ROLES OF THE INPUTS
+@Image1 - the opening frame: this room, this man, this light. The take opens on exactly this picture as live-action footage.
+@Image2 - the same man as a drawing: who he is and which pencil draws him.
+@Image3 - his sketchbook as a drawing, and the things drawn on its pages. His world is made of those things.
+
+ACTING
+He is one living person from the first frame to the last, never a pose. He breathes, blinks, shifts his weight; his face changes a moment before his body does.
+Before the blast: absorbed. Brow tight, lips pressed. A quick stroke, a stop, he pushes a strand of hair off his face with the knuckle of the pencil hand, breathes out through his nose, leans back in.
+The blast: pure startle, no thought. Eyes wide, a short gasp, shoulders up, fingers clamping on the book.
+In the jet: one second of fear, eyes screwed shut, teeth set. Then he opens his eyes, sees what is pouring out of the book and knows it: it is his. His face clears.
+From that moment he is never afraid again. Ease, curiosity, quiet delight, the unforced half-smile of a man in his own place. His movements are loose and economical. No grimacing, no flailing, no mugging, no wide grin, no hero poses.
+The look into the lens: brief, calm, a little amused, one corner of the mouth going up. Then back to work, as if nothing here were strange.
+
+DRAWING (everything after 2.3 s)
+Hand-drawn 2D animation on paper, rough and fast, like an animator's first pass. Take the pencil and the paper from @Image2 and @Image3, but draw everything far simpler than those sheets. He is a few big flat dark shapes - hair, t-shirt, trousers - inside a loose, broken outline. His face is a handful of marks: two dots, one line of nose, a mouth that changes shape with every feeling, the moustache and beard as two smudges; his long hair is one dark shape that moves. No fine detail, no hatching that models muscle, no veins, no knuckles, no smooth shading, no modelled volume anywhere, not even in close-up.
+Tone is thin grey wash dragged with water: soft-edged, uneven, pooling, left unfinished. Big wet sweeps and blots belong to the picture: a sweep of wash fills the frame and becomes the next shape.
+The wind is drawn: long curling streaks, flicks, specks torn off the things it hits.
+Everything in his world is drawn by the same hand as the pages of @Image3, a giant as loosely as a speck, and no two things alike.
+Bare paper is most of every frame. Grey, black and paper only, no colour.
+Shapes stretch, squash and smear as they move and the line boils.
+
+PERSPECTIVE
+The space is liquid and it is redrawn in every drawing. Nothing stays straight or level. Stairways, the stream of sheets and the far edge of this world bend and wind like a river seen from a spinning plane. Near things swell huge and far things shrink to specks. Everything smears and stretches along the direction of travel. Space winds round the camera like water going down a drain.
+
+CAMERA
+One flying point of view, an FPV drone flown by a drunk. It never travels straight and never holds level: it sways, lurches, corkscrews, curls round him in a spiral, banks until up is sideways and rolls back the other way. Every move is a curve that keeps winding. Already in the live part it drifts toward him in a slow sway. It never settles: no hover, no slow orbit. Apart from the one look into the lens it never stays on his face for more than a second. It stays at least 30 degrees off his line of sight. He is never in the centre of the frame and no frame is symmetric.
+
+STAGING
+Beat 1 - Essence: a man shut inside his drawing, alone in the dark. Masses: four fifths dark, one pool of lamp light on the book, his hands and half his face. He sits low and off to one side of the frame; the dark beside and above him is where everything will go. Tension line: from his eyes to the pencil tip, short and steep. Hidden: what he is drawing.
+Beat 2 - the masses flip in six frames: the dark frame becomes bare paper and he becomes the darkest shape on it. The cut is inside the picture, not in the camera.
+Beat 3 - one diagonal of force, the jet, corner to corner. He lies along it upside down: book and fists at the low end, his face just above them, his shoes at the high end. Camera low, looking up the jet.
+Beat 4 - the reversal: his body comes upright, one calm vertical against the diagonal of the stream. The open book is the origin, on a third line; the flock bursts away from it as a starburst.
+Beat 5 - scale and depth. Always three planes: near, dark and cropped by the frame - a root, a fin, the edge of a stair; middle - him, small; far - pale giants. The great fish fills two thirds of the frame and he is the size of its eye. His path through the world is one long S across the frame.
+Beat 6 - the echo of beat 1: the same bent head, the same short line from his eyes to the pencil tip, low on a third line - but where the dark was there is bare paper, and where nothing could be seen his world is all around him. The glance into the lens is the only direct look in the film.
+Beat 7 - high and far: he is a small dark figure low on a third line, and around him his whole world at once, things at every size from specks to giants. What this frame says: this is what is inside him.
+Arc: from outside to inside. It begins with one man in the dark and nothing visible of what he draws; it ends with the same man in the same pose and all of it visible.
+
+BEATS
+1 | 0.0-2.0 | Live action: @Image1 alive. The camera drifts toward him in a slow sway. He draws a quick stroke, stops, pushes a strand of hair off his face with the knuckle of the pencil hand, breathes out through his nose and leans back in for the next stroke.
+2 | 2.0-2.3 | The page under the pencil bulges and a blast of air bursts straight up out of the sketchbook. In six frames the blast rips the photographic room off the picture like a sheet torn from a pad: the dark, the lamp, the floor, the seat, the colour are gone. Behind the blast there is only paper and drawing, and he is already completely drawn. No slow change and no outline stage. He startles.
+3 | 2.3-4.4 | The jet. A column of air and sheets fires up out of the book with the force of a burst water main. It throws him: his hips and legs are flung up over his head and he hangs on to the edges of the book with both hands, upside down above it, his body whipping in the jet like a flag on a pole, shoes highest, face lowest, just above the book in the full blast. T-shirt dragged toward his chest, his long hair pulled straight upward. The camera is thrown back by the blast, rolls right over once and dives in again, low, underneath him. In the last half second, still upside down, he opens his eyes, sees what is coming out of the book, and his face clears.
+4 | 4.4-6.4 | He takes it. He lets the jet swing him round and upright, lets go with the pencil hand and holds the open book out in front of him in the other, on purpose now, like a man holding a door open. He rides the stream upward, loose and balanced, t-shirt and hair streaming. The sheets pouring out of the book fold themselves in mid-air into birds, every one differently, and the storm of paper becomes a flock that bursts outward. The camera corkscrews up around him and breaks out through the flock.
+5 | 6.4-10.6 | His world opens and it is enormous. Out of the book and out of the white come the things of @Image3, grown and multiplied: a forest of trees drifting with their roots in the air, some no bigger than his hand and some as tall as towers; stairways unrolling in long curves between them; a school of fish gliding overhead, the biggest the size of a whale, its shadow sliding over him as a grey wash; a teapot as big as a house tumbling slowly and pouring a river of grey wash that falls away below and spreads into a sea. The camera flies this world without stopping: it skims along a stairway, drops under the belly of the great fish, threads between hanging roots, bursts through the flock. He moves through it at home: he draws one line in the air with the pencil and it becomes the step under his foot, he runs up three steps that draw themselves ahead of him, pushes off and drifts, trails his fingertips along the side of the great fish as it passes. A paper bird lands on the end of his pencil and takes off again. He is seen in passing, at different sizes.
+6 | 10.6-13.0 | He comes to rest in the middle of it all, sitting in the air as he sat on the seat, the book on his knees, and goes back to drawing: the same bent head and the same hand as in the first frame, but now every line he draws lifts off the page and joins the world. The camera curls round him in a tight lurching arc, low and close. He feels it there, lifts his eyes from under his hair straight into the lens for a moment, one corner of his mouth going up, and goes back to the page.
+7 | 13.0-15.0 | The camera is flung away from him, backward and up in a widening spiral, without slowing down. He is a small dark figure bent over his book, low on a third line, and around him the whole world at once: forest, stairways, fish, river, flock, on a vast sheet of paper. The take ends in motion, on a smeared drawing.
+
+SOUND
+No music at any point: no score, no pads, no drone note, no riser, no shimmer, no chimes, no choir, no words. No motor or propeller sound from the camera.
+0.0-2.0: the quiet of a room at night. The pencil: dry short scratches in uneven groups. His breath out through the nose.
+2.0-2.3: a flat hard crack of air, like a tarpaulin snapping tight in a gale. His gasp, cut short.
+2.3-4.4: a roaring column of air, steady and heavy like a burst main, not a whistle. Inside it a storm of paper, thousands of dry slaps, uneven. Cloth snapping. One short grunt through his teeth.
+4.4-6.4: the roar opens out and loosens. The paper slaps turn into wing beats, like a deck of cards riffled again and again at different speeds. He lets out a breath that is almost a laugh.
+6.4-10.6: wide moving air. The great fish passes with a low soft pressure, like a tram going by in the next street. Roots creak. The wash river falls far below, thin and steady. His three steps on the stair: paper under a shoe.
+10.6-13.0: everything draws back. Close: the same dry pencil scratches as at the start, in the same uneven groups. One wing beat by the lens.
+13.0-15.0: the air of the whole world at once, soft and wide. It ends on that, not on silence.
+
+LOCKS
+One unbroken take, no cuts, no fade, no text, no captions, no logos, no handwriting.
+No page border, no margin, no fold line, no sketchbook edge around the picture: the paper fills the whole frame.
+The change from footage to drawing takes six frames and is finished by 2.3 s. Nothing photographic and nothing coloured after it, the seat included.
+He is the same man from the first frame to the last. Two hands, five fingers on each. He never lets go of the book and never loses the pencil.
+Nobody else appears: no other people and no human faces anywhere, drawings included.
+His legs are higher than his head only from 2.3 to 4.4 s. After 4.4 s he is never afraid, never thrown, never a victim, and he never grimaces.
+Sheets and birds are separate, every one a different size and tilt, never fused into one ribbon or band, never in rows.
+Nothing passes between the lens and his face.
+Simple flat drawing in every drawn frame, close-ups included. Liquid, winding perspective and a moving camera in every drawn frame. No colour in the drawn part. No music.

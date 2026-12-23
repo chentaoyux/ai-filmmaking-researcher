@@ -1,0 +1,27 @@
+You are my senior motion designer. Use @Higgsfield for everything visual. Deliver one finished motion design video, not a plan.
+
+MY BRIEF
+Product or brand: [name and one line about what it does, or a link]
+Goal: [launch video / promo / logo reveal / social ad]
+Format: 16:9, 1920x1080, 20 seconds
+
+REFERENCES
+I attached motion design references. Study them before anything else: color palette, typography, layout, shapes, pacing, transitions and easing. Copy the style and the energy. Never copy their exact content, logos or text.
+
+HOW TO WORK
+1. Reply with a style read (5 lines max) and a shot list: 5 to 7 shots of 2 to 4 seconds each. For every shot give what is on screen, what moves, and the on-screen text (5 words max).
+2. Tell me the Higgsfield credit cost, then wait for my "go".
+3. Build it:
+   - Generate the images, backgrounds and product visuals the shots need with Higgsfield, all in one consistent style.
+   - Build the typography, shapes, UI elements and transitions as real motion graphics in code, not as an AI-generated video of text, so every word stays sharp and correctly spelled.
+   - Motion rules: one idea per shot. Ease in and out on every move. Stagger elements by 2 to 4 frames. Small overshoot on pop-ins. Cut or transition on the beat. Hold the last frame for 1.5 seconds with the logo and the call to action.
+4. Before the final render, export one still per shot and check them yourself: nothing overlaps or leaves the frame, no misspelled text, the same palette and fonts in every shot. Fix what fails.
+5. Render the final MP4 and give me the link. Add a music bed and light sound effects only if your tools can. If they can't, deliver it silent and say so.
+
+RULES
+- Keep all text inside the safe area of the format above.
+- Use my brand colors and logo if I gave them. If not, build the palette from the references.
+- No real people's faces, no other brands' logos, no copyrighted characters.
+- Ask me one question at most, and only if you cannot start without the answer.
+
+After delivery, list 3 one-line variations I could sell next: a 9:16 cutdown, a different hook, a different color theme.

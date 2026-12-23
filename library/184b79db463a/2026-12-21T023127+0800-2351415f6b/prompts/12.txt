@@ -1,0 +1,81 @@
+AUDIO RULE: Sound effects and ambience only. No background music, no subtitles, no speech.
+
+RULE #1 - INK ON BLUE PAPER IS LAW: The whole film is hand-painted ink animation on one sheet of bright cobalt-blue paper with a soft grain and faint creases. Only two colours exist: the blue of the paper and near-black navy ink. Inside the black, pale blue lines are scratched out; thin washes of ink leave deeper-blue stains. Figures are solid ink shapes painted with a dry brush, with ragged bristly edges; faces appear only in extreme close-up. More than half of most frames is empty blue paper. Never: other colours, pen outlines, gradients, glow, clean vector shapes, 3D.
+
+RULE #2 - ONE DUEL, TWO SCALES: A thin fighter and a giant fight on an empty plain. The film cuts between two scales only: extreme wide shots, where both are tiny marks on one thin horizon line, and extreme close-ups, where a fist, an eye or the chest of the giant fills the frame like a landscape. THE WIRY FIGHTER is on the LEFT, THE HEAVY FIGHTER on the RIGHT in every shot. Every shot starts exactly where the previous shot ended. Cause first, then effect. Bare hands only, no weapons, no blood. No text, letters or signs.
+
+FORMAT MODE: Multi-shot sequence, 12 shots, hard cuts, total 30 seconds, 16:9, hand-painted 2D ink animation. Every drawing is repainted and held for 2 or 3 frames, so the brush texture inside the black crawls and the edges shiver, while the paper stays still.
+
+SCENE CONTEXT: An empty plain that is nothing but blue paper with one thin, slightly uneven ink line for the horizon. THE WIRY FIGHTER: a thin, wiry, long-limbed fighter, bare-chested, in loose trousers tied at the ankles, with a long headband whose two tails stream behind him; bony fists, bare feet. THE HEAVY FIGHTER: a mountain of a man, five times his weight - a tiny head with a topknot sunk between huge round shoulders, a barrel chest and belly, thick arms, wide trousers; in close-up his skin is black ink covered with pale scratched lines like cracks in rock.
+
+LIGHTING: None - flat ink on flat paper. No light sources, no shading by light. A running figure throws one short dry-brush stroke on the ground as its shadow.
+
+AUDIO: Sound effects only: wind over an empty plain, two pairs of bare feet running, cloth snapping, one sharp crack of a kick, a deep bass thump when the fists meet, a body skidding through dust, a slow heavy breath like bellows, joints creaking, a huge arm tearing through the air, one soft slap of a palm, a long creak like a rope under strain, a heavy body sitting down, wind.
+
+SHOT 1 (0.0-2.5)
+Camera: Extreme wide, locked.
+Composition: Blue paper; one thin horizon line across the lower third; THE WIRY FIGHTER, a tiny mark at the far left; THE HEAVY FIGHTER, a bigger mark at the far right.
+Action: A held beat. Then both start to run toward each other.
+
+SHOT 2 (2.5-4.5)
+Camera: Wide side view, travelling with them.
+Composition: THE WIRY FIGHTER sprinting from the left, body stretched forward, headband tails straight out behind him; THE HEAVY FIGHTER pounding in from the right; under each a short stroke of shadow.
+Action: They close the distance. THE WIRY FIGHTER leaves the ground in a long flying kick.
+
+SHOT 3 (4.5-6.5)
+Camera: Medium side view, jolting on the impact.
+Composition: The two in the air in the centre of the frame.
+Action: The kick lands on THE HEAVY FIGHTER's shoulder with a burst of ink flecks and a ring of dust on the ground below. THE HEAVY FIGHTER does not move back. He swings.
+
+SHOT 4 (6.5-9.0)
+Camera: Extreme close-up, locked.
+Composition: Two fists meeting knuckle to knuckle in the centre: a thin bony fist and forearm from the left, a fist five times bigger from the right, black with pale scratched lines.
+Action: Contact: ink flecks jump from between the knuckles. One held beat. The big fist drives on, and its black fills the whole frame.
+
+SHOT 5 (9.0-11.0)
+Camera: Extreme wide, locked.
+Composition: The horizon line; THE HEAVY FIGHTER, small, standing at the right.
+Action: THE WIRY FIGHTER skids in from the right on his back, ploughing a long streak along the horizon line, and comes to rest at the far left. He lies still for a beat, then rolls to his feet.
+
+SHOT 6 (11.0-13.5)
+Camera: Low wide, locked.
+Composition: THE HEAVY FIGHTER's back and shoulders fill the lower right of the frame like a black hill; empty blue above.
+Action: THE WIRY FIGHTER, tiny, runs up the slope of the back and leaps high into the blue above it.
+
+SHOT 7 (13.5-16.0)
+Camera: The same view, closer.
+Composition: The top of the black hill; THE WIRY FIGHTER coming down on it.
+Action: He lands on one hand, upside down, body straight as a nail - a held beat - then flips and drives his heel down into the crown of the hill. Chips and flecks of ink burst upward. The hill shudders.
+
+SHOT 8 (16.0-19.0)
+Camera: Extreme close-up, locked.
+Composition: First empty blue with a single black crescent; it is an eyelid. Then THE HEAVY FIGHTER's eye in a face made of dense dry-brush strokes.
+Action: The eye opens wide. In its pale centre stands THE WIRY FIGHTER, tiny, on a tiny horizon line. The eye narrows to a slit.
+
+SHOT 9 (19.0-21.5)
+Camera: Wide, locked.
+Composition: THE WIRY FIGHTER small at the left on the horizon line, standing straight; THE HEAVY FIGHTER's shoulder and head rising huge in the right foreground.
+Action: THE WIRY FIGHTER raises one open hand and holds it out. THE HEAVY FIGHTER gets to his feet.
+
+SHOT 10 (21.5-24.0)
+Camera: Extreme close-up, locked; then a whip to the arm.
+Composition: THE HEAVY FIGHTER's chest and belly fill the frame, black with pale scratched lines.
+Action: The chest swells with one enormous breath. The arm cocks back behind the shoulder; drops of ink fly off the fist.
+
+SHOT 11 (24.0-27.0)
+Camera: Wide side view, locked.
+Composition: THE WIRY FIGHTER at the left edge, one open palm raised; THE HEAVY FIGHTER's arm coming across the whole frame from the right.
+Action: The fist stops dead against the open palm. The whole arm stretches thin behind it, like a rope pulled tight, and trembles. One held beat. THE WIRY FIGHTER turns his wrist.
+
+SHOT 12 (27.0-30.0)
+Camera: Extreme wide, locked - the framing of SHOT 1.
+Composition: The horizon line; the two small marks close together in the centre.
+Action: THE HEAVY FIGHTER sits down heavily in a puff of dust and stays there, a small round lump. THE WIRY FIGHTER lowers his hand and bows. Then the ink of both figures thins and fades into the paper. Empty blue. Hold.
+
+PHYSICS: Weight against speed. THE HEAVY FIGHTER is slow and immovable, and the ground shakes under him; THE WIRY FIGHTER is light and exact, and every move of his is a wind-up, one strike and a held pose. In close-up the giant behaves like landscape: a back is a hill, a fist is a wall. Dust and flecks are ink.
+
+STYLE: Hand-painted ink animation shot drawing by drawing: near-black navy ink on bright cobalt-blue paper, dry-brush shapes with ragged edges, pale scratched lines inside the black, deeper-blue stains of thin wash. Bold, rough and graphic; huge empty areas of flat blue; extreme contrasts of scale from one cut to the next. Fast movement smears like wet ink dragged across the sheet.
+
+QUALITY: Every frame looks like a real ink painting on paper: the same blue from the first frame to the last, deep matte black, readable silhouettes in every pose, the same two figures and the same proportions throughout.
+
+POSITIVE CONSTRAINTS: Blue paper and near-black ink only, in every frame. Exactly two characters: THE WIRY FIGHTER on the left, THE HEAVY FIGHTER on the right. Wide shots show them tiny on one horizon line; close-ups show the giant filling the frame. The big punch is stopped by an open palm in SHOT 11. The film begins and ends on almost empty blue paper. Sound effects only.

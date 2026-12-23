@@ -1,0 +1,34 @@
+[Generation Goal]
+Generate a 30-second 2D anime action sequence, 16:9, eight shots joined by hard cuts. Two beings stand far apart on a frozen sea at polar night and each charges one ultimate attack; the two attacks meet as a single flash on the horizon. The sequence is carried by hand-drawn effects animation: spiralling cloud bands, light ribbons, sparks, shockwave rings, two-colour lightning, cracks in the air, full-frame glow.
+
+Storm-smith: a broad-shouldered woman in her forties, white braid, black lacquered plate armor with glowing molten-orange seams, a long war hammer with a ring of white-hot shards orbiting its head. She is always camera-left, facing right. Her colours: indigo and molten orange.
+Ice-caller: a slim dark-skinned woman with a shaved head, pale blue lines painted on her face, a layered teal coat, barefoot. She is always camera-right, facing left. Her colours: teal, white and amber.
+
+[Shot 1 — 0 to 4 s]
+Low angle. The storm-smith stands on a black basalt rock in the ice and raises the hammer overhead. The ring of shards spins up into a blur. The whole sky twists into spiral bands of indigo and orange above her, and ribbons of light are pulled down into the hammer head. Her braid and the snow at her feet whip upward.
+
+[Shot 2 — 4 to 8 s]
+HARD CUT. Wide shot from behind the ice-caller, small in the foreground. Across the flat ice a giant spiral cloud turns on the horizon with a burning orange core. Streaks of snow are dragged along the ice toward the vortex; her coat streams toward it.
+
+[Shot 3 — 8 to 12 s]
+HARD CUT. Ground level. She kneels and lays one palm on the ice. Glass-clear ice lotuses bud and open one after another across the plain, each lit teal from inside, under a sky full of stars. Beads of meltwater lift off the ice and rise straight up.
+
+[Shot 4 — 12 to 14 s]
+HARD CUT. Extreme close-up of her eyes. The irises ignite amber, water beads drift past her face, the corner of her mouth lifts.
+
+[Shot 5 — 14 to 18 s]
+HARD CUT. The frame blooms to solid teal-white, then clears to the open ice between them. Forked lightning in two colours, orange and white, strikes the plain again and again; each strike leaves a steaming crater and a ring of snow racing outward.
+
+[Shot 6 — 18 to 22 s]
+HARD CUT. Close-up from below: the storm-smith shouts, her face lit orange, a star-shaped flare burning at the hammer head. Then from high above: she stands in the eye of a spiral tunnel of cloud, and black cracks run across the air itself like breaking glass, pieces of sky peeling away.
+
+[Shot 7 — 22 to 26 s]
+HARD CUT. The ice-caller stands with eyes closed and arms open. Crystal branches and curtains of aurora grow up around her into a towering tree of light. The frame fills with teal-gold glow and floating sparks until she is a pale silhouette inside it.
+
+[Shot 8 — 26 to 30 s]
+HARD CUT. The storm-smith swings the hammer down: two impact frames in inverted black and white. Extreme wide shot of the flat horizon: an orange spiral front from camera-left and a teal aurora wall from camera-right race across the ice and meet at centre. One pin-point white flash on the horizon, then a shockwave ring spreads through the clouds. Hold on the wide shot.
+
+[Maintain Consistency]
+Two characters only, never in the same close shot. Same clothing and colours for each throughout. The only cuts are the specified HARD CUTS. No on-screen text, no subtitles.
+
+Audio: wind over ice and a low drone that rises through the whole sequence; crackle of lightning in shot 5; one wordless shout in shot 6; full silence on the flash, then a deep rolling boom.

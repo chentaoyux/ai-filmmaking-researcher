@@ -1,0 +1,1 @@
+Give one controllable mannequin a ball and add two goals. Implement dribbling, aim, shooting, a goal-line check and a reset. Use a high sideline camera that follows play smoothly. Test one shot inside the post and one just wide. Only the first should count, and it should count once.

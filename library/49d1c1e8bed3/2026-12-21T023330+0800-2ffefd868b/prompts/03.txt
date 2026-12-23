@@ -1,0 +1,29 @@
+16:9 wide horizontal character design sheet on a pure flat white background (#FFFFFF). One creature design shown in three views: Santa Claus's reindeer reimagined as a monstrous dark creature with a huge toothy maw. No environment, no ground plane, no snow, no text, no labels: only the creature and small soft contact shadows under the hooves.
+
+MESSAGE: a familiar Christmas animal turned into a predator, yet still instantly read as Santa's reindeer through its harness. Feeling: festive and wrong at the same time.
+
+CREATURE DESIGN: a tall, gaunt yet powerful reindeer with shaggy matte coal-black winter fur, crisp white frost crusted on the mane and shoulders, long sinewy legs ending in oversized split hooves. Its elongated skull splits open into a huge maw that tears back to the jaw hinge: several rows of long needle-sharp ivory teeth, dark slate-blue gums and lips peeled back, a dark tongue. Small deep-set eyes glowing pale ice-blue. Massive jagged antlers with many sharp tines, hung with thin icicles.
+
+HARNESS: deep crimson leather straps across the chest, back and belly, a thick cream-white fur collar around the neck, rows of round polished brass sleigh bells along the straps, short loose leather traces hanging from the sides.
+
+VIEWS, left to right:
+
+1. LEFT: full body, front three-quarter view, standing four-square, head slightly lowered, antlers thrust forward, maw half open showing the teeth.
+2. CENTER: large head-and-neck close-up, front three-quarter view, maw torn fully open to the jaw hinge, all rows of teeth and the gums visible, ice-blue eyes staring at the viewer, full antlers inside the frame.
+3. RIGHT: full body, back three-quarter view, the harness straps and bell rows across the back, short tail, antlers seen from behind, head turned slightly over the shoulder.
+
+COMPOSITION:
+
+- camera height: eye level with the chest for the full body views, eye level with the eyes for the close-up; neutral and readable.
+- lens: long ~29° FOV, camera far, flat true proportions like a model sheet.
+- placement: three figures on vertical axes at x≈20%, x≈50%, x≈80%; both full body views share one baseline under the hooves at y≈90%; the open maw of the center head at y≈45%. Generous white space between the views, no overlaps, no tangents between neighbouring antlers.
+- masses: BIG = the center head close-up; MEDIUM = the two full body views; SMALL = the bells, teeth and icicle details.
+- leading lines: the antler tines and the line of the split jaw point toward the open maw in the center view.
+- rhythm: the repeated beat of brass bells along the harness straps and the repeated rows of teeth.
+- contrast pair: soft vs sharp. Shaggy matte black fur masses against needle teeth, jagged antlers and icicles.
+
+LIGHTING LOCK: even soft studio key light from the upper left, gentle fill from the right, thin cool rim light on antler edges and fur tips to cut the black silhouette cleanly from the white background. The brightest, highest-contrast pocket is the open maw of the center head: ivory teeth and slate-blue gums against coal-black fur. Small soft grey contact shadows under the hooves only.
+
+PALETTE: clean saturated colors on pure white: coal-black fur, ivory teeth, slate-blue gums and lips, glowing pale ice-blue eyes, deep crimson leather, cream-white fur collar, polished brass gold bells, crisp white frost. Pure, clear color separation, no muddy, greyish or washed-out tones, no background tint.
+
+STYLE: dark fantasy creature design sheet, strong readable silhouettes, one consistent design across all three views.

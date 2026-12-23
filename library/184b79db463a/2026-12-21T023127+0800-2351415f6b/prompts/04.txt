@@ -1,0 +1,86 @@
+AUDIO RULE: NO MUSIC at any point — no score, no songs. No speech, no narration. Only the sound effects listed in AUDIO.
+
+RULE #1 — THE LOOK IS LAW. Hand-drawn 2D animation, mid-century graphic stylization. Bold simplified shapes, every pose readable as one solid silhouette, a limited palette of flat colour fields. The whole film is keyed to one unexpected hue: sky and ground are ONE flat orange field #e49750 with hand-painted texture; hills and cliffs are rust-red flat shapes stacked in parallel layers; ropes, strings and kite sticks are ochre #956936. Figures are lineless flat cut-outs, edges defined by colour only: brown skin, black marks only for eye, brow, nose and mouth, no eye highlights. Her bone-white kimono #dfe3d7 and her blade are the lightest values in the film; the ninjas and THE NINJA LEADER are the darkest — flat black. Flat frontal layout without perspective, one shared ground line, everything in sharp focus. Never: outlines, cel shading, gradients, glow, motion blur, blue sky, green grass, text.
+
+RULE #2 — ONE CHASE, BURST AND STOP. A lone swordswoman is hunted across an orange plain by a hundred ninjas and their mountain-sized leader; she cuts through all of them and spares the last one. Motion is "burst — stop": every strike happens in a few frames at full speed, with no wind-up and no easing; then the pose is held dead still for 8–16 frames; then the next burst. Every shot starts where the previous one ended; she always moves from left to right. Cut ninjas come apart as two clean flat black pieces, like cut paper — no blood. SIZE LAW: every ninja is a big broad man, a head and shoulders taller than THE SAMURAI; she reaches only to a ninja's shoulder. Only in SHOT 9 the picture narrows to a wide band between two black bars; no bars in any other shot.
+
+FORMAT MODE: 30 seconds, 16:9, 12 shots, hard cuts, hand-drawn 2D animation; figures on twos, bursts on ones.
+
+SCENE CONTEXT:
+Place: a boundless orange plain: one flat orange field for sky and ground, low rust-red hills as flat parallel shapes on the horizon; one bare black tree; further on a gorge between two rust-red cliffs with a rope bridge; beyond it open sky full of black kites on ochre strings.
+THE SAMURAI — a slender young woman of small build: brown skin, a face of a few black marks, black hair in a braid as long as her body, a bone-white kimono, a wide black sash, a thin white blade in a black scabbard.
+THE NINJAS — identical flat black figures like cut paper, each with one narrow eye slit; big broad men, a head and shoulders taller than THE SAMURAI; even crouching they are taller than she is sitting. In wide shots she is 1/7 of the frame height, a standing ninja 1/5.
+THE NINJA LEADER — a ninja the size of a mountain: one flat black cloaked shape from the ground to the top of the frame, one eye slit, a black sword as long as a bridge.
+THE STAR — one black four-pointed throwing star.
+
+LIGHTING: none — flat colour only. No cast shadows, no highlights, no light effects.
+
+AUDIO: single dry sounds with silence between them: wind over the plain, one star whistling, a sharp catch, many feet landing at once, one long steel hiss, paper tearing, a rising rumble of hundreds of running feet, stars ringing off steel, ropes snapping, kite cloth flapping, strings twanging, one ground-shaking boom, a giant blade humming through the air, one thin clean cut, a mountain of paper falling, soft paper rain, wind.
+
+SHOT 1 (0.0–1.5s)
+Camera: locked extreme close-up, side-on.
+Composition: her face in profile at left on the flat orange field, eyes closed; empty orange at right.
+Action: a black star spins in from the right and stops dead a finger's width from her eye — caught between two of her fingers. Hold 12 frames. Her eye opens.
+
+SHOT 2 (1.5–4.0s)
+Camera: locked wide, flat side view.
+Composition: the orange plain, the rust-red hills, the bare black tree in the centre; THE SAMURAI sitting under it, 1/7 of the frame height.
+Action: thirty NINJAS drop from above and land in a ring round the tree in one burst — every one of them taller and broader than she is. Hold. She tucks the star into her sash and stands: standing, she reaches only to their shoulders.
+
+SHOT 3 (4.0–6.5s)
+Camera: locked wide, the same view.
+Composition: the ring of NINJAS leaping at her from all sides; she in the centre under the tree, hand on the hilt.
+Action: one burst: she draws and turns once — a single white circle. Hold 12 frames, everybody frozen in the air. Then every NINJA comes apart in two flat black pieces that flutter down round the tree like leaves. She sheathes the blade.
+
+SHOT 4 (6.5–9.0s)
+Camera: side-on wide, travelling right with her at constant speed.
+Composition: THE SAMURAI sprinting to the right, her body one long diagonal, the braid straight out behind her; behind her at left a black wave — hundreds of NINJAS running as one mass, as high as a hill.
+Action: stars fly out of the wave. Without turning her head she deflects them in three bursts: three white arcs, three held poses in mid-stride. The wave gains on her.
+
+SHOT 5 (9.0–11.5s)
+Camera: locked extreme wide, flat side view.
+Composition: a gorge between two rust-red cliffs; an ochre rope bridge sagging between them; she at the right end, already across; the bridge behind her black with NINJAS.
+Action: she turns and cuts both ropes in one burst. Hold. The bridge swings down against the far cliff and the black figures drop off it into the orange.
+
+SHOT 6 (11.5–14.0s)
+Camera: locked extreme wide.
+Composition: open orange sky; a dozen black kites on long ochre strings rising from below the frame, a NINJA hanging under each; she on the cliff edge at lower left.
+Action: she leaps from kite to kite in bursts: a white dash, a held pose on top of a kite, a cut string, the next dash. Kites and their riders spin away downward one after another.
+
+SHOT 7 (14.0–16.5s)
+Camera: locked extreme wide.
+Composition: she is a white speck on the last kite, upper left; the hills along the bottom.
+Action: the ground booms. THE NINJA LEADER rises from behind the hills — a black cloaked shape that grows until it reaches the top of the frame; its one eye slit opens. It draws a black sword as long as a bridge and sweeps it once: her kite is cut in two. She falls — and lands on the flat of the giant blade. Hold.
+
+SHOT 8 (16.5–19.0s)
+Camera: side-on, travelling right with her at constant speed.
+Composition: the giant black blade as one horizontal band across the frame; she runs along it to the right, toward the huge black fist on the hilt; the last NINJAS run after her along the blade.
+Action: in bursts she cuts the ones that catch up — they fall off the blade in halves — and runs on up the arm.
+
+SHOT 9 (19.0–21.0s)
+Camera: locked extreme close-up; the picture is a wide band between two black bars, half of the frame height.
+Composition: her eye and brow fill the band.
+Action: the eyelid lowers and lifts once, over 4 frames. Then the gaze is held perfectly still.
+
+SHOT 10 (21.0–24.0s)
+Camera: locked extreme wide, full frame again.
+Composition: THE NINJA LEADER fills the centre from the ground to the top of the frame; she is a white speck in the air above its head.
+Action: one burst: she drops along its whole height — a thin white vertical line from its crown to the ground — and lands on one knee. Hold 16 frames. The line widens: the two black halves lean apart, fall to the left and to the right and break up into scraps.
+
+SHOT 11 (24.0–27.0s)
+Camera: locked medium wide, flat side view.
+Composition: the bare tree; black paper scraps falling like snow; THE SAMURAI at left; the last NINJA at right, a head and shoulders taller than she is, frozen.
+Action: she takes the star from her sash and holds it out to him on her open palm. Hold. He takes it and bows low — bowing, he is still taller than she is — then runs out of frame to the right in one burst.
+
+SHOT 12 (27.0–30.0s)
+Camera: locked wide — the framing of SHOT 2.
+Composition: the orange plain, the rust-red hills, the bare tree; she sits down under it as at the start; the last scraps settling.
+Action: one scrap lands on her head. She flicks it off with one finger. Then nothing moves. Hold.
+
+PHYSICS: paper logic: the ninjas weigh nothing and come apart cleanly; she is light and exact — every move is a burst and a dead stop; THE NINJA LEADER is slow and the ground booms under it. Fast moves are drawn as a fan of 6 to 8 arcs, never blurred.
+
+STYLE: mid-century graphic 2D animation: bold flat shapes, lineless cut-out figures, hand-painted texture on the flat orange field, strong silhouettes, flat frontal staging, sharp focus everywhere. No smooth frame interpolation.
+
+QUALITY: stable designs and the same sizes in every shot — every ninja a head and shoulders taller than THE SAMURAI; clean edges; no flicker, no morphing, no idle sway during the holds.
+
+POSITIVE CONSTRAINTS: one flat orange field for sky and ground in every shot; white only on her kimono and blade; the ninjas and THE NINJA LEADER flat black; ropes and strings ochre. She moves from left to right. No blood: a cut figure is two flat pieces. Black bars only in SHOT 9. The star is caught in SHOT 1, kept in her sash from SHOT 2 and given back in SHOT 11. The film begins and ends under the same tree.

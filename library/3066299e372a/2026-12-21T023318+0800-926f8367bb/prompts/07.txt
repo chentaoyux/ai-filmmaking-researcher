@@ -1,0 +1,109 @@
+SCENE CONTEXT
+THE ASH AND THE DAWN - a 30-second 2D animated short in the style of Edo-period Japanese ukiyo-e woodblock prints. It opens directly inside the disaster: an earthquake shakes a small village and the volcano above it erupts, shown in fast cuts. A little girl, Hana, runs through the falling ash searching for her father, while he searches the ruins and calls for her. When all seems lost she finds only his lost straw hat, then hears him call her name. They run to each other and embrace, she gives the hat back to him, and the story ends at a peaceful dawn.
+
+CHARACTERS
+HANA - a 9-year-old girl, small and slight. Round face, simple ukiyo-e face drawn with a few fine lines: narrow almond eyes, small nose, tiny red mouth. Straight black hair cut in a short bob with blunt bangs. A bright vermilion-red kimono printed with a small white hemp-leaf pattern, a dark indigo obi, white tabi socks and straw zori sandals. Her red kimono is the one vivid red figure in every shot she is in.
+FATHER (TAKESHI) - about 40, lean and strong, a farmer. Weathered face with a short black moustache and thick eyebrows, kind eyes, hair tied in a small topknot. A wide conical straw hat (sugegasa), a short dark indigo work coat (hanten) with one large white circle crest on the back, tight indigo trousers, straw sandals. He wears no headband and nothing else on his head. In SH08 the wind tears the straw hat from his head; from then on his head stays bare until the end of the film, showing his black hair and small topknot, his face and coat dusted grey with ash.
+Exactly these two named characters. Villagers appear only as a few tiny, simplified distant figures in SH05. No one is hurt on screen.
+
+PROP CONTINUITY - THE STRAW HAT
+There is exactly one straw hat in the whole film, and its position always follows this chain:
+
+- SH04: on the father's head.
+- SH08: on the father's head, then the wind tears it off and it falls into the rubble. From this moment the father's head is bare for the rest of the film.
+- SH09-SH12: Hana picks it up and carries it in her hands everywhere; it is never on anyone's head.
+- SH12: in the close two-shot Hana holds it out with both hands and gives it back to her father; he takes it in his right hand. From then on he holds it in his hand. He never puts it on, and Hana never wears it.
+- SH13: the hat hangs from the father's right hand at his side.
+
+STYLE
+Authentic ukiyo-e woodblock print animated in 2D: every frame looks like an Edo-period colour woodblock print brought to life.
+
+- Line: bold, even black key-block outlines (sumi ink) around every shape, slightly uneven like carved wood.
+- Colour: flat areas of printed colour with no shading or modelling, plus soft bokashi gradations only in skies, water and smoke bands. A limited woodblock palette: Prussian blue and deep indigo, vermilion and cinnabar red, sumi black, warm ochre, muted pine green, pale pink, and the cream of washi paper.
+- Texture: visible washi paper fibres and faint wood-grain printing texture across the whole frame, slightly imperfect registration at colour edges.
+- Pattern: nature is drawn as stylised pattern, as in classic prints: fire as curling flame tongues with scrolled tips, smoke and ash clouds as stacked rounded billows with outlined edges, water as fine parallel lines with clawed white foam tips, rain of ash as short diagonal grey strokes, earthquake cracks as sharp black zigzags, horizontal bands of mist (kasumi) that cut across the scene.
+- Space: flattened perspective with a high horizon, layered flat planes like a print, everything in sharp focus with no depth-of-field blur and no 3D lighting.
+- Animation: 2D hand-drawn limited animation on twos; flat layers slide over each other for camera moves; strong held poses with clear anticipation and follow-through. Clean frames with no lettering, no title cartouches, no seals and no signatures.
+
+LOCATION MAP
+A small Edo-period village at the foot of a lone, steep, snow-capped cone volcano that always rises in the upper-right background. One main dirt street runs from screen-left to screen-right between wooden houses with grey tiled roofs, dark wooden beams and white paper shoji screens. A shallow river with an arched wooden bridge crosses the village. Rice terraces and black pine trees climb the lower slope on the right. The village is on the left, the volcano and the father's fields on the right. A collapsed wooden storehouse lies in the middle of the street, between Hana's side and her father's side.
+Screen direction is locked: Hana searches moving from screen-left to screen-right; her father comes from the volcano side, moving from screen-right to screen-left; they meet in the middle.
+
+FIRST FRAME
+Extreme wide view of the village at dusk under a deep Prussian-blue sky: the black silhouettes of tiled roofs fill the bottom of the frame as a dark foreground band, and the cone volcano stands on the right third. At its crater a vermilion burst of flame is already breaking open.
+
+FORMAT MODE
+Controlled multi-shot: 13 shots, 30 seconds, 16:9. Each shot is one continuous composition; the only cuts are the listed hard cuts, made on action. Fast cuts in the disaster (SH01-SH05), longer held shots in the search and reunion. Every cut changes the camera angle by at least 30 degrees.
+Linear editing: every shot appears exactly once, in the listed order, and the film never cuts back to an earlier shot. The whole reunion is ONE continuous take (SH12): the run, the meeting, the embrace and the close-up of father and daughter all happen inside it, with no cut. Father and daughter are never shown close together before they meet in SH12. After SH12 there is exactly one more cut, to SH13, the final dawn, which runs as one continuous take from 26.5 s to the end.
+
+OPTICS
+Virtual animation camera, lens locked within each shot: 84 degrees for wide views of the village and volcano, 63 degrees for medium action, 47 degrees for faces and hands.
+
+ACTION TIMING
+
+SH01 - 0.0-1.5 s - extreme wide, 84 degrees, locked with a violent shake.
+The volcano erupts: a vermilion fountain of flame tongues shoots from the crater and a huge black ash cloud blooms upward in outlined rounded billows. Composition: message: the mountain wakes. Volcano on the right third, the ash column rising into the upper-right; dark roof band along the bottom as the anchor. Colour: 60% Prussian blue, 30% sumi black ash, 10% vermilion fire. Brightest spot: the fire at the crater. End: the ash cloud at full height.
+Hard cut.
+
+SH02 - 1.5-3.0 s - low street view, 84 degrees, violent shake.
+The village street shakes: grey roof tiles slide off the eaves and shatter, a tall wooden lantern post tips over, a black zigzag crack splits the dirt street from left to right. Camera: at knee height in the street, looking along it toward screen-right. Composition: message: the ground betrays them. The crack is a strong diagonal leading to the right third; a dark eave in the upper-left corner as the anchor. Colour: 60% ochre street and wood, 30% grey tiles and indigo shadows, 10% the white paper of a tearing shoji. End: dust rising from the crack.
+Hard cut.
+
+SH03 - 3.0-4.5 s - medium close, 47 degrees, inside a house, shake.
+Hana kneels on the tatami floor; a teacup slides and tips over, a shoji screen behind her tears; she looks up at the shaking ceiling with wide, frightened eyes, hands clutched at her chest. Camera: at her eye level, three-quarter front. Composition: message: she is alone. Hana on the left third, looking up and right; the dark wooden beam across the top as the anchor. Colour: 60% cream shoji and tatami, 30% dark wood, 10% Hana's red kimono. Brightest spot: her face. End: her frightened upward look.
+Hard cut.
+
+SH04 - 4.5-6.3 s - medium wide, 63 degrees, side view.
+On the rice terraces at the foot of the volcano, the father straightens up, pushes back his straw hat and stares toward the village; he drops his hoe and starts running toward screen-left, down the terraces, the white crest on his back flashing. Camera: low on the terrace edge, side-on, locked. Composition: message: he must reach her. Father on the right third running left; the erupting volcano filling the upper right behind him. Colour: 60% muted green terraces and Prussian-blue sky, 30% indigo coat and black ash, 10% vermilion glow of the eruption. Brightest spot: the white crest on his coat. End: he runs out of frame left.
+Hard cut.
+
+SH05 - 6.3-8.0 s - high bird's-eye wide, 84 degrees, slow pan right.
+From high above the village: grey ash falls like slanted strokes over the tiled roofs; far up the slope two thin vermilion lava streams creep down the mountain, far from the houses; a few tiny villagers hurry along the street toward screen-left. A single tiny red figure, Hana, runs out of a doorway and turns toward screen-right, against the crowd. Composition: message: one small girl in a falling world. Roofs form a rhythmic grid of grey diagonals; Hana is the only vivid red, at the lower-left third. Colour: 60% grey ash and roofs, 30% sumi black and indigo, 10% red on Hana. Brightest spot: a band of lava glow at the top of the frame; Hana's red is the eye-magnet. End: Hana running right.
+Hard cut.
+
+SH06 - 8.0-10.2 s - medium tracking, 63 degrees.
+Hana runs along the ash-covered street toward screen-right, cupping her hands to her mouth, and cries out: 「おとうさーん！」 Ash streaks past her; her bob and sleeves flutter behind her.
+Camera: at her shoulder height, tracking right beside her. Composition: message: she will not give up. Hana on the left third with open space ahead of her on the right; a fallen roof beam in the right foreground as the dark anchor. Colour: 60% grey ash, 30% ochre and indigo, 10% red kimono. Brightest spot: her face. End: she runs on, calling.
+Hard cut.
+
+SH07 - 10.2-12.2 s - wide, 84 degrees, side view, locked.
+Hana crosses the arched wooden bridge over the river; ash drifts down and the river below runs in fine parallel lines with white clawed tips. She stumbles on a cracked plank, catches herself on the rail and keeps running right. Composition: message: courage. The bridge arch is a strong curve across the frame; Hana at the top of the arch on the right third; dark bridge posts in the foreground as the anchor; the volcano in the upper-right background, its smoke now thinner. Colour: 60% Prussian blue water and sky, 30% grey ash and wood, 10% red kimono. End: she reaches the far end of the bridge.
+Hard cut.
+
+SH08 - 12.2-14.6 s - medium shot, 63 degrees, slightly low three-quarter front, locked.
+The father searches for his daughter. At the collapsed wooden storehouse in the middle of the street, he heaves a fallen beam aside and looks underneath; finding nothing, he straightens up, cups his hands to his mouth and shouts toward screen-left with all his breath: 「ハナー！どこだー！」 A gust tears the straw hat from his head and it tumbles into the rubble at his feet; he does not notice, turns and hurries deeper into the ruins, out of frame right, still looking around. Camera: at his chest height, three-quarter front. Composition: message: he is searching too, desperate. Father on the right third, facing and calling toward screen-left; the broken storehouse beams as dark diagonals in the foreground as the anchor. Colour: 60% grey ash, 30% indigo coat and sumi-black beams, 10% the pale straw of the falling hat. Brightest spot: his shouting face. End: the hat lies alone in the rubble.
+Hard cut.
+
+SH09 - 14.6-17.0 s - medium wide, 63 degrees, locked, still.
+The shaking has stopped; the world is silent and grey, ash settling slowly. Hana reaches the same collapsed storehouse and finds her father's wide straw hat lying in the rubble. She kneels, picks it up with both hands and holds it to her chest, afraid he is under the beams. Composition: message: fear of the worst. Hana small on the left third; a large empty grey space and the broken beams on the right; a dark beam in the foreground as the anchor. Colour: 60% grey, 30% sumi black and ochre, 10% red kimono. Brightest spot: the pale straw hat in her hands. End: she hugs the hat.
+Hard cut.
+
+SH10 - 17.0-19.0 s - close-up, 47 degrees, locked, slow push-in.
+Hana's face over the brim of the straw hat: her lips tremble, a tear runs down her cheek, she squeezes her eyes shut. Then she hears a voice; her eyes open wide and she lifts her head, turning toward screen-right. Composition: message: hope returns. Her face on the left third, looking right into open space; the straw brim along the bottom as the anchor. Colour: 60% grey ash background, 30% skin and black hair, 10% red collar. Brightest spot: her eyes. End: her eyes wide open, listening.
+Hard cut.
+
+SH11 - 19.0-21.2 s - wide, 84 degrees, locked.
+At the far end of the grey street, through drifting ash, the father appears from the ruins: bareheaded, his face and indigo coat dusted with ash. His head is bare: no hat, no headband. He sees the red kimono, stops, and shouts: 「ハナー！」 Composition: message: he is alive. Father on the right third, small in the distance; the street leads to him; Hana's back in the left foreground as a dark-and-red anchor, the straw hat clutched in her hands. Colour: 60% grey ash, 30% indigo coat, 10% red kimono in the foreground. Brightest spot: a gap in the ash cloud above the father, where pale light breaks through. End: the father starts running toward her.
+Hard cut.
+
+SH12 - 21.2-26.5 s - the reunion, side view, 63 degrees with the lens locked; the camera dollies in slowly toward them.
+Hana runs in from screen-left, the straw hat held in both hands; the bareheaded father runs in from screen-right; they meet in the middle; he drops to one knee and catches her in his arms, lifting her off her feet; she keeps holding the hat behind his back. The camera keeps pushing in slowly until the two of them fill the frame as a close two-shot: Hana cries and laughs at once; the father strokes her hair, eyes closed, smiling with relief. Then Hana leans back and, with both hands, holds the straw hat out to him; he takes it in his right hand, looks at it, and smiles at her; she smiles back through her tears. The hat stays in his hand; nobody puts it on. Composition: message: together again. At the start, their meeting point on the right third with the street as a horizontal line; at the end, Hana's face on the left third, the father's bare head and face on the right third, the hat between them in his hand, his dark coat shoulder in the foreground as the anchor. The ash in the air thins and the grey warms to pale ochre. Colour: 60% grey warming to pale ochre, 30% indigo and black, 10% red kimono. Brightest spot: first the moment of contact, then Hana's smiling face. End: the father holding the hat, both smiling.
+Hard cut. This is the last cut of the film.
+
+SH13 - 26.5-30.0 s - extreme wide, 84 degrees, one continuous take with a very slow push-in, no cuts until the end.
+Dawn. On a hill above the village the bareheaded father stands with Hana sitting on his shoulders, both looking toward the volcano on the right; he holds her leg with his left hand, and the straw hat hangs from his right hand at his side. Neither of them wears the hat. The sky is a soft bokashi gradient from pale pink to gold; horizontal kasumi mist bands cover the damaged village below; the volcano is quiet, with only a thin white smoke wisp; a pale gold sun rises beside it; a line of white cranes flies across the sky from left to right. Hana points at the cranes. Composition: message: the world goes on, and they have each other. Father and Hana as one small silhouette with a red accent on the left third; the volcano on the right third; a black pine branch across the top-left corner as the foreground anchor. Colour: 60% pale pink and gold sky, 30% indigo and pine green, 10% red kimono. Brightest spot: the rising sun. End: the film ends on this held, peaceful image.
+
+PHYSICS
+Real weight inside the print style: houses sway and settle back; tiles slide, fall and shatter; the lantern post tips with weight; ash falls slowly and settles; Hana's steps push off and land; she stumbles and catches the rail; the father heaves the heavy beam with effort; the gust lifts his hat and it tumbles and comes to rest; the father's knee bends as he catches her and her weight lifts; the hat passes from her hands to his. Sleeves and hair follow through and settle.
+
+LIGHTING
+No realistic lighting: light is expressed only through flat printed colour and bokashi gradients. Disaster shots: deep Prussian-blue and sumi-grey skies with the vermilion eruption glow. Search: flat grey ash-filled air. Reunion: the grey warms to pale ochre and pink as the ash clears. Final: pink-to-gold dawn gradient. One absolute black and one brightest spot per frame, the brightest spot on the narrative element.
+
+AUDIO
+Traditional Japanese score: pounding taiko drums and fast, sharp shamisen in SH01-SH08, under deep earthquake rumble, the eruption boom, cracking wood and shattering tiles. In SH09 the music stops: only wind and the soft hiss of falling ash, then one long shakuhachi note. From SH11 a warm koto melody rises, swelling into strings in the embrace, and ends gently on SH13 with distant crane calls. Dialogue exactly as written, in natural Japanese: Hana 「おとうさーん！」 (SH06); Father 「ハナー！どこだー！」 (SH08); Father 「ハナー！」 (SH11). Only one voice at a time; no other dialogue, no narration, no subtitles, no on-screen text.
+
+QUALITY
+Clear readable key poses, stable woodblock line work, both characters' faces, hair and costumes consistent in every shot, no flicker, no warping, no extra limbs.
+
+POSITIVE CONSTRAINTS
+Every frame looks like a 2D ukiyo-e woodblock print. Hana always wears the red kimono with the white hemp-leaf pattern and has the short black bob; the father always wears the indigo coat with the white circle crest; after SH08 his head is always bare, and the one straw hat is only ever in Hana's hands (SH09-SH12) or in his hand (end of SH12, SH13). The volcano always stands on the right. Every shot appears once, in order, with no cut back to an earlier shot; the reunion is one unbroken take and the film ends on SH13. Every subject sits off-centre on a third.

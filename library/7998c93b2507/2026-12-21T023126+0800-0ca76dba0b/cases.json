@@ -1,0 +1,42 @@
+[
+  {
+    "title": "1.2 Send your idea and attach the product",
+    "section": "Step 1: Build an episode with a product in it",
+    "review": "When Short Drama Studio asks for your idea, attach the picture of the carton and send the request. For your own product, attach its picture and write its name instead of “the carton” in the line “use the carton from this picture.”\n\nRequest to Claude:",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Error while loadingthe media...\nmake a forty-five second vertical short drama. a Korean high school hallway: a guy is about to hand his friend a small carton of milk when a tall transfer student walks in, and the whole hallway turns to look. he asks her the way to the principal's office, she can't get a word out, and her friend answers for her. the new guy smiles at her and leaves, and the friend drinks the milk himself. use the carton from this picture. all lines in Korean, no music",
+    "timeline": []
+  },
+  {
+    "title": "3.1 Make episode one",
+    "section": "Step 3: Turn one episode into a series on your own page",
+    "review": "The workflow is the same as in Step 1: /short-drama, the same four answers, a short idea, and a look. Nothing is attached this time.\n\nRequest to Claude:",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "make a forty-five second vertical short drama. a house party in the 90s. everyone's an adult. a guy plays a girl's boyfriend to save her from a pushy stranger, her mom walks in and invites him to sunday dinner, and the girl plays along: \"don't be late, babe.\"",
+    "timeline": []
+  },
+  {
+    "title": "3.2 Continue the series with the same cast",
+    "section": "Step 3: Turn one episode into a series on your own page",
+    "review": "When episode one is ready, stay in the same chat and ask for the next one.\n\nReply to Claude:",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "continue",
+    "timeline": []
+  },
+  {
+    "title": "4.1 Put your lines in the request",
+    "section": "Step 4: Make a sample for a drama app",
+    "review": "You don’t have to write a script. We put the story and the lines we wanted into one request, and Short Drama Studio wrote the script from it.\n\nRequest to Claude:",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "make a forty-five second vertical short drama. here's the plot. everyone's an adult. a foggy forest, a girl in a red hood picks mushrooms, and three robbers come up to her. she says: \"I have nothing. Please, let me go.\" a young man turns into a werewolf and saves her. in the end she thanks him, and then says, slyly: \"But... I like cats more.\" she winks, a dart hits him from behind, and he falls.",
+    "timeline": []
+  }
+]

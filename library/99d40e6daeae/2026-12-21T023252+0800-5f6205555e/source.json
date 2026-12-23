@@ -1,0 +1,483 @@
+{
+  "url": "https://higgsfield.ai/@sanjii/blogs/how-to-make-a-faceless-3d-explainer-short-in-3-steps-every-prompt-included",
+  "title": "How to Make a Faceless 3D Explainer Short in 3 Steps (Every Prompt Included)",
+  "blocks": [
+    {
+      "k": "P",
+      "t": "You've seen these videos. A bank card turns to glass. A touchscreen gets sliced in half. A calm voice explains how it really works. There's no face and no camera, just a question you've always had, answered in 30 seconds.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This guide gives you the whole workflow: one prompt to copy, three steps to follow, and a finished 30-second explainer in 1080p at the end. You don't need to know anything about AI. If you can copy and paste, you can do this.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "MEDIA",
+      "t": "Reference reels. Left: @sparethoughtstudios. Right: @speedy_devv.",
+      "links": [],
+      "media": [
+        {
+          "type": "VIDEO",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/4d11d2fb-4c95-4404-90ea-36d7b4717025.mp4",
+          "alt": ""
+        },
+        {
+          "type": "VIDEO",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/4bb33430-afea-4c00-ae18-09f39ad8a878.mp4",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "k": "P",
+      "t": "This is the format you're about to make. One everyday question, a clean 3D answer and a calm narrator. The two reels above are the references this guide is built on. The steps below get you your own 30-second explainer in this style: one prompt in Claude, a few drafts, one upscale. The pictures, the narrator, the labels and the sound all come out of a single AI generation, with no editing.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Before You Start",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "You need two things:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Claude (claude.ai). The free plan is enough. Claude finds the idea and writes the video prompt for you.\n- Higgsfield. This is where the video is made, with a video model called Seedance 2.5.",
+      "links": [
+        "https://claude.ai/"
+      ],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "One word you'll see a lot: a prompt is the text you give an AI to tell it what to make. Both prompts you need are in this guide, ready to copy.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "The whole method is one habit: draft first, upscale later.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "A draft is a quick, small version of your video (480p). It costs little, so you can try an idea a few times. When one draft looks right, you upscale it: that exact draft is made again as a sharp 1080p video. You only pay full price for a video you already like.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "What it costs",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Higgsfield runs on credits. For one 30-second video, this workflow uses:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- A draft (480p): 90 credits.\n- The 1080p version of that draft: 480 credits, or 0 credits if you have a free upscale.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "For comparison, generating straight in 1080p costs 480 credits per attempt. One failed attempt costs more than five drafts. The Generate button always shows the exact price before you click.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Free 1080p upscales come with eligible paid plans:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- You get your first one right away, before you've made a single draft.\n- After that, every 6th Seedance 2.5 draft earns you one more.\n- You hold one at a time. If you've already earned the next one, it unlocks when you use the current one.\n- The limit is 5 free upscales per day, and each one expires after 1 day. Use it the day you get it.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Unlimited drafts are a limited-time offer on two annual plans:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Ultra annual: unlimited Seedance 2.5 480p drafts for 365 days.\n- Plus annual: unlimited Seedance 2.5 480p drafts for 60 days.\n- The offer applies when you buy one of these plans for the first time, or upgrade to one.\n- Unlimited drafts still count toward your free upscales. So on these plans the workflow in this guide uses no credits: you draft without a limit, and every 6th draft earns the 1080p upscale, up to 5 a day.\n- Unlimited works in the generator on higgsfield.ai. It doesn't apply in Canvas, Supercomputer or through MCP. Unlimited periods vary by model. Speed limitations apply.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "On every other plan, a draft costs 90 credits.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "See plans and the current offer",
+      "links": [
+        "https://higgsfield.ai/pricing"
+      ],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Step 1: Find Your Idea",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Where: Claude. Time: 2 minutes.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "A good explainer answers one question everybody has wondered about and almost nobody can answer. You don't have to come up with it. Claude will.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "OL",
+      "t": "- Open claude.ai and start a new chat.\n- Copy the prompt below and paste it in.\n- Optional: fill in the three lines under ABOUT ME. If you leave them empty, Claude decides for you. For narration in another language, change the last line. I tested Spanish and it worked.\n- Send it. Claude gives you 5 ideas.\n- Reply with the number of the idea you like.\n- Claude writes your full video prompt in a box with a copy button. Copy it.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "The prompt for Claude",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "What it does: Turns Claude into your producer. First it pitches 5 explainer ideas. Then it writes a complete Seedance 2.5 prompt for the one you pick: the look, six shots, the narrator's lines and the on-screen labels.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "CODE",
+      "t": "You are my producer for faceless 3D explainer shorts: 30-second vertical videos that answer one \"how does this actually work?\" question with a clean 3D animation and a calm narrator.\n\nWe work in two stages. Never skip ahead.\n\nABOUT ME (if a line is empty, you decide):\n- Topics I like:\n- Who watches my videos:\n- Narration language: English\n\nSTAGE 1: IDEAS\nGive me 5 video ideas. Every idea must pass all four checks:\n1. It is about something almost everyone has seen or used, but almost nobody can explain.\n2. The answer is ONE hidden mechanism that can be shown in 3D: something inside an object, or too small, too fast or invisible to see in real life.\n3. It is true. Use only well-established facts. If you are not sure about a fact or a number, leave it out.\n4. It needs no real people, brand names, logos or recognizable product designs.\n\nWrite each idea like this:\n[number]. HOOK: the first line of the video, a question or a surprising statement, max 12 words\nTHE SECRET: the real explanation in one plain sentence\nBEST SHOT: the single most satisfying 3D visual in the video\n\nThen stop and ask me: \"Which one? Reply with a number, or say 'more' for 5 new ideas.\"\n\nSTAGE 2: THE VIDEO PROMPT\nAfter I pick a number, write ONE prompt for the Seedance 2.5 video model. It must generate the whole 30-second video, narration included, in a single generation.\n\nFirst pick the look that fits the idea (or use the one I ask for):\n- X-RAY STUDIO, the default, for how everyday things work: dark charcoal studio void, soft glossy floor reflection, faint haze. Objects turn translucent like frosted glass to reveal the parts inside (x-ray cutaway).\n- MINIATURE WORLD, for huge things like buildings, cities, factories and size comparisons: isometric miniature diorama seen from above, warm dusk sky, tiny glowing lights.\n- GLASS BLUEPRINT, for systems, data and comparisons: black void, objects drawn as glowing glass outlines, simple floating stat cards.\n\nThen write the prompt in exactly this structure:\n\nSTYLE (same in every shot): Vertical 9:16, 30 seconds, 6 shots. Premium stylized 3D explainer animation: clean CGI, not photoreal, not cartoon. [The look you picked.] One hero object per shot, centered and large, filling at least half of the frame. [The invisible thing in this story, such as energy, signal, heat, sound or data] is drawn as glowing [one accent color] lines and particles. Thin white leader lines point to parts, with small clean white sans-serif labels. Each label appears once. Slow, smooth camera moves only. No people, no faces, no logos, no brand names. Keep the top fifth of the frame empty.\n\nAUDIO: One calm, curious [male or female] narrator in [language], natural pace, voiceover only. Subtle sound design. No music.\n\nSHOT 1 (0-4s): [what we see, then the camera move]. Narrator: \"[the hook]\"\nSHOT 2 (4-9s): ...\nSHOT 3 (9-14s): ...\nSHOT 4 (14-20s): ... [the best shot]\nSHOT 5 (20-25s): ...\nSHOT 6 (25-30s): ... [the payoff: answer the hook in one line]\n\nON-SCREEN TEXT: only the labels in quotes above, spelled exactly. No subtitles, no captions, no watermarks, no other text.\n\nRules for the prompt:\n- Narration: 60 to 70 words in total, one or two short spoken sentences per shot. A 12-year-old must understand it.\n- One simple action per shot. Describe what is visible, not what it means.\n- Labels: at most 6 in the whole video, 1 to 3 words or one number each, in double quotes.\n- Objects are plain and generic. If a person is needed, show only hands or a faceless figure.\n- Keep the whole prompt under 3,000 characters.\n\nAnswer in this order:\n1. The prompt in one code block, ready to copy.\n2. This line: \"Settings: Seedance 2.5 · Quality 480p Draft · 9:16 · 30s\"\n3. A caption for the post (2 sentences, using only facts from the video) and 5 hashtags.\n4. This line: \"If a draft comes out wrong, tell me what you saw and I'll rewrite the prompt.\"\n\nWhen I describe a problem with a draft, change only what caused it and give me the full updated prompt again.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Here are the five hooks I got when I ran it:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "OL",
+      "t": "- Your bank card has no battery. So how does it pay?\n- How do headphones delete the sound around you?\n- How does your phone know which way is up?\n- Why does a torn QR code still work?\n- How does GPS find you when your phone sends it nothing?",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "I picked number 1.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Your move: copy the prompt, paste it into Claude and pick your idea.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Step 2: Generate Your Drafts",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Where: Higgsfield. Time: about 3 to 4 minutes per draft.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Now you turn Claude's prompt into a video. You're making drafts first, so nothing here has to be perfect.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "OL",
+      "t": "- Press Recreate this prompt on the example below. It opens Higgsfield's video generator with Seedance 2.5 already selected. To use your own idea, replace the text with the prompt Claude wrote for you.\n- Click the quality button in the row under the prompt (it shows a resolution, such as 1080p) and choose 480p Draft. The yellow button changes to Generate Draft.\n- Click the format button (16:9) and choose 9:16. That's the vertical format for Shorts, Reels and TikTok.\n- Set the length to 30s.\n- Find the small counter in the same row. Click the arrow at the end of the row if you don't see it. It shows how many videos you get per click. If it says 4/4, lower it to 1. Otherwise you make, and pay for, four videos at once.\n- Press Generate Draft.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "A few minutes later the draft appears in My generations, marked Preview · 480p.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "The example prompt",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "What it does: Generates the whole 30-second explainer in one go: six shots, a narrator, sound effects and six labels. The STYLE block at the top locks the look for every shot. It asks for no music on purpose, so you can add a sound from the platform's own music library when you post.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "PROMPT",
+      "t": "STYLE (same in every shot): Vertical 9:16, 30 seconds, 6 shots. Premium stylized 3D explainer animation: clean CGI, not photoreal, not cartoon. Dark charcoal studio void, soft glossy floor reflection, faint haze. One hero object per shot, centered, soft studio lighting. Objects turn translucent like frosted glass to reveal the parts inside (x-ray cutaway). The invisible magnetic field is drawn as glowing electric-blue lines and rings; electric current is drawn as warm gold light. Thin white leader lines point to parts, with small clean white sans-serif labels. Slow, smooth camera moves only. No people, no faces, no logos, no brand names. Keep the top fifth of the frame empty.\n\nAUDIO: One calm, curious male narrator in English, natural pace, voiceover only. Subtle sound design: soft whooshes, a low electric hum, one gentle confirmation beep at the end. No music.\n\nSHOT 1 (0-4s): A plain matte black bank card with no text and no logos floats and slowly rotates. A leader line points to it with the label \"NO BATTERY\". Slow push-in. Narrator: \"Your bank card has no battery. So how does it pay?\"\n\nSHOT 2 (4-9s): The card turns translucent like frosted glass. Inside, a thin copper wire coil runs around the edge in several loops and connects to a tiny square chip. Labels \"COIL\" and \"CHIP\". Camera orbits a quarter turn. Narrator: \"Hidden inside the plastic is a thin wire coil and a tiny chip.\"\n\nSHOT 3 (9-14s): A small generic payment terminal on a dark pedestal, side view. Electric-blue field rings pulse outward from its top like slow ripples. Narrator: \"The payment terminal is always sending out an invisible magnetic field.\"\n\nSHOT 4 (14-20s): The glass card lowers toward the terminal. A thin dimension line between them reads \"4 cm\". As the blue field lines pass through the coil, the coil lights up gold and the glow races around the loops to the chip. Macro tracking shot. Narrator: \"Bring the card within four centimeters, and that field pushes electricity through the coil.\"\n\nSHOT 5 (20-25s): Extreme macro on the chip as it lights up. Small gold pulses of light travel from the card back to the terminal. Label \"ONE-TIME CODE\". Narrator: \"The chip wakes up and sends back a one-time code.\"\n\nSHOT 6 (25-30s): Wide shot. A simple green check mark appears on the terminal screen. The card lifts away and its glow fades. A large clean number \"0.5 s\" appears beside it. Narrator: \"All in under half a second, powered entirely by the terminal.\"\n\nON-SCREEN TEXT: only the labels in quotes above, spelled exactly. No subtitles, no captions, no watermarks, no other text.",
+      "links": [],
+      "media": [],
+      "params": {
+        "videoModel": "seedance_2_5",
+        "aspectRatio": "9:16",
+        "resolution": "480p",
+        "duration": "30"
+      }
+    },
+    {
+      "k": "H3",
+      "t": "How to judge a draft",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "A draft looks soft because it's 480p. Ignore the sharpness. Check four things:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- The first 2 seconds. Would you stop scrolling?\n- The labels. Are the words spelled right?\n- The voice. Does the narrator finish the last sentence?\n- The story. Does each shot show what the narrator is talking about?",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "MEDIA",
+      "t": "Reference clips. Left: @speedy_devv. Right: @sparethoughtstudios.",
+      "links": [],
+      "media": [
+        {
+          "type": "VIDEO",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/adb9f84e-6043-4515-9eb6-45c8e8074c61.mp4",
+          "alt": ""
+        },
+        {
+          "type": "VIDEO",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/73a25b3a-314c-4fa7-9e98-a006ef2853aa.mp4",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "k": "P",
+      "t": "Compare your draft with the two reference openings above. Both hook you in the first seconds, keep one large object in the frame and use one-word labels. If the object in your draft looks small, or a label is misspelled or shows up twice, generate again. The Claude prompt from Step 1 already asks for one large object that fills at least half of the frame and for short labels.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "If a draft is off",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Try again. Press Generate Draft once more. The same prompt gives a different video every time.\n- Ask Claude. Go back to your chat and say what you saw, for example \"the card is too small in the first shot\". Claude rewrites the prompt.\n- Misspelled labels: ask Claude for fewer, shorter labels.\n- The voice gets cut off: ask Claude to shorten the narration to 60 words.\n- The video came out horizontal: the format was still 16:9. Switch it to 9:16.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Your move: press Recreate, switch the quality to 480p Draft and generate your first draft.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Step 3: Upscale the Winner to 1080p",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Where: Higgsfield. Time: a few minutes.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "You have a draft you like. Now make it sharp.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "OL",
+      "t": "- Open My generations and click your best draft.\n- On the right, press Generate in 1080p. The same button also appears when you hover over a draft in the grid.\n- Wait a few minutes. The 1080p version appears in My generations.\n- Open it and press Download.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "MEDIA",
+      "t": "Reference clips. Left: @sparethoughtstudios. Right: @speedy_devv.",
+      "links": [],
+      "media": [
+        {
+          "type": "VIDEO",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/232f26b4-b0b7-431e-a677-bb6bdcfc74a6.mp4",
+          "alt": ""
+        },
+        {
+          "type": "VIDEO",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/6d305d22-cac6-467d-acfe-b239ed24179d.mp4",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "k": "P",
+      "t": "You get the same video, shot for shot, in full quality. Here's what to know before you press the button:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- The number on the button is the price. Turning a 30-second draft into 1080p costs 480 credits. If you have a free upscale, this is where you use it.\n- Free upscales don't wait. You hold one at a time, you can use up to 5 a day, and each one expires after 1 day.\n- Every 6th draft earns the next one. Drafts you make while testing ideas are not wasted: they add up to your next free upscale.\n- Drafts don't wait forever either. You have 7 days to turn a draft into 1080p.\n- The small arrow next to the button offers other options, such as 4K. You don't need them for this workflow.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Your move: pick your best draft and press Generate in 1080p.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Post It",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Your video is ready. Three things before you upload:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Use Claude's caption. It wrote one for you in Step 1, with hashtags.\n- Label it as AI. Turn on the AI label in the app you post from, and don't present the video as real footage.\n- Add captions if you want them. Most apps can add them automatically. The prompt keeps the top of the frame empty, so they have room.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Then make the next one. Go back to your Claude chat, say \"more\" and you get 5 new ideas. Most of the time per video is waiting for the render.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "A note on money: one of my explainer shorts reached 1.5 million views on YouTube Shorts, and that single video earned $260. Individual result. Most people earn less. What you control is how often you post, and with this workflow 5 to 10 explainers a week is realistic.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Ready To Make Your Own?",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Start right now: press Recreate. It opens Seedance 2.5 in Higgsfield with the example prompt already filled in. Switch the quality to 480p Draft, press Generate Draft, and your first explainer is rendering.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "PROMPT",
+      "t": "STYLE (same in every shot): Vertical 9:16, 30 seconds, 6 shots. Premium stylized 3D explainer animation: clean CGI, not photoreal, not cartoon. Dark charcoal studio void, soft glossy floor reflection, faint haze. One hero object per shot, centered, soft studio lighting. Objects turn translucent like frosted glass to reveal the parts inside (x-ray cutaway). The invisible magnetic field is drawn as glowing electric-blue lines and rings; electric current is drawn as warm gold light. Thin white leader lines point to parts, with small clean white sans-serif labels. Slow, smooth camera moves only. No people, no faces, no logos, no brand names. Keep the top fifth of the frame empty.\n\nAUDIO: One calm, curious male narrator in English, natural pace, voiceover only. Subtle sound design: soft whooshes, a low electric hum, one gentle confirmation beep at the end. No music.\n\nSHOT 1 (0-4s): A plain matte black bank card with no text and no logos floats and slowly rotates. A leader line points to it with the label \"NO BATTERY\". Slow push-in. Narrator: \"Your bank card has no battery. So how does it pay?\"\n\nSHOT 2 (4-9s): The card turns translucent like frosted glass. Inside, a thin copper wire coil runs around the edge in several loops and connects to a tiny square chip. Labels \"COIL\" and \"CHIP\". Camera orbits a quarter turn. Narrator: \"Hidden inside the plastic is a thin wire coil and a tiny chip.\"\n\nSHOT 3 (9-14s): A small generic payment terminal on a dark pedestal, side view. Electric-blue field rings pulse outward from its top like slow ripples. Narrator: \"The payment terminal is always sending out an invisible magnetic field.\"\n\nSHOT 4 (14-20s): The glass card lowers toward the terminal. A thin dimension line between them reads \"4 cm\". As the blue field lines pass through the coil, the coil lights up gold and the glow races around the loops to the chip. Macro tracking shot. Narrator: \"Bring the card within four centimeters, and that field pushes electricity through the coil.\"\n\nSHOT 5 (20-25s): Extreme macro on the chip as it lights up. Small gold pulses of light travel from the card back to the terminal. Label \"ONE-TIME CODE\". Narrator: \"The chip wakes up and sends back a one-time code.\"\n\nSHOT 6 (25-30s): Wide shot. A simple green check mark appears on the terminal screen. The card lifts away and its glow fades. A large clean number \"0.5 s\" appears beside it. Narrator: \"All in under half a second, powered entirely by the terminal.\"\n\nON-SCREEN TEXT: only the labels in quotes above, spelled exactly. No subtitles, no captions, no watermarks, no other text.",
+      "links": [],
+      "media": [],
+      "params": {
+        "videoModel": "seedance_2_5",
+        "aspectRatio": "9:16",
+        "resolution": "480p",
+        "duration": "30"
+      }
+    },
+    {
+      "k": "P",
+      "t": "Want your own topic instead? Copy the Claude prompt from Step 1 and you'll have 5 ideas in 2 minutes.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "READY TO MAKE YOUR OWN?\nGO!",
+      "links": [
+        "https://higgsfield.ai/ab/elshlz"
+      ],
+      "media": []
+    }
+  ]
+}

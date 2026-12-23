@@ -1,0 +1,27 @@
+ONE FRAME OF A HAND-MADE TV ANIME SERIES, 4:3: flat cel characters on a hand-painted background.
+
+THE STYLE COMES FROM <<<image_1>>>. It is a frame of this same series and the only source of how the characters and the background are drawn. Draw this frame the same way.
+
+THE BACKGROUND is a traditional hand-painted background painting, the kind painted with poster colour on paper and scanned, and it is IN FULL FOCUS FROM FRONT TO BACK: the nearest plank, the houses far down the street and the distant cliff are all drawn with the same crisp edges. Depth is shown only the painter's way: what is farther away is smaller, paler, lower in contrast and shifted toward pale blue-grey, and still crisply drawn.
+- Buildings are constructed with thin, slightly uneven hand-drawn brown-grey lines (edges of walls, planks, roof tiles one by one, window frames, balcony rails, power poles and sagging wires) and filled with flat matte washes of paint with gentle brush mottling and a few dry-brush stains on the plaster.
+- Palette of the painting: muted and natural, clearly lower in saturation than the characters. Cream and ochre plaster, grey-green and dull rust tiled roofs, weathered grey-brown wood, a pale sand-coloured dirt street, trees as rounded masses of mid-green brush dabs, a clean flat blue sky with white brush-painted clouds with ragged edges.
+- Shade in the painting is flat, cooler, darker shapes that are part of the painting itself.
+- The characters are flat cel figures placed on this painting: thin outline, flat fills, a little more saturated than the painting, each with a small flat dark contact shadow on the ground.
+
+THE CHARACTERS ARE DRAWN EXACTLY AS THE CHARACTERS IN <<<image_1>>> ARE DRAWN:
+- LINE: a thin, clean, even dark outline, never bold, never sketchy.
+- COLOUR: flat clean fills. Skin is one flat tone with a single flat slightly darker tone used very sparingly: along the side of the nose, under the chin, under the hair.
+- FACE: big clear eyes with a thick dark upper lash line, a thin lower line, a flat two-tone iris with a dark pupil and one small white highlight; thin angular brows; the nose as a small shadow shape; the mouth one thin line.
+- HAIR: one flat colour with one flat second tone, cut into sharp angular locks with a thin outline.
+- METAL AND CLOTH: flat colour with one shadow tone; the metal plate flat grey with one white streak.
+Take from <<<image_1>>> only how things are drawn, the place and the cat. The face, skin colour and hair of the person on the steps do not come from <<<image_1>>>.
+
+THE HERO'S FACE: @selfie is a photo of a real person. Drawn in this style, the hero must be recognisable as that person: the same face shape, eyes, brows, nose and lips, the same skin colour, the same hair colour, length and parting, their real age, and any moles, freckles or facial hair. Do not take the clothes, backdrop or brightness of the photo.
+
+THE SHOT: a wide shot at the eye height of a seated person, looking down a village street on a hillside, clear midday.
+- LEFT THIRD: the hero sits on the wooden front steps of a house, the whole figure in frame from head to sandals, about 60% of the frame height, turned three-quarters toward the street. The hero knits a yellow scarf with two wooden needles, eyes down on the work, a small calm smile. Outfit: a zip track jacket with black shoulders, black sleeves and a high black collar, orange on the body, a round white spiral badge on the upper sleeve, orange trousers, a black cloth headband with a metal plate on the forehead with long tails behind, black open-toe sandals, a white bandage and a small black pouch on the right thigh. The house behind is a real two-storey house: its door is taller than a standing person.
+- LOWER RIGHT: a yellow yarn ball about 12 cm across lies on the street; one yellow strand runs from it across the ground up to the needles.
+- RIGHT: a knee-high dry-stone wall in front of the next two-storey house; on the wall crouches a real-size house cat, small, his whole body no longer than the hero's forearm: chunky, grey, fold-eared, orange eyes, blue rectangular glasses, a dark-blue short-sleeved shirt with a red-and-white fan-shaped patch on the back, white warmers on the front legs, the same headband. His eyes are on the yarn ball.
+- CENTRE: the street drops steeply away downhill between two rows of two- and three-storey plaster houses with tiled roofs, balconies, hanging shop signs with plain blank boards, power poles and wires, a few round water tanks on roofs; far behind, above green treetops, a pale sand-coloured cliff with giant stone faces carved into it.
+
+Nobody looks into the lens. No letters anywhere: sign boards are blank; no subtitles, no watermark, no border. One single frame, 4:3.

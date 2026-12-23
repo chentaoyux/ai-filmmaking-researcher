@@ -1,0 +1,1014 @@
+[
+  {
+    "title": "01. Action film · Orbit around",
+    "section": "01. Action film · Orbit around",
+    "review": "A pillar and a sliding door hide two cuts. Keep the camera orbiting at the same speed through both.\n\nBlender blocking · 18s",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CiZHOr4wYAn3ZbaXHOMKh5GSF5/7ef79a25-ff75-4529-b9f5-75bcd6b3e7dd.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Higgsfield MCP to build an editable 18-second blocking in Blender at 24 fps, 16:9. Use simple geometry and a keyed camera.\n\nStage three six-second scenes. Give each person a single upright block with a black face marker. Keep the hero pink in every scene. Leave out limbs and handheld props. Use a red car with a working door and a parked plane.\n\n0–6s. Follow the hero walking past the bank columns and curved counter. Orbit 180 degrees across his front, from one profile to the other.\n6–12s. Match his size and direction on the street. Orbit around his back as he approaches the car. Move the driver onto the sidewalk, pause for the bag toss, put the hero inside and drive away.\n12–18s. In the hangar, start behind the woman. Track the hero walking from the car, reach a side-on two-shot, then finish over his shoulder. Leave time for the bag drop.\n\nTravel to camera right at one steady angular speed throughout. Let a dark pier and a sliding door fill the frame at 6 and 12 seconds to hide the scene changes.\n\nSave heist-orbit.blend and render a clean MP4 from the active camera with no overlays. Review the transitions frame by frame and return both files.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 6.0,
+        "direction": [
+          "跟拍",
+          "环绕"
+        ],
+        "action": "Follow the hero walking past the bank columns and curved counter. Orbit 180 degrees across his front, from one profile to the other"
+      },
+      {
+        "start": 6.0,
+        "end": 12.0,
+        "direction": [
+          "环绕"
+        ],
+        "action": "Match his size and direction on the street. Orbit around his back as he approaches the car. Move the driver onto the sidewalk, pause for the bag toss, put the hero inside and drive away"
+      },
+      {
+        "start": 12.0,
+        "end": 18.0,
+        "direction": [],
+        "action": "In the hangar, start behind the woman. Track the hero walking from the car, reach a side-on two-shot, then finish over his shoulder. Leave time for the bag drop."
+      }
+    ]
+  },
+  {
+    "title": "01. Action film · Orbit around",
+    "section": "01. Action film · Orbit around",
+    "review": "A pillar and a sliding door hide two cuts. Keep the camera orbiting at the same speed through both.\n\nBlender blocking · 18s\n\nFinal shot · Happy Wan 4K",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CiZHOr4wYAn3ZbaXHOMKh5GSF5/hf_20261211_011202_b8fc0e3e-9050-4ea8-96f9-1e7faf0ef8bc.png",
+        "alt": "Hero in a dinner suit"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CiZHOr4wYAn3ZbaXHOMKh5GSF5/hf_20261208_145244_70f06603-68d9-4b02-9f45-dd3750b34bd1.png",
+        "alt": "Woman in the hangar"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CiZHOr4wYAn3ZbaXHOMKh5GSF5/hf_20261207_221456_ee2f2325-8757-4e35-8274-8d8bd479b924.png",
+        "alt": "Driver"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CiZHOr4wYAn3ZbaXHOMKh5GSF5/0729b041-61ac-4226-a461-01af7d42da45.png",
+        "alt": "Bank hall"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CiZHOr4wYAn3ZbaXHOMKh5GSF5/b080a31d-62b6-4ecc-849d-b6a1f9bfeffe.png",
+        "alt": "Bank exterior and street"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CiZHOr4wYAn3ZbaXHOMKh5GSF5/5600b878-1867-4244-990b-0218ee79177a.png",
+        "alt": "Aircraft hangar"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CiZHOr4wYAn3ZbaXHOMKh5GSF5/hf_20261211_013836_82218ed8-7838-4759-a6c4-15c5852e1077.png",
+        "alt": "Red getaway car"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CiZHOr4wYAn3ZbaXHOMKh5GSF5/hf_20261211_011002_9a4099e0-d590-45c9-9dd9-10a2bc5f698a.png",
+        "alt": "Empty duffel"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CiZHOr4wYAn3ZbaXHOMKh5GSF5/hf_20261208_121828_83fdfbc2-26a9-4d9a-838a-584b90fec7f0.png",
+        "alt": "Cash-filled duffel"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CiZHOr4wYAn3ZbaXHOMKh5GSF5/hf_20261208_001411_cd07f64a-23c6-4c00-b3af-ca195b9f4719.png",
+        "alt": "Carbine"
+      },
+      {
+        "type": "VIDEO",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CiZHOr4wYAn3ZbaXHOMKh5GSF5/hf_20261217_222004_4957aacb-113d-4a74-ae32-dc423cd1836e.mp4",
+        "alt": ""
+      },
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CiZHOr4wYAn3ZbaXHOMKh5GSF5/7ef79a25-ff75-4529-b9f5-75bcd6b3e7dd.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "Make an 18-second live-action heist film. Follow <<<video_1>>> for the camera height, 54° field of view, blocking, speed and two black wipes. Keep three constant-speed half orbits moving right. Replace all proxy shapes with real people and locations. Use cool daylight, steel-teal shadows, natural skin and restrained film grain.\n\n0–6s. In <<<image_4>>>, orbit across the front of the man in <<<image_1>>>. He strides past the curved counter with the empty duffel <<<image_8>>> in his left hand. People are already down on the floor. He raises <<<image_10>>> straight up and fires into the ceiling, shouting “Stay down! Faces on the floor!” and “Nobody moves!” A dark pier wipes across the lens.\n\n6–12s. Match his profile on the street in <<<image_5>>>. The bag is now full of cash as in <<<image_9>>>. The rifle is gone. Orbit behind him as he opens the door of <<<image_7>>>, pulls the driver <<<image_3>>> onto the sidewalk and tells him to get out. He throws the bag onto the passenger seat and drives off. The driver runs after him shouting “Stop! That’s my car!” Let a dark door edge fill the image.\n\n12–18s. Reveal <<<image_6>>>. Start behind the woman in <<<image_2>>>, with the parked plane visible. He approaches from the same red car, drops the full bag at her feet and quietly says “We can go now.” Finish over his shoulder. Keep his face and suit consistent. Let the alarm and traffic give way to the hollow sound of the hangar. No titles or overlays.",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "16:9",
+      "resolution": "4k",
+      "duration": "18"
+    },
+    "prompt": "Make an 18-second live-action heist film. Follow <<<video_1>>> for the camera height, 54° field of view, blocking, speed and two black wipes. Keep three constant-speed half orbits moving right. Replace all proxy shapes with real people and locations. Use cool daylight, steel-teal shadows, natural skin and restrained film grain.\n\n0–6s. In <<<image_4>>>, orbit across the front of the man in <<<image_1>>>. He strides past the curved counter with the empty duffel <<<image_8>>> in his left hand. People are already down on the floor. He raises <<<image_10>>> straight up and fires into the ceiling, shouting “Stay down! Faces on the floor!” and “Nobody moves!” A dark pier wipes across the lens.\n\n6–12s. Match his profile on the street in <<<image_5>>>. The bag is now full of cash as in <<<image_9>>>. The rifle is gone. Orbit behind him as he opens the door of <<<image_7>>>, pulls the driver <<<image_3>>> onto the sidewalk and tells him to get out. He throws the bag onto the passenger seat and drives off. The driver runs after him shouting “Stop! That’s my car!” Let a dark door edge fill the image.\n\n12–18s. Reveal <<<image_6>>>. Start behind the woman in <<<image_2>>>, with the parked plane visible. He approaches from the same red car, drops the full bag at her feet and quietly says “We can go now.” Finish over his shoulder. Keep his face and suit consistent. Let the alarm and traffic give way to the hollow sound of the hangar. No titles or overlays.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 6.0,
+        "direction": [
+          "低机位",
+          "环绕"
+        ],
+        "action": "In <<<image_4>>>, orbit across the front of the man in <<<image_1>>>. He strides past the curved counter with the empty duffel <<<image_8>>> in his left hand. People are already down on the floor. He raises <<<image_10>>> straight up and fires into the ceiling, shouting “Stay down! Faces on the floor!” and “Nobody moves!” A dark pier wipes across the lens"
+      },
+      {
+        "start": 6.0,
+        "end": 12.0,
+        "direction": [
+          "环绕"
+        ],
+        "action": "Match his profile on the street in <<<image_5>>>. The bag is now full of cash as in <<<image_9>>>. The rifle is gone. Orbit behind him as he opens the door of <<<image_7>>>, pulls the driver <<<image_3>>> onto the sidewalk and tells him to get out. He throws the bag onto the passenger seat and drives off. The driver runs after him shouting “Stop! That’s my car!” Let a dark door edge fill the image"
+      },
+      {
+        "start": 12.0,
+        "end": 18.0,
+        "direction": [],
+        "action": "Reveal <<<image_6>>>. Start behind the woman in <<<image_2>>>, with the parked plane visible. He approaches from the same red car, drops the full bag at her feet and quietly says “We can go now.” Finish over his shoulder. Keep his face and suit consistent. Let the alarm and traffic give way to the hollow sound of the hangar. No titles or overlays"
+      }
+    ]
+  },
+  {
+    "title": "02. Game trailer · Arrow chase",
+    "section": "02. Game trailer · Arrow chase",
+    "review": "Follow the arrow, then slow down as it hits the blade. To record the move on your phone, open Camera in the Higgsfield bar, start the server and scan the QR code.\n\nBlender blocking · 5s",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BqS82zb13uOsqY5vKcQO8YPFFQ/f82c64ab-de6d-4057-af37-1e6e9ffda809.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Higgsfield MCP to build an editable 5-second blocking in Blender at 24 fps, 16:9. Use simple geometry and a keyed camera.\n\nSet a rough stone throne on a low stepped platform across an open courtyard. Keep a clear line between a green archer and a seated blue swordsman. Stand the katana point-down behind his left knee.\n\n0–1s. Frame the archer over his right shoulder. He draws to his chin and releases one arrow.\n1–2.4s. Launch past the bow and chase the arrow low from a slight three-quarter angle. Keep it just left of center as it climbs toward the swordsman.\n2.4–4s. Slow the action and the camera together. He grabs the katana with his right hand, blade down, and swings up. Split the arrow lengthwise on the edge. Send one half past his head and the other under his rising sword arm.\n4–5s. Resume full speed. Both halves stick into the throne. Settle close on his left side with him still seated and his sword high.\n\nUse one continuous camera path with a little shoulder movement. Check that both halves separate clearly on screen.\n\nSave arrow-tracking.blend and render a clean MP4 from the active camera with no overlays. Review the transitions frame by frame and return both files.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 1.0,
+        "direction": [],
+        "action": "Frame the archer over his right shoulder. He draws to his chin and releases one arrow"
+      },
+      {
+        "start": 1.0,
+        "end": 2.4,
+        "direction": [],
+        "action": "Launch past the bow and chase the arrow low from a slight three-quarter angle. Keep it just left of center as it climbs toward the swordsman"
+      },
+      {
+        "start": 2.4,
+        "end": 4.0,
+        "direction": [],
+        "action": "Slow the action and the camera together. He grabs the katana with his right hand, blade down, and swings up. Split the arrow lengthwise on the edge. Send one half past his head and the other under his rising sword arm"
+      },
+      {
+        "start": 4.0,
+        "end": 5.0,
+        "direction": [],
+        "action": "Resume full speed. Both halves stick into the throne. Settle close on his left side with him still seated and his sword high."
+      }
+    ]
+  },
+  {
+    "title": "02. Game trailer · Arrow chase",
+    "section": "02. Game trailer · Arrow chase",
+    "review": "Follow the arrow, then slow down as it hits the blade. To record the move on your phone, open Camera in the Higgsfield bar, start the server and scan the QR code.\n\nBlender blocking · 5s\n\nFinal shot · Happy Wan 4K",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BqS82zb13uOsqY5vKcQO8YPFFQ/125ea46f-c2d9-4e18-a4f8-c523abc6eeef.png",
+        "alt": "Cave courtyard"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BqS82zb13uOsqY5vKcQO8YPFFQ/9684f8f0-055a-47d9-a1c0-f1d12c8a191a.png",
+        "alt": "Swordsman and katana"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BqS82zb13uOsqY5vKcQO8YPFFQ/4c096ef7-86ac-4610-8032-3cfab009b3dc.png",
+        "alt": "Bow and arrows"
+      },
+      {
+        "type": "VIDEO",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BqS82zb13uOsqY5vKcQO8YPFFQ/hf_20261217_202619_2edaf2af-2ce1-4771-abfe-9ec8a24b7357.mp4",
+        "alt": ""
+      },
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BqS82zb13uOsqY5vKcQO8YPFFQ/f82c64ab-de6d-4057-af37-1e6e9ffda809.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "Turn <<<video_3>>> into one five-second photoreal shot. Keep its camera movement, speed changes, framing and action timing. Replace the gray courtyard with the wet stone floor, weathered pillars and waterfall mist of <<<image_11>>>. Keep the throne on its low stepped platform.\n\n0–1s. Close over the right shoulder of an unmasked ninja in black. He draws the bow from <<<image_13>>> to his chin, holds his high elbow still, then releases a single arrow.\n\n1–2.4s. Launch low behind the arrow. Keep it slightly left of center, striped fletching spinning along its axis. Approach the old swordsman in <<<image_12>>>, seated motionless in his orange robes.\n\n2.4–4s. Drop into extreme slow motion. From his front left, see him catch the katana in his right hand, pommel high and blade pointing down. As he sweeps up, the arrow runs along the edge and splits from tip to tail. One long half passes his head and the other passes under his sword arm. Show both paths clearly.\n\n4–5s. Return to real time as both halves strike the stone behind him. End close on his left, still seated, sword raised. Use the snap of the string, rushing air, splitting wood and two impacts. No cuts, dialogue, music or text.",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "16:9",
+      "resolution": "4k",
+      "duration": "5"
+    },
+    "prompt": "Turn <<<video_3>>> into one five-second photoreal shot. Keep its camera movement, speed changes, framing and action timing. Replace the gray courtyard with the wet stone floor, weathered pillars and waterfall mist of <<<image_11>>>. Keep the throne on its low stepped platform.\n\n0–1s. Close over the right shoulder of an unmasked ninja in black. He draws the bow from <<<image_13>>> to his chin, holds his high elbow still, then releases a single arrow.\n\n1–2.4s. Launch low behind the arrow. Keep it slightly left of center, striped fletching spinning along its axis. Approach the old swordsman in <<<image_12>>>, seated motionless in his orange robes.\n\n2.4–4s. Drop into extreme slow motion. From his front left, see him catch the katana in his right hand, pommel high and blade pointing down. As he sweeps up, the arrow runs along the edge and splits from tip to tail. One long half passes his head and the other passes under his sword arm. Show both paths clearly.\n\n4–5s. Return to real time as both halves strike the stone behind him. End close on his left, still seated, sword raised. Use the snap of the string, rushing air, splitting wood and two impacts. No cuts, dialogue, music or text.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 1.0,
+        "direction": [],
+        "action": "Close over the right shoulder of an unmasked ninja in black. He draws the bow from <<<image_13>>> to his chin, holds his high elbow still, then releases a single arrow"
+      },
+      {
+        "start": 1.0,
+        "end": 2.4,
+        "direction": [],
+        "action": "Launch low behind the arrow. Keep it slightly left of center, striped fletching spinning along its axis. Approach the old swordsman in <<<image_12>>>, seated motionless in his orange robes"
+      },
+      {
+        "start": 2.4,
+        "end": 4.0,
+        "direction": [],
+        "action": "Drop into extreme slow motion. From his front left, see him catch the katana in his right hand, pommel high and blade pointing down. As he sweeps up, the arrow runs along the edge and splits from tip to tail. One long half passes his head and the other passes under his sword arm. Show both paths clearly"
+      },
+      {
+        "start": 4.0,
+        "end": 5.0,
+        "direction": [],
+        "action": "Return to real time as both halves strike the stone behind him. End close on his left, still seated, sword raised. Use the snap of the string, rushing air, splitting wood and two impacts. No cuts, dialogue, music or text"
+      }
+    ]
+  },
+  {
+    "title": "03. Fantasy short ",
+    "section": "03. Fantasy short ",
+    "review": "Pull the light into the elf’s wings. Pause for a beat before the cocoon bursts toward the lens.\n\nBlender blocking · 39s",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/d172baea-0230-45d7-9cd2-ec9b81c578b8.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Higgsfield MCP to build an editable 39-second blocking in Blender at 24 fps, 16:9. Use simple geometry and a keyed camera.\n\nBuild a continuous flight through a castle, an underground hall and a jagged chasm. Use plain gray shapes for the sets. Reserve color for characters and effects.\n\n0–9s. Start on the spire under heavy clouds. Pull back past two giant columns to reveal the long staircase, drop down the rock face and fly through the pointed arch.\n9–14s. Skim above rows of bowing figures. Slow at a healer with a cauldron. He turns to the cliff and casts a spell. Fly over his shoulder.\n14–22s. Fall among branching roots reaching through open air. Arrive directly above a glowing circle. A white, armless figure already lies inside. The root tips touch him.\n22–31s. Descend smoothly to a frontal view as he sits up beside a small energy sphere. Pull back as he springs to his feet. Keep him standing.\n31–39s. Rush toward his face, swing behind his back and return low in front. Draw bright rays inward until they disappear into his body. Close a cocoon around him, then burst it outward past the lens. End wide as he floats above the circle.\n\nSave awakening.blend and render a clean MP4 from the active camera with no overlays. Review the transitions frame by frame and return both files.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 9.0,
+        "direction": [],
+        "action": "Start on the spire under heavy clouds. Pull back past two giant columns to reveal the long staircase, drop down the rock face and fly through the pointed arch"
+      },
+      {
+        "start": 9.0,
+        "end": 14.0,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "Skim above rows of bowing figures. Slow at a healer with a cauldron. He turns to the cliff and casts a spell. Fly over his shoulder"
+      },
+      {
+        "start": 14.0,
+        "end": 22.0,
+        "direction": [
+          "环绕",
+          "俯视线索"
+        ],
+        "action": "Fall among branching roots reaching through open air. Arrive directly above a glowing circle. A white, armless figure already lies inside. The root tips touch him"
+      },
+      {
+        "start": 22.0,
+        "end": 31.0,
+        "direction": [],
+        "action": "Descend smoothly to a frontal view as he sits up beside a small energy sphere. Pull back as he springs to his feet. Keep him standing"
+      },
+      {
+        "start": 31.0,
+        "end": 39.0,
+        "direction": [
+          "环绕",
+          "俯视线索"
+        ],
+        "action": "Rush toward his face, swing behind his back and return low in front. Draw bright rays inward until they disappear into his body. Close a cocoon around him, then burst it outward past the lens. End wide as he floats above the circle."
+      }
+    ]
+  },
+  {
+    "title": "03. Fantasy short ",
+    "section": "03. Fantasy short ",
+    "review": "Pull the light into the elf’s wings. Pause for a beat before the cocoon bursts toward the lens.\n\nBlender blocking · 39s\n\nFinal shot · Happy Wan 4K",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/hf_20261215_221109_71977870-331e-45d4-8125-78d552313df5.png",
+        "alt": "Castle and stairs"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/hf_20261215_230023_b2436e5f-a1f0-48d0-9627-baad50a79aed.png",
+        "alt": "Underground hall"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/hf_20261216_000453_d3f95dd0-036c-40ff-a6b1-e75d851dab80.png",
+        "alt": "Rock chasm"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/6d2a1f71-5194-4cb1-ab9d-a66408f45443.png",
+        "alt": "Healer"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/8146e19e-ac65-4596-9468-9f6d39352726.png",
+        "alt": "Winged elf"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/hf_20261215_231213_bfbc5edb-79b7-429b-92d3-b587474ce2f4.png",
+        "alt": "Hooded cloak"
+      },
+      {
+        "type": "VIDEO",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/hf_20261217_213010_352c65db-796f-420e-99fe-da65f7aedba5.mp4",
+        "alt": ""
+      },
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/d172baea-0230-45d7-9cd2-ec9b81c578b8.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "Create a 39-second dark fantasy film in one unbroken take. Match <<<video_5>>> for camera movement, timing, subject positions and framing. Replace the geometry with weathered stone, real cloth, skin and atmospheric depth.\n\n0–9s. Open in heavy clouds around the spire of <<<image_14>>>. Pull back to reveal the staircase between two immense columns. Drop below the cliff edge and race through the stone arch into <<<image_15>>>.\n\n9–14s. Skim over worshippers in the hoods of <<<image_19>>>. The healer from <<<image_17>>> pours a vial into a cauldron, turns toward the cliff and sends living roots over the edge. Follow his gaze.\n\n14–22s. Plunge through <<<image_16>>> with twisting dark roots threaded with turquoise light. They reach the chest and limbs of the winged elf from <<<image_18>>>, lying in a glowing ring far below. Gray earth crumbles off his skin.\n\n22–31s. Descend to eye level as he sits up and gathers a sphere of energy. Pull back as he springs onto his hooves, both arms extended. He conducts fire, water and lightning with broad gestures. Keep his face, white hair and wings consistent.\n\n31–39s. Push close, circle behind the wings to reveal turquoise veins and come back low to his face. Streaks of light converge into his back and vanish. Hold a beat. The elements close around his crossed arms in a cocoon, then erupt out past the lens. Pull wide to reveal him hovering with wings spread. Let the glow light the rock. No dialogue, overlays, fades or cuts.",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "16:9",
+      "resolution": "4k",
+      "duration": "39"
+    },
+    "prompt": "Create a 39-second dark fantasy film in one unbroken take. Match <<<video_5>>> for camera movement, timing, subject positions and framing. Replace the geometry with weathered stone, real cloth, skin and atmospheric depth.\n\n0–9s. Open in heavy clouds around the spire of <<<image_14>>>. Pull back to reveal the staircase between two immense columns. Drop below the cliff edge and race through the stone arch into <<<image_15>>>.\n\n9–14s. Skim over worshippers in the hoods of <<<image_19>>>. The healer from <<<image_17>>> pours a vial into a cauldron, turns toward the cliff and sends living roots over the edge. Follow his gaze.\n\n14–22s. Plunge through <<<image_16>>> with twisting dark roots threaded with turquoise light. They reach the chest and limbs of the winged elf from <<<image_18>>>, lying in a glowing ring far below. Gray earth crumbles off his skin.\n\n22–31s. Descend to eye level as he sits up and gathers a sphere of energy. Pull back as he springs onto his hooves, both arms extended. He conducts fire, water and lightning with broad gestures. Keep his face, white hair and wings consistent.\n\n31–39s. Push close, circle behind the wings to reveal turquoise veins and come back low to his face. Streaks of light converge into his back and vanish. Hold a beat. The elements close around his crossed arms in a cocoon, then erupt out past the lens. Pull wide to reveal him hovering with wings spread. Let the glow light the rock. No dialogue, overlays, fades or cuts.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 9.0,
+        "direction": [],
+        "action": "Open in heavy clouds around the spire of <<<image_14>>>. Pull back to reveal the staircase between two immense columns. Drop below the cliff edge and race through the stone arch into <<<image_15>>>"
+      },
+      {
+        "start": 9.0,
+        "end": 14.0,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "Skim over worshippers in the hoods of <<<image_19>>>. The healer from <<<image_17>>> pours a vial into a cauldron, turns toward the cliff and sends living roots over the edge. Follow his gaze"
+      },
+      {
+        "start": 14.0,
+        "end": 22.0,
+        "direction": [],
+        "action": "Plunge through <<<image_16>>> with twisting dark roots threaded with turquoise light. They reach the chest and limbs of the winged elf from <<<image_18>>>, lying in a glowing ring far below. Gray earth crumbles off his skin"
+      },
+      {
+        "start": 22.0,
+        "end": 31.0,
+        "direction": [],
+        "action": "Descend to eye level as he sits up and gathers a sphere of energy. Pull back as he springs onto his hooves, both arms extended. He conducts fire, water and lightning with broad gestures. Keep his face, white hair and wings consistent"
+      },
+      {
+        "start": 31.0,
+        "end": 39.0,
+        "direction": [
+          "环绕"
+        ],
+        "action": "Push close, circle behind the wings to reveal turquoise veins and come back low to his face. Streaks of light converge into his back and vanish. Hold a beat. The elements close around his crossed arms in a cocoon, then erupt out past the lens. Pull wide to reveal him hovering with wings spread. Let the glow light the rock. No dialogue, overlays, fades or cuts"
+      }
+    ]
+  },
+  {
+    "title": "04. Music video · Concert loop",
+    "section": "04. Music video · Concert loop",
+    "review": "Dive through the pendant into the stadium. Match the singer’s stride and camera height when you return to the street.\n\nBlender blocking · 20s",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3D7pF85eDDrXn3u1fyXTHtGiEuM/82296a8d-3a0a-4098-a301-dab8936c2f7d.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Higgsfield MCP to build an editable 20-second blocking in Blender at 24 fps, 16:9. Use simple geometry and a keyed camera.\n\nCreate a seamless loop. Keep the performer a simple red figure with still arms until the throw. Use only two cuts, both at the microphone toss.\n\n0–5s. Back away very low and wide in front of the walking artist, full body in frame. Push into the round pendant on his chest. Build the entire stadium inside it so that we enter from above.\n5–12s. Sweep down over the crowd, level out at the stage and orbit the same artist. Finish low in front of him. Give him a microphone with a round head, small mirrored tiles and blue seams.\n12–15.5s. Cut behind him as he throws it upward. Cut overhead and rise with it. Keep it tumbling even as time slows.\n15.5–20s. Spiral toward one blue seam. Model the tiles as rooftops and the seams as streets. Descend into the opening avenue. Match the lens, camera height, stride phase and speed at the loop point. Check the last second against the first.\n\nSave concert-loop.blend and render a clean MP4 from the active camera with no overlays. Review the transitions frame by frame and return both files.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 5.0,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "Back away very low and wide in front of the walking artist, full body in frame. Push into the round pendant on his chest. Build the entire stadium inside it so that we enter from above"
+      },
+      {
+        "start": 5.0,
+        "end": 12.0,
+        "direction": [
+          "环绕"
+        ],
+        "action": "Sweep down over the crowd, level out at the stage and orbit the same artist. Finish low in front of him. Give him a microphone with a round head, small mirrored tiles and blue seams"
+      },
+      {
+        "start": 12.0,
+        "end": 15.5,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "Cut behind him as he throws it upward. Cut overhead and rise with it. Keep it tumbling even as time slows"
+      },
+      {
+        "start": 15.5,
+        "end": 20.0,
+        "direction": [],
+        "action": "Spiral toward one blue seam. Model the tiles as rooftops and the seams as streets. Descend into the opening avenue. Match the lens, camera height, stride phase and speed at the loop point. Check the last second against the first."
+      }
+    ]
+  },
+  {
+    "title": "04. Music video · Concert loop",
+    "section": "04. Music video · Concert loop",
+    "review": "Dive through the pendant into the stadium. Match the singer’s stride and camera height when you return to the street.\n\nBlender blocking · 20s\n\nFinal shot · Happy Wan 4K\n\nThe blocking includes the song for lip sync. Download the track.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/9014a435-3f8e-412e-804f-ab0ca14f5d9e.png",
+        "alt": "Artist and pendant"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/fe52a61f-aab0-4d71-bbe8-489fba5ccfff.png",
+        "alt": "Night avenue"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/6170db20-6178-4b4c-88a8-78caa7a9b2c0.png",
+        "alt": "Stadium"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/hf_20261208_232830_a84be424-67bc-4511-b66a-c63ee7d40417.png",
+        "alt": "Tiled microphone"
+      },
+      {
+        "type": "VIDEO",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/hf_20261218_003130_d118a2a1-f28e-402b-9261-e36433263e6d.mp4",
+        "alt": ""
+      },
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3D7pF85eDDrXn3u1fyXTHtGiEuM/82296a8d-3a0a-4098-a301-dab8936c2f7d.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "Make a photoreal 20-second music video that loops seamlessly. Follow the exact path, timing and two cuts in <<<video_7>>>. Use its audio track from the first frame to the last. Keep the original vocal and beat intact. Sync the artist’s mouth to the Korean lyrics whenever his face is visible. No added voices or text.\n\n0–5s. Back away low and wide on the empty night avenue <<<image_21>>>. The performer from <<<image_20>>> walks toward us singing, in the same oversized taupe suit and silver chain. Move in on his pendant. Resolve its interior into the stadium <<<image_22>>>, seen from above.\n\n5–12s. Skim the crowd to the lit stage. Orbit the same artist, now performing into <<<image_23>>>. Give him natural footwork, shoulders and hand gestures in rhythm. Finish low in front. Keep the screens abstract and the stage his alone.\n\n12–15.5s. Cut behind him as he throws the mic. Cut straight overhead and rise with it. The round mirror-tiled head tumbles toward the lens, slowing but always rotating. Keep the blue seams sharp.\n\n15.5–20s. Spiral into one blue seam. The tiles resolve into rooftops and the seam becomes the opening avenue. Sink between the buildings until we meet the walking artist again. Match his stride, the street lights, framing and camera velocity across the join. No fade.",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "16:9",
+      "resolution": "4k",
+      "duration": "20"
+    },
+    "prompt": "Make a photoreal 20-second music video that loops seamlessly. Follow the exact path, timing and two cuts in <<<video_7>>>. Use its audio track from the first frame to the last. Keep the original vocal and beat intact. Sync the artist’s mouth to the Korean lyrics whenever his face is visible. No added voices or text.\n\n0–5s. Back away low and wide on the empty night avenue <<<image_21>>>. The performer from <<<image_20>>> walks toward us singing, in the same oversized taupe suit and silver chain. Move in on his pendant. Resolve its interior into the stadium <<<image_22>>>, seen from above.\n\n5–12s. Skim the crowd to the lit stage. Orbit the same artist, now performing into <<<image_23>>>. Give him natural footwork, shoulders and hand gestures in rhythm. Finish low in front. Keep the screens abstract and the stage his alone.\n\n12–15.5s. Cut behind him as he throws the mic. Cut straight overhead and rise with it. The round mirror-tiled head tumbles toward the lens, slowing but always rotating. Keep the blue seams sharp.\n\n15.5–20s. Spiral into one blue seam. The tiles resolve into rooftops and the seam becomes the opening avenue. Sink between the buildings until we meet the walking artist again. Match his stride, the street lights, framing and camera velocity across the join. No fade.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 5.0,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "Back away low and wide on the empty night avenue <<<image_21>>>. The performer from <<<image_20>>> walks toward us singing, in the same oversized taupe suit and silver chain. Move in on his pendant. Resolve its interior into the stadium <<<image_22>>>, seen from above"
+      },
+      {
+        "start": 5.0,
+        "end": 12.0,
+        "direction": [
+          "环绕"
+        ],
+        "action": "Skim the crowd to the lit stage. Orbit the same artist, now performing into <<<image_23>>>. Give him natural footwork, shoulders and hand gestures in rhythm. Finish low in front. Keep the screens abstract and the stage his alone"
+      },
+      {
+        "start": 12.0,
+        "end": 15.5,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "Cut behind him as he throws the mic. Cut straight overhead and rise with it. The round mirror-tiled head tumbles toward the lens, slowing but always rotating. Keep the blue seams sharp"
+      },
+      {
+        "start": 15.5,
+        "end": 20.0,
+        "direction": [],
+        "action": "Spiral into one blue seam. The tiles resolve into rooftops and the seam becomes the opening avenue. Sink between the buildings until we meet the walking artist again. Match his stride, the street lights, framing and camera velocity across the join. No fade"
+      }
+    ]
+  },
+  {
+    "title": "05. Car commercial · Phone to street",
+    "section": "05. Car commercial · Phone to street",
+    "review": "Line up the rooftops on the phone with the city beyond it. The camera can fly straight through to the street.\n\nBlender blocking · 17s",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/c5755598-49be-43e3-b7e3-abaee71df04d.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Higgsfield MCP to build an editable 17-second blocking in Blender at 24 fps, 16:9. Use simple geometry and a keyed camera.\n\nBuild a single uninterrupted camera path. Place a woman on a sofa holding a phone. Use a bright red proxy for the sports car.\n\n0–5s. Start on a frontal medium shot and orbit around her right side to look over her shoulder. Keep the screen visible as she swipes twice and taps a red button. A miniature 3D city appears instantly on the screen. Use actual buildings with a clear route between them. No text or scale animation.\n5–10.8s. Push forward into the city, dive between rooftops and level out just above the asphalt. Keep flying down the empty avenue. Do not pause at the change of scale.\n10.8–14s. The red car passes on the left, brakes, drifts and stops broadside at the intersection. Point its nose to frame left with the driver’s side facing us. Slow the camera beside it.\n14–17s. Open the driver’s door only after the stop. The same woman steps out and faces us. Keep her whole body in frame as the camera settles.\n\nSave phone-to-street.blend and render a clean MP4 from the active camera with no overlays. Review the transitions frame by frame and return both files.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 5.0,
+        "direction": [
+          "中景",
+          "环绕"
+        ],
+        "action": "Start on a frontal medium shot and orbit around her right side to look over her shoulder. Keep the screen visible as she swipes twice and taps a red button. A miniature 3D city appears instantly on the screen. Use actual buildings with a clear route between them. No text or scale animation"
+      },
+      {
+        "start": 5.0,
+        "end": 10.8,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "Push forward into the city, dive between rooftops and level out just above the asphalt. Keep flying down the empty avenue. Do not pause at the change of scale"
+      },
+      {
+        "start": 10.8,
+        "end": 14.0,
+        "direction": [],
+        "action": "The red car passes on the left, brakes, drifts and stops broadside at the intersection. Point its nose to frame left with the driver’s side facing us. Slow the camera beside it"
+      },
+      {
+        "start": 14.0,
+        "end": 17.0,
+        "direction": [],
+        "action": "Open the driver’s door only after the stop. The same woman steps out and faces us. Keep her whole body in frame as the camera settles."
+      }
+    ]
+  },
+  {
+    "title": "05. Car commercial · Phone to street",
+    "section": "05. Car commercial · Phone to street",
+    "review": "Line up the rooftops on the phone with the city beyond it. The camera can fly straight through to the street.\n\nBlender blocking · 17s\n\nFinal shot · Happy Wan 4K",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/e1de5975-69f0-4e69-bbbb-6dc56060ca50.png",
+        "alt": "Woman at home"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/hf_20261211_094710_45acc890-a426-4cd8-a995-eb0e905daf4d.png",
+        "alt": "Living room"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/hf_20261211_105818_75017e37-5b84-40cb-bd38-15cd2191a899.abb225625b369ad27437718ece269548957c02db66fbe5792a8e66f73a81834e.png",
+        "alt": "Downtown avenue"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/hf_20261211_093650_aae3d186-0bea-40af-9e27-4b434bda181c.png",
+        "alt": "White sports coupe"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/529636c0-2c10-470d-8cde-5d259c182019.png",
+        "alt": "Woman in racing gear"
+      },
+      {
+        "type": "VIDEO",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/hf_20261217_195840_41345809-9330-432c-a184-8e6d58605755.mp4",
+        "alt": ""
+      },
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Dg44Ot5QtDmMtsjhT9n78KR2WV/c5755598-49be-43e3-b7e3-abaee71df04d.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "Create one continuous 17-second live-action car commercial. Match <<<video_9>>> for framing, camera speed, action timing and spatial layout. Keep the woman’s identity consistent. Use the pearl-white car from the reference throughout the finished shot.\n\n0–5s. Start on the woman from <<<image_24>>> sitting on the curved sofa in <<<image_25>>>. Orbit from a frontal medium shot over her right shoulder. She swipes twice and taps a red button. A miniature version of <<<image_26>>> appears instantly on the phone. Keep the screen free of readable text.\n\n5–10.8s. Fly between the miniature buildings in a single forward move. Keep their rooflines aligned as the city fills the frame. Level out just above the empty asphalt and accelerate. Carry the same daylight through the transition.\n\n10.8–14s. The pearl-white wide-body coupe in <<<image_27>>> sweeps past on the left. Show its black roof and large rear wing as it brakes and drifts across the intersection. Settle the suspension at a complete stop, nose pointing left and driver’s side toward the camera.\n\n14–17s. The door swings open. The same woman steps out in the white racing outfit from <<<image_28>>>, helmet at her hip. Push toward her confident half-smile, keeping her entire figure in frame. Hear the taps, wind, engine, tires, latch and footsteps in sequence. No cuts, titles or watermarks.",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "16:9",
+      "resolution": "4k",
+      "duration": "17"
+    },
+    "prompt": "Create one continuous 17-second live-action car commercial. Match <<<video_9>>> for framing, camera speed, action timing and spatial layout. Keep the woman’s identity consistent. Use the pearl-white car from the reference throughout the finished shot.\n\n0–5s. Start on the woman from <<<image_24>>> sitting on the curved sofa in <<<image_25>>>. Orbit from a frontal medium shot over her right shoulder. She swipes twice and taps a red button. A miniature version of <<<image_26>>> appears instantly on the phone. Keep the screen free of readable text.\n\n5–10.8s. Fly between the miniature buildings in a single forward move. Keep their rooflines aligned as the city fills the frame. Level out just above the empty asphalt and accelerate. Carry the same daylight through the transition.\n\n10.8–14s. The pearl-white wide-body coupe in <<<image_27>>> sweeps past on the left. Show its black roof and large rear wing as it brakes and drifts across the intersection. Settle the suspension at a complete stop, nose pointing left and driver’s side toward the camera.\n\n14–17s. The door swings open. The same woman steps out in the white racing outfit from <<<image_28>>>, helmet at her hip. Push toward her confident half-smile, keeping her entire figure in frame. Hear the taps, wind, engine, tires, latch and footsteps in sequence. No cuts, titles or watermarks.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 5.0,
+        "direction": [
+          "中景",
+          "环绕"
+        ],
+        "action": "Start on the woman from <<<image_24>>> sitting on the curved sofa in <<<image_25>>>. Orbit from a frontal medium shot over her right shoulder. She swipes twice and taps a red button. A miniature version of <<<image_26>>> appears instantly on the phone. Keep the screen free of readable text"
+      },
+      {
+        "start": 5.0,
+        "end": 10.8,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "Fly between the miniature buildings in a single forward move. Keep their rooflines aligned as the city fills the frame. Level out just above the empty asphalt and accelerate. Carry the same daylight through the transition"
+      },
+      {
+        "start": 10.8,
+        "end": 14.0,
+        "direction": [],
+        "action": "The pearl-white wide-body coupe in <<<image_27>>> sweeps past on the left. Show its black roof and large rear wing as it brakes and drifts across the intersection. Settle the suspension at a complete stop, nose pointing left and driver’s side toward the camera"
+      },
+      {
+        "start": 14.0,
+        "end": 17.0,
+        "direction": [],
+        "action": "The door swings open. The same woman steps out in the white racing outfit from <<<image_28>>>, helmet at her hip. Push toward her confident half-smile, keeping her entire figure in frame. Hear the taps, wind, engine, tires, latch and footsteps in sequence. No cuts, titles or watermarks"
+      }
+    ]
+  },
+  {
+    "title": "06. Christmas commercial · Snow globe",
+    "section": "06. Christmas commercial · Snow globe",
+    "review": "The snow hides the change in scale as we enter the globe. The boy’s second shake closes the loop.\n\nBlender blocking · 40s",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/e17ff7d9-e1d3-44dc-922a-835032ed2f71.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Higgsfield MCP to build an editable 40-second blocking in Blender at 24 fps, 16:9. Use simple geometry and a keyed camera.\n\nMake one continuous looping FPV flight. Bank gently into turns, accelerate between actions and slow briefly at each encounter.\n\n0–4s. A boy lifts a snow globe to his face and shakes it. Keep the snow inside the glass. Fly through the flakes at a slight tilt into a miniature New York.\n4–10s. Drop between rooftops to a street. Fly under the gift Santa hands a girl beside her mother. Tilt up toward Santa and cross the street diagonally.\n10–17s. Pass under the wheel of a flipping BMX rider. Bank into a market alley. A cat clears a crate, then a dog follows. Fly diagonally between them and under the jumping dog.\n17–22s. Follow the chase to four kids throwing snowballs. Pick up one snowball and follow it right through the red car’s side window at impact.\n22–30s. Curve through the cabin. The driver reacts and the pair sing along to the radio. Keep the car interior clear of snow.\n30–40s. Exit through the windshield, bank above the same rooftops and pull back through the glass. The boy looks surprised and shakes the globe again. Match the opening angle and movement. If I supply the music, sync the cabin performance to it.\n\nSave snow-globe-loop.blend and render a clean MP4 from the active camera with no overlays. Review the transitions frame by frame and return both files.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 4.0,
+        "direction": [],
+        "action": "A boy lifts a snow globe to his face and shakes it. Keep the snow inside the glass. Fly through the flakes at a slight tilt into a miniature New York"
+      },
+      {
+        "start": 4.0,
+        "end": 10.0,
+        "direction": [],
+        "action": "Drop between rooftops to a street. Fly under the gift Santa hands a girl beside her mother. Tilt up toward Santa and cross the street diagonally"
+      },
+      {
+        "start": 10.0,
+        "end": 17.0,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "Pass under the wheel of a flipping BMX rider. Bank into a market alley. A cat clears a crate, then a dog follows. Fly diagonally between them and under the jumping dog"
+      },
+      {
+        "start": 17.0,
+        "end": 22.0,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "Follow the chase to four kids throwing snowballs. Pick up one snowball and follow it right through the red car’s side window at impact"
+      },
+      {
+        "start": 22.0,
+        "end": 30.0,
+        "direction": [],
+        "action": "Curve through the cabin. The driver reacts and the pair sing along to the radio. Keep the car interior clear of snow"
+      },
+      {
+        "start": 30.0,
+        "end": 40.0,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "Exit through the windshield, bank above the same rooftops and pull back through the glass. The boy looks surprised and shakes the globe again. Match the opening angle and movement. If I supply the music, sync the cabin performance to it."
+      }
+    ]
+  },
+  {
+    "title": "06. Christmas commercial · Snow globe",
+    "section": "06. Christmas commercial · Snow globe",
+    "review": "The snow hides the change in scale as we enter the globe. The boy’s second shake closes the loop.\n\nBlender blocking · 40s\n\nFinal shot · Happy Wan 4K",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/e2271bcf-1971-43fb-af36-ae77f607f402_resize.jpg",
+        "alt": "Boy"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/e08a0a37-95d0-405e-9351-1a3a96e36284.jpg",
+        "alt": "Snow globe and miniature city"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/hf_20261211_152248_fc755ac9-c425-4761-a3f5-ea1a9083cbbf.7bb35eed106a0f973d8ba6603c19b12e98fb244abba740403f2addb85214a2fc.png",
+        "alt": "New York rooftops"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/432f7967-d797-4c7d-bad1-4f7e0323ad0a_resize.jpg",
+        "alt": "Santa"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/hf_20261207_204848_aa8ad958-19ce-4886-a5b9-7e9385af9b7a.png",
+        "alt": "Mother and daughter"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/hf_20261207_204919_5397f23b-0d05-4557-b4bf-ece6ad6c58ed.png",
+        "alt": "BMX rider"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/hf_20261207_204930_e2ad4cf3-ed52-4ed1-bf11-f70ae204b524.png",
+        "alt": "Cat and dog"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/hf_20261211_144437_d6c88cb3-ca84-4470-bf38-3b04ce79b763.png",
+        "alt": "Snowball fight"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/hf_20261209_184438_1c7d7825-ce18-425f-8338-62942259df77.png",
+        "alt": "Red car and interior"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/hf_20261210_152157_db598cc8-7820-4c83-9573-321753f2ae8b.png",
+        "alt": "Steering wheel"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/hf_20261210_141137_b8a025eb-7bd0-4109-a59b-06488941075c.png",
+        "alt": "Driver"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/hf_20261210_141221_986e19ea-2065-4290-89ed-925257cb18fd.png",
+        "alt": "Passenger"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/7899d07c-70a3-4264-9ebb-b25236f238c1.png",
+        "alt": "Holiday street lighting"
+      },
+      {
+        "type": "VIDEO",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/hf_20261217_180255_c85744df-37d2-4f08-a9e2-3bbfcdeae0a8.mp4",
+        "alt": ""
+      },
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FJPkRdWUo5nfQfbZY6bm8SuNAl/e17ff7d9-e1d3-44dc-922a-835032ed2f71.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "Turn <<<video_11>>> into a 40-second live-action holiday loop. Preserve its soundtrack, exact flight path, framing, speed changes and gestures. Match the winter light and color of <<<image_41>>>. Keep all snow behind glass in the room and outside the car in the driving sequence.\n\n0–6.5s. The boy from <<<image_29>>> shakes <<<image_30>>> and peers inside. Slip through the curved glass and use the moving flakes to bridge the scale change. Descend between the snow-covered New York rooftops in <<<image_31>>>. Match the position of the buildings as the miniature fills the frame.\n\n6.5–14s. Santa from <<<image_32>>> offers a gift to the girl beside her mother in <<<image_33>>>. Pass just under the gift, tilt toward his face and bank across the road. Skim beneath the moving wheel of the flipping rider from <<<image_34>>>.\n\n14–22s. Turn into a busy market alley. The cat and dog from <<<image_35>>> jump the crate in sequence. Fly between them under the dog, then follow the chase toward the four children in <<<image_36>>>. Follow one snowball all the way to the side window of <<<image_37>>>.\n\n22–30s. Go through that exact window on impact. Match the cabin and steering wheel in <<<image_38>>>. The driver from <<<image_39>>> flinches. He and the passenger from <<<image_40>>> sing along to the existing radio track, lips in sync. Keep the driver looking at the road.\n\n30–40s. Exit through the windshield, rise above the same block and pull back through the dome. Find the same surprised boy at the table. His next shake brings us precisely to the opening movement. No cuts, captions, logos or readable signs.",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "16:9",
+      "resolution": "4k",
+      "duration": "40"
+    },
+    "prompt": "Turn <<<video_11>>> into a 40-second live-action holiday loop. Preserve its soundtrack, exact flight path, framing, speed changes and gestures. Match the winter light and color of <<<image_41>>>. Keep all snow behind glass in the room and outside the car in the driving sequence.\n\n0–6.5s. The boy from <<<image_29>>> shakes <<<image_30>>> and peers inside. Slip through the curved glass and use the moving flakes to bridge the scale change. Descend between the snow-covered New York rooftops in <<<image_31>>>. Match the position of the buildings as the miniature fills the frame.\n\n6.5–14s. Santa from <<<image_32>>> offers a gift to the girl beside her mother in <<<image_33>>>. Pass just under the gift, tilt toward his face and bank across the road. Skim beneath the moving wheel of the flipping rider from <<<image_34>>>.\n\n14–22s. Turn into a busy market alley. The cat and dog from <<<image_35>>> jump the crate in sequence. Fly between them under the dog, then follow the chase toward the four children in <<<image_36>>>. Follow one snowball all the way to the side window of <<<image_37>>>.\n\n22–30s. Go through that exact window on impact. Match the cabin and steering wheel in <<<image_38>>>. The driver from <<<image_39>>> flinches. He and the passenger from <<<image_40>>> sing along to the existing radio track, lips in sync. Keep the driver looking at the road.\n\n30–40s. Exit through the windshield, rise above the same block and pull back through the dome. Find the same surprised boy at the table. His next shake brings us precisely to the opening movement. No cuts, captions, logos or readable signs.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 6.5,
+        "direction": [],
+        "action": "The boy from <<<image_29>>> shakes <<<image_30>>> and peers inside. Slip through the curved glass and use the moving flakes to bridge the scale change. Descend between the snow-covered New York rooftops in <<<image_31>>>. Match the position of the buildings as the miniature fills the frame"
+      },
+      {
+        "start": 6.5,
+        "end": 14.0,
+        "direction": [],
+        "action": "Santa from <<<image_32>>> offers a gift to the girl beside her mother in <<<image_33>>>. Pass just under the gift, tilt toward his face and bank across the road. Skim beneath the moving wheel of the flipping rider from <<<image_34>>>"
+      },
+      {
+        "start": 14.0,
+        "end": 22.0,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "Turn into a busy market alley. The cat and dog from <<<image_35>>> jump the crate in sequence. Fly between them under the dog, then follow the chase toward the four children in <<<image_36>>>. Follow one snowball all the way to the side window of <<<image_37>>>"
+      },
+      {
+        "start": 22.0,
+        "end": 30.0,
+        "direction": [],
+        "action": "Go through that exact window on impact. Match the cabin and steering wheel in <<<image_38>>>. The driver from <<<image_39>>> flinches. He and the passenger from <<<image_40>>> sing along to the existing radio track, lips in sync. Keep the driver looking at the road"
+      },
+      {
+        "start": 30.0,
+        "end": 40.0,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "Exit through the windshield, rise above the same block and pull back through the dome. Find the same surprised boy at the table. His next shake brings us precisely to the opening movement. No cuts, captions, logos or readable signs"
+      }
+    ]
+  },
+  {
+    "title": "07. Recap of the Year ",
+    "section": "07. Recap of the Year ",
+    "review": "Jony takes us through three film sets in one handheld shot. Each portal opens just as the host reaches it.\n\nBlender blocking · 30s",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3D7pF85eDDrXn3u1fyXTHtGiEuM/336705f7-27eb-4bd0-a453-0f9359bd11e1.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "Use Higgsfield MCP to make a 30-second previz in Blender, 21:9, 24 fps. Shoot it as one continuous handheld documentary take with medium shots and close-ups, a slow shake and a tilted horizon.\n\nThe host travels through the locations of our films by stepping through portals and talks to the camera along the way. The operator walks backward in front of him, pans to the local characters and back, and goes through the portals with him.\n\nBuild everything from simple blocks. Use rigid dummies that slide over the floor and turn as one piece. Keep their arms and legs still. The portals are ragged holes in the air with a white edge and a violet band. Show the next location through each opening.\n\n1. Arena Zero. Red sand, stone walls and stands. Start on Grakh, a huge horned warrior with an axe. A portal opens beside him with an office inside it. The host walks out toward the camera. Grakh follows, then runs. Pan to Grakh once and back to the host.\n2. Back through a second portal into the great hall of MORK, with pillars, torches and a wrecked feast. The host walks out after the camera. Grakh swings his axe, the axe sticks in the portal, the portal snaps shut and the blade drops to the floor.\n3. The host stops and speaks to camera. Pan left to Bjorn, a heavyset bearded man in a mustard tunic by a torch. Step closer to him, then return to the host as he walks on.\n4. The host stops on solid floor and jumps. Only then does a narrow portal open under him. He drops through it. The camera dives in after him and lands.\n5. The white sci-fi corridor of Oneiric sits three metres below the hall. A small pink guard stands next to the host. Show the guard in close-up, then the host. Follow the guard as he runs to a wall panel and hits a red button, then come back to the host.\n6. The last portal opens behind the host, with the office inside it again. He takes two steps backward into the office, and the portal closes.\n\nBuild the office as a real room. Face us with a pale wall bearing a dark squiggle. Place a wooden desk with a monitor along the wall and a window on the right. Keep the floor level with ours.\n\nSave it as a new .blend file and render an MP4.",
+    "timeline": []
+  },
+  {
+    "title": "07. Recap of the Year ",
+    "section": "07. Recap of the Year ",
+    "review": "Jony takes us through three film sets in one handheld shot. Each portal opens just as the host reaches it.\n\nBlender blocking · 30s\n\nFinal shot · Happy Wan Prime 4K HDR\n\nIn Cinema Studio, turn on HDR and replace the first image with your photo.\n\nUse your own voice and numbers. Listen to the original voice reference.",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3D7pF85eDDrXn3u1fyXTHtGiEuM/0a87d6c7-4e7a-4825-bc65-31930bef836b.png",
+        "alt": "Your host photo"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BnfM5IuwlkvxJvJVf8BiSdVPte/89e490a3-6104-4b28-b1ad-d81d72eb7c46.jpg",
+        "alt": "Host wardrobe"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BnfM5IuwlkvxJvJVf8BiSdVPte/992e3911-c3c9-4a07-9636-3bf1bcdb3af1_resize.jpg",
+        "alt": "Arena Zero"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BnfM5IuwlkvxJvJVf8BiSdVPte/a68e5e5c-7a1a-4f82-afce-d48129752db3_resize.jpg",
+        "alt": "Grakh"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BnfM5IuwlkvxJvJVf8BiSdVPte/d8255b58-2728-4c5d-b1ec-572764e7b860_resize.jpg",
+        "alt": "MORK great hall"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BnfM5IuwlkvxJvJVf8BiSdVPte/e8575c36-c2e6-4d03-a35b-d07eed488faf_resize.jpg",
+        "alt": "Bjorn"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BnfM5IuwlkvxJvJVf8BiSdVPte/157e2b9d-836f-4386-9cb9-02abdc46cbad.jpg",
+        "alt": "Oneiric corridor"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BnfM5IuwlkvxJvJVf8BiSdVPte/781d8075-1e71-459d-95da-385c06a83308_resize.jpg",
+        "alt": "Pink guard"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BnfM5IuwlkvxJvJVf8BiSdVPte/b261b7c4-d269-4f69-8199-5be31721453a.png",
+        "alt": "Portal edge"
+      },
+      {
+        "type": "IMG",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BnfM5IuwlkvxJvJVf8BiSdVPte/66fb44ca-5616-4a5f-8461-e5e558a134d4_resize.jpg",
+        "alt": "Office"
+      },
+      {
+        "type": "VIDEO",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3BnfM5IuwlkvxJvJVf8BiSdVPte/hf_20261218_174403_dd58de63-2b53-493d-af07-3e39c83fd0c0.mp4",
+        "alt": ""
+      },
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3D7pF85eDDrXn3u1fyXTHtGiEuM/336705f7-27eb-4bd0-a453-0f9359bd11e1.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "ASSETS\n<<<video_13>>> previz. Controls only positions, timing, framing, pans, horizon tilt and where and when portals open. Never copy its stiff sliding figures, grey shapes or flat light. The green figure is only a marker for the host.\n<<<image_42>>> The host photo, our main reference, outranks all others. Exact same face in every frame and angle, never drifting. Likeness only. His hair never moves, wind moves only his jacket. Charismatic, grinning, big gestures, throws every number at the lens like a ball. Eyes alive, natural blinks.\nVOICE Use the host’s voice reference if provided. Loud, laughing, shouting like a showman. Never dry or close miked. Only the host speaks.\n<<<image_43>>> his outfit exactly. Open cropped bottle green leather blouson, white T shirt, wide indigo jeans, burgundy chunky loafers.\n<<<image_44>>> Arena Zero exactly, red sand pit, pale rune walls, stands, black crystals, red sandstorm.\n<<<image_45>>> Grakh exactly, huge horned iron helmet, armour over a big belly, bare arms and feet, one handed axe. Arena only. A proud champion, everything in his shoulders and heavy steps.\n<<<image_46>>> MORK great hall exactly, dark pillars, torches, wet planks, wrecked feast, red curtain.\n<<<image_47>>> Bjorn exactly, huge old man, braided grey beard, mustard tunic, fur mantle. Hall only. Dances alone, caught, then offended dignity.\n<<<image_48>>> Oneiric corridor exactly, glossy white sci fi, pastel ovals, alarm button on the right wall. Bright white light until the alarm, then pulsing red.\n<<<image_49>>> little guard exactly, tiny pink baby alien, huge black eyes, pink chrome uniform. Corridor only. Scared, slow blinks, waddling run.\n<<<image_51>>> office, a real room seen only through the first and last portal, from our camera angle as in the previz, real size, never flat.\n<<<image_50>>> portal look, colour and ragged shape only.\n\nPORTALS\nA violent living event, never static. A white spark rips into a ragged tear with a thunder crack, a ring shockwave of wind throws dust, sparks and debris at the camera, whips his jacket, bends flames, shakes the camera. Open, the white hot edge writhes, violet blue plasma swirls, lightning arcs, wind pours through, violet light on everything. The next world is sharp and deep inside. Closing, it implodes, sucking the air back in with a snap.\n\nCAMERA\nOne handheld documentary take, 30 seconds, no cuts. Operator walks backward before the host, pans to each inhabitant and back, goes through portals with him. Heavy sways, Dutch angles, medium shots and close ups. 35mm anamorphic, shallow focus. Each world keeps its own light. Photoreal, film grain, 21 by 9. No music, real room acoustics.\n\nTIMELINE\n0 to 1.2. Arena in a sandstorm. Low medium shot of Grakh roaring, beating his chest, axe up. A portal rips open beside him with the office inside, camera pans to it.\n1.2 to 3.1. The host walks out toward us, camera backs away. Grakh turns. The host, arms wide, says Twenty twenty six. Let me show you.\n3.4 to 6.6. Grakh stalks then charges. The host thumbs over his shoulder without looking, camera pans to Grakh and back to the host close. The host says Thirty three point nine million views. It started here, Arena Zero.\n6.6 to 9.0. Camera backs through a second portal into the great hall. Grakh's axe swings through, the portal implodes and cuts it, the axe head clangs on the planks behind the host.\n9.0 to 9.8. The host faces the lens, hand at the hall, says Then MORK.\n9.8 to 13.3. He sees Bjorn dancing slowly and sensually alone. Camera pans to him and steps in. Bjorn sees the lens and freezes, then lifts his chin and looks away. The host fights a grin.\n12.8 to 16.2. The host walks on and says Four hundred seventy nine thousand new subscribers. Stops on solid planks and says Eighty three videos.\n16.2 to 17.8. He jumps, and only then a narrow portal rips open under him. He falls clumsy and alive, arms flying up, grabbing air, legs kicking for the lost floor, a surprised shout into a laugh. Lands hard in a crouch in the corridor, hand on the floor. Camera jumps after him.\n17.8 to 19.7. Bright white corridor. Close up of the little guard staring up, two slow blinks.\n19.9 to 24.0. The host points down at him and says Oneiric, number one for two months. Fourteen times the views by October. The guard bolts squealing to the wall and slams the alarm button. Instantly the whole corridor floods with deep red alarm light, the white light strips cut out, red emergency lamps pulse and rotating red beams sweep the walls, a glowing red ALERT sign flashes on the wall panels, klaxon blares. Everyone and everything is lit red.\n24.2 to 27.1. In the pulsing red light the guard blinks back innocently. The host winces, close up, his face lit red. The last portal rips open behind him with the office inside, its violet glow and warm sunlight cutting through the red. The host shouts One and a half million hours watched. Klaxon chokes off, the red light keeps pulsing silently.\n27.5 to 29.2. Quiet, warm, horizon level, the host says Thank you. Then opening both hands, Next year gets bigger.\n29.2 to 30. He steps backward through the portal, it implodes in front of the lens. Empty red pulsing corridor, the guard blinks.\n\nFAILURE\nAny change to the host's face, his hair blown by wind, any cut, stiff sliding movement, a stiff straight fall, a smooth level camera, a static or ring shaped portal, a world change without a portal, the corridor staying white after the alarm, any extra person or speaker.",
+    "params": {
+      "videoModel": "happy_wan",
+      "aspectRatio": "21:9",
+      "resolution": "4k",
+      "duration": "30"
+    },
+    "prompt": "ASSETS\n<<<video_13>>> previz. Controls only positions, timing, framing, pans, horizon tilt and where and when portals open. Never copy its stiff sliding figures, grey shapes or flat light. The green figure is only a marker for the host.\n<<<image_42>>> The host photo, our main reference, outranks all others. Exact same face in every frame and angle, never drifting. Likeness only. His hair never moves, wind moves only his jacket. Charismatic, grinning, big gestures, throws every number at the lens like a ball. Eyes alive, natural blinks.\nVOICE Use the host’s voice reference if provided. Loud, laughing, shouting like a showman. Never dry or close miked. Only the host speaks.\n<<<image_43>>> his outfit exactly. Open cropped bottle green leather blouson, white T shirt, wide indigo jeans, burgundy chunky loafers.\n<<<image_44>>> Arena Zero exactly, red sand pit, pale rune walls, stands, black crystals, red sandstorm.\n<<<image_45>>> Grakh exactly, huge horned iron helmet, armour over a big belly, bare arms and feet, one handed axe. Arena only. A proud champion, everything in his shoulders and heavy steps.\n<<<image_46>>> MORK great hall exactly, dark pillars, torches, wet planks, wrecked feast, red curtain.\n<<<image_47>>> Bjorn exactly, huge old man, braided grey beard, mustard tunic, fur mantle. Hall only. Dances alone, caught, then offended dignity.\n<<<image_48>>> Oneiric corridor exactly, glossy white sci fi, pastel ovals, alarm button on the right wall. Bright white light until the alarm, then pulsing red.\n<<<image_49>>> little guard exactly, tiny pink baby alien, huge black eyes, pink chrome uniform. Corridor only. Scared, slow blinks, waddling run.\n<<<image_51>>> office, a real room seen only through the first and last portal, from our camera angle as in the previz, real size, never flat.\n<<<image_50>>> portal look, colour and ragged shape only.\n\nPORTALS\nA violent living event, never static. A white spark rips into a ragged tear with a thunder crack, a ring shockwave of wind throws dust, sparks and debris at the camera, whips his jacket, bends flames, shakes the camera. Open, the white hot edge writhes, violet blue plasma swirls, lightning arcs, wind pours through, violet light on everything. The next world is sharp and deep inside. Closing, it implodes, sucking the air back in with a snap.\n\nCAMERA\nOne handheld documentary take, 30 seconds, no cuts. Operator walks backward before the host, pans to each inhabitant and back, goes through portals with him. Heavy sways, Dutch angles, medium shots and close ups. 35mm anamorphic, shallow focus. Each world keeps its own light. Photoreal, film grain, 21 by 9. No music, real room acoustics.\n\nTIMELINE\n0 to 1.2. Arena in a sandstorm. Low medium shot of Grakh roaring, beating his chest, axe up. A portal rips open beside him with the office inside, camera pans to it.\n1.2 to 3.1. The host walks out toward us, camera backs away. Grakh turns. The host, arms wide, says Twenty twenty six. Let me show you.\n3.4 to 6.6. Grakh stalks then charges. The host thumbs over his shoulder without looking, camera pans to Grakh and back to the host close. The host says Thirty three point nine million views. It started here, Arena Zero.\n6.6 to 9.0. Camera backs through a second portal into the great hall. Grakh's axe swings through, the portal implodes and cuts it, the axe head clangs on the planks behind the host.\n9.0 to 9.8. The host faces the lens, hand at the hall, says Then MORK.\n9.8 to 13.3. He sees Bjorn dancing slowly and sensually alone. Camera pans to him and steps in. Bjorn sees the lens and freezes, then lifts his chin and looks away. The host fights a grin.\n12.8 to 16.2. The host walks on and says Four hundred seventy nine thousand new subscribers. Stops on solid planks and says Eighty three videos.\n16.2 to 17.8. He jumps, and only then a narrow portal rips open under him. He falls clumsy and alive, arms flying up, grabbing air, legs kicking for the lost floor, a surprised shout into a laugh. Lands hard in a crouch in the corridor, hand on the floor. Camera jumps after him.\n17.8 to 19.7. Bright white corridor. Close up of the little guard staring up, two slow blinks.\n19.9 to 24.0. The host points down at him and says Oneiric, number one for two months. Fourteen times the views by October. The guard bolts squealing to the wall and slams the alarm button. Instantly the whole corridor floods with deep red alarm light, the white light strips cut out, red emergency lamps pulse and rotating red beams sweep the walls, a glowing red ALERT sign flashes on the wall panels, klaxon blares. Everyone and everything is lit red.\n24.2 to 27.1. In the pulsing red light the guard blinks back innocently. The host winces, close up, his face lit red. The last portal rips open behind him with the office inside, its violet glow and warm sunlight cutting through the red. The host shouts One and a half million hours watched. Klaxon chokes off, the red light keeps pulsing silently.\n27.5 to 29.2. Quiet, warm, horizon level, the host says Thank you. Then opening both hands, Next year gets bigger.\n29.2 to 30. He steps backward through the portal, it implodes in front of the lens. Empty red pulsing corridor, the guard blinks.\n\nFAILURE\nAny change to the host's face, his hair blown by wind, any cut, stiff sliding movement, a stiff straight fall, a smooth level camera, a static or ring shaped portal, a world change without a portal, the corridor staying white after the alarm, any extra person or speaker.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 1.2,
+        "direction": [
+          "中景"
+        ],
+        "action": "Arena in a sandstorm. Low medium shot of Grakh roaring, beating his chest, axe up. A portal rips open beside him with the office inside, camera pans to it"
+      },
+      {
+        "start": 1.2,
+        "end": 3.1,
+        "direction": [
+          "远景"
+        ],
+        "action": "The host walks out toward us, camera backs away. Grakh turns. The host, arms wide, says Twenty twenty six. Let me show you"
+      },
+      {
+        "start": 3.4,
+        "end": 6.6,
+        "direction": [],
+        "action": "Grakh stalks then charges. The host thumbs over his shoulder without looking, camera pans to Grakh and back to the host close. The host says Thirty three point nine million views. It started here, Arena Zero"
+      },
+      {
+        "start": 6.6,
+        "end": 9.0,
+        "direction": [],
+        "action": "Camera backs through a second portal into the great hall. Grakh's axe swings through, the portal implodes and cuts it, the axe head clangs on the planks behind the host"
+      },
+      {
+        "start": 9.0,
+        "end": 9.8,
+        "direction": [],
+        "action": "The host faces the lens, hand at the hall, says Then MORK"
+      },
+      {
+        "start": 9.8,
+        "end": 13.3,
+        "direction": [],
+        "action": "He sees Bjorn dancing slowly and sensually alone. Camera pans to him and steps in. Bjorn sees the lens and freezes, then lifts his chin and looks away. The host fights a grin"
+      },
+      {
+        "start": 12.8,
+        "end": 16.2,
+        "direction": [],
+        "action": "The host walks on and says Four hundred seventy nine thousand new subscribers. Stops on solid planks and says Eighty three videos"
+      },
+      {
+        "start": 16.2,
+        "end": 17.8,
+        "direction": [
+          "低机位"
+        ],
+        "action": "He jumps, and only then a narrow portal rips open under him. He falls clumsy and alive, arms flying up, grabbing air, legs kicking for the lost floor, a surprised shout into a laugh. Lands hard in a crouch in the corridor, hand on the floor. Camera jumps after him"
+      },
+      {
+        "start": 17.8,
+        "end": 19.7,
+        "direction": [
+          "特写"
+        ],
+        "action": "Bright white corridor. Close up of the little guard staring up, two slow blinks"
+      },
+      {
+        "start": 19.9,
+        "end": 24.0,
+        "direction": [],
+        "action": "The host points down at him and says Oneiric, number one for two months. Fourteen times the views by October. The guard bolts squealing to the wall and slams the alarm button. Instantly the whole corridor floods with deep red alarm light, the white light strips cut out, red emergency lamps pulse and rotating red beams sweep the walls, a glowing red ALERT sign flashes on the wall panels, klaxon blares. Everyone and everything is lit red"
+      },
+      {
+        "start": 24.2,
+        "end": 27.1,
+        "direction": [
+          "特写"
+        ],
+        "action": "In the pulsing red light the guard blinks back innocently. The host winces, close up, his face lit red. The last portal rips open behind him with the office inside, its violet glow and warm sunlight cutting through the red. The host shouts One and a half million hours watched. Klaxon chokes off, the red light keeps pulsing silently"
+      },
+      {
+        "start": 27.5,
+        "end": 29.2,
+        "direction": [],
+        "action": "Quiet, warm, horizon level, the host says Thank you. Then opening both hands, Next year gets bigger"
+      },
+      {
+        "start": 29.2,
+        "end": 30.0,
+        "direction": [
+          "后退"
+        ],
+        "action": "He steps backward through the portal, it implodes in front of the lens. Empty red pulsing corridor, the guard blinks."
+      }
+    ]
+  }
+]

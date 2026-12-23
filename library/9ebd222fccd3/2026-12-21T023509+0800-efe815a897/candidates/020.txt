@@ -1,0 +1,5 @@
+Crée cette landing page à partir des images retenues, en un seul fichier HTML avec
+Three.js, d'abord sans animation : la mise en page doit correspondre aux images à 99 %.
+N'utilise aucun code visuel typique des sites faits par IA (dégradés violets, fonds
+beiges, polices fantaisie, cartes génériques). Vérifie toi-même le rendu dans le
+navigateur et corrige jusqu'à ce que ce soit parfait.

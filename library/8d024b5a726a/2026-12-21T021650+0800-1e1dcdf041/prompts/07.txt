@@ -1,0 +1,47 @@
+FORMAT: 45 seconds, 16:9, 16 shots, text-to-video, no dialogue, no spoken words.
+
+STYLE: clean stylized 2D hand-drawn digital animation with a 12 fps hand-drawn cadence. Solid even monoline black outlines, flat fills, strong simple graphic shapes, simple faces with dot eyes. Strictly monochrome: black, white and neutral greys only, no colour, no gradients, no texture, no grain. The picture never fills the screen: every shot is a panel floating off-centre in a pure white void, sometimes an ultra-wide horizontal strip, sometimes a tall narrow panel, sometimes a high-angle isometric view of the shop like a paper model. Between shots the space itself transforms: strips stretch, walls fold and rotate, a flat view swings into an isometric one.
+
+CAMERA: in the chase the isometric space swings and winds in a liquid, slightly drunk way, walls bending and smearing as the view whips around corners. In the pauses it is locked completely still.
+
+CHARACTERS: a tiny old grandmother with round glasses, a headscarf and a quilted coat, shorter than a bar stool. A huge barrel-shaped ramen cook with a headband, an apron and a long ladle. Two office workers in suits, one tall and thin, one short and round.
+
+SETTING: a small ramen shop: an L-shaped counter, stools of uneven heights, booth partitions, short door curtains, steaming pots.
+
+SOUND: no music at all, no score. Only diegetic sound, dry and close, placed on the cuts.
+
+SHOT 1 (0:00-0:03) An ultra-wide strip high in the white void. One bowl of ramen stands on the counter on the left third, its steam drifting right. Locked. Sound: a low kitchen hum, broth ticking.
+
+SHOT 2 (0:03-0:06) A strip lower in the void. Close-up of the grandmother on the right third: her eyes dart left and right, her nose follows the steam, her hand rises toward the edge of the panel. Sound: two small sniffs, a stool creak.
+
+SHOT 3 (0:06-0:09) The strip unfolds and swings into a high-angle isometric view of the whole shop. The grandmother sits small at the near corner of the counter beside an empty stool with the bowl; the cook's broad back is a dark mass at the far corner over the pots. Sound: a lid rattling, a far slurp.
+
+SHOT 4 (0:09-0:11) Oblique view along the counter. Her index finger hooks the rim of the bowl and drags it toward her on a diagonal. Sound: ceramic dragging over wood in a long thin squeak.
+
+SHOT 5 (0:11-0:13) Extreme close-up, low and tilted. The cook's profile snaps around, cropped by the top of the panel, his ladle frozen in mid-air. Sound: one drop falling from the ladle.
+
+SHOT 6 (0:13-0:16) Isometric view. She hugs the bowl, hops off the stool, ducks behind a partition and peeks out twice, broth sloshing. Sound: slippers pattering, broth slapping the rim.
+
+SHOT 7 (0:16-0:18) The cook leans over the two office workers; they point in two different directions. A quick flash of the wet ring on the counter where the bowl stood. Sound: a noodle slurp cut short, a throat clearing.
+
+SHOT 8 (0:18-0:21) A long strip. She trots left to right along an endless grey corridor of booths, small, the bowl held over her head, steam trailing behind; the space winds and bends with her. Sound: quick shuffling steps in an uneven rhythm, her little puffs of breath.
+
+SHOT 9 (0:21-0:24) High-angle view of a corner as the walls fold. She rounds it; the cook bursts in from the left, huge, apron flying. Sound: heavy wooden clogs knocking, a curtain snapping.
+
+SHOT 10 (0:24-0:27) Isometric view. She dives into a gap under the counter. The cook arrives, stops with his hands on his hips and looks around; a thin wisp of steam rises from under the counter. Sound: silence, then one soft hiccup.
+
+SHOT 11 (0:27-0:30) A split panel from floor level: below, the dark gap with the grandmother trembling over the bowl; above, the bright floor and his enormous clogs. Then a close-up: his fist with the ladle punches down through the thin counter top. Sound: chopsticks chattering in a jar, then a flat woody crack like a broken crate.
+
+SHOT 12 (0:30-0:33) Full height, along the counter. He lifts her by the collar; she dangles from his arm and will not let go of the bowl. Sound: fabric stretching, her feet paddling the air.
+
+SHOT 13 (0:33-0:38) Tug-of-war. Each grips one side of the bowl; rapid alternation of extreme close-ups of their straining faces and a diagonal two-shot, the noodles pulled taut between them. Sound: two different grunts, ceramic creaking in a rising pitch.
+
+SHOT 14 (0:38-0:40) Close-up. The bowl splits cleanly down the middle with a white flash; the halves fly to opposite edges of the panel and the noodles hang in an arc. Sound: one clear high crack, then total silence.
+
+SHOT 15 (0:40-0:43) A calm isometric view, slowly rotating. The two half-bowls stand side by side on the counter with a gap between them. The grandmother and the cook sit on neighbouring stools, each eating from a half. Sound: two slurps out of step, a contented sigh.
+
+SHOT 16 (0:43-0:45) A flat light-grey card. Thin uppercase sans-serif black lettering "HALF PORTION" sits in the lower left. Sound: chopsticks laid down on ceramic.
+
+COMPOSITION LAW: no panel sits in the centre of the screen, no character or object sits in the centre of a panel, no symmetric frames; flat straight-on views are replaced by three-quarter and isometric views at least 30 degrees off the action axis. Every frame reads as two to four flat shapes. Nothing repeats in an even rhythm: stools, bowls, jars, booths and curtains all differ in size, spacing and angle.
+
+CONSTRAINTS: no colour, no music, no narration, no speech, no subtitles, no text other than the title quoted above, no watermark. No photographic or 3D rendering. Hands always have five fingers.

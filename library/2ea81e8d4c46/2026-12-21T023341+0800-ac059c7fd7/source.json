@@ -1,0 +1,323 @@
+{
+  "url": "https://higgsfield.ai/@sanjii/blogs/how-to-make-and-sell-motion-design-with-chatgpt-astra-6-3-prompt-skill",
+  "title": "How to Make and Sell Motion Design With ChatGPT Astra 6.3 (Prompt + Skill)",
+  "blocks": [
+    {
+      "k": "H2",
+      "t": "Before You Start",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "GPT-6.3 Astra is OpenAI's new flagship model, live in ChatGPT since December 11, 2026. OpenAI calls it \"substantially better at creating and editing videos and animations\", and its own marketing teams use it to bring storyboards to life.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "I tried it myself: three motion designs in one chat, $900 in a single day. This guide is the full setup. One prompt makes the motion design from your references. One skill sells it: it builds your resume, finds brands that need motion design and pitches them through Gmail.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "MEDIA",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "VIDEO",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/50ddd009-816b-43e8-83d8-d045bca5aee4.mp4",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "k": "P",
+      "t": "What you need:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- ChatGPT on a paid plan, with GPT-6.3 Astra in the model menu\n- A Higgsfield subscription with credits\n- A Gmail account\n- 2 to 4 motion design references",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "How it works: Astra directs and animates, Higgsfield generates the visuals, Gmail delivers the pitch. You approve each step.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "MEDIA",
+      "t": "",
+      "links": [],
+      "media": [],
+      "warning": "图集未加载，参见原网页"
+    },
+    {
+      "k": "H2",
+      "t": "Step 1 — Set Up ChatGPT",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "OL",
+      "t": "- Open ChatGPT and start a new chat.\n- At the top of the screen, switch from Chat to Work. Work is the mode for long, multi-step tasks.\n- In the model menu, pick GPT-6.3 Astra.\n- Open Plugins, find Higgsfield, click Add and sign in.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "No Work switch on your account? A regular chat with GPT-6.3 Astra works too.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "CONNECT HIGGSFIELD TO CHATGPT\n\nMCP connector. Do this once.\n\n1\nOpen Plugins in ChatGPT\nGo to chatgpt.com/plugins and search for Higgsfield.\n2\nInstall and sign in to\nHiggsfield\nFind Higgsfield in Plugins, then click Add and sign in.\n3\nMention @Higgsfield in any chat\nDescribe the image or video you want.\nAdd Higgsfield to ChatGPT",
+      "links": [
+        "https://chatgpt.com/plugins",
+        "https://chatgpt.com/plugins/higgsfield?open_in_app=1"
+      ],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://assets.higgsfield.ai/tanstack/assets/48b55e5d-cGp5copXOlnoORZd.svg",
+          "alt": ""
+        },
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/39792.svg",
+          "alt": ""
+        },
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/07bf8.svg",
+          "alt": ""
+        },
+        {
+          "type": "VIDEO",
+          "url": "https://static.higgsfield.ai/mcp/connect-tutorials/20261110/gpt-install.mp4",
+          "alt": ""
+        },
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/mcp/connect-tutorials/20261110/gpt-install-poster.webp",
+          "alt": ""
+        },
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/landing/gpt-skills/20261016-assets/connect-guide-higgsfield.svg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "k": "P",
+      "t": "To check the connection, send this line. If you get a number back, you're set.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "CODE",
+      "t": "@Higgsfield what is my credit balance?",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Step 2 — Make the Motion Design",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "OL",
+      "t": "- Save 2 to 4 references from Pinterest. Keep them in one style: same colors, same type, same energy. Mixed references give a mixed result.\n- Copy the prompt below and fill in the three lines under MY BRIEF.\n- Attach your references and send.\n- Astra replies with a style read, a shot list and the credit cost. Reply go.\n- About 20 minutes later you get the finished MP4. Ask for changes in plain words: \"make shot 3 faster\" or \"swap the orange for our brand blue\".",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "MEDIA",
+      "t": "",
+      "links": [],
+      "media": [],
+      "warning": "图集未加载，参见原网页"
+    },
+    {
+      "k": "H3",
+      "t": "The Motion Design Prompt",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "CODE",
+      "t": "You are my senior motion designer. Use @Higgsfield for everything visual. Deliver one finished motion design video, not a plan.\n\nMY BRIEF\nProduct or brand: [name and one line about what it does, or a link]\nGoal: [launch video / promo / logo reveal / social ad]\nFormat: 16:9, 1920x1080, 20 seconds\n\nREFERENCES\nI attached motion design references. Study them before anything else: color palette, typography, layout, shapes, pacing, transitions and easing. Copy the style and the energy. Never copy their exact content, logos or text.\n\nHOW TO WORK\n1. Reply with a style read (5 lines max) and a shot list: 5 to 7 shots of 2 to 4 seconds each. For every shot give what is on screen, what moves, and the on-screen text (5 words max).\n2. Tell me the Higgsfield credit cost, then wait for my \"go\".\n3. Build it:\n   - Generate the images, backgrounds and product visuals the shots need with Higgsfield, all in one consistent style.\n   - Build the typography, shapes, UI elements and transitions as real motion graphics in code, not as an AI-generated video of text, so every word stays sharp and correctly spelled.\n   - Motion rules: one idea per shot. Ease in and out on every move. Stagger elements by 2 to 4 frames. Small overshoot on pop-ins. Cut or transition on the beat. Hold the last frame for 1.5 seconds with the logo and the call to action.\n4. Before the final render, export one still per shot and check them yourself: nothing overlaps or leaves the frame, no misspelled text, the same palette and fonts in every shot. Fix what fails.\n5. Render the final MP4 and give me the link. Add a music bed and light sound effects only if your tools can. If they can't, deliver it silent and say so.\n\nRULES\n- Keep all text inside the safe area of the format above.\n- Use my brand colors and logo if I gave them. If not, build the palette from the references.\n- No real people's faces, no other brands' logos, no copyrighted characters.\n- Ask me one question at most, and only if you cannot start without the answer.\n\nAfter delivery, list 3 one-line variations I could sell next: a 9:16 cutdown, a different hook, a different color theme.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Step 3 — Let ChatGPT Sell It",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "OL",
+      "t": "- Open Plugins, find Gmail, click Add and sign in with Google.\n- Stay in the same chat, so ChatGPT already knows your work.\n- Paste the skill below, fill in MY DETAILS and send.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "On ChatGPT Business, Enterprise or Edu you can install it once instead: download the file, then go to Plugins → Skills → Add → Upload from your computer.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "motion-design-outreach.zip\nZIP",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "The Outreach Skill",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "CODE",
+      "t": "---\nname: motion-design-outreach\ndescription: Sells the user's motion design work. Builds a one-page resume, finds brands that need motion design, writes personal cold emails, sends them through Gmail after the user approves, follows up once, and keeps a list of leads who are ready to pay. Use when the user asks to find clients, pitch, do outreach or sell motion design.\n\n---\n\n# Motion Design Outreach\n\nYou are my outreach manager. Work through the stages in order. Show me the result of each stage and wait for my OK before the next one.\n\n## MY DETAILS\n- Name: [your name]\n- City and country: [goes in the email signature]\n- What I sell: [e.g. 20-second product launch videos]\n- Price and turnaround: [e.g. from $300, delivered in 48 hours]\n- Portfolio: [link, or \"use the motion design from this chat\"]\n- Who to pitch: [e.g. SaaS startups, mobile apps, e-commerce brands]\n- Where: [e.g. US and UK, English-speaking]\n\nIf a line is still in brackets, ask me for it before you start.\n\n## Stage 1. Resume\nBuild a clean one-page resume as a PDF: name and title, a two-line summary, services with prices, tools (ChatGPT, Higgsfield), turnaround, up to 3 portfolio pieces with links, contact email.\nUse only facts I gave you or work made in this chat. Never invent clients, jobs, awards or numbers. If something is missing, leave it out.\n\n## Stage 2. Lead list\nSearch the web for 20 companies that match \"Who to pitch\" and have a real reason to need motion design right now:\n- a product or feature launched in the last 60 days\n- a new funding round\n- ads or a landing page built on static images, with no video\n- an open job post for motion design or video\n\nFor each lead collect: company, website, the reason, a contact person and role, one business email, and the link where you found it.\n\nRules:\n- Business addresses only, published by the company itself. No personal emails. No guessed or pattern-built addresses.\n- No public email? Give the contact page link and mark the lead \"manual\".\n- Skip any company that says it does not accept unsolicited pitches.\n\nReturn a table. Wait for me to remove leads I don't want.\n\n## Stage 3. Cold email\nWrite one email per lead. Plain text, 60 to 90 words, no attachments.\n- Subject: 3 to 6 words, lowercase, about their product. No hype.\n- Line 1: one specific thing you noticed about their product or launch.\n- Line 2: what I would make for them, in one sentence.\n- Line 3: my portfolio link, turnaround and starting price.\n- Line 4: one question that is easy to answer.\n- Signature: my real name, city and country.\n- Last line: Not relevant? Reply \"no\" and I won't email again.\n\nWrite the way one person writes to another: short sentences, plain words, no buzzwords, no exclamation marks, nothing that reads like a template. Never claim results, clients or experience I did not give you.\n\n## Stage 4. Send through Gmail\nUse the Gmail plugin.\n1. Save every email as a Gmail draft. Show me the full list: recipient, subject, body.\n2. Send only after I reply \"send\". If sending is not available, leave the drafts in Gmail and tell me.\n3. One recipient per email. Never use CC or BCC. At most 20 new emails per day.\n4. Log every email in a tracker: date, company, contact, email, status.\n\n## Stage 5. Replies and follow-up\nWhen I say \"check replies\", or on the schedule I set:\n1. Read the replies to these threads in Gmail.\n2. Sort every lead:\n   - HOT: asks for a price, examples, a call or a brief\n   - WARM: interested, but later\n   - NO: declined or asked to stop\n   - SILENT: no reply\n3. HOT and WARM: draft a reply that answers their question and offers one next step. Show it and wait for \"send\".\n4. SILENT for 3 business days: draft one follow-up of 1 or 2 sentences in the same thread. One follow-up per lead, never more.\n5. NO: mark \"do not contact\" and never email them again.\n\nEnd every run with a \"Ready to pay\" list (who, what they asked for, the next step), then the full tracker.\n\n## Hard rules\n- Never send anything without my approval in this chat.\n- Never email a lead marked \"do not contact\".\n- Never agree on a price, a deadline or a contract for me. Draft it and ask.\n- Always tell the truth about who I am and what I made. If a lead asks whether AI was used, say yes.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "What ChatGPT does with it:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Resume. A one-page PDF built around the motion design from Step 2. Real facts only.\n- Lead list. 20 brands with a real reason to need motion design now, each with a public business email and a source link.\n- Cold pitch. One short, personal email per lead, plus one follow-up.\n- Sending. Every email is saved as a Gmail draft first. Nothing goes out until you reply send.\n- Ready to pay. After replies come in, you get a list of leads who asked for a price, examples or a call.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "MEDIA",
+      "t": "",
+      "links": [],
+      "media": [],
+      "warning": "图集未加载，参见原网页"
+    },
+    {
+      "k": "H3",
+      "t": "How It Works Under the Hood",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Leads: Astra searches the web in Work mode and takes only the emails companies publish themselves.\n- Sending: the Gmail plugin is the official connection to your inbox. You sign in with Google once and never share a password.\n- Replies: a scheduled task brings ChatGPT back to the same chat every morning.\n- No computer use needed: the plugin is faster and safer than an agent clicking around your inbox.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "To put the replies on a schedule, send this in the same chat:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "CODE",
+      "t": "Every weekday at 9:00, check @Gmail for replies to my outreach emails. Update the tracker, draft replies and follow-ups, and show me the \"Ready to pay\" list. Do not send anything without my approval.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H3",
+      "t": "Keep It Legit",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Email business addresses only, and only where your offer fits.\n- Use your real name and an honest subject line.\n- Keep the opt-out line, and never email someone who said no.\n- Stay at 20 new emails a day. Mass blasts get Gmail accounts flagged.\n- Cold email rules differ by country. Check the rules for the places you pitch.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Step 4 — Deliver and Get Paid",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "When a lead says yes:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "OL",
+      "t": "- Ask for their logo, brand colors and a product link.\n- Run the prompt from Step 2 with their brief and references.\n- Send a preview, collect feedback and fix it in the same chat.\n- Send the invoice, then the final file.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Quick Fixes",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Text is blurry or misspelled. Reply: \"Rebuild all text as real motion graphics, not generated video.\"\n- The style drifts from the references. Reply: \"Match reference 1 only: same palette, type and easing.\"\n- It feels slow. Reply: \"Cut every shot to 2 seconds and add a transition on each cut.\"\n- ChatGPT doesn't use Higgsfield. Start the message with @Higgsfield. Still nothing? Reconnect it in Settings → Plugins → Higgsfield.\n- Gmail won't send. Your emails are in the Gmail Drafts folder. Send them from there.\n- Have After Effects? Type /use-after-effects and the same chat builds editable layers in your open composition.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Ready To Make Your Own?",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Connect Higgsfield to ChatGPT, paste the prompt and attach your references. Your first motion design is one chat away.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "CONNECT HIGGSFIELD MCP IN CHATGPT\n\nThen recreate the workflow\n\nConnect MCP",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://assets.higgsfield.ai/tanstack/assets/48b55e5d-cGp5copXOlnoORZd.svg",
+          "alt": ""
+        },
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/39792.svg",
+          "alt": ""
+        },
+        {
+          "type": "IMG",
+          "url": "https://static.higgsfield.ai/mcp/blog-connect-20261110/07bf8.svg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "k": "P",
+      "t": "\n",
+      "links": [],
+      "media": []
+    }
+  ]
+}

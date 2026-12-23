@@ -1,0 +1,1 @@
+Build two teams of ten outfield mannequins and one goalkeeper each. Add formations, marking, a keeper who tracks the ball, a match clock, live score and kickoffs. Map movement, aim, short pass, lob, through ball, shot, player switch and slide tackle to a gamepad. Show me the buttons. Keep keyboard controls available. Let me play a minute before changing the models.

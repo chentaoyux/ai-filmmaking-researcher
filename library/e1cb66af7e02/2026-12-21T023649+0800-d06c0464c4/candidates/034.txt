@@ -1,0 +1,4 @@
+@char_me_v1 — you, the main character
+@char_taro_v1 — Taro
+@loc_rooftop_v1 — the city rooftop with the water tank
+@asset_bokken_v1 — the wooden practice sword

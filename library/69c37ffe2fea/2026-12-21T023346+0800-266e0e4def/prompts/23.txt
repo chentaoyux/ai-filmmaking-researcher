@@ -1,0 +1,7 @@
+Build an online store for HIGZ. It’s our first drop. Use the brand book and the product photos we already made in this chat. Make the catalogue yourself: a name, type, colour, price and sizes for every piece.
+
+The main thing I want is that people can spin the clothes in 360, for real. So pick seven pieces, make a turning video of each one in Higgsfield with Happywan, and cut it into frames, so the piece turns when I drag it.
+
+I don’t want a static page with pictures. I want a first screen with one spinning piece, a wall of all the items, a catalogue with filters and search, a page for every product, and a bag with a checkout. It’s a demo store, so nothing is charged and nothing ships, and say that on the site.
+
+Make it optimised for phones as well.

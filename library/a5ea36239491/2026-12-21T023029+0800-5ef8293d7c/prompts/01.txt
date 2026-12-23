@@ -1,0 +1,16 @@
+Edit my raw footage into a finished vertical Reel.
+
+VIDEO 1 (first attached video) = STYLE REFERENCE. Copy only its edit: cut rhythm, shot length, punch-in zooms, transitions, caption style and position, motion graphics, colour grade, energy. Do not copy its people, footage, words, logos or music.
+
+VIDEO 2 (second attached video) = MY RAW FOOTAGE. Keep the speaker's face, voice, words and lip sync exactly as recorded. Do not add or change anything that is said.
+
+Edit VIDEO 2 in the style of VIDEO 1:
+1. CUTS: remove silences, filler words and dead air. Match the reference's shot length and cut on the rhythm of the speech.
+2. HOOK: the first 2 seconds open on the strongest line, with a big caption and a fast punch-in.
+3. FRAMING: punch in on key words, smooth push-ins between cuts, the way the reference does it.
+4. CAPTIONS: word-by-word captions of the exact spoken words, in the reference's font weight, size, colour and position. Highlight one key word per line. Keep all text clear of the top 12% and bottom 20% of the frame.
+5. MOTION GRAPHICS: add the same kind of animated elements the reference uses (pop-ups, arrows, counters, inserts), only where they support what is being said.
+6. SOUND: original voice clean and upfront, subtle whooshes on transitions, no new music.
+7. COLOUR: match the reference grade.
+
+Output: 9:16 vertical, no extra logos, no invented text.

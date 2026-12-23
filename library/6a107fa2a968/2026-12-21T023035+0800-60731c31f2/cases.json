@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Part 3 — One Message, An Original Anime From Scratch",
+    "section": "Part 3 — One Message, An Original Anime From Scratch",
+    "review": "Already connected and want it fast? Skip the skill. Send one message in a new chat and Claude invents the hero, the world and the story.",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/8f000811-3d1a-4686-a0fc-d94a5e433ba2.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "/anime-studio\nMake an original 15-second anime short from scratch. No photos: invent the hero, the world and the story.\nIdea: [one sentence, or write \"surprise me\"]\nStyle: [Modern TV Anime, 1990s Retro Cel, Shounen Action, or \"you pick\"]\nFormat: 16:9, Japanese voices, no music.\nPlan it as one clip with numbered, timed shots and a twist in the last shot. Show me the storyboard and the total credit cost, then wait for my go. Generate a 480p draft first, check it yourself, and finalize in 1080p only after I approve.",
+    "timeline": []
+  }
+]

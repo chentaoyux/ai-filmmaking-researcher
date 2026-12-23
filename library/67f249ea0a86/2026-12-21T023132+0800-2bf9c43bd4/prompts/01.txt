@@ -1,0 +1,1 @@
+Check whether you can see my open Roblox Studio place. Tell me the place name and whether I’m in Edit or Play mode. If it’s my new test place in Edit mode, create one anchored part named ConnectionTest in front of my camera. Tell me where to look. Don’t change anything else.

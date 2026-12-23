@@ -1,0 +1,57 @@
+Build a grey-box blockout animatic of the film below and render it to an MP4. It will be
+used as the motion reference for an AI video model (HappyWan), which re-renders it
+photoreal from character sheets. So the blockout only has to carry camera position, lens,
+framing, timing, scale and motion. Materials stay flat grey, plus a few key colours so each
+object can be told apart. No textures, no fancy lighting.
+
+Output: out/rise-animatic.mp4, 1920x1080, 24 fps, 24.5 s, silent.
+
+Work until the MP4 exists and you have looked at frames from it yourself and fixed anything
+that reads wrong. Do not stop to ask questions: make sensible choices and note them in NOTES.md.
+
+THE WORLD (units in metres)
+- A harbour at dawn under heavy overcast. A drained tidal channel of mud, shallow water
+  beyond, open sea to the horizon.
+- A steel lift bridge across the channel: two tall lattice towers with a deck between them,
+  about 25 m above the water.
+- A row of rusted container cranes along the far quay, raised booms. One crane stands alone
+  on a barge near the bridge.
+- A stranded fishing trawler on the mud (raised foredeck, wheelhouse, mast).
+- A fleet of five navy frigates in a line beyond the harbour mouth. One has a deck gun that fires.
+- Two fighter jets.
+- Fog: distance fades to grey.
+
+COLOUR KEY (keep to it)
+- The giant: pale grey, lumpy
+- The woman: orange
+- Cranes: red lattice
+- Frigates: grey hulls, navy superstructure
+- Trawler: grey hull, dark wheelhouse
+- Jets: yellow
+- Fire and muzzle flash: orange discs
+- Spray and surf: white puffs
+- Smoke: dark puffs
+- Its eyes: glowing red
+
+THE GIANT
+About 300 m tall. A colossal hunched deep-sea titan: a vast bloated mound of a body like a
+whale crossed with a gorilla, massive humped shoulders, the head slung low and forward
+between them. Long, thick arms that knuckle-walk, short column legs. A broad flat skull, a
+ridge of short spines over the crown and down the spine, small red eyes, a wide mouth that
+gapes open to show teeth, and about six thick tentacles hanging from the jaw. No horns, no
+wings, no tail. It moves slowly, like a mountain shifting. Every hand-plant and step throws
+up spray.
+
+THE WOMAN
+A bridge keeper, normal human size (1.7 m), standing at the bridge rail. She is the scale
+ruler for the whole film. Her face only needs to read as a face in the two close-ups.
+
+SHOTS
+[the 12-shot table above]
+
+SCALE RULES
+- The camera always sits where a real camera crew could stand: on the bridge, on a deck,
+  on the mud, in a plane.
+- Show the giant in parts and against something known (her, a crane, a ship, a jet).
+  It is seen whole at most twice.
+- Dark mass against a brighter sky wherever possible.

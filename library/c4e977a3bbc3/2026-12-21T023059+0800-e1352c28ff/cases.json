@@ -1,0 +1,286 @@
+[
+  {
+    "title": "The Intro: Made with Kling 4.5",
+    "section": "The Intro: Made with Kling 4.5",
+    "review": "I made this intro in Higgsfield with Kling 4.5 Preview, using my character sheet (below) as the reference. Settings: 1080p, 36 seconds, 16:9.",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_30Vgv1gaTSUjHpuR2CLKrXHduKt/2c2ba38c-91e5-4e09-8545-35fe78e8dc9f.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {},
+    "prompt": "STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look, drawn exactly like the reference character sheet. Loose expressive sakuga in the action beats: smear frames, rubbery limbs, hair moving as one big mass, hands ballooning toward the lens in extreme foreshortening. Clean, steady and on-model whenever the HOST speaks to camera, with clear lip-sync. Handheld wide-angle camera, 2-frame motion-blur whips between shots. Every location is lit by one strong light behind the HOST, giving him a soft rim light. 16:9. No subtitles, no logos, and no text anywhere except the phone screen in Shot 3.\n>\nHOST (the character in the reference image): a man about 30, short ash-brown hair with a soft messy fringe, light stubble, blue-grey eyes, a friendly face. A black bomber jacket over a white T-shirt, dark navy jeans, white high-top sneakers, orange headphones around his neck. The orange headphones are visible in every shot. He talks straight to the camera like a confident, playful video host. His voice: a warm, energetic man's voice in clear English, the same voice in every shot.\n>\nA multi-shot sequence, 12 shots, hard cuts. Every line he says is shown on screen at the same moment.\n>\nShot 1 (0-3s): Night, a neon city rooftop in the rain. Low handheld camera. The HOST drops into frame from above, lands in a crouch and skids across the wet roof in a spray of water, jacket flaring. He rises into a close-up on the right third, grins at the lens and says: \"Everything you're about to see...\"\n>\nShot 2 (3-5s): Whip pan to an extreme close-up of his face, rain on his cheek, eyes sharp. He says: \"...was made with one AI model.\"\n>\nShot 3 (5-9s): Day, an empty school classroom with bright overexposed windows. Medium shot. The HOST sits backwards on a chair on the left third and holds a smartphone up toward the lens, its screen facing the camera and filling the right third of the frame. The screen is black and shows only the words \"Kling 4.5\" in big, bold, bright neon-yellow letters, glowing, sharp and perfectly readable, with nothing else on the screen. He says to camera: \"Kling four-point-five just landed on Higgsfield, and it was built for anime.\"\n>\nShot 4 (9-12s): Same classroom, low wide fisheye. A faceless black shadow fighter charges in from screen right. The HOST blocks a punch, ducks a kick in a smear frame and lands a counter, his fist ballooning toward the lens, desks skidding away. Mid-fight he says: \"Fight scenes.\" Impact frame: white screen with two black silhouettes.\n>\nShot 5 (12-15s): Same classroom, low angle. Behind the HOST the shadow fighter swells, cracks and transforms into a towering beast of black smoke with glowing white eyes, its head scraping the ceiling. The HOST glances up at it over his shoulder, unbothered, and says: \"Transformations.\"\n>\nShot 6 (15-18s): Day, a busy city street. The HOST walks straight toward the camera. Every second the world behind him switches style: a black-and-white ink manga page with grey screentone, then a 1930s rubber hose cartoon, then 8-bit pixel art, then back to anime. The HOST never changes. He raises one eyebrow and says: \"Styles that switch mid-shot.\"\n>\nShot 7 (18-21s): Dusk, a quiet train platform in soft rain. Steady close-up. The HOST's face goes calm and warm, his eyes soften, a small honest smile, and he says softly: \"Characters that can actually act.\"\n>\nShot 8 (21-24.5s): A giant sunlit animator's desk seen from above. The HOST is tiny, standing on a drawing among pencils as tall as he is, next to a huge stopwatch. He slaps the stopwatch button and it starts ticking. He says: \"Up to forty-five seconds in a single generation, with sound.\"\n>\nShot 9 (24.5-28.5s): Sunset, on the roof of a speeding train through a mountain pass. Wind blasts his hair and jacket as one mass; he ducks as a tunnel mouth rushes past behind him and shouts over the wind: \"I'll show you my whole workflow: what works, and what breaks.\"\n>\nShot 10 (28.5-31.5s): Back on the neon rooftop at night, the rain has stopped and the city glows. Medium close-up. The HOST points straight at the lens, his hand ballooning in foreshortening, and says: \"The link is in the description.\"\n>\nShot 11 (31.5-33.5s): Wide from behind the HOST at the rooftop edge, the whole neon skyline in front of him. He looks back over his shoulder at the camera and says: \"Let's go.\"\n>\nShot 12 (33.5-35s): He leaps off the edge toward the skyline; the camera dives after him, city lights streaking past in 2-frame motion blur. Cut to black on a final whoosh.\n>\nSOUND: no music. The HOST's voice is close, clear and in lip-sync in every speaking shot, and it is always the loudest sound. Only sound effects underneath: short whooshes on the whip pans, rain on the rooftop, a soft phone chime when the screen appears, punches and a heavy impact boom in the fight, a deep rumbling growl from the smoke beast, city traffic on the street, wind on the train, a stopwatch click. No subtitles.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [
+          "特写",
+          "手持",
+          "俯视线索"
+        ],
+        "action": "Night, a neon city rooftop in the rain. Low handheld camera. The HOST drops into frame from above, lands in a crouch and skids across the wet roof in a spray of water, jacket flaring. He rises into a close-up on the right third, grins at the lens and says: \"Everything you're about to see...\"\n>"
+      },
+      {
+        "start": 3.0,
+        "end": 5.0,
+        "direction": [
+          "特写",
+          "甩动"
+        ],
+        "action": "Whip pan to an extreme close-up of his face, rain on his cheek, eyes sharp. He says: \"...was made with one AI model.\"\n>"
+      },
+      {
+        "start": 5.0,
+        "end": 9.0,
+        "direction": [
+          "中景",
+          "后退"
+        ],
+        "action": "Day, an empty school classroom with bright overexposed windows. Medium shot. The HOST sits backwards on a chair on the left third and holds a smartphone up toward the lens, its screen facing the camera and filling the right third of the frame. The screen is black and shows only the words \"Kling 4.5\" in big, bold, bright neon-yellow letters, glowing, sharp and perfectly readable, with nothing else on the screen. He says to camera: \"Kling four-point-five just landed on Higgsfield, and it was built for anime.\"\n>"
+      },
+      {
+        "start": 9.0,
+        "end": 12.0,
+        "direction": [
+          "鱼眼"
+        ],
+        "action": "Same classroom, low wide fisheye. A faceless black shadow fighter charges in from screen right. The HOST blocks a punch, ducks a kick in a smear frame and lands a counter, his fist ballooning toward the lens, desks skidding away. Mid-fight he says: \"Fight scenes.\" Impact frame: white screen with two black silhouettes.\n>"
+      },
+      {
+        "start": 12.0,
+        "end": 15.0,
+        "direction": [
+          "低机位"
+        ],
+        "action": "Same classroom, low angle. Behind the HOST the shadow fighter swells, cracks and transforms into a towering beast of black smoke with glowing white eyes, its head scraping the ceiling. The HOST glances up at it over his shoulder, unbothered, and says: \"Transformations.\"\n>"
+      },
+      {
+        "start": 15.0,
+        "end": 18.0,
+        "direction": [],
+        "action": "Day, a busy city street. The HOST walks straight toward the camera. Every second the world behind him switches style: a black-and-white ink manga page with grey screentone, then a 1930s rubber hose cartoon, then 8-bit pixel art, then back to anime. The HOST never changes. He raises one eyebrow and says: \"Styles that switch mid-shot.\"\n>"
+      },
+      {
+        "start": 18.0,
+        "end": 21.0,
+        "direction": [
+          "特写"
+        ],
+        "action": "Dusk, a quiet train platform in soft rain. Steady close-up. The HOST's face goes calm and warm, his eyes soften, a small honest smile, and he says softly: \"Characters that can actually act.\"\n>"
+      },
+      {
+        "start": 21.0,
+        "end": 24.5,
+        "direction": [
+          "俯视线索"
+        ],
+        "action": "A giant sunlit animator's desk seen from above. The HOST is tiny, standing on a drawing among pencils as tall as he is, next to a huge stopwatch. He slaps the stopwatch button and it starts ticking. He says: \"Up to forty-five seconds in a single generation, with sound.\"\n>"
+      },
+      {
+        "start": 24.5,
+        "end": 28.5,
+        "direction": [],
+        "action": "Sunset, on the roof of a speeding train through a mountain pass. Wind blasts his hair and jacket as one mass; he ducks as a tunnel mouth rushes past behind him and shouts over the wind: \"I'll show you my whole workflow: what works, and what breaks.\"\n>"
+      },
+      {
+        "start": 28.5,
+        "end": 31.5,
+        "direction": [
+          "特写"
+        ],
+        "action": "Back on the neon rooftop at night, the rain has stopped and the city glows. Medium close-up. The HOST points straight at the lens, his hand ballooning in foreshortening, and says: \"The link is in the description.\"\n>"
+      },
+      {
+        "start": 31.5,
+        "end": 33.5,
+        "direction": [],
+        "action": "Wide from behind the HOST at the rooftop edge, the whole neon skyline in front of him. He looks back over his shoulder at the camera and says: \"Let's go.\"\n>"
+      },
+      {
+        "start": 33.5,
+        "end": 35.0,
+        "direction": [],
+        "action": "He leaps off the edge toward the skyline; the camera dives after him, city lights streaking past in 2-frame motion blur. Cut to black on a final whoosh.\n>"
+      }
+    ]
+  },
+  {
+    "title": "Step 1: Create an Anime Character Sheet",
+    "section": "Step 1: Create an Anime Character Sheet",
+    "review": "In Higgsfield's Image tab, I chose Seedream 5.5, uploaded a photo of myself and used this prompt:",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Turn the person in the attached photo into a hand-drawn anime character reference sheet in late-2000s TV anime style: thin clean ink lines, flat muted cel colours, one shadow tone, not 3D, not a photo. Keep his likeness clearly recognisable: the same face shape, hairstyle, hair colour, eye colour, eyebrows and facial hair as in the photo. On plain light grey paper: on the left, three full views of him (head three-quarter, full body front, full body back); on the right, four head close-ups in a 2x2 grid (big grin, shouting, surprised, soft smile). Outfit in every view: black bomber jacket over a white T-shirt, dark navy jeans, white high-top sneakers, bright orange headphones around his neck. No text.",
+    "timeline": []
+  },
+  {
+    "title": "Step 3: Let ChatGPT Plan the Scene",
+    "section": "Step 3: Let ChatGPT Plan the Scene",
+    "review": "In a new chat, I added my character sheet and asked GPT 6.3 Astra to plan a 4-shot fight scene:\n\nChatGPT wrote these four Kling 4.5 prompts:\n\nShot 1: Something in the Rain (8 seconds)",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "8-second cinematic Japanese TV anime sequence, late-2000s supernatural action anime aesthetic, authentic hand-drawn 2D cel animation, crisp ink outlines, two-tone cel shading, richly painted nighttime city backgrounds, subtle film grain, dramatic neon lighting, 16:9 widescreen.\n>\nUse the uploaded character reference exactly. Adult male with tousled light-brown hair, blue eyes, light stubble, black bomber jacket, white T-shirt, dark blue jeans, white sneakers, bright orange headphones resting around his neck.\n>\n0–3s: Wide cinematic establishing shot of a rain-soaked skyscraper rooftop at midnight. The hero stands alone on the left side of the frame, hands in his jacket pockets, facing the glowing city. Heavy rain falls diagonally. Cyan and magenta neon signs shimmer across wet concrete. Wind gently moves his hair and jacket. Camera slowly pushes forward.\n>\n3–5s: Camera smoothly descends toward a large puddle behind him on the right. The reflected skyline suddenly distorts. Black ink-like liquid spreads against the direction of the ripples.\n>\n5–8s: A terrifying humanoid shadow slowly pulls itself vertically out of the puddle, liquid darkness dripping from its arms, thin trails of black smoke rising from its shoulders. Two narrow crimson eyes ignite. The hero casually turns his head over his shoulder, completely unimpressed. Hold the tension.\n>\nSound: Continuous heavy rainfall, distant traffic, rooftop wind, faint electrical neon buzzing, deep reversed water sounds as the shadow emerges, ominous low-frequency musical drone. No dialogue.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "direction": [],
+        "action": "Wide cinematic establishing shot of a rain-soaked skyscraper rooftop at midnight. The hero stands alone on the left side of the frame, hands in his jacket pockets, facing the glowing city. Heavy rain falls diagonally. Cyan and magenta neon signs shimmer across wet concrete. Wind gently moves his hair and jacket. Camera slowly pushes forward.\n>"
+      },
+      {
+        "start": 3.0,
+        "end": 5.0,
+        "direction": [],
+        "action": "Camera smoothly descends toward a large puddle behind him on the right. The reflected skyline suddenly distorts. Black ink-like liquid spreads against the direction of the ripples.\n>"
+      },
+      {
+        "start": 5.0,
+        "end": 8.0,
+        "direction": [],
+        "action": "A terrifying humanoid shadow slowly pulls itself vertically out of the puddle, liquid darkness dripping from its arms, thin trails of black smoke rising from its shoulders. Two narrow crimson eyes ignite. The hero casually turns his head over his shoulder, completely unimpressed. Hold the tension.\n>\nSound: Continuous heavy rainfall, distant traffic, rooftop wind, faint electrical neon buzzing, deep reversed water sounds as the shadow emerges, ominous low-frequency musical drone. No dialogue"
+      }
+    ]
+  },
+  {
+    "title": "Step 3: Let ChatGPT Plan the Scene",
+    "section": "Step 3: Let ChatGPT Plan the Scene",
+    "review": "In a new chat, I added my character sheet and asked GPT 6.3 Astra to plan a 4-shot fight scene:\n\nChatGPT wrote these four Kling 4.5 prompts:\n\nShot 1: Something in the Rain (8 seconds)\n\n\n\n\nShot 2: Shadow Exchange (9 seconds)",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "9-second high-energy hand-to-hand combat sequence in authentic late-2000s Japanese TV action anime style. Traditional hand-drawn 2D animation, sharp cel shading, dynamic martial arts choreography, strong silhouettes, exaggerated perspective, hand-drawn speed lines, brief smear frames and powerful impact poses. Rainy neon rooftop at midnight, cyan and magenta reflections on wet concrete.\n>\nMaintain the exact uploaded character design. Light-brown hair, blue eyes, stubble, black bomber jacket, white shirt, dark jeans, white sneakers. Orange headphones remain around his neck throughout this shot. His opponent is a completely black humanoid shadow with glowing crimson eyes and smoky edges.\n>\n0–2s: The shadow fighter explosively launches forward from screen right toward the hero on screen left, spraying water behind its feet. Camera accelerates sideways alongside them. The hero calmly removes his hands from his pockets.\n>\n2–4s: The shadow throws a lightning-fast straight punch. The hero narrowly tilts his head aside, the fist passing inches from his cheek. Follow with a rapid second strike which he deflects with his forearm. Sharp white impact streaks and flying raindrops.\n>\n4–6s: The shadow attempts a spinning high kick. The hero ducks underneath it, smoothly pivots on his planted foot and sweeps the shadow's supporting leg. Strong fluid body mechanics, jacket fabric following his movement.\n>\n6–9s: The hero delivers a powerful rising knee into the shadow's torso, launching it backward across the wet rooftop. Camera whip-pans with the flying enemy as it crashes into a rooftop ventilation unit. Black smoke erupts from the collision. The hero lands lightly in a relaxed stance, barely exerting himself.\n>\nSound: Fast aggressive electric guitar and Japanese action-anime drums, sharp air whooshes, wet sneaker squeaks, splashing water, heavy martial arts impacts, metallic crash, distorted supernatural growl. Rain continues throughout. No dialogue.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "direction": [],
+        "action": "The shadow fighter explosively launches forward from screen right toward the hero on screen left, spraying water behind its feet. Camera accelerates sideways alongside them. The hero calmly removes his hands from his pockets.\n>"
+      },
+      {
+        "start": 2.0,
+        "end": 4.0,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "The shadow throws a lightning-fast straight punch. The hero narrowly tilts his head aside, the fist passing inches from his cheek. Follow with a rapid second strike which he deflects with his forearm. Sharp white impact streaks and flying raindrops.\n>"
+      },
+      {
+        "start": 4.0,
+        "end": 6.0,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "The shadow attempts a spinning high kick. The hero ducks underneath it, smoothly pivots on his planted foot and sweeps the shadow's supporting leg. Strong fluid body mechanics, jacket fabric following his movement.\n>"
+      },
+      {
+        "start": 6.0,
+        "end": 9.0,
+        "direction": [
+          "甩动",
+          "后退"
+        ],
+        "action": "The hero delivers a powerful rising knee into the shadow's torso, launching it backward across the wet rooftop. Camera whip-pans with the flying enemy as it crashes into a rooftop ventilation unit. Black smoke erupts from the collision. The hero lands lightly in a relaxed stance, barely exerting himself.\n>\nSound: Fast aggressive electric guitar and Japanese action-anime drums, sharp air whooshes, wet sneaker squeaks, splashing water, heavy martial arts impacts, metallic crash, distorted supernatural growl. Rain continues throughout. No dialogue"
+      }
+    ]
+  },
+  {
+    "title": "Step 3: Let ChatGPT Plan the Scene",
+    "section": "Step 3: Let ChatGPT Plan the Scene",
+    "review": "In a new chat, I added my character sheet and asked GPT 6.3 Astra to plan a 4-shot fight scene:\n\nChatGPT wrote these four Kling 4.5 prompts:\n\nShot 1: Something in the Rain (8 seconds)\n\n\n\n\nShot 2: Shadow Exchange (9 seconds)\n\n\n\n\nShot 3: The Beast Awakens (8 seconds)",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "8-second supernatural transformation sequence, dramatic late-2000s Japanese television anime, hand-drawn 2D cel animation, bold black shapes, detailed painted storm clouds, expressive hand-animated smoke effects, deep crimson highlights, cinematic lightning flashes, ominous atmosphere.\n>\nSame rainy neon skyscraper rooftop. Preserve the uploaded male character design exactly, with his orange headphones still resting around his neck, black bomber jacket, white shirt, dark jeans and white sneakers.\n>\n0–2s: Begin near the damaged ventilation unit. The defeated shadow fighter lies twisted on the wet rooftop. Its fingers dig into the concrete. Crimson eyes suddenly flare brighter as its entire humanoid body begins violently bubbling and expanding into black smoke.\n>\n2–5s: The shadow erupts upward into a massive spiraling column of supernatural darkness. Camera tilts rapidly upward and pulls backward. Thick animated smoke forms enormous muscular forelimbs, hooked claws, a monstrous wolf-like head, jagged smoky teeth and blazing red eyes. The same enemy transforms completely into a gigantic ten-meter-tall smoke beast.\n>\n5–7s: The beast towers over the rooftop and releases a deafening roar. A shockwave pushes rain outward in expanding circles. Lightning illuminates its enormous silhouette against the skyline. Rooftop debris flies past the camera.\n>\n7–8s: Camera settles into a dramatic low-angle composition with the small hero in the foreground facing the gigantic beast. His jacket violently flaps in the wind. Completely calm, he raises both hands toward the orange headphones around his neck.\n>\nSound: Music drops into a deep rumbling bass, cracking concrete, swirling supernatural wind, thunder, enormous layered animalistic roar. The soundtrack abruptly falls quiet as his fingers touch the headphones. No dialogue.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "direction": [],
+        "action": "Begin near the damaged ventilation unit. The defeated shadow fighter lies twisted on the wet rooftop. Its fingers dig into the concrete. Crimson eyes suddenly flare brighter as its entire humanoid body begins violently bubbling and expanding into black smoke.\n>"
+      },
+      {
+        "start": 2.0,
+        "end": 5.0,
+        "direction": [
+          "后退"
+        ],
+        "action": "The shadow erupts upward into a massive spiraling column of supernatural darkness. Camera tilts rapidly upward and pulls backward. Thick animated smoke forms enormous muscular forelimbs, hooked claws, a monstrous wolf-like head, jagged smoky teeth and blazing red eyes. The same enemy transforms completely into a gigantic ten-meter-tall smoke beast.\n>"
+      },
+      {
+        "start": 5.0,
+        "end": 7.0,
+        "direction": [
+          "环绕"
+        ],
+        "action": "The beast towers over the rooftop and releases a deafening roar. A shockwave pushes rain outward in expanding circles. Lightning illuminates its enormous silhouette against the skyline. Rooftop debris flies past the camera.\n>"
+      },
+      {
+        "start": 7.0,
+        "end": 8.0,
+        "direction": [
+          "低机位"
+        ],
+        "action": "Camera settles into a dramatic low-angle composition with the small hero in the foreground facing the gigantic beast. His jacket violently flaps in the wind. Completely calm, he raises both hands toward the orange headphones around his neck.\n>\nSound: Music drops into a deep rumbling bass, cracking concrete, swirling supernatural wind, thunder, enormous layered animalistic roar. The soundtrack abruptly falls quiet as his fingers touch the headphones. No dialogue"
+      }
+    ]
+  },
+  {
+    "title": "Step 3: Let ChatGPT Plan the Scene",
+    "section": "Step 3: Let ChatGPT Plan the Scene",
+    "review": "In a new chat, I added my character sheet and asked GPT 6.3 Astra to plan a 4-shot fight scene:\n\nChatGPT wrote these four Kling 4.5 prompts:\n\nShot 1: Something in the Rain (8 seconds)\n\n\n\n\nShot 2: Shadow Exchange (9 seconds)\n\n\n\n\nShot 3: The Beast Awakens (8 seconds)\n\n\n\n\nShot 4: Too Slow (10 seconds)",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "10-second climactic finishing attack in authentic late-2000s Japanese shonen action anime style. Premium hand-drawn 2D sakuga animation, crisp expressive linework, dramatic cel shading, extreme perspective, fluid character animation, stylized speed lines, monochrome impact frames, hand-drawn shockwaves and smoke destruction. Rainy neon rooftop at midnight.\n>\nStrictly preserve the uploaded hero's facial features, tousled light-brown hair, blue eyes, light stubble, black bomber jacket, white T-shirt, dark jeans, white sneakers and distinctive bright orange headphones. The giant enemy is a ten-meter-tall black smoke beast with blazing crimson eyes, enormous claws and a monstrous wolf-like head.\n>\n0–2s: Tight frontal close-up of the hero. With both hands, he smoothly lifts his orange headphones from around his neck and places them securely over both ears. The headband settles naturally over his hair. His eyes briefly close. All external sound becomes muffled.\n>\n2–4s: His blue eyes open with calm confidence. A tiny knowing smile appears. Behind him, the enormous smoke beast lunges forward with its jaws wide open and one massive claw raised. Camera rapidly pulls back into a dramatic three-quarter view. The hero lowers his stance and draws back his right fist.\n>\n4–6s: The hero explosively launches forward, cracking the wet rooftop beneath his sneaker. Camera races alongside him at incredible speed. Neon lights stretch into hand-drawn horizontal speed lines. Rain appears suspended in midair. His orange headphones stay firmly over his ears.\n>\n6–7s: ONE SINGLE devastating right-handed punch connects directly with the center of the beast's face. Extreme foreshortening. Two brief black-and-white hand-drawn impact frames, followed by a massive circular white shockwave. The beast's face visibly compresses before its entire body explodes into thousands of black smoke fragments.\n>\n7–9s: The hero lands gracefully on the rooftop as the shockwave clears the surrounding rain. Black smoke dissolves into the night sky behind him. Camera pushes toward his face. He casually straightens his jacket, headphones still on.\n>\n9–10s: Close-up of his relaxed face. He gives a subtle smirk and clearly says in English, with accurate lip synchronization, in a calm, low, slightly amused adult male voice: \"Too slow.\" Hold his expression as rain resumes.\n>\nSound: Soft mechanical headphone click, muffled rainfall, a powerful electric guitar riff beginning inside the headphones, sudden acceleration whoosh, complete silence for a fraction of a second before contact, enormous bass-heavy punch impact, thunderous shockwave, dissolving smoke, music cuts away for the final spoken line. No additional dialogue. No subtitles.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "direction": [
+          "特写"
+        ],
+        "action": "Tight frontal close-up of the hero. With both hands, he smoothly lifts his orange headphones from around his neck and places them securely over both ears. The headband settles naturally over his hair. His eyes briefly close. All external sound becomes muffled.\n>"
+      },
+      {
+        "start": 2.0,
+        "end": 4.0,
+        "direction": [],
+        "action": "His blue eyes open with calm confidence. A tiny knowing smile appears. Behind him, the enormous smoke beast lunges forward with its jaws wide open and one massive claw raised. Camera rapidly pulls back into a dramatic three-quarter view. The hero lowers his stance and draws back his right fist.\n>"
+      },
+      {
+        "start": 4.0,
+        "end": 6.0,
+        "direction": [],
+        "action": "The hero explosively launches forward, cracking the wet rooftop beneath his sneaker. Camera races alongside him at incredible speed. Neon lights stretch into hand-drawn horizontal speed lines. Rain appears suspended in midair. His orange headphones stay firmly over his ears.\n>"
+      },
+      {
+        "start": 6.0,
+        "end": 7.0,
+        "direction": [
+          "跟拍"
+        ],
+        "action": "ONE SINGLE devastating right-handed punch connects directly with the center of the beast's face. Extreme foreshortening. Two brief black-and-white hand-drawn impact frames, followed by a massive circular white shockwave. The beast's face visibly compresses before its entire body explodes into thousands of black smoke fragments.\n>"
+      },
+      {
+        "start": 7.0,
+        "end": 9.0,
+        "direction": [],
+        "action": "The hero lands gracefully on the rooftop as the shockwave clears the surrounding rain. Black smoke dissolves into the night sky behind him. Camera pushes toward his face. He casually straightens his jacket, headphones still on.\n>"
+      },
+      {
+        "start": 9.0,
+        "end": 10.0,
+        "direction": [
+          "特写"
+        ],
+        "action": "Close-up of his relaxed face. He gives a subtle smirk and clearly says in English, with accurate lip synchronization, in a calm, low, slightly amused adult male voice: \"Too slow.\" Hold his expression as rain resumes.\n>\nSound: Soft mechanical headphone click, muffled rainfall, a powerful electric guitar riff beginning inside the headphones, sudden acceleration whoosh, complete silence for a fraction of a second before contact, enormous bass-heavy punch impact, thunderous shockwave, dissolving smoke, music cuts away for the final spoken line. No additional dialogue. No subtitles"
+      }
+    ]
+  }
+]

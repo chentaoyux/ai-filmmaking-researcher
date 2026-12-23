@@ -1,0 +1,52 @@
+START FRAME = REFERENCE SHEET. The video opens on a still image that is NOT part of the film: a reference sheet of 3 numbered panels on a dark background. Hold the sheet completely still for the first 6 frames, a quarter of a second, and then HARD CUT straight into the film described below; the sheet never comes back. The film itself is full-frame 4:3 hand-drawn animation: no panels, no borders, no numbers, no collage, no split screen, no lettering. The panels are design reference only: the people and the place of the film look exactly like their panels (faces, hair, clothes, colours, line, drawing style), but poses, framing and action come only from the text below. Nothing morphs out of the sheet: the cut is a cut. All times are counted from that hard cut. THEIR FACES: the large close-up on the right of PANEL 1 is Shion's face and the large close-up on the right of PANEL 2 is Minato's face; in every shot, above all in close-ups, each has exactly that face, never a different or prettier face.
+
+SEQUENCE: one continuous quiet scene of 13.75 seconds from a hand-drawn 1980s Japanese TV anime, in 1 PART: THE STROKE OF THE HAND 0.0-13.75. The times in the shot list are absolute, counted from the hard cut; every shot keeps its written length, and no shot is shortened or skipped.
+
+LOOK: 2D hand-drawn 1980s cel animation in exactly the drawn look of the panels, from the first frame to the last: thin dark ink contour lines, flat cel colour fills with one soft shadow tone, painted backgrounds, fine film grain. Everything on screen is a drawing; no 3D, no CG shading, no photographic texture. Light is drawn as flat shapes: pale mint moonlight in stripes against deep blue-violet night; one small warm yellow desk lamp.
+
+ONE HAND, ONE LINE: every shot is drawn by the same hand as the panels: the same thin ink contour, the same flat fills with a single shadow tone, the same faces, the same few colours: deep blue-violet night, pale mint moonlight, lavender hair, ivory satin, black tuxedo, pink-and-violet floral duvet, one small warm yellow lamp. Close-ups are drawn with the same line and the same flatness as wide shots: no extra rendering, no glossy highlights on skin, no realistic faces, no change of proportions from shot to shot.
+
+RHYTHM AS ONE WAVE: stillness, a small movement, stillness. The quietest moment comes directly before the peak: a full second in which nothing moves but breath. The peak is one quiet word; stillness returns at once after it. Normal speed throughout; stillness is a held drawing that keeps breathing, at normal speed.
+
+WHO THEY ARE (acting): their eyes stay closed in every shot. SHION is asleep, deep in a warm, half-asleep haze: her movements are slow, loose and a little clumsy, as a sleeping person moves. MINATO is awake and keeps his eyes closed: his face stays almost still; what we read is small: one eyebrow lifts a hair's breadth, the corner of his mouth softens.
+
+VOICES: both SPEAK JAPANESE, performed by native Japanese voice actors as a gentle late-night anime scene is acted: soft, intimate, close to the microphone; exactly the words written between 「 」 and nothing else; no English, no narrator. SHION: about twenty-eight; a soft, sleepy, slightly husky woman's voice, the words slurred by sleep. MINATO: about thirty; a low, calm, deadpan man's voice; his one word is spoken in his own low human speaking voice, dry and flat, the way a man reads a word aloud. Nobody speaks except where VOICE is written. Lines are close and clear, in front of all other sound.
+
+AUDIO: voices and production sound only, like a quiet night recording; no music, no score, no singing. Breathing, the rustle of satin and the duvet, a clock ticking, a faint distant city hum.
+
+POSITIVE CONSTRAINTS FOR THE WHOLE VIDEO: every frame is asymmetric; no person sits in the centre of the frame; subjects sit on the side thirds; the camera is 30 degrees or more off the line between the two faces; held shots keep a very slight drift. Hard cuts only. Normal speed throughout. Exactly two people in the whole video: SHION and MINATO, each once per shot; whole hands have five fingers. No subtitles, captions, speech bubbles or written words on screen. Only the Japanese lines written after VOICE are spoken.
+
+=== PART 1 of 1: THE STROKE OF THE HAND, 0.0-13.75 s ===
+
+CONTEXT: Late night in a loft room. SHION sleeps on a futon on the floor. Beside her, under the same duvet, lies MINATO, a young man in a black tuxedo. Half asleep, with her eyes closed, she takes him for something small and dear, pats his head and murmurs a pet name. He plays along with a single quiet word.
+
+INPUT MAP: PANEL 1 is SHION. PANEL 2 is MINATO. PANEL 3 is the room.
+
+CHARACTERS:
+SHION: exactly PANEL 1: long silver-lavender hair, ivory satin pajamas with thin lavender piping and small pearl buttons.
+MINATO: exactly PANEL 2: short black hair with a blue shine, black tuxedo jacket with satin lapels, white pleated shirt, black bow tie.
+The full-length figures show the clothes from the neck down; the large close-up beside each is that person's face. On screen both always have their full faces.
+
+THEIR BODIES IN THIS PART: they lie on the futon on their sides, facing each other, their faces about 40 centimetres apart, both under the same duvet up to the chest, heads on the pillows at the window end. SHION lies on the side nearer the middle of the room; MINATO on the far side, toward the bookshelf. His bow tie is a little loose.
+
+LOCATION MAP: the loft room of PANEL 3, at night: on the far wall a huge window with half-open blinds, a mint full moon and a red-and-white radio tower over the city. The futon lies on the floor on the right side of the room, its pillows at the window end, its feet toward the camera, under a pink-and-violet floral duvet. Left of the futon, against the window, a desk with a small yellow desk lamp glowing warm; further left, stacks of records, an old TV and a pink neon tube on the wall.
+
+POSITIONS: in every two-shot SHION is on screen LEFT and MINATO on screen RIGHT; her hand travels from left to right.
+
+CAMERA RULE: the camera stays on Shion's side of the futon (the room side) in every shot, so the sides never flip.
+
+FIRST FRAME - COMPOSITION: meaning: a warm, private moment the city does not see. High three-quarter view: the camera about 1.6 metres high beside the left edge of the futon, about 1.3 metres from their heads, looking down at 45 degrees toward the pillows; Shion's sleeping face on the left third, Minato's on the right third, the mint moonlit window soft and out of focus at the top of the frame; mint blind stripes across the duvet.
+
+SHOTS:
+0.0-2.0 | The first frame as described, light handheld breathing. Eyes closed, Shion slides her right hand out from under the duvet and reaches slowly, loosely, across toward the right, to the top of Minato's head.
+2.0-4.5 | Same view, the camera drifting closer to about 1 metre as her hand lands: her open hand rests on his black hair and strokes it slowly twice, from the front of his hair toward the back of his head; during the second stroke: VOICE, SHION, on screen, eyes closed, half asleep, a tender, slurred murmur that trails off: 「…ねこちゃん…」 Only Shion's lips move.
+4.5-5.5 | HELD. Close-up of Minato: the camera low at pillow height just above Shion's shoulder, about 70 centimetres from his face, 35 degrees off; his head lies sideways on the pillow, crown toward the left of the frame, facing the camera, eyes closed, his face on the right third; in the lower-left foreground, soft and near, Shion's shoulder and lavender hair, and her hand resting on his hair. A full second of silence: nothing moves but breath; only one eyebrow lifts once, a hair's breadth.
+5.5-7.0 | Same close-up, still. VOICE, MINATO, on screen, eyes closed, low, flat and deadpan, quietly, as a man saying a word: 「……ミャー」 Only Minato's lips move, clearly but small.
+7.0-10.0 | Back to the high three-quarter view of the first frame: Shion's lips curl into a small, satisfied smile, her hand stays resting on his head, her breathing slows and she sinks back into sleep. The corners of Minato's mouth soften slightly. Both eyes closed.
+10.0-13.75 | WIDE, a slow pull back: the camera about 1.4 metres high toward the front left of the room, about 5 metres from the futon, 45 degrees off, pulling back slowly by about one metre. The two lie small on the futon on the right third, the big window behind them with the mint moon and the radio tower, the mint blind stripes across the floor, the small yellow lamp glowing on the desk to the left of the futon.
+
+LIGHTING: Lock: the only strong light is the mint moonlight through the blinds from the window behind their heads: it falls in stripes across their hair, cheeks, shoulders and the duvet; the rest of their faces stay in soft blue shade. The small yellow desk lamp adds a faint warm edge on Shion's hair. The pink neon and the old TV on the far left light only that wall; the futon is lit by the moon and the lamp alone. Most of the room is deep blue-violet dark.
+
+SOUND WAVE: quiet breathing; the rustle of satin as her hand comes out; two soft strokes on hair; her sleepy murmur; a full second of nothing but the clock; his low flat word; her breath settling; the faint city and the clock.
+
+IN THIS PART: two characters only, each once per shot; both keep their eyes closed in every shot; both stay lying down, eyes closed, in every shot; her hand stays on his head from 2.0 to the end of the close-ups; the two of them are alone on the futon.

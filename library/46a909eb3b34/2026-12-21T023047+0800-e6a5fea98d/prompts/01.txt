@@ -1,0 +1,159 @@
+SCENE CONTEXT
+Racing camera and fast hard cuts, hand-drawn 2D Japanese action anime. A 30-second sword duel in 16 shots, 16:9, with a story: a giant swordsman beats a small swordswoman down through all five levels of a wooden tower, one level per exchange, and breaks her sword on the way; on the ground floor she throws the broken sword past him, cuts the rope of the great bronze bell above his head, and the bell drops over him. He is unhurt and shut inside. Sound effects only. The clip ends on the swordswoman walking out through the bright doorway while the bell behind her rocks and rings.
+
+ACTIVE REFERENCES
+Text only. Two characters and one object, drawn the same in every shot:
+THE SWORDSWOMAN — a small slim swordswoman in her twenties; a straight black bob cut at the jaw with a blunt fringe, hair in sharp separate locks with one band of highlight, pale skin, large sharp grey eyes with detailed irises and white highlights, a small nose drawn as one short line, a pointed chin, dark red lips. A short pale grey jacket with wide sleeves over black lacquered chest armour, a red sash tied at the waist, loose black trousers, straw sandals. ONE slim, slightly curved sword with a white-wrapped hilt, light, it follows every flick of her wrist; whole until SHOT 6, a short broken sword after that.
+THE GIANT — a man two heads taller than her and very broad in the shoulders, heavy and solid; a hard angular face with sharp cheekbones and a square jaw, narrow eyes under heavy brows, black hair slicked straight back in sharp locks, a thin wide grin. A long black coat worn open over a black shirt, black trousers, black boots. ONE huge broad curved sword, black from hilt to tip, gripped in both fists; each swing drags his shoulders round after it.
+THE BELL — one enormous bronze bell, taller than THE GIANT, hanging on one thick rope from the rafters of the ground floor.
+
+SPATIAL LAYOUT
+One tall wooden tower at night. The fight falls through its five levels in this order. One: the tiled roof under a huge white full moon and a deep blue sky. Two: a loft of bare beams hung with hundreds of glowing paper lanterns, open underneath. Three: a library of tall wooden shelves packed with scrolls and loose paper. Four: a hall of giant red drums with pale skins, standing in a row on low frames. Five: a vast dark stone hall on the ground, THE BELL hanging in the right half of it, a tall open doorway far on the left. THE SWORDSWOMAN is on the left of the frame and THE GIANT on the right in every shot; she gives ground toward the left, he presses from the right.
+First frame: on the roof, THE GIANT in the air on the right with the black sword already coming down in both fists onto THE SWORDSWOMAN's slim sword, raised crosswise over her head on the left; her knees bent, roof tiles leaping up around her sandals, the moon behind them.
+
+LIGHTING
+Each level has one light. Roof: cold white moon from behind, deep blue shadows. Lantern loft: warm orange and gold from the lanterns on all sides. Library: pale green-blue moonlight through one round window, white paper. Drum hall: deep red and gold. Ground hall: near black, one white shaft of moonlight falling through the broken floors onto the fighters; at the end warm gold dawn through the doorway.
+
+SHOT STRUCTURE
+16 shots, hard cuts, real speed, cut times as written. The camera travels in every shot; each CAMERA line names its move. Every big hit knocks the frame and rolls the horizon, which rights itself half a beat later. Each shot shows one level only and the camera stays inside that level. Every change of level is an instant hard cut: one shot ends as the floor breaks under them, and the next shot opens on the level below with them already dropping in from the top edge of the frame among the broken pieces. Sound effects only, no speech, no subtitles.
+
+SHOT 1 (0–2s)
+In this shot: THE SWORDSWOMAN on the left on the roof tiles, slim sword raised crosswise in both hands; THE GIANT on the right above her, black sword in both fists; the white moon behind.
+CAMERA: very close at her knee height, about 100° view, looking steeply up at both; the frame is knocked down by the blow at 0.0s and tips down toward the breaking tiles at 1.4s.
+0.0s — the black sword is already crashing onto her slim sword: a one-frame white flash, white sparks, tiles leaping up around her feet.
+0.8s — the tiles under her sandals crack in a ring and sag.
+1.4s — the roof gives way under her: she drops out of the bottom of the frame in a burst of tiles and splinters; warm orange light shoots up through the hole.
+Light: moon and blue, then orange from below.
+
+SHOT 2 (2–4.5s)
+In this shot: THE SWORDSWOMAN on a long bare beam on the left among hundreds of glowing lanterns; THE GIANT landing on the same beam on the right.
+CAMERA: side view at her waist height, racing sideways along the beam with her toward the left; it jolts on each clash.
+2.0s — she drops in from the top edge among falling tiles and lands on the beam in a crouch; the lanterns around her swing away.
+2.8s — he lands on the right: the beam bows, a row of lanterns bursts into sparks.
+3.4s — he swings twice; she parries twice, backing along the beam, and each clash bursts the nearest lantern into a shower of sparks.
+4.2s — his third swing cuts a lantern string: a line of lit lanterns swings down across the whole frame.
+Light: orange and gold, black beams.
+
+SHOT 3 (4.5–6s)
+In this shot: the two blades crossed between their faces: THE SWORDSWOMAN's face on the left, brows drawn down; THE GIANT's grin on the right.
+CAMERA: close-up at her eye height, pushing in on the crossed blades; at 5.4s the frame tips to the right with the cracking beam.
+4.5s — blades locked, sparks dripping off the edges; he leans his whole weight in, her sandals slide back along the wood.
+5.4s — a loud crack: the beam splits under them and both look down.
+Light: gold from below on both faces.
+
+SHOT 4 (6–8s)
+In this shot: both falling among lanterns and the two halves of the beam, THE SWORDSWOMAN on the left, THE GIANT on the right; the whole frame is the gold lantern loft.
+CAMERA: side view at their height, tilting down after them as they fall.
+6.0s — the beam breaks in two; both drop, lanterns falling around them trailing sparks.
+6.8s — in the air he swings; she blocks, and the blow spins her away to the left, sleeves and sash streaming upward.
+7.6s — both fall out of the bottom of the frame, cut lantern strings whipping down after them.
+Light: orange and gold.
+
+SHOT 5 (8–10.5s)
+In this shot: THE SWORDSWOMAN on the tops of the tall scroll shelves on the left; THE GIANT on the floor between the shelves on the right, far below her.
+CAMERA: high above the shelf tops, running beside her toward the left and looking down across the row of shelves.
+8.0s — she drops in from the top edge and lands on a shelf top, scrolls jumping off it; he lands on the floor below and the boards jump.
+8.8s — one flat sweep of the black sword through the foot of the nearest shelf: it tips, strikes the next, and the whole row goes over one shelf after another toward the left.
+9.5s — in exactly three long strides she runs along the tipping shelf tops ahead of the falling row; scrolls unroll in long white ribbons across the frame.
+10.2s — she leaps off the last shelf down at him, slim sword raised in both hands.
+Light: green-blue moonlight, white paper.
+
+SHOT 6 (10.5–12s)
+In this shot: THE SWORDSWOMAN coming down from the top left with her cut; THE GIANT on the right lifting the black sword flat to meet it; a wooden pillar at the left edge.
+CAMERA: low beside his right hip, looking up at her; the frame is knocked to the left by the contact at 10.8s.
+10.5s — she comes down with the cut, hair and sleeves streaming.
+10.8s — contact: a one-frame white flash with black speed lines; the slim sword snaps in two and the upper half spins away and sticks, shivering, in the pillar.
+11.5s — she lands on the left and stares at the short broken sword in her fist; loose pages drift down between them.
+Light: white flash, then green-blue.
+
+SHOT 7 (12–14s)
+In this shot: THE GIANT on the right, the black sword lifted point down in both fists; THE SWORDSWOMAN on the left with the short broken sword.
+CAMERA: at floor height between them, looking up at him; the frame jolts when the sword goes into the floor at 12.6s.
+12.0s — his shoulders shake with a laugh; he lifts the black sword point down.
+12.6s — he drives it into the floorboards: cracks race out in a star under her sandals.
+13.0s — the floor breaks under her in planks; she drops out of the bottom of the frame, one arm reaching up, loose pages pulled down after her; he steps into the hole after her.
+Light: green-blue moonlight.
+
+SHOT 8 (14–17s)
+In this shot: a row of giant red drums with pale skins; THE SWORDSWOMAN falling in at the top left; THE GIANT landing on the right.
+CAMERA: low side view at the height of the drum skins, racing with her toward the left from drum to drum; it rises and drops with each of her bounds.
+14.0s — she drops in from the top edge and lands on her back on the skin of a giant drum: a deep boom, a ring of dust jumps off the skin and the skin throws her high.
+14.8s — he lands feet first on the next drum on the right: a boom, and its skin splits under his boots.
+15.4s — she comes down on her feet on the next drum and bounds on toward the left, drum to drum, a boom on every landing.
+16.2s — behind her the black sword bursts each drum skin she has just left: one, two, three.
+Light: deep red and gold, pale drum skins.
+
+SHOT 9 (17–19s)
+In this shot: THE SWORDSWOMAN small at the left rim of the largest drum; THE GIANT in the air on the right above it, the black sword point down under him in both fists.
+CAMERA: beside the largest drum at the height of its skin, looking steeply up at him as he falls toward the lens; the frame is knocked down by his landing at 18.0s.
+17.0s — she turns on the rim of the largest drum, the broken sword very short in her hand.
+17.5s — he jumps from the last burst drum, high, the black sword under him.
+18.0s — she rolls off the rim to the left; he lands sword first on the skin: it tears right across, the drum caves in and the floorboards under it split open in one wide ragged hole.
+18.5s — the torn red drum, the planks, he and she all drop through the hole, out of the bottom of the frame.
+Light: his black shape against the red ceiling.
+
+SHOT 10 (19–21s)
+In this shot: a vast dark stone hall; high above, one ragged hole in the wooden ceiling with red light in it; THE BELL hanging on its thick rope in the right half of the frame; THE SWORDSWOMAN landing on the left, THE GIANT landing on the right under THE BELL; the tall doorway far on the left.
+CAMERA: very wide, about 100° view, at the height of the floor stones, rushing forward toward them through falling planks; it jolts when he lands at 19.8s.
+19.0s — the torn red drum and broken planks are already falling out of the hole in the ceiling; she drops with them down the shaft of moonlight and lands in a crouch on the left, one hand on the stone.
+19.8s — he lands on both feet on the right, straight under the bronze bell: the floor stones crack under his boots, the torn drum and the planks crash down around them.
+20.4s — he straightens, swings the black sword up onto his shoulder and grins.
+Light: near black, one white moonshaft on the two of them, a dull gleam on the bronze.
+
+SHOT 11 (21–22.5s)
+In this shot: THE SWORDSWOMAN's face, dust on her cheek, hair across one eye.
+CAMERA: close-up on her face, pushing in fast to an extreme close-up of her eyes by 22.0s.
+21.0s — hard breath through her nose; she looks down at the broken sword.
+21.6s — her eyes lift, higher than his head, up the rope.
+22.2s — her eyes narrow and one corner of her mouth lifts.
+Light: white moonlight on half her face.
+
+SHOT 12 (22.5–24.5s)
+In this shot: THE SWORDSWOMAN whole figure on the left, arm drawn back; THE GIANT whole figure on the right under THE BELL, the black sword rising overhead in both fists; the rope above the bell.
+CAMERA: wide side view at waist height; at 23.4s it whips up after the spinning blade, along the rope to the rafters.
+22.5s — he strides at her, the black sword rising over his head.
+23.0s — she whips her arm: the broken sword leaves her hand, spinning.
+23.4s — it spins past a hand above his head; his eyes follow it, he looks back at her and the grin widens.
+24.0s — high above him the spinning blade goes through the thick rope: the strands part with a snap.
+Light: the blade flashes white as it turns.
+
+SHOT 13 (24.5–25.5s)
+In this shot: THE GIANT's face seen from below; above his head the dark open mouth of THE BELL, growing.
+CAMERA: extreme close-up at his chin height looking up, rising toward his face as the shadow comes down.
+24.5s — a round shadow slides down over his face.
+25.0s — his eyes roll upward; the grin drops off his face.
+Light: his face goes dark from the top down.
+
+SHOT 14 (25.5–27s)
+In this shot: THE BELL coming down over THE GIANT on the right; THE SWORDSWOMAN on the left, one sleeve across her face.
+CAMERA: very wide at floor height; the frame is thrown up and to the left by the landing at 25.7s and comes back as the dust rolls past the lens.
+25.5s — THE BELL drops over him, rim first.
+25.7s — it lands: a one-frame white flash with black speed lines, a huge deep boom, the floor stones jump, a ring of dust rolls out across the whole hall.
+26.3s — the dust wave hits her: hair, sleeves and sash blown straight back to the left, her sandals sliding.
+Light: white flash, then grey dust in the moonshaft.
+
+SHOT 15 (27–28.5s)
+In this shot: THE SWORDSWOMAN from the waist up on the left beside the bronze wall of THE BELL on the right, its rim sunk in the cracked stone.
+CAMERA: medium close-up at her shoulder height, walking up to the bell with her; the frame jumps at the bang at 27.8s.
+27.0s — she walks up through the thinning dust and raps the bronze twice with her knuckles: a soft deep hum.
+27.8s — a bang from inside: a fist-shaped dent bulges out of the bronze beside her head; she tilts her head away from it and smiles for the first time.
+Light: first warm gold from the doorway on her face and on the bronze.
+
+SHOT 16 (28.5–30s)
+In this shot: the dented bell large in the right foreground; THE SWORDSWOMAN whole figure walking away toward the bright doorway on the left.
+CAMERA: low beside the bell, pulling back along the floor as she walks away, the bell rocking in the foreground.
+28.5s — she turns and walks toward the doorway, hands empty, sash swinging.
+29.2s — behind her the bell booms and rocks: a second dent, a third.
+29.7s — she is a small dark figure in the gold doorway.
+Light: gold dawn in the doorway, the hall dark.
+
+SOUND
+Steel on steel, roof tiles breaking, lanterns bursting, wood cracking, the rush of a fall, shelves toppling, a sword snapping, floorboards splitting, deep drum booms, drum skins tearing, a blade whirling, a rope snapping, one enormous bronze boom, knuckles on bronze, muffled bangs inside the bell, morning birds. No music.
+
+STYLE
+Hand-drawn 2D cel animation in the look of a high-budget Japanese action anime series: thin sharp detailed ink lines, angular faces, large sharp anime eyes, hair in sharp locks, cloth with many sharp folds; crisp hard-edged cel shading in two tones with large solid black shadow shapes and thin white rim light; detailed hand-painted backgrounds, one strong colour for each level; fine film grain. Sakuga-quality action: sparks, dust, splinters and smoke hand-drawn in sharp angular shapes, drawn speed lines, the three biggest hits as one-frame impact frames in white with black hatching; sharp readable impact poses, faces readable at every close-up.
+
+POSITIVE CONSTRAINTS
+Exactly two characters: THE SWORDSWOMAN on the left and THE GIANT on the right in every shot.
+ONE slim sword with a white-wrapped hilt: whole until SHOT 6, a short broken sword in her fist until SHOT 12, thrown in SHOT 12, her hands empty after that. ONE huge black sword in his fists in every shot until THE BELL covers him.
+Five levels, top to bottom, one after another. THE BELL hangs on its rope until SHOT 12 and is down over THE GIANT from SHOT 14.

@@ -1,0 +1,1 @@
+Let’s go with the yuzu one. Remove the name, make the icon more compact and clean up the shape with /logo-vector-redraw. Oh and make it black

@@ -1,0 +1,31 @@
+SCENE CONTEXT
+One unbroken five-second shot. The person of @selfie walks toward the camera at a strolling pace along a sidewalk in New York City in 1974, eyes on the lens, lips together in a small relaxed smile, arms swinging loosely. The camera travels backward ahead of the person at the same walking speed.
+
+ACTIVE REFERENCES
+@selfie: the person. Take only the face, the hair and the skin tone, exactly as they are in the photo.
+<<<image_3>>>: the place. Take its ground, its buildings and landmarks, its sky and its light.
+<<<image_6>>>: a clothes board with the heads covered on purpose. Take only the clothes, the accessories and the shoes, exactly as they are cut and as they hang. Do not take its bodies, its grey panels, its background, its poses or its light.
+
+WARDROBE
+A 1970s rust-brown leather blazer with wide lapels over a cream shirt with a long pointed collar worn open at the neck; rust-brown flared trousers; brown leather boots. The head is bare: the hair of @selfie stays as it is. The clothes fit the person, hang with real weight and move with the steps.
+
+LOCATION MAP
+The person walks on a New York sidewalk of the 1970s: cracked concrete flags stained with gum and oil, a steel cellar door, litter in the gutter. The sidewalk runs straight away behind the person to the vanishing point. On screen-left, a Manhattan avenue of worn patched asphalt with a steaming manhole, and far along the kerb a row of big 1970s American sedans and one yellow Checker cab. New York City in 1974, a Midtown avenue. Brick and stone buildings with fire escapes, shop awnings and blank marquee signs on the right, a canyon of older stone towers ahead with one art-deco spire above the vanishing point. Wire trash baskets, a fire hydrant, a phone booth. Far away small figures in 1970s clothes walk and big 1970s cars pass along the avenue; steam rises from a manhole.
+
+CAMERA
+The camera moves straight backward ahead of the person at exactly the person's walking speed, at chest height, level and steady as on a dolly track. The camera stays close, about three metres in front of the person, so the person stands tall in the frame from top to bottom. Because the camera travels, the whole place moves past it: the ground flows toward the camera and passes under the bottom edge of the frame at walking speed; things beside the path come into view at the frame edges and recede behind the person; near things slide away slowly; the far landmark barely moves. Real parallax between near and far things. No zoom, no push-in, no cut.
+
+PHYSICS
+Each shoe lands on the ground and stays fixed to that spot while the ground travels away; the feet never slide. The body throws one soft shadow on the ground, joined to the shoes and pointing the same way as the other shadows of the place.
+
+LIGHTING
+Late afternoon, low sun from the left behind the camera, warm light on the right-hand facades, long shadows, a hazy pale sky. Exactly the light of <<<image_3>>>: it falls on the person's face, hands and clothes in every frame, the same light that lies on the ground and on the things around the person. The clothes are never brighter than the brightest lit surface of the place.
+
+OPTICS
+The whole picture, the person included, is a 1974 colour film image on 35mm reversal stock: warm faded colours, lifted blacks, visible grain, slight softness. A wide lens.
+
+AUDIO
+Only the quiet natural sound of the place and the person's steps. No music, no narration, no subtitles.
+
+POSITIVE LOCKS
+One person in the foreground, the person of @selfie, sharp in every frame. The person is large in the frame: the figure fills four fifths of the frame height on every frame, the top of the head one tenth of the frame height below the top edge and the soles of the shoes one tenth above the bottom edge. The whole figure stays inside the frame. One place from the first frame to the last, in one unbroken shot. The first frame already shows the person walking in the place. No readable lettering anywhere.

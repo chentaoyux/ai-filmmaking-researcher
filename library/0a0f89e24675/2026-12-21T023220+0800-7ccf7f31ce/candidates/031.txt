@@ -1,0 +1,9 @@
+I'm sending you my clip. Open Blender and match my real camera exactly.
+
+1. Export every frame of the clip. Keep its exact resolution and frame rate.
+
+2. Track at least 50 points on the background through the whole clip: window corners, roof edges, the tree line. Stay off me and the motorcycle.
+
+3. Solve the camera from those tracks: focal length, position, tilt and every bit of shake. Create a Blender camera that moves exactly like it, frame by frame.
+
+4. Check the match: show me the tracked points projected through the Blender camera on top of my footage at the start, middle and end of the clip. Every point must stay on its feature.

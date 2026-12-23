@@ -1,0 +1,118 @@
+REFERENCES — The Higgsfield elements of this clip; each tag gives only what its line names.
+R1 <<<image_1>>> — the place only: its architecture, materials, light and colours; every shot builds its own angle from its CAMERA line.
+R2 <<<image_2>>> — face, hair, body and costume exactly as in this element.
+R3 <<<image_3>>> — face, hair, body and costume exactly as in this element.
+R4 <<<image_4>>> — face, hair, body and costume exactly as in this element.
+R5 <<<image_5>>> — face, hair, body and costume exactly as in this element.
+
+CRITICAL — What holds through the whole clip.
+C1 Scale: the stone bridge is 5 metres high; <<<image_2>>> is 12 metres, <<<image_3>>> 10 metres, <<<image_4>>> 11 metres tall, <<<image_5>>> is 25 metres long; the trees reach their shoulders
+C2 The giants move as wild animals: slow, heavy, curious, each step sinking into the ground
+C3 The camera stays a hand above the ground in the red grass in every shot, looking up
+C4 Exactly four giants, each one exactly once; the giants are the only figures in the valley
+C5 The cast: <<<image_2>>> , <<<image_3>>> , <<<image_4>>> and <<<image_5>>> , each exactly as its reference shows.
+C6 <<<image_2>>> in this scene: as in its card.
+C7 <<<image_3>>> in this scene: as in its card.
+C8 <<<image_4>>> in this scene: as in its card.
+C9 <<<image_5>>> in this scene: as in its card.
+
+SCENE — Overcast day in a remote valley of pink-red forest with an old stone arch bridge over a turquoise river: four giant biomechanical creatures live here like wild animals and study the place, filmed by a hidden wildlife operator lying low in the red grass.
+
+FORMAT — Multi-shot: exactly six shots, 30 seconds in all, hard cuts between the shots. Real time, every move at its full real speed.
+
+SHOT 1 — opening on a long shot, <<<image_2>>> in frame
+1.1 START  The first frame is already inside the action: <<<image_2>>> stands knee-deep in the turquoise river beside the stone bridge, its long neck already bending down toward the water.
+1.2 ACTION <<<image_2>>> stands in the river by the bridge, bends its long neck down and studies its own reflection in the water.
+1.3 ACTION <<<image_2>>> : frame right, knee-deep in the river; body turned toward the water; eyes its reflection; hands both legs planted in the riverbed.
+1.4 ACTION As a pink leaf lands on the river — <<<image_2>>> the neck bends down in three jerks, the ball head tilts sharply sideways, the amber lens narrows on the water.
+1.5 ACTION As its reflection breaks — <<<image_2>>> it taps the water with the head, jerks back as the splash rises, then lowers again and holds a hand above the surface.
+1.6 OPTICS Long shot: the whole body from head to feet, floor around the feet; <<<image_2>>> 's head sits on the right third line of the frame for the whole shot and looks across the frame toward the left side; the left side of the frame holds the stone bridge on the left. About 107° view: closer than an arm's length: the nearest object near the camera looms huge, <<<image_2>>> 's face swells a little toward the camera, people near the side edges look stretched sideways, every straight line stays straight from the middle to the edges, two people side by side read a room apart, the space races away deep behind. Three-quarter angle on <<<image_2>>> : the camera stands 40 degrees off <<<image_2>>> 's nose line; <<<image_2>>> 's face points toward the left edge of the frame, the near cheek wide, the far eye just behind the bridge of the nose.
+1.7 CAMERA The camera in the red grass at the river edge, at ground, looking past red grass blades and a pink leaf right at the lens, a soft dark shape over the left edge of the frame close to the lens; takes two steps in toward <<<image_2>>> , each step jolting the frame; still moving at the cut; it starts as a pink leaf lands on the river.
+1.8 LIGHT  The key comes from frame left, from behind the people; <<<image_2>>> is side-on to the bright overcast sky over the far ridge: the near cheek lit cool white, the far cheek falls to deep shadow.
+1.9 SOUND  Water dripping off metal, servos whining, the river.
+1.10 END    <<<image_2>>> stands in the river with its head a hand above the water, ripples spreading to the near bank.
+
+SHOT 2 — cut to a long shot, <<<image_3>>> in frame
+2.1 START  The far slope above the river: <<<image_3>>> comes down between the pink trees on its knuckles, the trees reaching its shoulders.
+2.2 ACTION <<<image_3>>> knuckle-walks down the slope, stops at a pink tree, bends it to its visor and smells the leaves.
+2.3 ACTION <<<image_3>>> : frame left, coming down the slope; body turned toward the tree; eyes the leaves at its visor; hands the right fist closed round the trunk, the left knuckles on the ground.
+2.4 ACTION As birds lift off the bridge — <<<image_3>>> it walks three heavy knuckle steps, each one shaking the grass at the lens, pink leaves raining off the trees.
+2.5 ACTION As the leaves brush its visor — <<<image_3>>> it closes one fist round a trunk, bends the crown to its green visor, holds, then lets go and the tree whips back.
+2.6 OPTICS Long shot: the whole body from head to feet, floor around the feet; <<<image_3>>> 's head sits on the left third line of the frame for the whole shot and looks across the frame toward the right side; the right side of the frame holds the forest slope behind on the right. About 107° view: closer than an arm's length: the nearest object near the camera looms huge, <<<image_3>>> 's face swells a little toward the camera, people near the side edges look stretched sideways, every straight line stays straight from the middle to the edges, two people side by side read a room apart, the space races away deep behind. Deep three-quarter angle on <<<image_3>>> : the camera stands 70 degrees off <<<image_3>>> 's nose line; <<<image_3>>> 's face points toward the right edge of the frame, the far eye hidden behind the bridge of the nose, the near ear in view. Layers — near: red grass blades and a pink leaf right at the lens.
+2.7 CAMERA The camera in the red grass by the grey rock, at ground; takes half a step in after <<<image_3>>> as <<<image_3>>> leans forward, half a beat late, carrying a little past; still moving at the cut; it starts as birds lift off the bridge.
+2.8 LIGHT  The key comes from frame left, from behind the people; <<<image_3>>> has the back to the bright overcast sky over the far ridge: the face falls to deep shadow, only the back of the head and the shoulders catch the light; against the light: the camera looks toward the key; <<<image_3>>> reads as a dark shape against it; exposure holds the source.
+2.9 SOUND  Footfalls thudding, a trunk creaking, leaves hissing.
+2.10 END    <<<image_3>>> sits back on its haunches on the slope, both fists on the ground, pink leaves settling on its roof plate.
+
+SHOT 3 — cut to a medium shot, <<<image_4>>> in frame
+3.1 START  The stone bridge: <<<image_4>>> crouches over it, one long hand on the parapet, the river below.
+3.2 ACTION <<<image_4>>> crouches over the stone bridge and touches the moss and the stones with one fingertip, a small white bird landing on its finger.
+3.3 ACTION <<<image_4>>> : frame right, crouched over the bridge; body turned toward the parapet; eyes its own fingertip; hands the right forefinger stretched to the stone, the left hand flat on the bank.
+3.4 ACTION As the stone drops — <<<image_4>>> it runs one fingertip slowly along the parapet, a small stone falls into the river, the skull head tilts after it.
+3.5 ACTION As the bird lands — <<<image_4>>> a small white bird lands on the finger; the creature freezes, lifts the finger to its skull and watches it.
+3.6 OPTICS Medium shot: from the waist up; <<<image_4>>> 's head sits on the right third line of the frame for the whole shot and looks across the frame toward the left side; the left side of the frame holds the bridge arch on the left. About 63° view: three steps away: <<<image_4>>> and the place in natural proportions, the background recognizable and a little out of focus. Profile shot on <<<image_4>>> , about 90 degrees off the lens axis: <<<image_4>>> 's face points straight at the left edge of the frame, one eye, the line of the nose and the lips against the background.
+3.7 CAMERA The camera in the grass under the bridge, at ground, looking past red grass blades and a pink leaf right at the lens, a soft dark shape over the left edge of the frame close to the lens; starts on the nearest object in <<<image_4>>> 's moving hand and climbs with the hand to the face, late, carrying past the eyes; still moving at the cut; it starts as the stone drops.
+3.8 LIGHT  The key comes from frame left, from behind the people; <<<image_4>>> faces the bright overcast sky over the far ridge, lit from above: the cool white light on the forehead, the nose and the cheekbones, the eyes in the shade of the brows, under the chin deep shadow.
+3.9 SOUND  A stone plopping into water, a bird chirping, cables creaking.
+3.10 END    <<<image_4>>> crouches over the bridge with the bird on its raised finger, the skull head a hand from it.
+
+SHOT 4 — cut to a medium shot, <<<image_5>>> in frame
+4.1 START  The river under the bridge arch: the coils of <<<image_5>>> slide out of the turquoise water round the stone pier.
+4.2 ACTION <<<image_5>>> slides out of the river round the bridge pier, lifts its turbine head and draws the falling pink leaves into the spinning blades.
+4.3 ACTION <<<image_5>>> : frame left, rising out of the river; body turned toward the falling leaves; eyes the leaves; hands its coils wrapped once round the pier.
+4.4 ACTION As the water bulges — <<<image_5>>> the coils slide past the lens, wet and loud, yellow bands flashing, the head lifts out of the water.
+4.5 ACTION As the leaves fall past its head — <<<image_5>>> the turbine spins up, a spiral of pink leaves streams into it, the antenna spines twitch, then it blows them out in one puff.
+4.6 OPTICS Medium shot: from the waist up; <<<image_5>>> 's head sits on the left third line of the frame for the whole shot and looks across the frame toward the right side; the right side of the frame holds the bridge pier on the right. About 107° view: closer than an arm's length: the nearest object near the camera looms huge, <<<image_5>>> 's face swells a little toward the camera, people near the side edges look stretched sideways, every straight line stays straight from the middle to the edges, two people side by side read a room apart, the space races away deep behind. Three-quarter angle on <<<image_5>>> : the camera stands 35 degrees off <<<image_5>>> 's nose line; <<<image_5>>> 's face points toward the right edge of the frame, the near cheek wide, the far eye just behind the bridge of the nose.
+4.7 CAMERA The camera at the water edge under the arch, at ground, looking past red grass blades and a pink leaf right at the lens, a soft dark shape over the right edge of the frame close to the lens; follows <<<image_5>>> 's head as it tips, half a beat late, carrying a little past and back; still moving at the cut; it starts as the water bulges.
+4.8 LIGHT  The key comes from frame left, from behind the people; <<<image_5>>> has the back to the bright overcast sky over the far ridge: the face falls to deep shadow, only the back of the head and the shoulders catch the light; against the light: the camera looks toward the key; <<<image_5>>> reads as a dark shape against it; exposure holds the source.
+4.9 SOUND  Water pouring off steel, the turbine rising and falling.
+4.10 END    <<<image_5>>> holds its head high beside the bridge, pink leaves drifting down around it, water running off the coils.
+
+SHOT 5 — cut to a long shot, <<<image_3>>> in frame
+5.1 START  The near bank: <<<image_3>>> and <<<image_2>>> stand together by the river, the bridge behind them.
+5.2 ACTION <<<image_3>>> drums its fists once on the ground; <<<image_2>>> swings its head round, and its amber lens stops on the camera.
+5.3 ACTION <<<image_3>>> : frame left, on the bank; body turned toward <<<image_2>>> ; eyes the river; hands both fists on the ground.
+5.4 ACTION <<<image_2>>> : frame right, standing over the bank; body turned toward the grey rock; eyes the lens of the camera; hands the neck stretched forward.
+5.5 ACTION As the bird flies off the bridge — <<<image_3>>> it lifts both fists and drops them on the bank, the ground jumps, the frame jolts.
+5.6 ACTION As the frame jolts — <<<image_2>>> its head snaps round, the neck stretches low over the grass toward the lens, the amber lens widens and holds.
+5.7 OPTICS Long shot: the whole body from head to feet, floor around the feet; <<<image_3>>> 's head sits on the left third line of the frame for the whole shot, the face toward the left edge; the right side of the frame holds <<<image_2>>> tall on the right. About 107° view: closer than an arm's length: the nearest object near the camera looms huge, <<<image_3>>> 's face swells a little toward the camera, people near the side edges look stretched sideways, every straight line stays straight from the middle to the edges, two people side by side read a room apart, the space races away deep behind. Three-quarter angle on <<<image_3>>> : the camera stands 45 degrees off <<<image_3>>> 's nose line; <<<image_3>>> 's face points toward the left edge of the frame, the near cheek wide, the far eye just behind the bridge of the nose. The stone bridge stays in the middle distance and the river runs across the frame on every cut.
+5.8 CAMERA The camera in the red grass by the grey rock, at ground, looking past red grass blades and a pink leaf right at the lens, a soft dark shape over the right edge of the frame close to the lens; walks backwards ahead of <<<image_3>>> at their pace; still moving at the cut; it starts as the bird flies off the bridge.
+5.9 LIGHT  The key comes from frame left, from behind the people; <<<image_3>>> is side-on to the bright overcast sky over the far ridge: the near cheek lit cool white, the far cheek falls to deep shadow; <<<image_2>>> is lit the same way by the same key.
+5.10 SOUND  Two heavy thuds, a servo snap, then quiet.
+5.11 END    <<<image_2>>> holds its head low over the grass, the amber lens on the camera; <<<image_3>>> turns its visor the same way.
+
+SHOT 6 — cut to a close-up, <<<image_4>>> in frame
+6.1 START  The grass by the grey rock: the white skull head of <<<image_4>>> comes down over the lens, the other giants small behind it.
+6.2 ACTION <<<image_4>>> lowers its skull head a hand from the lens, breathes on it, then lifts away and follows the others up the valley.
+6.3 ACTION <<<image_4>>> : frame right, bent low over the grass; body turned toward the lens; eyes the lens, then the valley; hands one long hand flat in the grass beside the camera.
+6.4 ACTION As its hand lands beside the camera — <<<image_4>>> the skull lowers until it fills the frame, a hiss of warm air bends the grass and fogs the lens edge, the head tilts once.
+6.5 ACTION As the fog clears — <<<image_4>>> it lifts away, turns and walks after the three others toward the bridge, looking back once.
+6.6 OPTICS Close-up: the face from the chin to the hairline; <<<image_4>>> 's head sits on the right third line of the frame for the whole shot, the face toward the right edge; the left side of the frame holds the far giants small on the left. About 84° view: about one step away: the whole place around <<<image_4>>> reads, the far wall small and distant, the nearest object in front looming larger than it is, every straight line of the place straight out to the frame edges. Three-quarter angle on <<<image_4>>> : the camera stands 30 degrees off <<<image_4>>> 's nose line; <<<image_4>>> 's face points toward the right edge of the frame, the near cheek wide, the far eye just behind the bridge of the nose.
+6.7 CAMERA The camera in the red grass by the grey rock, at ground, looking past red grass blades and a pink leaf right at the lens, a soft dark shape over the left edge of the frame close to the lens; steps back half a step from the two, late, the frame rising and falling with the operator's breathing as the world keeps moving between them and the lens; still moving at the cut; it starts as its hand lands beside the camera.
+6.8 LIGHT  The key comes from frame left, from behind the people; <<<image_4>>> has the back to the bright overcast sky over the far ridge: the face falls to deep shadow, only the back of the head and the shoulders catch the light; against the light: the camera looks toward the key; <<<image_4>>> reads as a dark shape against it; exposure holds the source.
+6.9 SOUND  A long hiss of air, footfalls fading, the river.
+6.10 END    The four giants walk away up the valley past the bridge, <<<image_4>>> last, its head turned back toward the lens.
+
+STYLE — The style of the whole clip.
+S1 Documentary. Live-action wildlife photography: real weathered metal, scratched paint, hydraulic oil, wet stone, infrared pink-red foliage, soft film texture, fine grain.
+S2 Camera style: Every shot is a handheld camera carried on the shoulder of a living operator: the frame rises and falls with his breathing and trembles with his steps, the horizon rolls a little and rights itself; every move starts half a beat after the action, the reframing always arrives late, overshoots and comes back; a passing shoulder covers the frame for a moment and he finds them again. Every shot has its own angle and height; the people are pinned on a vertical third for the whole shot, the other side balanced by a named thing.
+S3 Light: every lumen comes from exactly one source: key: the bright overcast sky over the far ridge from above and behind the giants, above the heads, reaching the whole valley, soft, cool white; dark: the underside of the bridge arch, the bellies of the giants and the forest under the trees. Shadow stays shadow; the only other light is soft sky fill. The light belongs to the place and holds on every cut: whatever angle the camera takes, the light on the people keeps coming from these sources, from the same directions, in the same colours. Every face is modelled by the key alone: the side toward it is lit, the side away from it falls to deep shadow. Beyond the reach of the sources the place is lit only by soft sky fill. Exposure is set for the lit skin; the dark parts of the place and of the faces stay at their own depth in every shot. Light behaves physically: it falls off with distance, bounces off the surfaces it actually hits and carries their colour onto what is close to them, and reflects in glass, water and metal; beyond the reach of the sources and of the lit surfaces, the place is dark. The picture holds only the light named here; every other lamp, tube, screen and window in the place stays dark. Halation and bloom sit only around the visible sources themselves.
+S4 Colour and light 70/20/10: 70% pink-red foliage and grass, 20% grey stone and weathered metal, 10% turquoise water.
+S5 The air stays clear: dust, powder, smoke, steam, spray, sparks, crumbs and feathers appear only where this prompt names their cause, and they come only from that cause. A light breeze moves through the place the whole time: it lifts loose strands of hair and the edges of clothing, stirs whatever hangs loose, and keeps moving to the last frame.
+S6 Shared, unspoken: nothing is performed for the camera: the giants are busy with water, trees, stone and each other; the only event is the moment one of them finds the lens. <<<image_2>>> wants: drink and read the water; because thirst and curiosity; against its own reflection; plays it as lower the head, tilt it, tap the surface. <<<image_4>>> wants: find out what hides in the grass; because a new smell; against the small thing does not move; plays it as creep close, lower the skull, breathe on it, lose interest. Emotion lives in behaviour under pressure: every reaction starts before the partner's line ends; the eyes arrive first and the head follows; heads ride the breath; hands stay busy with their task and stop dead on the word that lands; faces stay small and real, every reaction lives in the eyes, the breath and the hands. Arc: the valley, which ignores the camera, finds it, sniffs it and lets it be.
+
+LOCATION — Near the camera: red grass blades, pink leaves and the edge of the grey rock. Far: the pink-red forest slopes and the white sky. The camera always stays on this side, and screen direction holds on every cut: the stone bridge stays in the middle distance and the river runs across the frame on every cut. The world here keeps moving the whole time, in every shot, behind and around the people: over the whole valley, pink leaves fall from the trees and drift across the frame, all the time; over the bridge and the river, small white birds lift off the bridge and circle, when a giant moves. In close shots this life goes on behind the faces, soft and still moving.
+
+AUDIO — Sound only: heavy footfalls that shake the ground; hydraulics hissing and servos whining; metal creaking; river water; the turbine humming; the operator's held breathing; bird calls; leaves rustling; wingbeats, bird calls. No music.
+
+CONSTRAINTS
+X1 No subtitles.
+X2 The cast: <<<image_2>>> , <<<image_3>>> , <<<image_4>>> and <<<image_5>>> , each exactly as its reference shows.
+X3 The stone bridge stays in the middle distance and the river runs across the frame on every cut.
+X4 Bodies and objects stay solid; every route goes around them.
+X5 The light of every shot comes only from the place's own sources, from the same directions and in the same colours; the dark stays dark.
+X6 The camera is a living handheld camera on the shoulder among them in every shot, still moving at every cut.
+X7 Every body and object is solid, has its own weight and keeps its shape: walls, glass, doors, furniture and bodies stay whole; routes go around tables, people and walls; a door swings open first, pushed by a hand, and the body steps through the open doorway; hands rest on surfaces and grip objects from outside; contact pushes back.
+X8 Every action leaves its result in the frame: what is cut stays cut, what falls stays down, what is opened stays open, and the next shot starts from that state.
+X9 Every step lands with real weight: the heel strikes, the weight rolls over the foot, the hips shift, the toe pushes off; a run keeps real ground contact, the knees lift and the arms swing against the legs.
+X10 The character elements give only the people; the light on them and everything around them come from the place element.

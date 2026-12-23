@@ -1,0 +1,59 @@
+Use the uploaded image as the primary character
+and environment reference.
+
+CHARACTER IDENTITY:
+Preserve the original facial identity,
+facial bone structure, eye shape, nose,
+lips, jawline, skin complexion, age,
+hairstyle and distinctive physical features.
+
+Maintain natural skin texture, realistic
+human anatomy and original body proportions.
+
+WARDROBE CONTINUITY:
+Preserve the exact clothing design,
+fabric materials, textures, colors,
+accessories and existing clothing details.
+
+ENVIRONMENT CONTINUITY:
+Maintain the established architectural layout,
+physical object positions, environmental
+landmarks and spatial relationships.
+
+Preserve the original time of day,
+weather conditions and atmospheric details.
+
+LIGHTING CONTINUITY:
+Maintain the original lighting direction,
+color temperature, exposure, shadow intensity,
+reflections and cinematic color grading.
+
+CAMERA CONTROL:
+Only modify the camera position, viewing angle,
+focal length and framing explicitly requested
+in the accompanying shot description.
+
+The character remains in the original
+physical position unless otherwise specified.
+
+Maintain the original facial expression,
+body posture and direction of gaze.
+
+VISUAL QUALITY:
+Ultra-photorealistic live-action cinematography,
+physically believable perspective,
+natural optical depth of field,
+realistic skin details and subtle film grain.
+
+RESTRICTIONS:
+No unnecessary character redesign.
+No unwanted wardrobe modifications.
+No unexpected environmental changes.
+No additional characters.
+No duplicated subjects.
+No artificial facial smoothing.
+No anatomical distortion.
+No unwanted text or watermarks.
+
+Deliver a single cinematic image with
+consistent visual identity.

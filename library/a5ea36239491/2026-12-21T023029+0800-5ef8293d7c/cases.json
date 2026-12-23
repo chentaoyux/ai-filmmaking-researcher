@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Step 2 — Run the editing prompt",
+    "section": "Part 1 — Edit a Reel With One Reference and One Prompt",
+    "review": "What it does: Turns your raw clip into a finished 9:16 Reel in the style of the reference: tight cuts, word-by-word captions, punch-in zooms and motion graphics.\n\nRun it in: Muse Video 2 on Higgsfield. Attach the reference first and your footage second.",
+    "media": [
+      {
+        "type": "VIDEO",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CP7fXM9245iqnzzAR3d5ZvCWkE/1ef6e4e0-aa80-41d5-9509-319d1b5ca90f.mp4",
+        "alt": ""
+      }
+    ],
+    "caption": "",
+    "params": {
+      "videoModel": "muse_video_2_0"
+    },
+    "prompt": "Edit my raw footage into a finished vertical Reel.\n\nVIDEO 1 (first attached video) = STYLE REFERENCE. Copy only its edit: cut rhythm, shot length, punch-in zooms, transitions, caption style and position, motion graphics, colour grade, energy. Do not copy its people, footage, words, logos or music.\n\nVIDEO 2 (second attached video) = MY RAW FOOTAGE. Keep the speaker's face, voice, words and lip sync exactly as recorded. Do not add or change anything that is said.\n\nEdit VIDEO 2 in the style of VIDEO 1:\n1. CUTS: remove silences, filler words and dead air. Match the reference's shot length and cut on the rhythm of the speech.\n2. HOOK: the first 2 seconds open on the strongest line, with a big caption and a fast punch-in.\n3. FRAMING: punch in on key words, smooth push-ins between cuts, the way the reference does it.\n4. CAPTIONS: word-by-word captions of the exact spoken words, in the reference's font weight, size, colour and position. Highlight one key word per line. Keep all text clear of the top 12% and bottom 20% of the frame.\n5. MOTION GRAPHICS: add the same kind of animated elements the reference uses (pop-ups, arrows, counters, inserts), only where they support what is being said.\n6. SOUND: original voice clean and upfront, subtle whooshes on transitions, no new music.\n7. COLOUR: match the reference grade.\n\nOutput: 9:16 vertical, no extra logos, no invented text.",
+    "timeline": []
+  },
+  {
+    "title": "Step 3 — Finish a longer Reel",
+    "section": "Part 1 — Edit a Reel With One Reference and One Prompt",
+    "review": "What it does: Edits the next part of your footage in the identical style, so the parts cut together as one Reel. In Part 2, Claude does this splitting and joining for you.\n\nRun it in: Muse Video 2 on Higgsfield, once for every extra 18 seconds, with the same reference attached first.",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "muse_video_2_0"
+    },
+    "prompt": "Same job as the previous part. VIDEO 1 is the same style reference. VIDEO 2 is the next part of my raw footage. Keep the identical caption style, colour grade, zoom style and pacing as the previous part so the parts cut together as one Reel. Start on the first spoken word: no intro, no hook card, no repeated text.",
+    "timeline": []
+  },
+  {
+    "title": "Step 4 — Fix one detail without redoing the edit",
+    "section": "Part 1 — Edit a Reel With One Reference and One Prompt",
+    "review": "What it does: Changes a single thing in a finished clip, such as a caption colour or a typo, and leaves everything else untouched.\n\nRun it in: Muse Video 2 on Higgsfield, in video edit mode, with only the finished clip attached.",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "muse_video_2_0"
+    },
+    "prompt": "Keep this video exactly as it is: the same cuts, timing, speaker, voice and captions. Change only this: [one fix, for example: make the captions yellow and move them 10% higher].",
+    "timeline": []
+  }
+]

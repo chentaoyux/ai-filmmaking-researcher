@@ -1,0 +1,22 @@
+① MATERIALS
+The whole film is a handmade claymation world on the sea floor: every character, prop and set is sculpted from matte modelling clay with fingerprints, tool marks and slightly lumpy edges, lit like a high-end stop-motion feature, photographed on a real miniature set with real lenses, natural film grain. Every character, prop and location looks exactly like its reference in every shot.
+CAST: @leo — the retired killer. @boss — the crime boss. @larry — the boss's bodyguard.
+PROPS: @golden_pistol — @leo's gun. @burger_car — @leo's stolen car.
+LOCATIONS: @bob_home — @leo's house. @office — the boss's office. @club_street — the street outside the nightclub with its parking lot.
+WEATHER: a heavy night downpour in every outdoor shot; rain streams down every window in the indoor shots.
+
+② CONCEPT LINE
+Parallel cut: @leo loads his golden gun at home while the boss on the phone orders his bodyguard to protect his son; @leo walks through the rain and finds his stolen car parked outside the club.
+
+③ TIMELINE (12 s, HARD CUT between every shot)
+0.0–2.0 — SHOT 1. 35mm medium, past the warm hanging bulb in the foreground, handheld shoulder sway, the operator walks slowly towards the table. In @bob_home @leo sits at the table, takes @golden_pistol out of the open case and slides the magazine in with a sharp click; behind him rain streams down the porthole. Sound: heavy rain drumming on the roof, a metal click.
+2.0–3.4 — SHOT 2. 85mm close-up from a low angle at table height, handheld breathing sway. His clay fingers pull back the slide of @golden_pistol; it snaps forward, the bulb light glints on the gold. Sound: the slide racking.
+3.4–5.4 — SHOT 3. 50mm medium three-quarter of @boss in @office, handheld step towards him; he presses the receiver to his head and leans forward over the desk. @boss, low and tense: "He's coming. Protect my son."
+5.4–7.0 — SHOT 4. 50mm medium low angle of @larry under the neon sign on @club_street, rain bouncing off his shell, a phone at his head, handheld shake; he clacks one big claw shut and nods. @larry: "Got it, boss."
+7.0–8.6 — SHOT 5. 24mm at ground level beside a puddle, handheld, the operator walks backwards in front of the feet. @leo's black shoes stride through the puddles in the downpour, each step splashing water. @boss, off-screen through the phone: "Whatever it takes."
+8.6–12.0 — SHOT 6. 50mm over-the-shoulder from behind @leo, handheld, the operator walks behind him. Focus starts on his wet shoulder and dripping black hair, then racks forward onto the neon club and @burger_car parked under a streetlamp in the lot; @leo slows down and stops, rain running off him. Sound: the downpour, a muffled club bass behind the walls.
+
+④ GLOBAL LOCK
+CAMERA: every shot is filmed by one operator holding the camera by hand on his shoulder; in every frame the image moves — steps, sways, breathing, small reframings — like a raw handheld documentary inside a stop-motion set. Subjects sit in the left or right third at diagonal angles.
+VOICES: @boss — male, 60s, gravelly old sea-captain voice, slow and heavy. @larry — male, 30s, deep booming bodybuilder voice, short and confident. @leo stays silent.
+Dialogue language: American English. Speech starts at 0.5 s of its shot, pauses between lines stay under half a second. The soundtrack is only the rain, metal clicks, footsteps, the club bass and dialogue. Every surface is clean of lettering.

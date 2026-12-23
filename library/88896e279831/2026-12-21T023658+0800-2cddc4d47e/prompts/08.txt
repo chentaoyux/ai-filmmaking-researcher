@@ -1,0 +1,35 @@
+SCENE CONTEXT
+Locked frame, one wide view. Late afternoon in autumn on a narrow stone bridge high above a gorge, in a hidden valley of waterfalls. One shot, 5 s, a single take at real speed: the person of @selfie , an archer, draws an arrow from the quiver, raises a longbow to full draw toward the upper right of the frame and lets the arrow fly.
+
+STYLE
+STYLE: Live-action photography; real skin with pores. No music, no music effects, only SFX.
+
+LIGHTING
+Low golden sun, outside the frame beyond its top left corner and behind the camera: it rakes across the valley from the left, lights the left side of the face and of the cloak warm gold, makes the waterfall mist glow, and leaves the cliffs on the right in cool blue-grey shade. Natural light only.
+
+SPATIAL LAYOUT
+The bridge, 100% as in <<<image_15>>> : pale worn flagstones about three metres wide running straight away from the lens, open edges on both sides with the gorge dropping away, a tall white waterfall across the gorge on the left, a house of pale carved stone with pointed arches at the far end of the bridge, autumn trees in gold and copper.
+@selfie — the person, 100% as in this reference: the face, the hair and the skin tone.
+<<<image_20>>> — the person's outfit, 100% as in this reference, from the cloak to the boots, with the quiver of white-fletched arrows on the back. The board shows the outfit without a face on purpose: the face is the face of @selfie .
+The person is on the bridge deck six steps from the lens, whole in the frame from head to boots, about half the height of the frame; chest toward the lens; the head is left of the middle of the frame. A slender longbow of pale carved wood with gold inlay is in the hand of the arm nearer the right edge of the frame.
+First frame: the person is already on the bridge with the longbow low in the hand of the arm nearer the right edge of the frame, the other hand rising to the shoulder, eyes toward the top right corner of the frame; the cloak moves in the wind.
+
+SHOT STRUCTURE
+5 s, one shot: a single continuous take, real speed. SHOT 1 — about 63° view, wide, locked frame at chest height. The film is wordless.
+
+SHOT 1 (0–5s)
+In this shot: the person of @selfie , left of the middle of the frame, in the outfit of <<<image_20>>> ; one longbow in the hand of the arm nearer the right edge of the frame, the other hand free.
+CAMERA: locked frame at chest height, six steps from the person, about 63° view: the whole figure from head to boots, with flagstones under the boots and open sky above the head and to the right of it; the frame is the same from the first second to the last.
+0.0–1.2s — the free hand reaches over the shoulder and draws one white-fletched arrow from the quiver.
+1.2–2.2s — the arrow goes onto the string and the bow rises toward the top right corner of the frame, the bow arm straight.
+2.2–3.6s — full draw: the string is at the cheek and the arrowhead points past the top right corner; the chest lifts on one long breath and the cloak streams toward the right; the eyes look along the arrow, past the top right corner of the frame.
+3.6–5.0s — the fingers open: the arrow flies out through the top right corner of the frame, the string snaps forward and hums; the bow comes down, still in the hand, and the eyes follow the arrow.
+Light: golden sun from the left and behind the camera: the face is warm and bright on its left side; the shadow of the body lies on the flagstones toward the right, joined to the boots.
+
+SOUND
+The steady roar of the waterfalls and wind in the leaves. The creak of the bow at full draw, the snap and hum of the string, the whisper of the arrow.
+
+POSITIVE CONSTRAINTS
+Exactly one person in the film: the person of @selfie , with the face of @selfie in every frame.
+The outfit is 100% as in <<<image_20>>> and the bridge is 100% as in <<<image_15>>> ; one longbow, in the hand of the arm nearer the right edge of the frame.
+One wide locked take: the whole figure in the frame, the head left of the middle; one arrow, out through the top right corner.

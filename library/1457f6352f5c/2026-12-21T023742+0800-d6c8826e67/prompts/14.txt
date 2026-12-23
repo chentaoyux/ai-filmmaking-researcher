@@ -1,0 +1,29 @@
+NO MUSIC ANYWHERE IN THIS FILM — real recorded sound only.
+TWO SHOTS, EIGHT SECONDS IN TOTAL, ONE HARD CUT BETWEEN THEM.
+
+INPUTS:
+<<<image_1>>> = PLACE OF SHOT 1 — THE ONLY SOURCE OF THE OFFICE. The floor-to-ceiling glass wall, the view down onto the autumn park and the skyline, the orange, yellow and cream bean-bag poufs along the glass, the small round side table, the plants, the office desks deeper in the room and the light are copied exactly from <<<image_1>>>. Nothing is invented. We are high up, on the 15th floor.
+<<<image_2>>> = PLACE OF SHOT 2 — THE ONLY SOURCE OF THE BUILDING AND THE STREET. The dark glass tower with its grid of vertical mullions, the pre-war buildings on the left, the dark tower and the tall slim tower on the right, the autumn trees, the plaza and the lawn are copied exactly from <<<image_2>>>. Nothing is invented.
+<<<image_3>>> = THE DINOSAUR — take its exact look: the very long neck, the small head with the rounded crest above the eyes, the wrinkled grey-green hide, the pillar legs, the front legs longer than the hind legs. Ignore its meadow, its overcast sky and the birds on its back.
+@character_sheet = THE MAIN CHARACTER — THE ONLY SOURCE OF THEIR LOOK. Take their face, their hair and their exact outfit: dusty-pink linen shirt worn open and knotted at the waist over a royal-blue tee, sleeves rolled, wide beige chino culottes below the knee with a brown leather belt, grey wool socks, brown leather hiking boots. Ignore the grey studio backdrop and the panel layout of @character_sheet.
+SCALE: the dinosaur is colossal — standing on the plaza, its head reaches the 15th floor of the tower.
+
+SHOT 1 — INSIDE, PROFILE, ABOUT FIVE SECONDS:
+The main character lies back on the big orange bean-bag pouf right against the glass wall, relaxed, legs stretched out, a laptop on their lap, typing and scrolling, focused on the screen. We see the main character FROM THE SIDE, IN PROFILE, the camera inside the room facing the glass, the whole window and the autumn park far below filling the background behind them.
+Below the window, outside, something rises: slowly and steadily, from the bottom edge of the glass upward, the small head of the dinosaur on its long neck comes up into the window right behind them, rising until it fills the lower half of the glass, and stops, looking in through the window at them with a calm curious eye, a faint mist of breath spreading on the glass.
+The main character keeps typing for a moment, unaware. Then their fingers stop on the keys. The main character freezes, slowly turns their head toward the window — and is face to face with it through the glass. A long still beat: the two of them looking at each other, the dinosaur blinking once, slowly.
+Camera: handheld at sitting height, a medium-wide profile shot, slight natural breathing shake, focus on the main character, the dinosaur's head sharp enough to read through the glass. Cinematic anamorphic look: oval bokeh, a soft horizontal flare off the glass, fine film grain, soft halation.
+
+HARD CUT.
+
+SHOT 2 — OUTSIDE, SUPER WIDE FROM FAR AWAY, ABOUT THREE SECONDS:
+The same building from <<<image_2>>>, seen from very far back across the park so the WHOLE TOWER and the WHOLE DINOSAUR fit in the frame. The colossal dinosaur stands on the plaza beside the tower, its body among the autumn trees, its four huge legs on the ground, its long neck rising up along the glass facade, and its head resting close to the glass AT THE 15TH FLOOR, looking in. Its tail sways slowly; its sides rise and fall with a slow breath. The neighbouring buildings stand exactly as in <<<image_2>>>. The windows of the tower are ordinary glass reflecting the sky and the city — no person is visible in any window, nothing inside the building is highlighted.
+Camera: a wide, long-lens establishing shot from far away, a very slow gentle push-in. Same anamorphic look and grain.
+
+LIGHT: low warm autumn sun and soft haze, matching <<<image_1>>> and <<<image_2>>>.
+
+REALISM: real footage — real weight and slow breathing in the dinosaur, its hide folding as the neck moves, real reflections of the head in the glass, real skin with pores on the main character, real creases in the linen. Nothing glides, nothing floats, nothing moves like an animation rig.
+
+SOUND DESIGN, NO MUSIC: shot 1 — quiet office room tone, soft laptop typing, the faint creak of the bean-bag, then a deep slow breath and a low soft rumble right outside the glass, the typing stops, silence, one more slow breath; shot 2 — wide city ambience, distant traffic, wind in the trees, a far-off deep low call of the dinosaur. Absolutely no music, no score, no strings, no drone track, no sound cue.
+
+NEGATIVE: no music, no score, no soundtrack, no beat; no more than one cut, no third shot; no dinosaur breaking the glass, no head coming inside the room; no main character visible in the windows in shot 2, no person highlighted in any window, no glowing window; no dinosaur smaller than the 15th floor; no other animals, no birds; no other people in the office; no change to the main character's face, hair or outfit; no readable text, no logos, no content on the laptop screen; no waxy skin, no CGI look, no video-game look, no slow motion.

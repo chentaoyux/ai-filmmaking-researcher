@@ -1,0 +1,97 @@
+AUDIO RULE: NO MUSIC at any point — no score, no songs. No speech, no narration. Only the sound effects listed in AUDIO.
+
+RULE #1 — THE LOOK. Hand-drawn 2D animation cel frames, not illustration: a modern city at night, characters drawn with very few lines, a thin loose expressive outline, flat single-tone colour fills, no shading on faces or clothes, a deliberately flat picture plane, exaggerated readable poses. People are slim and angular in plain flat clothing. Creatures are bulky, rounded, soft and heavy — slightly cute, yet eerie. A restrained dark palette of six flat colours and one acid accent, hot pink #ff2e88, used ONLY for the laces of her boots. Every liquid is flat, thick, opaque black. Violence is drawn graphically: a held wind-up pose, one smear frame, then flat shapes that part cleanly along the line of the blade and bursts of flat black — silhouettes and splashes, never anatomy, never insides, never red.
+
+RULE #2 — ONE NIGHT, ONE CHAIN OF EVENTS. She hunts the creatures that people have turned into; the last one she cuts down is the man she loves. Every shot starts where the previous one ended. Her coat starts clean off-white and the black stays on it: a splash across the chest after SHOT 1, the right sleeve black after SHOT 4, the whole front black after SHOT 5, never clean again. Every creature that is cut deflates into the flat empty clothes of a person. Her boots have hot-pink laces; the lace of her LEFT boot is untied and trails on the ground in every shot of the night. It is tied only in the MEMORY (SHOT 3) and is never tied again. She never embraces him. Exactly two hits (SHOT 1 and SHOT 9) are marked by one pure black frame then one pure white frame. No text, letters or logos anywhere.
+
+FORMAT MODE: 30 seconds, 16:9, 14 shots, hard cuts, hand-drawn 2D cel animation on twos and threes: poses are held, moves are sudden.
+
+SCENE CONTEXT:
+Place: a city at night after rain — an alley, the ramp and one level of a multi-storey car park, its open roof under a blank billboard. Flat dark buildings with small off-white squares of windows, sagging wires, puddles as flat shapes.
+Palette: deep navy #0d1326 (sky), dark teal #17424a (buildings), cold grey #7d8794 (concrete), off-white #ece8df (her coat, faces, windows, the blade), dull grey-violet #5b5470 (creatures), black (hair, outlines, boots, all liquid).
+SHE — a slim adult woman with a short black bob, a long off-white raincoat buttoned to the neck, black boots with hot-pink laces; a face of very few lines — two short brows, small dark eyes, a short mouth. She carries a long straight single-edged blade.
+HE — a slim adult man with messy black hair and a grey hooded sweatshirt.
+THE CREATURES — bulky rounded soft bodies of dull grey-violet, a head taller than her, on short legs, each with one disturbing feature: a second mouth across the belly; a blank head with two empty round white eyes; a neck twice too long; fingers twice too long.
+THE LARGEST CREATURE — the biggest, twice her height: a hunched soft grey-violet mass with two small empty round white eyes and very long fingers.
+
+LIGHTING: no light effects, no glow, no gradients. Night is the flat dark colours themselves; a lit place is a flat grey or off-white patch with a hard edge. In the last shot the sky becomes flat cold grey with one thin pale-orange line on the horizon.
+
+AUDIO: rain dripping, a far traffic hum, her quick breathing, boots on wet concrete, a loose lace slapping the ground, the blade whistling, heavy wet splashes, soft bodies thudding, cloth flopping onto concrete, a lace pulled tight, two soft pats on leather, a low childlike moan, total silence for one second after the hit in SHOT 9, a body falling softly, steel ringing on concrete, one choked sob, wind at dawn.
+
+SHOT 1 (0.0–1.5s)
+Camera: locked, side-on wide, tilted horizon.
+Composition: a narrow alley; SHE at right in a low stance, blade drawn back; the CREATURE with a mouth across its belly lunging at her from the left, both mouths open.
+Action: wind-up pose held 4 frames; one smear frame of the blade; one pure black frame, one pure white frame. The creature stands still — then its upper half slides off the lower along a clean diagonal. A fan of thick black sprays across the wall and across the chest of her coat.
+
+SHOT 2 (1.5–3.0s)
+Camera: locked, low close-up at ground level.
+Composition: the two halves on the wet concrete; her black boots at right, the pink lace of the left boot untied, its two ends lying on the ground.
+Action: both halves sag like emptied sacks and flatten into the clothes of a person: an office jacket, trousers, one shoe in a black puddle. Her boots step over them and walk out of frame left, the untied pink lace dragging through the black.
+
+SHOT 3 (3.0–5.0s) — MEMORY
+Camera: locked close-up, level.
+Composition: a plain flat off-white background; her black boot with its pink lace untied; his two hands in grey cuffs; no faces.
+Action: his hands tie the lace in a double bow, pull it tight, and pat the toe of the boot twice. The hands stay on the boot for one second.
+
+SHOT 4 (5.0–7.0s)
+Camera: side-on wide, travelling with her; hand-drawn wide-angle distortion, limbs foreshortened toward the viewer.
+Composition: the car-park ramp; SHE running up it to the left, the untied lace flying behind her left boot; two CREATURES — the blank-headed one and the long-necked one — coming down at her.
+Action: she runs two steps up the side wall and sweeps the blade level in one stroke — one smear frame. She lands behind them. One held beat: the top halves of both slide off sideways. Black arcs out in a wide fan; her right sleeve turns black.
+
+SHOT 5 (7.0–8.5s)
+Camera: locked, low angle, medium.
+Composition: SHE in the centre; the long-fingered CREATURE rising behind her, its fingers closing on the back of her coat.
+Action: it lifts her off the ground. She cuts upward: its arm comes away as one flat piece, fingers still gripping her coat. She turns in the air and brings the blade straight down from the top of its head to the floor; the two halves fall apart left and right. A black burst covers the whole front of her coat.
+
+SHOT 6 (8.5–10.5s)
+Camera: locked, wide, level.
+Composition: one empty level of the car park; a trail of flat empty clothes in black puddles — a jacket, a dress, a work overall, single shoes — leading from the right foreground to SHE, small at left.
+Action: she walks away from us toward a stairway door, black falling from the tip of the blade in single drops, the pink lace trailing behind her left boot. She does not look back. Hold.
+
+SHOT 7 (10.5–13.0s)
+Camera: locked, wide, level.
+Composition: the open roof; a tall blank billboard at left; under it THE LARGEST CREATURE sits hunched at the roof edge with its back to us; SHE in the right foreground, seen from behind.
+Action: it rocks slowly and moans. She stops. She raises the blade over her shoulder — pose held for half a second — and runs at it.
+
+SHOT 8 (13.0–15.5s)
+Camera: locked, medium close, slightly low.
+Composition: THE LARGEST CREATURE fills the left two thirds, turning toward her; SHE enters from the right and stops over it, blade raised; her left boot with the untied pink lace at the bottom of the frame.
+Action: it does not attack. It sinks down in front of her, and its very long fingers reach for her untied lace and take hold of its two ends — nothing more: no knot, no bow. Her eyes, held 8 frames: they widen. The blade is already coming down — one smear frame.
+
+SHOT 9 (15.5–17.0s)
+Camera: locked, side-on wide; both figures in black silhouette against the navy sky.
+Composition: SHE at left, standing, blade low; THE LARGEST CREATURE at right, bowed at her feet.
+Action: one pure black frame, one pure white frame. Both stay frozen in total silence for one second. Then a diagonal line opens across its bent back from shoulder to hip, and a flat black fountain rises and falls back as black rain.
+
+SHOT 10 (17.0–19.5s)
+Camera: locked, medium, level.
+Composition: THE LARGEST CREATURE in the centre, bowed at her boot; SHE standing over it.
+Action: the only transformation in the film: the huge soft body sinks, shrinks and narrows, its grey-violet draining to off-white, until it is HE in his grey sweatshirt, kneeling at her boot with the two ends of the pink lace still in his fingers. She stands frozen over him, the blade low in her hand. She does not touch him.
+
+SHOT 11 (19.5–23.0s)
+Camera: locked close-up, level.
+Composition: the framing of SHOT 3, now over dark concrete: her black boot, the pink lace untied; his two pale hands in grey cuffs; no faces.
+Action: his fingers cross the two ends and pull the first knot tight. They make one loop. They begin the second — and stop. The loop slips open. Both hands slide off the boot and drop out of frame. The lace lies untied. Hold.
+
+SHOT 12 (23.0–24.5s)
+Camera: locked, wide, level.
+Composition: SHE standing at left; HE on his knees at her boot.
+Action: he sinks slowly onto his side and lies still at her feet. The blade drops from her hand and rings on the concrete. She stays standing.
+
+SHOT 13 (24.5–27.0s)
+Camera: locked close-up, level.
+Composition: her face, black across the cheeks and brow.
+Action: her mouth opens without a sound. Two flat off-white lines run down through the black on her cheeks. One choked sob. Hold.
+
+SHOT 14 (27.0–30.0s)
+Camera: locked, wide, level.
+Composition: dawn on the roof: flat cold grey sky, one thin pale-orange line on the horizon. In the foreground the blade lies alone in a black puddle. Behind it HE lies covered from head to foot with her stained coat. Far away at the roof edge SHE, small, in a black sweater, walks away with her back to us; behind her left boot the untied lace trails — one thin pink line.
+Action: nothing moves except her, walking. The wind lifts one corner of the coat. Hold.
+
+PHYSICS: creatures are soft and heavy like full sacks: a cut parts them cleanly, the pieces slide, drop with a wet thud and deflate into flat cloth. Black liquid moves as flat graphic shapes — fans, arcs, single drops, puddles — thick and opaque, never shiny. She is light and fast: every stroke is a held wind-up, one smear frame, a held result.
+
+STYLE: hand-drawn 2D animation cel frame, not an illustration: very few lines, a thin loose outline that wobbles slightly, flat single-tone fills, a flat picture plane, slim angular humans against bulky rounded creatures, stretched smear frames on the strokes. Level calm framing in the quiet shots; distorted hand-drawn wide angle only in SHOTS 1, 4 and 5. No gradients, no bloom, no lens flare, no glossy highlights, no 3D render, no realistic anatomy, no photorealistic skin, no paper texture.
+
+QUALITY: clean flat colour, stable designs from shot to shot; the black stains on her coat only grow; the pink laces are the only saturated colour in the film; correct hands and fingers on the humans; no morphing except the one transformation in SHOT 10.
+
+POSITIVE CONSTRAINTS: six flat colours, hot pink only on her bootlaces, one pale-orange line only in the last shot. All liquid is black. No threads, bracelets or jewellery. Four creatures are cut in SHOTS 1–5 and each becomes empty clothes; THE LARGEST CREATURE becomes HE in SHOT 10. The left lace is untied in every shot of the night: it is tied only in the MEMORY (SHOT 3), and his hands do not finish the bow in SHOT 11. She never kneels and never embraces him. The blade is in her hand until SHOT 12 and lies on the roof afterwards. The film ends on her walking away at dawn with the lace trailing.

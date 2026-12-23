@@ -1,0 +1,10 @@
+Use Higgsfield MCP to build an editable 20-second blocking in Blender at 24 fps, 16:9. Use simple geometry and a keyed camera.
+
+Create a seamless loop. Keep the performer a simple red figure with still arms until the throw. Use only two cuts, both at the microphone toss.
+
+0–5s. Back away very low and wide in front of the walking artist, full body in frame. Push into the round pendant on his chest. Build the entire stadium inside it so that we enter from above.
+5–12s. Sweep down over the crowd, level out at the stage and orbit the same artist. Finish low in front of him. Give him a microphone with a round head, small mirrored tiles and blue seams.
+12–15.5s. Cut behind him as he throws it upward. Cut overhead and rise with it. Keep it tumbling even as time slows.
+15.5–20s. Spiral toward one blue seam. Model the tiles as rooftops and the seams as streets. Descend into the opening avenue. Match the lens, camera height, stride phase and speed at the loop point. Check the last second against the first.
+
+Save concert-loop.blend and render a clean MP4 from the active camera with no overlays. Review the transitions frame by frame and return both files.

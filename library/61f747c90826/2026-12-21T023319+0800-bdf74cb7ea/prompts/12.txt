@@ -1,0 +1,48 @@
+A multi-shot scene of nine shots from a live action feature film, 30 seconds, 21:9, joined by hard cuts. At midday in the polar night a man walks out onto a frozen lake and finds a police scene: an abandoned car, a body under a blanket on the ice beside it, and officers at work. Standing well back from them, he notices one red mitten in the snow that nobody else has seen, and hides it in his pocket just before the police sergeant walks over and sends him home. Mostly silent. Not a trailer, not a music video: no music at any point.
+
+LOOK
+Live action on 35 mm film. A small town in northern Finland, December 1989, the weeks when the sun does not rise. Visible living grain, deep blue shadows that keep their texture, the picture a little dark. Real cold: breath smokes, noses are red, snow blows low across the ice.
+
+REFERENCES
+<<<image_1>>> and <<<image_2>>> are the same man, the radio host. <<<image_1>>> is how he looks in this film: take his face, hair, stubble and every piece of clothing from it. <<<image_2>>> is a second look at his face and build only: ignore its clothes.
+<<<image_3>>> is the police sergeant: take his face, moustache and clothes from it. Out here he wears the grey fur hat on his head. Ignore the grey background and the three-panel layout of all the sheets.
+<<<image_4>>> is the frozen lake with the abandoned mustard car: use it for the car, the ice, the light and the layout, never as a flat backdrop.
+
+THE POLICE SCENE
+The mustard car is already there when the scene begins, standing on the ice with its driver's door open, exactly as in <<<image_4>>>. On the ice a few steps in front of the car lies a person who was hit by it, completely covered by a grey wool blanket, with only one dark winter boot showing at the end. No face, no wound and no blood are ever seen. Three uniformed police officers in long dark blue winter coats and grey fur hats work around the car: one crouches beside the blanket writing in a notebook, one photographs the car with an old flash camera, one walks slowly with a torch studying the tyre tracks. The sergeant from <<<image_3>>> stands by the car watching them. A plain dark police car is parked on the ice behind the mustard car with one blue lamp turning slowly on its roof. No lettering or badges can be read on anything.
+
+GEOMETRY
+The car, the blanket and all the police are together in one group far out on the ice, with the forest shoreline behind them. The man walks out from the shore and stops well short of them, about thirty paces from the car, outside the scene. He never goes closer than that and never reaches the car. The red mitten lies in the snow near his own boots, thirty paces from the car, where none of the police have looked. When the sergeant comes to him, the sergeant walks the thirty paces away from the car toward the man. The police scene is always behind the sergeant. This never changes.
+
+LIGHT
+Only what is there: a deep blue dusk from overhead, a thin band of rose on the horizon, the car's weak yellow headlights, the slow blue sweep of the police lamp, the white pop of the camera flash, one torch. In every shot the rose horizon is behind the person and the camera is on the dark blue side of the face, so the near cheek is blue shadow and a thin pale line runs along the far cheek and the shoulder. No light from the camera side.
+
+COLOUR
+Blue snow and blue-black forest as the ground, the faded mustard of the car second, the red mitten as the one accent.
+
+CAMERA
+One handheld operator with an 18 mm wide lens, 40 cm from the face when close, the lake stretching away behind. His hands sway, he arrives at each move a moment late, the horizon sits tilted a few degrees.
+
+MOTION
+Real 24 frames a second, normal speed throughout. No slow motion, no speed ramps, no ghosting, no duplicate hands.
+
+PERFORMANCE
+The man. The cause: he heard her voice on the telephone last night and now the car is here, exactly as she said, and somebody is dead. How he hides it: he behaves like a curious local who has wandered out to look. Where it shows: when he sees the mitten he checks that no officer is looking before he bends for it, and he keeps his hand flat on his pocket afterwards.
+The sergeant. Calm, patient, almost kind, a man who has never needed to raise his voice. He does not see the mitten and suspects nothing yet. Spoken English, low.
+
+SHOTS
+Shot 1, 0-4 s. Wide, very low on the ice, from where the man will stop. Far out on the lake the mustard car with its door open, the grey blanket on the ice in front of it, three officers working around it, the blue lamp turning on the police car behind. Wind drags loose snow across the frame.
+Shot 2, 4-7.5 s. Walking backwards ahead of the man, close. He crosses the ice from the shore, collar up, breath smoking, eyes fixed past the camera. He slows and stops.
+Shot 3, 7.5-10.5 s. His view from thirty paces. An officer crouched beside the blanket, the one boot showing. Another raises the camera at the car and the flash pops white. The sergeant stands with his back to us.
+Shot 4, 10.5-13.5 s. Close on the man, standing still. His eyes drop from the scene to the snow near his own feet and stay there. Something is there.
+Shot 5, 13.5-16.5 s. Detail, low on the ice near his boots, the police scene small and out of focus far behind. A bright red wool mitten frozen flat to the ice, half under blown snow, untouched, with no footprints around it but his own.
+Shot 6, 16.5-20 s. Close on him. He glances up at the officers: nobody is looking his way. He crouches as if to fix his bootlace, peels the mitten off the ice with his bare hand and pushes it deep into his jacket pocket.
+Shot 7, 20-22.5 s. Wide, low, past the crouched man's shoulder. Far off by the car the sergeant turns his head, notices him for the first time, and starts walking across the ice toward him, boots crunching.
+Shot 8, 22.5-27.5 s. Close-up on the sergeant from below, arrived and standing over him, the rose horizon and the blue lamp behind his fur hat. He looks down and says, mildly: "Go home. There is nothing here for the radio."
+Shot 9, 27.5-30 s. Close-up on the man, rising to his feet, one hand flat over his jacket pocket. He says nothing. One small nod. He turns away toward the shore. Hold.
+
+SOUND
+In order: wind across open ice, boots squeaking on dry snow, the man's breath, far-off low voices of the officers too faint to make out, the click and whine of a camera flash, the small crack of wool peeling off ice, heavier boots approaching across the snow, the sergeant's one line, wind. One clear voice only: the sergeant.
+
+RULES
+Nobody looks into the lens. No text on screen, no subtitles, no readable number plates, badges or lettering. One red mitten only, and only the man ever sees or touches it. The man never goes near the car or the blanket. The person under the blanket stays fully covered: no face, no blood. Every object is moved by a visible hand. Faces, hair and clothes stay the same in every shot. Light rule for every shot: the camera is on the dark side, the rose horizon is behind the people. No music.

@@ -1,0 +1,1 @@
+Read gameplan.md and list the animations for the player, golem and Titan. Start with the player’s basic attack animation only. Use the existing R15 rig and headless Blender with inverse kinematics. Preview the motion on a dummy in Studio, check that the feet stay grounded and show me the timing. Wait for feedback before doing the spin, dash and enemy animations.

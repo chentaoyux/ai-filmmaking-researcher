@@ -1,0 +1,22 @@
+FORMAT: 45-second 9:16 vertical video. One clip, 13 shots, hard cut between every shot.
+
+STYLE (every shot): Vox-style editorial mixed-media collage animation with a vintage-paper documentary look. Aged off-white paper background with grain, fold lines and halftone print dots. Archival photo cut-outs with rough white paper borders, torn edges, tape strips and soft drop shadows. Flat bold color fields in rust red and deep navy. Black hand-drawn marker circles, arrows and underlines that draw themselves. Flat stylized maps and unlabeled charts. Layered 2.5D parallax. Snappy motion-graphics animation: elements slide, pop and unfold into place with slight overshoot and slightly choppy stop-motion timing. Same palette and paper texture in every shot.
+
+AUDIO: One off-screen narrator for the whole video, a calm, confident male documentary voice, speaking English at a steady documentary pace. Soft paper rustles, whooshes and pen scratches on the cuts. Quiet minimal background music under the voice. No other voices.
+
+SHOTS:
+Shot 1 (0:00–0:03): Extreme close-up, slow push-in. A rust-red shipping container cut-out drops onto the paper and bounces. A marker circle draws itself around it. Narrator: "This boring metal box made everything cheaper."
+Shot 2 (0:03–0:07): Wide collage scene, slow pan right. An old harbor in black-and-white cut-outs. Tiny dockworker silhouettes carry sacks up a ramp onto a cargo ship, one by one. Narrator: "For centuries, ships were loaded by hand."
+Shot 3 (0:07–0:10): Top-down desk view, slow tilt down. A blank paper calendar grid. Red marker crosses fill square after square while a ship cut-out sits still beside it. Narrator: "A single ship took days to load."
+Shot 4 (0:10–0:14): Close-up, push-in. Coin cut-outs stack into a tall wobbling tower beside one small wooden crate. A marker arrow draws from the tower to the crate. Narrator: "Loading one ton of cargo cost almost six dollars."
+Shot 5 (0:14–0:17): Cut-out figure seen from behind, whip-pan in. A truck driver leans on a vintage truck and watches the slow dock. A marker scribble spins above his head. Narrator: "Then a trucker, Malcolm McLean, got impatient."
+Shot 6 (0:17–0:21): Side view, pull-back. A paper crane arm unfolds, lifts the whole box off the truck in one move and swings it toward a ship. Narrator: "His idea: stop unpacking. Just lift the whole box."
+Shot 7 (0:21–0:24): Page-flip reveal, slow push-in. The page flips to an old tanker ship. Identical boxes pop onto its deck in neat rows. Narrator: "In nineteen fifty-six, he tried it."
+Shot 8 (0:24–0:28): Flat map, slow pan down. A torn-paper map of the American east coast. A dotted route draws itself from a pulsing dot in the north, around Florida, to a dot on the Gulf coast, and a small ship rides along it. Narrator: "Fifty-eight boxes sailed from Newark to Houston."
+Shot 9 (0:28–0:31): Side-by-side comparison, slight drift. On the left, the tall coin tower. On the right, one single small coin. A marker cross slashes the tower and a circle snaps around the coin. Narrator: "New loading cost: sixteen cents a ton."
+Shot 10 (0:31–0:35): Flat world map, slow pull-back. Dotted routes draw themselves across every ocean at once and connect pulsing dots on each continent. Narrator: "Shipping got so cheap that distance stopped mattering."
+Shot 11 (0:35–0:38): Wide collage scene, pan left. Factory cut-outs with smokestacks slide across a navy paper ocean from one continent to another. A line chart draws downward beneath them. Narrator: "Factories moved across oceans. Prices fell everywhere."
+Shot 12 (0:38–0:42): Top-down desk view, slow push-in. Cut-outs of a sneaker, a phone, a banana, a T-shirt and a coffee cup pop into a neat grid, each landing inside a small container outline. Narrator: "Most things you own crossed an ocean in one."
+Shot 13 (0:42–0:45): Extreme close-up, slow pull-back. The rust-red container from the first shot sits alone on the paper. A marker underline sweeps beneath it. Narrator: "Not bad for a boring metal box."
+
+AVOID: readable text, letters, words, numbers, captions, subtitles, logos, watermarks, photorealistic live-action footage, 3D render look, talking characters, lip-sync, recognizable real people.

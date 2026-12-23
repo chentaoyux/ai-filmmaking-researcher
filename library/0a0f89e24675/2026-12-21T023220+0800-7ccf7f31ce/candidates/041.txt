@@ -1,0 +1,15 @@
+Rebuild the background of my shot as a simple grey 3D blockout, seen through the tracked camera.
+
+1. Use the tracked camera. Don't change it.
+
+2. Rebuild every visible building as one grey box. Each box must match the real building's position, width and roof height in the frame exactly.
+
+3. Add the tree line, the riverbank and the water as simple grey shapes that follow the real silhouettes.
+
+4. Extend the city beyond the frame with a few hundred simple blocks of varied height on a street grid, so there is a whole world to bend.
+
+5. No textures. One neutral grey clay material and soft daylight.
+
+6. Overlay the render on my footage at 50% opacity at the start, middle and end of the clip. Fix anything that doesn't line up.
+
+Leave out me and the motorcycle. They stay real.

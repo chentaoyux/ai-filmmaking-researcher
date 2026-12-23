@@ -1,0 +1,5 @@
+{
+  "model": "kling_4_5_preview",
+  "draft_job_id": "<the 480p job you picked>",
+  "resolution": "1080p"
+}

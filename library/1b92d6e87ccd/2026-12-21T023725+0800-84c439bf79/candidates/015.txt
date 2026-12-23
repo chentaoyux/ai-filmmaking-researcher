@@ -1,0 +1,12 @@
+[SUBJECT + LOCATION]
+Real body-worn camera footage at chest height: ultra-wide fisheye,
+strong barrel distortion, horizon bobbing and tilting with each step,
+heavy compression with blocky dark areas, rolling-shutter wobble,
+auto-exposure pumping, highlights blown, shadows crushed.
+Wearer's gloved hands occasionally enter the bottom of the frame.
+Not cinematic, not a render, not CGI.
+Light: only [real light source], falling off into near-black.
+Real [subject] physics: [how it actually behaves, mess included].
+Camera reacts: [jolt / spin / knocked back] when [event].
+Sound: breathing close to mic, fabric rub, footsteps, [ambient]. No music.
+No text, overlays, badges, logos or numbers anywhere.

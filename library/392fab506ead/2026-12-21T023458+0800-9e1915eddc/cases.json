@@ -1,0 +1,28 @@
+[
+  {
+    "title": "How to do it with your own photos",
+    "section": "How to do it with your own photos",
+    "review": "- Open Image on Higgsfield and pick Muse Image 2 from the model list.\n- Add your images in this order: the first person, the second person, the page.\n- Paste the prompt below and change who replaces whom.\n- Set the aspect ratio to match the page. Ours is 2:3 at 2K.\n\nPrompt · Muse Image 2",
+    "media": [],
+    "caption": "",
+    "params": {},
+    "prompt": "Edit the third reference image. Replace the girl with the woman from the first reference image and the boy with the man from the second reference image, in every panel. Draw them in the page's own flat style and even ink line, with faces as simple as the original characters, wearing their own outfits from the photos as flat colour shapes. Skin is one flat colour each: hers a deep warm brown, his a lighter golden brown. Her cropped bleached hair is one flat pale cream shape with a crisp hard edge against her skin, no soft fade. She has a small ring on one nostril and small hoop earrings. Her silver vest is flat light grey with a few white shapes. In the first panel her two white sneakers are drawn separately, clear of the stool leg. He has curly black hair down to his shoulders with a fringe, a thin moustache and a gold hoop in one ear. His shirt has short sleeves, so in the last panel his forearm is bare. Keep everything else exactly as it is: the panel layout, the poses, the hands, the chopsticks, the small saucer in front of the woman, the bun on the plate, the flying bun as an ink outline with no fill, the counter, the lamp, the caption box and the sound effect. Hard edges only, no gradients.",
+    "timeline": []
+  },
+  {
+    "title": "The same people on another page",
+    "section": "The same people on another page",
+    "review": "The same two photos, a different page. This one is printed in two colours, cobalt blue and coral. The prompt says how to keep the print: which tint the skin takes and where coral may show.\n\nPrompt · Muse Image 2",
+    "media": [
+      {
+        "type": "IMG",
+        "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3HTcCo0RcKm5x9CBUVXE2gojNZi%2F58b45d3b-bad9-44b9-a595-02bb006e5dff.jpg&w=1280&q=85",
+        "alt": "A second page, printed in two colours. Same two photos."
+      }
+    ],
+    "caption": "A second page, printed in two colours. Same two photos.",
+    "params": {},
+    "prompt": "Edit the third reference image. Replace the girl with the woman from the first reference image and the boy with the man from the second reference image, in every panel. Draw them in the page's own line, as simply as the original characters, wearing their own outfits from the photos. Keep the two-colour print: cobalt blue and coral only, on paper. The skin of both is a flat cobalt blue screen tint, never bare paper: hers a medium tint, his a lighter tint. Her cropped bleached hair stays paper white with a few short blue ticks. Her long sleeves are paper white with blue line, not coral; coral shows only at her neckline under the vest. Her puffer vest is flat paper white with a few blue lines and no shading. She has a small ring on one nostril and a hoop earring. He has curly dark hair down to his shoulders with a fringe, a thin moustache and a hoop in one ear, an open solid blue short-sleeve shirt over a white vest, and pale trousers. Keep the panel layout, poses, backgrounds, the sofa, the coral window on the top storey, the caption box, the sound effect and the speech bubble exactly as they are.",
+    "timeline": []
+  }
+]

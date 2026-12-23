@@ -1,0 +1,35 @@
+SCENE CONTEXT
+Locked frame, one wide view. An overcast day after rain in a muddy jungle clearing on a tropical island, beside the tall concrete wall of an abandoned animal enclosure. One shot, 5 s, a single take at real speed: the person of @selfie backs up flat against the wall, a full-grown Tyrannosaurus rex leans into the frame from its left edge, sniffs the person from half a metre and pulls back out.
+
+STYLE
+STYLE: Live-action photography; real skin with pores. No music, no music effects, only SFX.
+
+LIGHTING
+Soft light from a bright grey overcast sky, the same from every side: the face is evenly lit, everything is wet and deep green, and thin mist drifts between the trees.
+
+SPATIAL LAYOUT
+The clearing, 100% as in <<<image_11>>> : packed red-brown mud with puddles from the bottom edge of the frame into the distance, dense jungle of giant ferns and liana-hung trunks on the left, a tall wall of weathered grey concrete with long claw gouges running along the right side of the frame, a green ridge in low cloud behind.
+@selfie — the person, 100% as in this reference: the face, the hair and the skin tone.
+<<<image_16>>> — the person's outfit, 100% as in this reference, from the neckerchief to the boots. The board shows the outfit without a face on purpose: the face is the face of @selfie .
+The person is at the wall on the right, six steps from the lens, whole in the frame from head to boots, about half the height of the frame; the head is right of the middle of the frame. The left half of the frame is open clearing.
+First frame: the person is already backing away toward the wall, one step from it, both hands reaching back for it, eyes fixed past the left edge of the frame; the puddles are trembling.
+
+SHOT STRUCTURE
+5 s, one shot: a single continuous take, real speed. SHOT 1 — about 63° view, wide, locked frame at chest height. The film is wordless.
+
+SHOT 1 (0–5s)
+In this shot: the person of @selfie , at the wall, right of the middle of the frame, in the outfit of <<<image_16>>> , hands empty; from 1.0 s the head and neck of the animal, in the left half of the frame.
+CAMERA: locked frame at chest height, six steps from the person, about 63° view: the whole figure of the person from head to boots, with mud under the boots and the top of the wall above the head; the frame is the same from the first second to the last.
+0.0–1.0s — one more step back: the back and both palms press flat against the wall; the eyes are fixed past the left edge of the frame.
+1.0–2.2s — heavy footfalls shake the ground and the puddles ripple; a full-grown Tyrannosaurus rex leans into the frame from the left edge: first the huge head, then the thick neck, the rest of its body beyond the left edge. Rough olive-brown scaly hide wet with rain, a yellow eye, long stained teeth.
+2.2–4.0s — the snout comes to half a metre from the person's face and sniffs, nostrils flaring; its hot breath stirs the person's hair and shirt. The person turns the face away toward the right edge of the frame, eyes shut tight, breath held.
+4.0–5.0s — the head lifts and pulls back out of the frame to the left; the person opens the eyes, looks into the lens and lets the breath go.
+Light: soft overcast light from above: the face is evenly lit against the grey wall; the wet hide of the animal shines dully in the left half of the frame.
+
+SOUND
+Heavy footfalls that shake the ground and the deep wet snorting breaths of the animal. A dripping jungle, a low rumbling growl and one shaky breath let go at the end.
+
+POSITIVE CONSTRAINTS
+Exactly one person in the film: the person of @selfie , with the face of @selfie in every frame; the only other living thing is the animal, from 1.0 to 5.0 s.
+The outfit is 100% as in <<<image_16>>> and the clearing is 100% as in <<<image_11>>> ; the person is at the wall on the right, the animal comes in from the left edge and leaves through it.
+One wide locked take: the whole figure of the person in the frame, the head right of the middle; clear air between the snout and the person at every moment.

@@ -1,0 +1,124 @@
+[
+  {
+    "title": "Step 1 · The prompt (Kling 4.5)",
+    "section": "Step 1 · The prompt (Kling 4.5)",
+    "review": "Settings: Kling 4.5 Preview, 16:9, 15 seconds. The prompt runs in this order: STYLE, the two characters, LOCATION, GEOGRAPHY, then the beats, each with its own seconds and its own camera, and an AUDIO line at the end. In the beats the characters are just A and B, so every line stays short.",
+    "media": [],
+    "caption": "",
+    "params": {
+      "videoModel": "kling_4_5_preview",
+      "aspectRatio": "16:9",
+      "duration": "15"
+    },
+    "prompt": "STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive sakuga: characters go deliberately off-model in motion, rubbery limbs, smear frames, hair moving as one big mass, heads, hands and feet ballooning toward the lens in extreme foreshortening. Handheld wide-angle camera, fully animated rotating backgrounds, 2-frame motion-blur whips across the ceiling lights. Subway carriage at sunset lit only by bright overexposed windows, the low sun strobing through as the train passes between buildings, characters mostly backlit with soft rim light, dust motes in the air. Palette: mint-green carriage walls, mustard-yellow seats, scuffed steel grab poles, orange-gold window glare, a neon-yellow courier jacket, a charcoal suit. 16:9. No text, no subtitles.\n\nCHARACTER A — THE COURIER: 20-year-old, short and stocky, round cheeks, curly red-brown hair under a backwards cap, oversized neon-yellow courier jacket, big headphones around his neck, a heavy square delivery backpack. Clumsy, furious, has never been in a fight.\n\nCHARACTER B — THE SUIT: 28-year-old, tall and lean, slicked-back black hair, thin mustache, charcoal three-piece suit, tie loosened, a long black umbrella with a hooked wooden handle, sharp narrow eyes.\n\nLOCATION: a moving subway carriage at sunset, rows of mustard-yellow seats on both sides, steel grab poles, overhead handles swinging, a wall of tall windows on the left with the city rushing past. Six passengers stand frozen against the doors.\n\nGEOGRAPHY: A attacks from screen right, B stands screen left near the windows.\n\n0.0-1.5s Close handheld shot against the windows: A launches himself over a row of seats straight at the camera, swinging his heavy delivery backpack by the strap like a wrecking ball, teeth clenched, cap flying off, jacket whipping back, body and backpack stretched into one smear.\n\n1.5-3.0s Whip to B, close-up: he snaps his umbrella open in A's face like a shield, the backpack bouncing off it, then flicks it shut and swings it in a wide arc — the umbrella smears across the whole frame. A's headphones are knocked off his neck and spin away. 2-frame blur across the ceiling lights.\n\n3.0-4.5s Wide shot of the carriage, low angle from between the seats: A grabs the umbrella and the two of them tug it back and forth, A hooking one leg around a grab pole for leverage; a suitcase slides down the aisle and a grocery bag spills oranges rolling across the floor.\n\n4.5-6.0s POV from B: A's face fills the frame, wild squinting eyes, mouth open in a yell, his forehead ballooning into the lens in a headbutt. Cut to POV from A: B's face recoiling, his hand shoving A's face away by the cheek.\n\n6.0-8.0s Low fisheye camera circling the two of them locked together, poles, overhead handles and windows rotating behind. A flails with open-hand slaps and wild kicks, most of them missing; B's hair breaks loose from its slick and his tie whips around; both spin around a pole and thump into the windows.\n\n8.0-9.5s B hooks A's ankle with the umbrella handle and yanks — A flips upside down across the frame, legs in the air, and crashes along a row of seats; newspapers, oranges and a coffee cup scatter.\n\n9.5-11.5s Locked wide shot from the end of the carriage, completely still. Passengers frozen against the doors. Sunlight strobing slowly across the empty aisle. A slowly pulls himself up from between the seats, curls over his eyes, breathing hard, jacket torn open at the shoulder seam.\n\n11.5-13.0s Handheld again: A charges with a raw yell, head down, and drives his shoulder into B's chest. Both go down in the aisle, camera dropping with them.\n\n13.0-15.0s Close-up on the floor from above: B on his back on the ribbed rubber floor, hair fallen across his face, a split lip, eyes wide and wet. A's trembling hand grips his tie. A's face enters the frame from above, tears falling, the bent umbrella raised in his other hand, then it slips from his fingers and clatters down beside them.\n\nAUDIO: no music. Train rumble and wheel clatter, an umbrella snapping open, a backpack thudding, oranges rolling, a suitcase sliding, cloth grabbing, ragged breathing, two short yells, then the train braking into silence and one sob.",
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 1.5,
+        "direction": [
+          "甩动",
+          "手持"
+        ],
+        "action": "Close handheld shot against the windows: A launches himself over a row of seats straight at the camera, swinging his heavy delivery backpack by the strap like a wrecking ball, teeth clenched, cap flying off, jacket whipping back, body and backpack stretched into one smear"
+      },
+      {
+        "start": 1.5,
+        "end": 3.0,
+        "direction": [
+          "特写",
+          "甩动",
+          "环绕"
+        ],
+        "action": "Whip to B, close-up: he snaps his umbrella open in A's face like a shield, the backpack bouncing off it, then flicks it shut and swings it in a wide arc — the umbrella smears across the whole frame. A's headphones are knocked off his neck and spin away. 2-frame blur across the ceiling lights"
+      },
+      {
+        "start": 3.0,
+        "end": 4.5,
+        "direction": [
+          "低机位",
+          "远景"
+        ],
+        "action": "Wide shot of the carriage, low angle from between the seats: A grabs the umbrella and the two of them tug it back and forth, A hooking one leg around a grab pole for leverage; a suitcase slides down the aisle and a grocery bag spills oranges rolling across the floor"
+      },
+      {
+        "start": 4.5,
+        "end": 6.0,
+        "direction": [
+          "主观视角"
+        ],
+        "action": "POV from B: A's face fills the frame, wild squinting eyes, mouth open in a yell, his forehead ballooning into the lens in a headbutt. Cut to POV from A: B's face recoiling, his hand shoving A's face away by the cheek"
+      },
+      {
+        "start": 6.0,
+        "end": 8.0,
+        "direction": [
+          "甩动",
+          "固定",
+          "环绕",
+          "俯视线索",
+          "鱼眼"
+        ],
+        "action": "Low fisheye camera circling the two of them locked together, poles, overhead handles and windows rotating behind. A flails with open-hand slaps and wild kicks, most of them missing; B's hair breaks loose from its slick and his tie whips around; both spin around a pole and thump into the windows"
+      },
+      {
+        "start": 8.0,
+        "end": 9.5,
+        "direction": [],
+        "action": "B hooks A's ankle with the umbrella handle and yanks — A flips upside down across the frame, legs in the air, and crashes along a row of seats; newspapers, oranges and a coffee cup scatter"
+      },
+      {
+        "start": 9.5,
+        "end": 11.5,
+        "direction": [
+          "远景",
+          "固定"
+        ],
+        "action": "Locked wide shot from the end of the carriage, completely still. Passengers frozen against the doors. Sunlight strobing slowly across the empty aisle. A slowly pulls himself up from between the seats, curls over his eyes, breathing hard, jacket torn open at the shoulder seam"
+      },
+      {
+        "start": 11.5,
+        "end": 13.0,
+        "direction": [
+          "手持"
+        ],
+        "action": "Handheld again: A charges with a raw yell, head down, and drives his shoulder into B's chest. Both go down in the aisle, camera dropping with them"
+      },
+      {
+        "start": 13.0,
+        "end": 15.0,
+        "direction": [
+          "低机位",
+          "特写",
+          "俯视线索"
+        ],
+        "action": "Close-up on the floor from above: B on his back on the ribbed rubber floor, hair fallen across his face, a split lip, eyes wide and wet. A's trembling hand grips his tie. A's face enters the frame from above, tears falling, the bent umbrella raised in his other hand, then it slips from his fingers and clatters down beside them."
+      }
+    ]
+  },
+  {
+    "title": "Your own characters (Nano Banana 3)",
+    "section": "Step 3 · Lock the first and last frame",
+    "review": "Want your own cast? Make the two frames in Nano Banana 3, put them in the same slots and change the two CHARACTER lines in the prompt to match. I also made a Nano Banana 3 version of both frames, and these are the prompts.",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9"
+    },
+    "prompt": "SUBJECT & MOMENT\n\nInside a moving subway carriage at sunset. The courier, a 20-year-old, short and stocky, round cheeks, curly red-brown hair, is mid-leap over a row of mustard-yellow seats straight toward the camera, swinging a heavy square delivery backpack by its strap in a wide arc toward the lens, teeth clenched, eyes furious. His backwards cap is just lifting off his head, his oversized neon-yellow courier jacket whips back, big headphones bounce around his neck. On the left, near the windows, the suit, a 28-year-old, tall and lean, slicked-back black hair, thin mustache, charcoal three-piece suit, loosened tie, a long black umbrella with a hooked wooden handle in his hand, turns toward him with sharp narrow eyes. Six passengers stand frozen against the doors in the background.\n\nCOMPOSITION\n\nClose handheld wide angle, 84°, camera low beside the windows, tilted 10°. The courier fills the right two thirds, the backpack ballooning toward the lens in extreme foreshortening, his body stretched into a smear. The suit stands on the left third, backlit against the window. Steel grab poles and swinging overhead handles frame the top; the passengers are small in the background.\n\nLIGHTING\n\nBright, overexposed orange-gold sunset glare through the windows on the left, both characters mostly backlit with soft rim light, dust motes in the air, long light bands across the seats.\n\nCOLOR & MATERIAL\n\nMint-green carriage walls, mustard-yellow seats, scuffed steel poles, orange-gold window glare, the neon-yellow jacket as the brightest colour, the charcoal suit as the darkest.\n\nSTYLE\n\nLate-2000s TV anime frame, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look, a smear frame on the swinging backpack. 16:9.\n\nPOSITIVE LOCKS\n\nTwo main characters, six frozen passengers. All posters and signs in the carriage are blank colour blocks with no lettering.",
+    "timeline": []
+  },
+  {
+    "title": "Your own characters (Nano Banana 3)",
+    "section": "Step 3 · Lock the first and last frame",
+    "review": "Want your own cast? Make the two frames in Nano Banana 3, put them in the same slots and change the two CHARACTER lines in the prompt to match. I also made a Nano Banana 3 version of both frames, and these are the prompts.",
+    "media": [],
+    "caption": "",
+    "params": {
+      "imageModel": "nano_banana_3",
+      "aspectRatio": "16:9"
+    },
+    "prompt": "SUBJECT & MOMENT\n\nThe aisle floor of the same subway carriage, seen straight down from above. The suit, a 28-year-old with a thin mustache and a charcoal three-piece suit, lies on his back on the ribbed grey rubber floor, his slicked black hair fallen across his face, a split lip, eyes wide and wet. The courier, a 20-year-old with curly red-brown hair and an oversized neon-yellow courier jacket torn open at the shoulder seam, kneels over him; his trembling right hand grips the suit's tie, and his face enters the top of the frame, curls hanging over his eyes, tears falling onto the suit's collar. A bent black umbrella with a hooked wooden handle lies on the floor beside the suit's head where it has just dropped. Two oranges and a crumpled newspaper lie nearby.\n\nCOMPOSITION\n\nClose-up from directly above, 63°. The suit's face and chest fill the lower two thirds, the courier's face and hand the top third, the umbrella on a diagonal across the right side.\n\nLIGHTING\n\nSoft bands of orange-gold sunset light strobing across the floor from the windows, a warm rim light on the courier's curls, the rest of the floor in cool mint-grey shadow.\n\nCOLOR & MATERIAL\n\nRibbed grey rubber floor, the neon-yellow jacket, the charcoal suit, orange oranges, black umbrella.\n\nSTYLE\n\nLate-2000s TV anime frame, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. 16:9.\n\nPOSITIVE LOCKS\n\nTwo characters only. The same faces and outfits as the start frame. No text anywhere.",
+    "timeline": []
+  }
+]

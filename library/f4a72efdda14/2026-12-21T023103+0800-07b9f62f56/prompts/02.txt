@@ -1,0 +1,9 @@
+[Who], [where], [doing what]: [the whole story in one sentence].
+
+0–[x]s: [shot size and camera move]. [One main action]. [How the beat ends].
+[x]–[y]s: [next camera move]. [One main action]. [How the beat ends].
+[y]–[end]s: [closing shot]. [One main action]. [The final image].
+
+Look: [style, light, colour, texture].
+Rules: [one continuous shot, no cuts]. [What stays the same all the way].
+Avoid: [the few things that must not appear].

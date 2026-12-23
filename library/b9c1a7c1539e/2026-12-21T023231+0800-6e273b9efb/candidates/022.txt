@@ -1,0 +1,7 @@
+/scene-pass-refine Let's co-write this scene. I'll write, you check each pass against the five elements and give me fixes.
+
+Story goal: [what your hero is fighting for across the whole story]
+Genre: [e.g. horror western, thriller]
+
+My first pass:
+[paste your draft here]

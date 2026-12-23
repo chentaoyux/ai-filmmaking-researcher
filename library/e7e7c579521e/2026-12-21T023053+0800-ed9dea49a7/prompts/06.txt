@@ -1,0 +1,1 @@
+On the approved Higgsfield GPU, open my packed .blend file. Check for missing textures and caches. Use Cycles GPU rendering with my existing camera, resolution, samples and denoising. Render the first, middle and last frames as numbered PNGs. Report seconds per frame, peak memory and estimated credits for the full sequence. Show me the previews and wait.

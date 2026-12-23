@@ -1,0 +1,94 @@
+GLOBAL LOOK
+The father from @Image1 (his mage sheet: face, full dark beard, real build, deep violet gold-trimmed mage robes, dark-wood staff with a floating violet crystal) and the son from @Image2 (his rogue sheet: face, buzz cut, about 7, charcoal leather jerkin, hood, two small black wooden daggers). Keep both faces exactly as in the references. The son never speaks: every spoken line is the father's. Their four adult companions, each from their own sheet and always with exactly that face and costume: the hunter from @Image3 (auburn braids, green-and-brown leather, longbow, grey wolf), the shaman from @Image4 (dark skin, braided grey-streaked beard, blue-and-bronze mail, stone mace, wooden totem), the priest from @Image5 (young, short blond hair, white and gold robes, sun staff), the paladin from @Image6 (a dark-skinned woman with very short black hair, silver-and-gold plate with a blue tabard, round silver shield with a golden sunburst, glowing golden warhammer). Each hero's sheet also shows their own spells: use those looks. The enemy from @Image7: a towering undead king in frosted blue-black plate, a spiked crown helm with glowing ice-blue eyes, skull pauldrons, a tattered cloak and a long runed greatsword with ice-blue runes. Place: the round icy platform at the very top of the frozen fortress from @Image8, rune rings in the floor, a jagged ice throne on a stepped pedestal, a snowstorm all around. Home at the end: the living room from @Image10.
+The king's powers (looks only, never people): @Image9.
+Live-action epic fantasy film cut like a big blockbuster trailer and a game raid at once: real faces, real armour, real snow, bright glowing game-style spell effects. Editing: a new angle every 1 to 2 seconds, whip pans that carry the motion from one hero to the next, crash zooms into faces and weapons, overhead top-down shots of the whole platform, low worm's-eye shots of the king, speed ramps into slow motion on every big hit and back to full speed. Handheld energy on the heroes, slow heavy camera on the king. Shot on ARRI Alexa 65, Panavision Ultra Vista anamorphic lenses, Kodak Vision3 500T, fine grain, anamorphic flares off every spell. Cold blue light, warm spell light on faces. Vertical 9:16. No music.
+VOICE: @Video 1 is the father's voice (its picture is black and never appears). Every line the father says is spoken in exactly that voice, with its tone and accent. The son never speaks.
+
+SHOT-BY-SHOT TIMELINE
+SHOT 1 (0:00-0:02): Ghouls rise
+• EFFECT: overhead top-down, 18mm, slow spin.
+• Action: the king stabs his greatsword into the ice; cracks race outward through the rune rings and hunched grey undead creatures claw up out of the floor all around the party.
+• Sound: ice splitting, groans.
+• Exit: crash zoom down to the shaman.
+SHOT 2 (0:02-0:03): Chain lightning
+• EFFECT: low wide behind the shaman, 24mm.
+• Action: a blue-white lightning bolt leaps from his fist and jumps from creature to creature in bright arcs; each one crumbles into snow.
+• Sound: crackling thunder chain.
+• Exit: whip pan to the hunter.
+SHOT 3 (0:03-0:05): Arrow storm
+• EFFECT: side tracking on the hunter, 35mm, speed ramp.
+• Action: she fires a rapid stream of glowing arrows, one after another, sweeping across the line of creatures; her grey wolf bowls two of them over and they burst into snow.
+• Sound: rapid arrow whistles, wolf growl.
+• Exit: cut overhead.
+SHOT 4 (0:05-0:07): The dark pool
+• EFFECT: high angle straight down, 24mm.
+• Action: a black shadow pool with purple edges spreads across the floor under the party like spilled ink; they leap out of it in every direction.
+• Sound: a deep dark hum.
+• Exit: crash zoom to the priest.
+SHOT 5 (0:07-0:08): Healing light
+• EFFECT: medium close on the priest, 50mm, quick push.
+• Action: the priest fires four quick bolts of golden-white light into the paladin, bang bang bang bang; soft green-gold sparkles start swirling around every hero.
+• Sound: four bright chimes, a soft ticking shimmer.
+• Exit: whip pan wide.
+SHOT 6 (0:08-0:10): Blizzard against blizzard
+• EFFECT: orbiting wide, 24mm, fast.
+• Action: a circular wall of blue blizzard wind spins around the platform; the father answers with his own circle of falling ice shards right on top of the king while his water spirit hurls water bolts.
+• Sound: roaring wind, ice shards, water splash.
+• Exit: snap cut to the hammer.
+SHOT 7 (0:10-0:11): The hammer
+• EFFECT: tracking with the spinning hammer, 35mm, slow motion on impact.
+• Action: the paladin throws her glowing golden hammer; it cracks into the king's helm; golden stars spin around his head and he freezes for a moment.
+• Sound: hammer whoosh, a clang, a dizzy ring.
+• Exit: cut wide and low.
+SHOT 8 (0:11-0:13): The edge breaks
+• EFFECT: low wide, 18mm, the camera shaking.
+• Action: the outer ring of the platform cracks and falls away into the storm; the party sprints and leaps for the centre.
+• Sound: thunderous ice crack, chunks falling away.
+• Exit: slow motion on the son mid-jump.
+SHOT 9 (0:13-0:15): The rescue
+• EFFECT: slow-motion medium, 50mm, then snap back to speed.
+• Action: a pale winged spirit maiden swoops down and lifts the son toward the drop; a thin glassy spear of ice from the father and a purple-pink arrow from the hunter hit her and she bursts into mist; the son drops safely into the paladin's arms, grinning, silent.
+• Sound: ghostly wail, ice lance zip, arrow burst, an armour thud.
+• Exit: whip pan to the shaman.
+SHOT 10 (0:15-0:16): Lava
+• EFFECT: over the shaman's shoulder, 35mm.
+• Action: he hurls a molten ball of orange-red lava that splashes in glowing sparks across the king's chestplate.
+• Sound: lava whoosh and splash.
+• Exit: hard cut behind the king.
+SHOT 11 (0:16-0:17): Behind you
+• EFFECT: low handheld behind the king's heel, 35mm.
+• Action: the son steps out of a dark shimmer right behind the king and jabs his side with a wooden dagger; golden stars spin around the king's helm.
+• Sound: a punch thud, a dizzy ring.
+• Exit: crash zoom into the father.
+SHOT 12 (0:17-0:18): Now
+• EFFECT: extreme close-up on the father's face, 85mm.
+• Action: the father sees the opening, eyes blazing violet.
+• Dialogue (father, shouting): "Now!"
+• Exit: smash cut wide.
+SHOT 13 (0:18-0:20): Everything at once
+• EFFECT: overhead top-down, 18mm, then crash in.
+• Action: from every side at once: a spinning ball of ice, a purple-pink arrow, a lightning bolt, the paladin's shield and four golden bolts all hit the king together; his armour cracks with lines of blue light and he staggers back.
+• Sound: a stacked wall of impacts.
+• Exit: cut low to the father.
+SHOT 14 (0:20-0:23): The finisher
+• EFFECT: worm's-eye slow-motion orbit around the father, 24mm.
+• Action: the father raises his staff inside a crackling column of violet lightning, robes and beard blowing, and launches one giant spear of ice wrapped in violet light.
+• Sound: lightning charge, a rising scream of wind.
+• Exit: follow the spear in.
+SHOT 15 (0:23-0:25): The sword breaks
+• EFFECT: extreme slow motion on the blade, 65mm, then wide.
+• Action: the spear hits the runed greatsword and it shatters into shards of blue light; glowing blue-white wisps spiral up into the sky; the king drops to one knee and fades into drifting snow.
+• Sound: glass-like shatter, a huge boom, then silence.
+• Exit: hold on the empty throne.
+SHOT 16 (0:25-0:27): Victory
+• EFFECT: crane up from medium to wide, 35mm.
+• Action: the party cheers, weapons raised; the father lifts the son onto his shoulders, the son throwing both arms up, silent and beaming; the father swirls his staff and a round violet portal opens, warm living-room light glowing through it.
+• Dialogue (father, overjoyed): "We did it, son!"
+• Sound: cheering, portal hum.
+• Exit: push into the portal.
+SHOT 17 (0:27-0:30): Home
+• EFFECT: push through the portal, 35mm.
+• Action: father and son step out of the portal into the warm living room from @Image10, still in costume, and drop onto the sofa laughing; the portal fizzles shut behind them.
+• Sound: portal whoosh, sofa thump, laughter.
+Details: seventeen fast shots, never holding one angle longer than about two seconds except the slow-motion finisher. The son never talks. Family-friendly: no blood, no wounds; creatures crumble to snow, the spirit bursts to mist, the king fades away. No text, no numbers, no logos, no game interface on screen.
+Sound: ice, chain lightning, arrows, chimes, blizzard, water, clangs, lava, punch, shatter, cheer, portal, the father's lines, no music.

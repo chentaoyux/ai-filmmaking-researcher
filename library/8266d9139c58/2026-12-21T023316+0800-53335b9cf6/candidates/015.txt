@@ -1,0 +1,3 @@
+mkdir -p feedhive-marketing && cd feedhive-marketing
+claude mcp add --transport http higgsfield https://mcp.higgsfield.ai/mcp
+claude

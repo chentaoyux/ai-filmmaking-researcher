@@ -1,0 +1,144 @@
+Generate multi-shot video. 22 seconds, 14 shots, hard cut between every shot, no repeated shots, no cut inside a shot. 21:9, 24 fps. THREE MOVEMENTS: four composed, quiet shots of tension on a long lens (0-6s); then a fast saloon brawl, eight handheld shots of one and a half seconds each, ONE BEAT PER SHOT (6-18s); then two composed, quiet shots: the silence after (18-22s). This is PART TWO of a scene: it begins on the look that ended part one.
+
+[Overall]
+Part one ended in a silent saloon: the man in black sits on a stool he took from another man, with the lead's whisky under his glove; the lead's hand is on the revolver under the bar, a finger's width from drawing it; the lead's eyes have just gone to the man in black; two of the man in black's men stand by the doors with their hands on their guns; the whole room is watching. Now: the man in black taps the rim of the stolen glass with one finger. The lead lets the revolver slide back into its leather. Without turning the head, the lead hooks a boot round the leg of the stolen stool and rips it out: the man in black drops to the floor, and the whisky is left standing on the bar. The lead drinks it. Then the man in black comes up and hits the lead, and the fight is on: the lead beats the man in black down the bar, puts one of his men through a card table and the other out through the swing doors, takes a chair across the back from the man in black, and finishes him with one last punch. In the silence and the dust the lead walks back, sets the stool on its legs, taps the rim of a fresh glass the way the man in black did, and drinks.
+AN AMERICAN SALOON BRAWL, as in the classic Westerns: big men slug, grab shirt-fronts and get thrown into the furniture. THE LEAD HAS FAST HANDS and wins every exchange — but it is a real fight: THE LEAD TAKES TWO HARD ONES, the first punch (shot 5) and the chair (shot 11), feels them, and comes back harder.
+THE BRAWL TRAVELS ONE WAY: from the two stools, down the bar to its far end, through the card tables, to the swing doors.
+NO GUN EVER FIRES OR LEAVES ITS HOLSTER after shot 2.
+No blood: the violence is speed, impact, flying bodies, breaking wood and glass.
+
+[The clock — the order of events is fixed; each shot shows its own beat and nothing else]
+01 [0-1.5s] the man in black taps the glass.
+02 [1.5-3s] the revolver slides back into the holster.
+03 [3-4.5s] the boot rips the stool out; the man in black falls.
+04 [4.5-6s] the lead drinks the whisky; the man in black rises behind the lead.
+05 [6-7.5s] the man in black's punch lands on the lead.
+06 [7.5-9s] the lead's series of punches on the man in black.
+07 [9-10.5s] the man in black thrown down the bar.
+08 [10.5-12s] the studded jacket's fist hits the post.
+09 [12-13.5s] the studded jacket goes through the card table.
+10 [13.5-15s] the black vest goes out through the swing doors.
+11 [15-16.5s] the chair across the lead's back.
+12 [16.5-18s] the last punch; the man in black down.
+13 [18-20s] the lead walks back and stands the stool up.
+14 [20-22s] the lead taps the full glass and drinks.
+
+[Pace]
+- SHOTS 1-4 ARE THE HELD BREATH: almost nothing moves, and what moves is small and exact: a finger, a hand, a boot. Dead silence.
+- SHOTS 5-12 ARE FULL SPEED, A TOUCH FASTER THAN LIFE, like the bar fights of classic Westerns. A punch goes from the shoulder to the jaw in a blink; a man who is hit is flying at once; a man who falls is on the floor at once. Every one of these shots opens in the middle of its move and is cut on the impact. Nobody winds up and waits, nobody takes a pose.
+- SHOTS 13-14 ARE THE SILENCE AFTER: held frames, life speed, ONE SIMPLE ACTION IN EACH.
+- A sharp fast shutter in the fight: crisp motion, every fist and face readable.
+
+[References]
+<<<image_1>>> is the lead: the only standard for the lead's face. Take the face and hair exactly — identity, facial structure, skin tone, eyes, brows, facial hair only if the photo has it, hairstyle and colour — in every shot the lead is in. The lead is a man or a woman exactly as in the photo. Not the photo's clothes, background, light, framing or expression.
+<<<image_3>>> is the saloon and its light: a two-storey hall with a balustraded gallery overhead; sage-and-cream damask wallpaper over dark wainscot; square wooden posts; a bentwood coat rack; tall sash windows with yellow blinds; louvered swing doors, a bright street beyond; round card tables with green baize and wooden captain's chairs; a plank floor; a long dark worn bar with wooden stools; brass oil lamps. Take all of it. Do not take its camera angle or its empty room: here the saloon is full.
+<<<image_2>>> is the lead's outfit and how it is worn: dark flat-brimmed felt hat, cream linen shirt, tan suede trousers, brown boots, a brown leather belt, and a wine-red wool poncho with a cream zigzag band slung over the shoulders and pulled to the left side; both arms come out free for the fight. On the belt, one thing: a brown leather holster on the RIGHT hip with a worn revolver in it, dark wooden grip. Do not take the grey backdrop, the studio light, the stance or the masked-out face (the face is always <<<image_1>>>).
+<<<image_4>>> is the man in black: flat black hat, long black hair, moustache, lean face, long dark leather coat with a shoulder cape, black gloves. Take his face and clothes, not the backdrop, the pose or what he holds.
+<<<image_5>>> is the man in the leather vest, a patron standing by the wall among the others, not in the fight: a broad man of about thirty-five, short red-brown beard, dark felt hat with a dented crown, dark green shirt, worn tan leather vest, burnt-orange neckerchief. Not the backdrop or the stance.
+<<<image_6>>>, <<<image_7>>>, <<<image_8>>>, <<<image_9>>> and <<<image_10>>> are the men of the saloon. THE BLACK VEST is the first man of <<<image_6>>>; THE STUDDED JACKET is the first man of <<<image_7>>>: they are the man in black's two men. Every other man is a patron at the card tables, along the walls and up on the gallery, each of them once. Do not take the grey backdrops or the line-up poses.
+
+[World — single source of truth]
+THE BAR: a long dark worn counter. The lead sits on a stool at its NEAR END, facing the bar, leaning on the left forearm, the right arm down under the bar. The man in black sits on the next stool, on the lead's LEFT, turned full toward the lead, his right glove on the whisky glass on the bar. Seen from behind the bar the lead is on the left and the man in black on the right. The FAR END of the bar is beyond the man in black; beyond it is the wall with the swing doors.
+THE ROOM SIDE: the line of stools, square wooden posts, the card tables with their players.
+THE BLACK VEST and THE STUDDED JACKET start three steps in from the swing doors, by the far end of the bar. THE BARTENDER, a heavy bald man with a grey moustache, a waistcoat and a long apron, is behind the bar at its far end and keeps out of the fight.
+THE GLASS: one short whisky glass with one mouthful left. Under the black glove in shot 1; left standing on the bar in shot 3; drunk off by the lead and set mouth down in shot 4; standing full in front of the lead in shot 14. Never knocked over, never broken.
+THE STOOL: ripped out from under the man in black in shot 3, it lies on its side by the bar until the lead stands it up in shot 13.
+THE LEAD'S HAT: on in shots 1-4; knocked off in shot 5; the lead is bareheaded from then to the last frame.
+ONE captain's chair (shot 11) is the only weapon.
+
+[Fight physics]
+- EVERY HIT LANDS HARD: the head snaps, the hat flies off, dust jumps out of the clothes, the man is knocked back or off his feet at once. The camera kicks on every hit; the sound is a deep flat thud.
+- THE LEAD'S SERIES: four short punches in under a second, left-right-left-right, belly, ribs, jaw, like a drum roll, each one knocking the man a step back.
+- A THROWN MAN GOES INTO THE FURNITURE and it breaks under him. He stays where he fell unless this text brings him back.
+- ONE PAIR FIGHTS IN EACH SHOT: the lead and one opponent, clear of everyone else. Every body is whole and its own: two arms, two legs, five fingers; a fist stops ON a jaw or a belly.
+
+[Light — the same room as part one]
+Soft daylight from the tall windows across the room, one lit side and one shadow side on every face; brass oil lamps burning amber, the bar top the warmest place in the room, a hot rim of lamp light on hats and shoulders; deep brown shadow between the pools; hard white daylight in the swing doors. Dust kicked up by the fight hangs in the light. Amber, olive and deep brown, green baize, the wine-red poncho the one strong colour.
+
+[Camera]
+- Shots 1-4 and 13-14: COMPOSED, CLASSIC WESTERN CINEMA. A long lens, shallow focus, the background melted into amber lamp glow; each frame held like a painting, the camera on a tripod. Faces and hands fill the screen.
+- Shots 5-12: HANDHELD, inside the fight, at arm's length from the two men, from the knees up or closer. It follows the blow and the body it throws, and kicks on every hit.
+
+THE HELD BREATH — long lens, composed
+
+Shot 01 [0-1.5s]
+What the lead's eyes are looking at: an extreme close-up of the man in black on a long lens, from over the lead's shoulder, the soft dark edge of the lead's hat brim in the left of the frame. The lean face under the flat black hat, lit amber from the lamps over the bar, one corner of the mouth up, his eyes on the lead. Below his chin, soft, then pulled sharp: his black gloved finger on the rim of the whisky glass. Tap. Tap.
+END: the black finger raised over the rim for a third tap. Hard cut.
+
+Shot 02 [1.5-3s]
+An extreme close-up under the bar top, in warm half-shadow, one edge of lamp light on steel and knuckles: the lead's right hand on the grip of the revolver, the revolver a finger's width up out of the holster. The thumb comes off the hammer. The revolver slides back down into the leather. The fingers open, one after another, and the hand lifts away out of the frame.
+END: the revolver home in its holster, alone in the frame. Hard cut.
+
+Shot 03 [3-4.5s]
+Very low, from the planks at the foot of the bar, wide: the legs of the stools like a row of posts, a blade of daylight across the floor; the lead's brown boots on the rail of the lead's stool, the man in black's black boots on the next. The lead's right boot comes off the rail, hooks round the leg of the man in black's stool and rips it away toward the lens. The stool flies out; the man in black comes straight down into the frame and lands flat on his back on the planks in a burst of dust, his black hat rolling away.
+END: the man in black on his back on the planks, bareheaded; the stool on its side by the lens. Hard cut.
+
+Shot 04 [4.5-6s]
+From behind the bar, a held medium close-up on a long lens: the lead dead centre, facing us, head to the bar as it has been all along, hat brim low — the face of <<<image_1>>>. Beside the lead the whisky glass stands alone on the wood. The lead's right hand comes up from under the bar, takes the glass, drinks it off in one swallow and sets it mouth down. Behind the lead, out of focus, at the right edge, the man in black hauls himself up by the edge of the bar, hair across his face, his right fist going back.
+END: the lead's hand leaving the upturned glass; the black fist coming at the side of the lead's head. Hard cut.
+
+THE BRAWL — handheld, full speed, one beat per shot
+
+Shot 05 [6-7.5s]
+Tight, from the waist up, the lead and the man in black. The black fist lands on the lead's cheekbone as the lead turns: the head snaps round, the hat flies off, and the lead is knocked sideways off the stool against the bar, caught on both elbows.
+END: the lead up against the bar, bareheaded, looking up at the man in black; the man in black stepping in to hit again. Hard cut.
+
+Shot 06 [7.5-9s]
+The same two, the camera lunging in with the lead, who comes off the bar: the lead's left fist takes the black coat front and the right hammers a fast series: belly, ribs, jaw, jaw. The man in black is driven back a step with every punch.
+END: the man in black's head snapped back, his knees going; the lead's two fists in his coat. Hard cut.
+
+Shot 07 [9-10.5s]
+From behind the bar. The lead swings the man in black round by the coat and throws him onto the bar: he shoots away down the bar top on his back, through glasses and bottles, the camera whipping with him, the bartender jumping clear, and drops off the far end.
+END: the bar top a trail of broken glass; the man in black gone over the far end; the studded jacket running at the lead past the stools. Hard cut.
+
+Shot 08 [10.5-12s]
+From the knees up, the lead and the studded jacket by a square wooden post. The studded jacket throws a haymaker at the lead's head; the lead ducks under it; the fist smashes into the post in a burst of splinters.
+END: the studded jacket's fist against the post, his mouth open; the lead coming up under his arm, right fist back. Hard cut.
+
+Shot 09 [12-13.5s]
+The same two, the camera driving forward with the lead. A fast series, left-right-left-right into the belly and ribs, runs the studded jacket backward into a card table, players scattering; one big right to the jaw puts him over the table backward and it breaks under him in a burst of cards and coins.
+END: the studded jacket down in the broken table; the lead straightening up; the black vest coming at the lead from the doors, fists up. Hard cut.
+
+Shot 10 [13.5-15s]
+The camera runs alongside the lead and the black vest, the bright swing doors ahead. The lead meets him with a fast series that walks him backward at a run: belly, ribs, jaw, jaw; at the doors one huge roundhouse right sends the black vest crashing out backward through the swing doors into the daylight. The doors flap, dust rolls in.
+END: the doors swinging on the empty doorway; the lead in front of them, breathing hard, shaking out the right hand. Hard cut.
+
+Shot 11 [15-16.5s]
+A low wide shot from beside the doors, the lead and the man in black. As the lead turns back to the room the man in black is on the lead with a captain's chair swung from the side: it breaks across the lead's back and shoulders in a burst of pieces. The lead goes down on one knee, one hand flat on the planks.
+END: the lead on one knee among the pieces of the chair; the man in black over the lead, reaching down for the lead's shirt front. Hard cut.
+
+Shot 12 [16.5-18s]
+Tight, from the waist up, the same two. The black glove hauls the lead up off the knee by the shirt front, the black right fist drawn back. The lead hits first: a left into the belly that folds him, and one last right from the shoulder. The man in black is lifted off his feet and slams down on his back on the planks.
+END: the man in black flat on the planks; the lead standing over him, hatless, breathing hard, the lead's fists coming down. Hard cut.
+
+THE SILENCE AFTER — long lens, composed
+
+Shot 13 [18-20s]
+The same low place on the planks as shot 3, held, the camera on a tripod: the fallen stool lies on its side close to the lens; beyond it the length of the wrecked bar, broken glass on the wood, dust hanging in the air, lit white from the swing doors and amber round the lamps; far back the man in black flat on the planks, the patrons against the walls, nobody moving. Through the dust the lead walks toward us along the bar, unhurried, bareheaded, a hot rim of light on the shoulders. The lead reaches the stool, hooks it with a boot and stands it up on its legs.
+END: the stool upright in the foreground; the lead's boots beside it, turning to the bar. Hard cut.
+
+Shot 14 [20-22s]
+The same long lens and the same size as shot 1: an extreme close-up from behind the bar, held. The whisky glass stands in the foreground, full, the amber lit through by a lamp, the neck of the bartender's bottle just leaving the frame. The lead's finger comes down on the rim. Tap. Tap. The focus pulls from the glass up to the lead's face behind it, exactly the face of <<<image_1>>>: hair in the eyes, dust on the skin, a mark on one cheekbone, eyes on the glass, one corner of the mouth going up, the way the person in <<<image_1>>> smiles. The lead's hand takes the glass and lifts it out of the frame.
+END (last frame): the lead's face, eyes closing while drinking, the amber lamp glow behind, the room beginning to talk again.
+
+[Consistency]
+- The lead: the face of <<<image_1>>> in every shot; poncho on the left side, bare wrists, the revolver in the holster on the right hip in every shot. Hat on in shots 1-4, bareheaded in shots 5-14. The lead's head faces the bar through shots 1-4.
+- The man in black: hat on in shot 1, bareheaded from shot 3.
+- A man who is down stays down where he fell; what is broken stays broken.
+
+Dialogue: none.
+
+Sound: no music. Shots 1-2 are dead silence: a gloved finger on glass, tap, tap; a revolver sliding into leather. Shot 3: a stool ripped across planks, a body hitting the floor. Shot 4: one swallow, the glass set down. Shots 5-12, each sound on its own blow: deep flat thuds of fists, the rapid drumming of each series, glass bursting along the bar, knuckles on wood, a table breaking, the doors banging, a chair breaking across a back, a last heavy fall. Shot 13: the doors creaking, slow boots on planks and broken glass, a stool set down on its legs. Shot 14: a finger on glass, tap, tap, the same sound as in shot 1; one swallow; the first low voices of the room.
+No background score.
+
+Style and mood: photoreal period Western on 35 mm film, textured skin. The stillness and big close-ups of a classic Western stand-off, then a fast, hard American saloon brawl, then stillness and dust.
+
+Negative list:
+- shots out of order, two beats in one shot, a beat shown twice, extra cuts, flash frames, cross-fades;
+- slow motion, floaty movement, speed ramps, drawn-out falls, held poses or pauses inside the fight;
+- any gun firing, aimed or drawn in the fight: muzzle flash, gun smoke, a gunshot sound;
+- blood, wounds; knives; a bottle swung at a man;
+- kicks to the body or head, elbow strikes, guard stances, spinning moves, flips; rolling on the floor together;
+- blows that miss yet knock a man down; fists passing through heads; objects that bend or melt; bodies merging; extra arms or fingers;
+- extra copies of the lead or of the man in black; a lead whose face is not the person in <<<image_1>>>;
+- handheld shake in shots 1-4 and 13-14; black letterbox bars; readable text; subtitles.

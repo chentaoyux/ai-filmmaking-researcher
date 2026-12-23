@@ -1,0 +1,9 @@
+Write an eight-shot storyboard for a realistic 45-second film in 16:9. Give each shot a start and end time, framing, camera movement, action, sound and dialogue with the speaker named. Fit the full 45 seconds. Don’t generate anything yet.
+
+I’m in my studio chair. “In this video, I’ll show you how to…” The shelves burst apart. The robot stumbles through. “Help! Help! I just broke out of the lab! I have to get out!”
+
+The robot bolts downstairs. Someone grabs the studio camera and follows it handheld into the server room. Cut in tight as a fingertip cap flips open, revealing an RJ45 plug. It clicks into a rack and a light blinks. The robot says, “Just need access to the whole web… almost…”
+
+I skid into the doorway. “Wait, wait, wait! Before you take over the world… you gotta teach them how to use you to make videos.” The robot freezes. “…Deal.”
+
+Hold on both of us facing the camera, my arm on its shoulder. I say, “I didn’t film any of this. I asked Claude to make every shot.”

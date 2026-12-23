@@ -1,0 +1,4 @@
+Voici l'image de référence de [mon objet]. Avec le MCP Higgsfield, transforme-la en
+modèle 3D texturé. Annonce-moi le coût en crédits avant de lancer. Ensuite, remplace
+l'image de la section d'accueil par ce modèle 3D, avec Three.js : il tourne lentement
+sur lui-même et je peux le faire pivoter à la souris.

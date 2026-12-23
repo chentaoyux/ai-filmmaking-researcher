@@ -1,0 +1,935 @@
+{
+  "url": "https://higgsfield.ai/@ginjinrapid/blogs/camera-skill-free-ai-directing-toolkit",
+  "title": "CAMERA SKILL — Free AI Cinematography & Camera Direction",
+  "blocks": [
+    {
+      "k": "H2",
+      "t": "Don't just move the camera. Give it a reason to move.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "rts-camera-skill.zip\nZIP",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "A little about me.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "หวัดดีจ้า จินจินเอง 🇹🇭 ",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "I'm James, the founder and creative director of RAPID TEAM STUDIO, an independent AI creative studio exploring filmmaking, music videos, visual storytelling and creative technology.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "These skills grew out of hands-on experimentation, countless generations, failures and lessons learned throughout my creative journey.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "I believe creativity should be personal, but knowledge deserves to be shared.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "That's why I'm releasing six standalone AI directing skills, completely free for everyone.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This is my first blog on Higgsfield. I hope these skills become something useful in your own creative journey.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Let's learn, experiment and create together.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Connect with me:",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Instagram — RAPID TEAM STUDIO , Tiktok - gin.jin.ia , X - NOXEN:RAPIDTM ,                     Youtube - JIN_JIN\n",
+      "links": [
+        "https://www.instagram.com/ginjin.ia/",
+        "https://www.tiktok.com/@gin.jin.ia?lang=en",
+        "https://x.com/James_pnv",
+        "https://www.youtube.com/@ginjin_ppnv"
+      ],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Your vision. Your creativity. Your direction.\n",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Created by RAPID TEAM STUDIO",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Community Knowledge Series — Free Edition",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Great cinematography isn't just about beautiful camera angles. It's about controlling what the audience sees, feels and discovers throughout a scene.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "After extensive experimentation with AI filmmaking, music videos and visual storytelling, we developed Camera Skill to help creators make more intentional cinematographic decisions.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Today, we're sharing it with everyone for free.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "What is Camera Skill?",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Camera Skill is a standalone, knowledge-based Agent Skill designed to help your AI assistant think about cinematography, design meaningful camera movements and translate creative ideas into production-ready prompts.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "It is not simply a collection of camera keywords or ready-made prompt templates.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "What you'll learn and what the skill can help you with",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Cinematography and visual storytelling\n- Shot composition and visual hierarchy\n- Camera angles and perspective\n- Lens selection and focal length\n- Motivated camera movement\n- Dolly, tracking, orbit and handheld direction\n- Subject–camera relationships\n- Focus and depth of field\n- Cinematic coverage and editing\n- Spatial continuity\n- Editorial rhythm and creative transitions\n- Camera-related failure diagnosis and targeted revision",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Who is it for?",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "AI filmmakers, music video creators, commercial artists, content creators, visual storytellers and anyone interested in improving their AI video direction.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Whether you're creating a simple cinematic portrait or a complex multi-shot sequence, the skill helps translate your creative intention into actionable camera direction.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "How to install",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "OL",
+      "t": "- Download the attached ZIP file.\n- Extract the skill folder containing SKILL.md.\n- Install it in your AI assistant's supported Agent Skills directory.\n- Start a new conversation and ask your assistant to use the skill.\n- Describe your creative vision and provide your references.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "You can then use the resulting production prompts with your preferred AI generation platform, including Higgsfield.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Try asking your AI assistant",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "\"Use Camera Skill to design a 15-second cinematic sequence about a character discovering something unexpected. Choose camera angles, focal lengths, movements and transitions that support the emotional progression.\"",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Free for everyone",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This is part of our Community Knowledge Series, an initiative to share practical AI directing knowledge with creators around the world.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "No purchase required.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "This initial release is designed around transferable cinematography principles. Results may vary depending on your creative decisions, references, AI assistant and generation model.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Feedback and creative experiments are always welcome.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Your vision. Your creativity. Your direction.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "RAPID TEAM STUDIO",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Share knowledge. Empower creativity.\nDon't just generate. Direct.\n",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H1",
+      "t": "MOTION SKILL — Free AI Motion & Choreography Direction",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3LP8MCZzGZC5ZAo1hsouE4vVTJP%2F2411a52b-25ea-4dba-8433-3bc8c2074377.png&w=1280&q=85",
+          "alt": "04-motion.png"
+        }
+      ]
+    },
+    {
+      "k": "DIV",
+      "t": "rts-motion-skill.zip\nZIP",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Don't just make characters move. Make their movement feel alive.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Created by RAPID TEAM STUDIO",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Community Knowledge Series — Free Edition",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Believable movement requires more than smooth animation. It requires weight, balance, rhythm and physical intention.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Motion Skill is a standalone Agent Skill designed to help your AI assistant direct natural human movement, dynamic action and expressive choreography.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "What it covers",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Human anatomy and body mechanics\n- Weight transfer and balance\n- Walking, running, turning and jumping\n- Momentum, inertia and physical forces\n- Natural hair and clothing movement\n- Choreography and group formations\n- Physical contact and object interaction\n- Motion continuity and failure diagnosis",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Ideal for music videos, fashion films, dance, sports, action sequences and cinematic storytelling.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "How to install",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Download and extract the attached ZIP file. Install the folder containing SKILL.md in your AI assistant's supported skills directory, then start a new conversation and activate the skill.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Try asking your AI assistant",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "\"Use Motion Skill to direct a 15-second dance sequence with natural weight transfer, grounded footwork, expressive upper-body movement and realistic secondary motion.\"",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Free for everyone",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "No purchase required. This skill supports your creative direction rather than replacing it. Results depend on your references, AI assistant and generation model.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Feedback and creative experiments are welcome.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "RAPID TEAM STUDIO",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Share knowledge. Empower creativity.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Don't just generate. Direct.\n",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H1",
+      "t": "ACTING SKILL — Free AI Acting & Human Performance Direction",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3LP8MCZzGZC5ZAo1hsouE4vVTJP%2Fdd0ce392-8f13-4744-a580-bea9bf4e45bb.png&w=1280&q=85",
+          "alt": "แอ็กติ้งท่ามกลางแสงฝนเมืองใหญ่.png"
+        }
+      ]
+    },
+    {
+      "k": "DIV",
+      "t": "rts-acting-skill.zip\nZIP",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Don't just describe an emotion. Direct the behavior that reveals it.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Created by RAPID TEAM STUDIO",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Community Knowledge Series — Free Edition",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Great performances are built through intention, subtle expressions, meaningful reactions and believable human behavior.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Acting Skill is a standalone Agent Skill designed to help your AI assistant direct emotionally convincing character performances.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "What it covers",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Character motivation and emotional intention\n- Facial expressions and microexpressions\n- Motivated eyelines and natural body language\n- Reaction timing and emotional progression\n- Character interaction and dialogue\n- Vocal performance and lip-sync direction\n- Background character behavior\n- Performance diagnosis and targeted revision",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Ideal for short films, cinematic dialogue, character-driven commercials and storytelling music videos.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "How to install",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Download and extract the attached ZIP file. Install the folder containing SKILL.md in your AI assistant's supported skills directory, then start a new conversation and activate the skill.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Try asking your AI assistant",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "\"Use Acting Skill to direct a quiet emotional scene where a character receives unexpected news but tries to conceal their disappointment through subtle expressions, breathing and eye movement.\"",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Free for everyone",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "No purchase required. This skill supports your creative direction rather than replacing it. Results depend on your references, AI assistant and generation model.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Feedback and creative experiments are welcome.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "RAPID TEAM STUDIO",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Share knowledge. Empower creativity.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Don't just generate. Direct.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H1",
+      "t": "VFX SKILL — Free AI Visual Effects & Physics Direction",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3LP8MCZzGZC5ZAo1hsouE4vVTJP%2Ffc92e7e8-7e26-4cb2-a3ad-defc63021018.png&w=1280&q=85",
+          "alt": "05-vfx.png"
+        }
+      ]
+    },
+    {
+      "k": "DIV",
+      "t": "rts-vfx-skill.zip\nZIP",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Make the impossible feel believable.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Created by RAPID TEAM STUDIO",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Community Knowledge Series — Free Edition",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Great visual effects are not simply added to a scene. They respond to movement, interact with materials and influence the world around them.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "VFX Skill is a standalone Agent Skill designed to help your AI assistant create intentional, physically convincing visual effects.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "What it covers",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Motion-driven visual effects\n- Physical cause and effect\n- Water, fire, smoke and energy behavior\n- Reflection, refraction and light interaction\n- Environmental responses and secondary effects\n- Character transformations\n- Geometry preservation\n- Anatomical attachment integrity\n- VFX continuity and targeted revision",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Ideal for fantasy, science fiction, action sequences, transformation scenes, music videos and creative advertising.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "How to install",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Download and extract the attached ZIP file. Install the folder containing SKILL.md in your AI assistant's supported skills directory, then start a new conversation and activate the skill.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Try asking your AI assistant",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "\"Use VFX Skill to design a cinematic sequence where a character controls a suspended ribbon of water. Direct its physical behavior, interaction with body movement, realistic refraction and environmental responses.\"",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Free for everyone",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "No purchase required. This skill supports your creative direction rather than replacing it. Results depend on your references, AI assistant and generation model.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Feedback and creative experiments are welcome.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "RAPID TEAM STUDIO",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Share knowledge. Empower creativity.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Don't just generate. Direct.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H1",
+      "t": "REALISM SKILL — Free AI Photorealism & Art Direction",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3LP8MCZzGZC5ZAo1hsouE4vVTJP%2Fa4801a98-a5f3-4a8e-af91-4e373e6d9914.png&w=1280&q=85",
+          "alt": "06-realism.png"
+        }
+      ]
+    },
+    {
+      "k": "DIV",
+      "t": "rts-realism-skill.zip\nZIP",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Realism is more than resolution.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Created by RAPID TEAM STUDIO",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Community Knowledge Series — Free Edition",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "A convincing image comes from the relationship between lighting, materials, human details, optical behavior and the environment—not simply adding more quality keywords.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Realism Skill is a standalone Agent Skill designed to help your AI assistant make more intentional visual and artistic decisions.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "What it covers",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Natural skin, hair and eye details\n- Motivated lighting and shadow behavior\n- Realistic fabrics and material properties\n- Reflection and optical realism\n- Environmental detail and atmosphere\n- Color, contrast and visual hierarchy\n- Photorealistic art direction\n- Visual consistency and realism diagnosis",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Ideal for AI photography, fashion, cinematic portraits, product advertising and photorealistic video production.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "How to install",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Download and extract the attached ZIP file. Install the folder containing SKILL.md in your AI assistant's supported skills directory, then start a new conversation and activate the skill.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Try asking your AI assistant",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "\"Use Realism Skill to direct a photorealistic cinematic portrait with natural skin texture, motivated window lighting, believable fabric details and realistic optical depth.\"",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Free for everyone",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "No purchase required. This skill supports your creative direction rather than replacing it. Results depend on your references, AI assistant and generation model.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Feedback and creative experiments are welcome.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "RAPID TEAM STUDIO",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Share knowledge. Empower creativity.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Don't just generate. Direct.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "HR",
+      "t": "",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H1",
+      "t": "PROMPT ARCHITECTURE — Free AI Production Prompt Design",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "DIV",
+      "t": "",
+      "links": [],
+      "media": [
+        {
+          "type": "IMG",
+          "url": "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd2ol7oe51mr4n9.cloudfront.net%2Fuser_3LP8MCZzGZC5ZAo1hsouE4vVTJP%2Fb56356c9-c77b-4dc0-89d5-7deb1215e4e9.png&w=1280&q=85",
+          "alt": "07-prompt-architecture.png"
+        }
+      ]
+    },
+    {
+      "k": "DIV",
+      "t": "rts-prompt-architecture.zip\nZIP",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "A longer prompt is not necessarily a better prompt.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Created by RAPID TEAM STUDIO",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Community Knowledge Series — Free Edition",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Effective prompting begins with clear creative intention, organized instructions and a strong understanding of what must remain consistent.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Prompt Architecture is a standalone Agent Skill designed to help your AI assistant transform complex creative ideas into structured, production-ready prompts.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "What it covers",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "UL",
+      "t": "- Creative brief interpretation\n- Instruction hierarchy and prioritization\n- Reference isolation and assignment\n- Character and wardrobe consistency\n- Spatial and temporal continuity\n- Shot timing and timeline construction\n- Audio source control\n- Conflicting instruction detection\n- Prompt compression and targeted revision",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Ideal for AI filmmakers, content creators, prompt designers and production teams working with complex scenes and multiple references.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "How to install",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Download and extract the attached ZIP file. Install the folder containing SKILL.md in your AI assistant's supported skills directory, then start a new conversation and activate the skill.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Try asking your AI assistant",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "\"Use Prompt Architecture to organize my creative brief and attached references into a 15-second production-ready video prompt. Preserve character identity, wardrobe, scene continuity and audio requirements while removing unnecessary instructions.\"",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "H2",
+      "t": "Free for everyone",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "No purchase required. This skill supports your creative direction rather than replacing it. Results depend on your references, AI assistant and generation model.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Feedback and creative experiments are welcome.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "RAPID TEAM STUDIO",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Share knowledge. Empower creativity.",
+      "links": [],
+      "media": []
+    },
+    {
+      "k": "P",
+      "t": "Don't just generate. Direct.",
+      "links": [],
+      "media": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+9:16. 4 SECONDS. ONE SINGLE CONTINUOUS SHOT, NO CUTS. Real footage from a real film camera, real life caught by a film crew, never an advertisement. NO MUSIC. Nobody speaks.
+
+THE SHOT IN ONE LINE: From every house in the snowy village, hundreds of softly glowing letters rise into the blue night sky like fireflies, all floating towards the north.
+
+=== HARD REQUIREMENTS ===
+1. HUNDREDS OF SMALL GLOWING ENVELOPES, each one a single warm point of light, rising slowly from windows and chimneys all over the village.
+2. THEY ALL DRIFT IN THE SAME DIRECTION, up and to the top right of the frame, like a soft river of fireflies.
+3. THE VILLAGE IS EXACTLY THAT OF <<<image_1>>>: same houses, same snow, same golden Christmas lights.
+
+REFERENCES
+<<<image_1>>> = THE PLACE AND ITS LIGHT: the snowy village full of golden Christmas lights, from the air at blue dusk. It defines the world, NOT the framing: the camera position is our own.
+
+THE CAMERA: high above the roofs, a slow, steady drift forward and upward with the letters, like a camera hanging from a crane; never a fast drone move.
+
+WHAT HAPPENS: 0.0-1.5s: the first glowing letters rise from a few windows. 1.5-3.0s: more and more lift off from every street, until the sky above the roofs is full of them. 3.0-4.0s: they flow together into one soft glowing stream curving up towards the top right corner.
+
+LIGHT: the deep blue dusk sky, the golden windows of the village and the warm glow of the letters. The snow stays clearly visible, clean and softly blue.
+
+REALISM: real snow, real roofs, real scale, natural film grain.
+
+SOUND, REAL SOUND ONLY: soft wind, faint church bells far away, a gentle rustle of paper in the air. NO MUSIC.
+
+NEGATIVE: no sparkles, no glitter trails, no magic dust, no fireworks, no birds, no lanterns, no people, no daylight, no painting, no 3D render, no cartoon, no text, no logos.
