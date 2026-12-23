@@ -25,6 +25,8 @@ description: "AI 影视创作研究员 V2.0（主技能）。用于监测 Higgsf
 - `uv run ai-research skills list` / `skills validate`：查看并校验主技能与产出技能台账
 - `uv run ai-research skills install <name> [--target <dir>] [--symlink] [--dry-run] [--replace]`：默认拒绝覆盖有差异的技能；先预览，只有明确同意替换才用 `--replace`，旧版本保留备份。
 
+- `uv run --locked ai-research research validate`：校验 P1 研究卡引用的原始版本、历史参数快照和待验实验；先读 `research/p1/README.md`，未经用户确认不运行付费生成，不使用原视频或截图作为实验输入。
+
 ## 研究与技能蒸馏四阶段流程
 
 1. **采集与核对（`library/`）**
