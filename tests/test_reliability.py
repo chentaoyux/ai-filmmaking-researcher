@@ -2,6 +2,9 @@ from __future__ import annotations
 
 import copy
 import json
+import os
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -24,6 +27,13 @@ class ReliabilityTests(unittest.TestCase):
 
     def tearDown(self):
         self.tmp.cleanup()
+
+    def test_cli_utf8_under_legacy_redirected_encoding(self):
+        env = {**os.environ, "PYTHONIOENCODING": "cp1252", "PYTHONUTF8": "0"}
+        proc = subprocess.run([sys.executable, "-m", "researcher", "skills", "validate"],
+                              env=env, capture_output=True, check=False)
+        self.assertEqual(proc.returncode, 0, proc.stderr.decode("utf-8", errors="replace"))
+        self.assertIn("完全一致", proc.stdout.decode("utf-8"))
 
     def test_skill_dry_run_and_backup(self):
         target = self.root / 'skills'
