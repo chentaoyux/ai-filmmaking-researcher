@@ -85,7 +85,7 @@ uv run ai-research verify
 # 回答供应商（检索型问答，需在环境中配置对应 API 密钥）
 uv run ai-research providers
 uv run ai-research ask '可灵 4.5 与 Seedance 2.6 在镜头调度上的差异'
-uv run ai-research ask '问题' --provider perplexity.ai --model sonar-pro --json
+uv run ai-research ask '问题' --provider perplexity.ai --model openai/gpt-6.2-sol --json
 
 # 技能台账与安装到本机/其他项目
 uv run ai-research skills list
@@ -105,9 +105,10 @@ uv run ai-research recover-media --workers 3
 
 - 与 `sources/` 分层：`sources` 把公开页面归档为可复核证据，`providers` 向检索型模型提问并取回其自带来源，两者不互相替代。
 - 密钥只从环境变量读取（`PERPLEXITY_API_KEY`），缺失时立即报错且不发出请求，不会把空密钥送到远端。
-- 来源只取自响应自带的 `citations` 或 `search_results`；供应商未返回就留空，不在本地补造链接。
+- 来源只取自响应自带的 `search_results` 输出项与 message `annotations`；供应商未返回就留空，不在本地补造链接。
 - 供应商回答视为研究线索。入库或写入研究卡前，仍需按 `AGENTS.md` 核对原文、版本与证据等级。
-- 默认模型 `sonar`，可用 `--model sonar-pro` 覆盖；请求体为 OpenAI 兼容的 chat completions 格式。
+- 走 Agent API（`POST https://api.perplexity.ai/v1/agent`），请求体为 Responses 格式：问题在 `input`、系统提示词在 `instructions`、来源靠 `tools: [{"type": "web_search"}]` 开启。
+- 默认模型 `perplexity/sonar`，可用 `--model openai/gpt-6.2-sol` 等 Agent API 模型覆盖；Sonar 的 chat completions 已属 legacy，Agent API 不接受裸 `sonar` 模型名。
 
 运行测试：
 

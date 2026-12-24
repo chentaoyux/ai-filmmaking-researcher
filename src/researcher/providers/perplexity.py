@@ -1,17 +1,23 @@
-"""Perplexity answer provider (OpenAI-compatible chat completions).
+"""Perplexity answer provider (Agent API, ``POST /v1/agent``).
 
-Implementation notes, and the open-source references they follow:
+Implementation notes, and the references they follow:
 
-- Perplexity's Sonar chat completions endpoint is OpenAI-compatible, so the
-  request body mirrors the Chat Completions shape documented at
-  https://docs.perplexity.ai/docs/legacy/sonar/openai-compatibility
+- The Agent API follows the OpenAI Responses shape: the prompt goes in ``input``,
+  the system prompt in ``instructions``, and the answer comes back in an
+  ``output`` array. See
+  https://docs.perplexity.ai/docs/agent-api/quickstart
+- Sonar Chat Completions (``/chat/completions``) is legacy and the Agent API
+  rejects bare Sonar model ids with HTTP 400, so the model is ``perplexity/sonar``
+  and must carry the ``web_search`` tool. See
+  https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar
+- Web search is opt-in: a request without ``tools`` or ``effort`` answers from
+  the model's own knowledge and returns no sources, which would silently drop
+  the evidence this project depends on.
+- Citations are taken only from the response payload (``search_results`` output
+  items and message annotations), never reconstructed locally.
 - The official Python library https://github.com/perplexityai/perplexity-py
-  reads ``PERPLEXITY_API_KEY`` from the environment when no key is passed and
-  targets ``https://api.perplexity.ai``; this module keeps the same env
-  convention and base host.
-- Citations are taken only from the response payload (``citations`` or
-  ``search_results``), never reconstructed locally. See
-  https://docs.perplexity.ai/docs/legacy/sonar/quickstart
+  reads ``PERPLEXITY_API_KEY`` from the environment and targets
+  ``https://api.perplexity.ai``; this module keeps the same env convention.
 
 Only stdlib HTTP is used, matching ``sources/civitai.py``: no new runtime
 dependency, and tests inject their own opener instead of touching the network.
@@ -29,8 +35,8 @@ from researcher.providers.base import ProviderAnswer, ProviderError
 
 SOURCE_NAME = "perplexity"
 DOMAIN = "perplexity.ai"
-API_URL = "https://api.perplexity.ai/chat/completions"
-DEFAULT_MODEL = "sonar"
+API_URL = "https://api.perplexity.ai/v1/agent"
+DEFAULT_MODEL = "perplexity/sonar"
 API_KEY_ENV = "PERPLEXITY_API_KEY"
 USER_AGENT = (
     "ai-filmmaking-researcher/2.1 "
@@ -42,6 +48,10 @@ DEFAULT_SYSTEM = (
     "关键结论后附来源；无法确认的内容直接说明未知，不要推测产品参数。"
 )
 
+# Web search is opt-in on the Agent API; without this tool the response carries
+# no sources at all.
+WEB_SEARCH_TOOL: dict[str, str] = {"type": "web_search"}
+
 
 def build_payload(
     query: str,
@@ -49,37 +59,57 @@ def build_payload(
     model: str = DEFAULT_MODEL,
     system: str | None = DEFAULT_SYSTEM,
 ) -> dict[str, Any]:
-    """Build an OpenAI-compatible chat completions payload."""
+    """Build an Agent API request body."""
     text = query.strip()
     if not text:
         raise ProviderError("查询内容为空，没有可提交的问题。")
 
-    messages: list[dict[str, str]] = []
+    payload: dict[str, Any] = {
+        "model": model,
+        "input": text,
+        "tools": [dict(WEB_SEARCH_TOOL)],
+    }
     if system:
-        messages.append({"role": "system", "content": system})
-    messages.append({"role": "user", "content": text})
-    return {"model": model, "messages": messages}
+        # ``instructions`` is the agent's system prompt; it applies on every turn
+        # of the loop. See https://docs.perplexity.ai/docs/agent-api/prompt-guide
+        payload["instructions"] = system
+    return payload
 
 
 def _collect_citations(payload: dict[str, Any]) -> tuple[str, ...]:
     """Read citation URLs from the response, preserving provider order."""
     found: list[str] = []
+    output = payload.get("output")
+    if not isinstance(output, list):
+        return ()
 
-    raw_citations = payload.get("citations")
-    if isinstance(raw_citations, list):
-        for item in raw_citations:
-            if isinstance(item, str):
-                found.append(item)
-            elif isinstance(item, dict):
-                url = item.get("url")
-                if isinstance(url, str):
-                    found.append(url)
+    for item in output:
+        if not isinstance(item, dict):
+            continue
 
-    search_results = payload.get("search_results")
-    if isinstance(search_results, list):
-        for item in search_results:
-            if isinstance(item, dict) and isinstance(item.get("url"), str):
-                found.append(item["url"])
+        # Sources arrive as a typed ``search_results`` output item.
+        if item.get("type") == "search_results":
+            results = item.get("results")
+            if isinstance(results, list):
+                for result in results:
+                    if isinstance(result, dict) and isinstance(result.get("url"), str):
+                        found.append(result["url"])
+
+        # Inline citations may also hang off message annotations.
+        if item.get("type") == "message":
+            content = item.get("content")
+            segments = content if isinstance(content, list) else []
+            for segment in segments:
+                if not isinstance(segment, dict):
+                    continue
+                annotations = segment.get("annotations")
+                if not isinstance(annotations, list):
+                    continue
+                for annotation in annotations:
+                    if isinstance(annotation, dict) and isinstance(
+                        annotation.get("url"), str
+                    ):
+                        found.append(annotation["url"])
 
     unique: list[str] = []
     for url in found:
@@ -90,34 +120,36 @@ def _collect_citations(payload: dict[str, Any]) -> tuple[str, ...]:
 
 
 def _extract_text(payload: dict[str, Any]) -> str:
-    choices = payload.get("choices")
-    if not isinstance(choices, list) or not choices:
-        raise ProviderError("响应缺少 choices，无法确认模型是否作答。")
-    message = choices[0].get("message") if isinstance(choices[0], dict) else None
-    if not isinstance(message, dict):
-        raise ProviderError("响应缺少 message 字段。")
+    output = payload.get("output")
+    if not isinstance(output, list) or not output:
+        raise ProviderError("响应缺少 output 数组，无法确认模型是否作答。")
 
-    content = message.get("content")
-    if isinstance(content, str):
-        text = content.strip()
-    elif isinstance(content, list):
-        # Some OpenAI-compatible servers return content segments.
-        parts = [
-            str(part.get("text", ""))
-            for part in content
-            if isinstance(part, dict)
-        ]
-        text = "".join(parts).strip()
-    else:
-        text = ""
+    parts: list[str] = []
+    seen_message = False
+    for item in output:
+        if not isinstance(item, dict) or item.get("type") != "message":
+            continue
+        seen_message = True
+        content = item.get("content")
+        if isinstance(content, str):
+            parts.append(content)
+        elif isinstance(content, list):
+            # Message content is a list of segments, usually ``output_text``.
+            for segment in content:
+                if isinstance(segment, dict) and isinstance(segment.get("text"), str):
+                    parts.append(segment["text"])
 
+    if not seen_message:
+        raise ProviderError("响应缺少 message 输出，无法确认模型是否作答。")
+
+    text = "".join(parts).strip()
     if not text:
         raise ProviderError("模型返回了空回答，按未完成处理。")
     return text
 
 
 def parse_response(payload: dict[str, Any], *, model: str = "") -> ProviderAnswer:
-    """Turn a chat completions payload into a ProviderAnswer."""
+    """Turn an Agent API response into a ProviderAnswer."""
     if not isinstance(payload, dict):
         raise ProviderError("响应不是 JSON 对象。")
     usage = payload.get("usage")

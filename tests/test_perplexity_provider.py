@@ -47,9 +47,28 @@ class _Recorder:
 
 def _success_payload(**overrides: Any) -> dict[str, Any]:
     payload: dict[str, Any] = {
-        "model": "sonar",
-        "choices": [{"message": {"role": "assistant", "content": "Kling 4.5 支持 45 秒生成。"}}],
-        "citations": ["https://example.com/a", "https://example.com/b"],
+        "model": "perplexity/sonar",
+        "output": [
+            {
+                "type": "search_results",
+                "results": [
+                    {"title": "A", "url": "https://example.com/a"},
+                    {"title": "B", "url": "https://example.com/b"},
+                ],
+            },
+            {
+                "type": "message",
+                "role": "assistant",
+                "status": "completed",
+                "content": [
+                    {
+                        "type": "output_text",
+                        "text": "Kling 4.5 支持 45 秒生成。",
+                        "annotations": [],
+                    }
+                ],
+            },
+        ],
         "usage": {"total_tokens": 42},
     }
     payload.update(overrides)
@@ -60,14 +79,16 @@ class BuildPayloadTests(unittest.TestCase):
     def test_default_payload_carries_system_and_user_messages(self) -> None:
         payload = perplexity.build_payload("可灵 4.5 的最长时长是多少")
 
-        self.assertEqual(payload["model"], "sonar")
-        self.assertEqual([m["role"] for m in payload["messages"]], ["system", "user"])
-        self.assertEqual(payload["messages"][1]["content"], "可灵 4.5 的最长时长是多少")
+        self.assertEqual(payload["model"], "perplexity/sonar")
+        self.assertEqual(payload["input"], "可灵 4.5 的最长时长是多少")
+        self.assertEqual(payload["instructions"], perplexity.DEFAULT_SYSTEM)
+        self.assertEqual(payload["tools"], [{"type": "web_search"}])
 
     def test_payload_omits_system_when_disabled(self) -> None:
         payload = perplexity.build_payload("问题", system=None)
 
-        self.assertEqual([m["role"] for m in payload["messages"]], ["user"])
+        self.assertNotIn("instructions", payload)
+        self.assertEqual(payload["input"], "问题")
 
     def test_blank_query_is_rejected_before_any_request(self) -> None:
         with self.assertRaises(ProviderError):
@@ -75,24 +96,32 @@ class BuildPayloadTests(unittest.TestCase):
 
 
 class ParseResponseTests(unittest.TestCase):
-    def test_reads_citations_from_citations_field(self) -> None:
+    def test_reads_citations_from_search_results(self) -> None:
         answer = perplexity.parse_response(_success_payload())
 
         self.assertEqual(answer.text, "Kling 4.5 支持 45 秒生成。")
         self.assertEqual(
             answer.citations, ("https://example.com/a", "https://example.com/b")
         )
-        self.assertEqual(answer.model, "sonar")
+        self.assertEqual(answer.model, "perplexity/sonar")
         self.assertEqual(answer.usage, {"total_tokens": 42})
 
     def test_reads_search_results_and_deduplicates(self) -> None:
         payload = _success_payload(
-            citations=None,
-            search_results=[
-                {"title": "A", "url": "https://example.com/a"},
-                {"title": "B", "url": "https://example.com/a"},
-                {"title": "C", "url": "not-a-url"},
-            ],
+            output=[
+                {
+                    "type": "search_results",
+                    "results": [
+                        {"title": "A", "url": "https://example.com/a"},
+                        {"title": "B", "url": "https://example.com/a"},
+                        {"title": "C", "url": "not-a-url"},
+                    ],
+                },
+                {
+                    "type": "message",
+                    "content": [{"type": "output_text", "text": "答"}],
+                },
+            ]
         )
 
         answer = perplexity.parse_response(payload)
@@ -101,7 +130,15 @@ class ParseResponseTests(unittest.TestCase):
 
     def test_joins_segmented_content(self) -> None:
         payload = _success_payload(
-            choices=[{"message": {"content": [{"text": "第一段"}, {"text": "第二段"}]}}]
+            output=[
+                {
+                    "type": "message",
+                    "content": [
+                        {"type": "output_text", "text": "第一段"},
+                        {"type": "output_text", "text": "第二段"},
+                    ],
+                }
+            ]
         )
 
         answer = perplexity.parse_response(payload)
@@ -109,14 +146,21 @@ class ParseResponseTests(unittest.TestCase):
         self.assertEqual(answer.text, "第一段第二段")
 
     def test_empty_answer_is_an_error_not_a_blank_result(self) -> None:
-        payload = _success_payload(choices=[{"message": {"content": "   "}}])
+        payload = _success_payload(
+            output=[
+                {
+                    "type": "message",
+                    "content": [{"type": "output_text", "text": "   "}],
+                }
+            ]
+        )
 
         with self.assertRaises(ProviderError):
             perplexity.parse_response(payload)
 
-    def test_missing_choices_is_an_error(self) -> None:
+    def test_missing_output_is_an_error(self) -> None:
         with self.assertRaises(ProviderError):
-            perplexity.parse_response({"model": "sonar"})
+            perplexity.parse_response({"model": "perplexity/sonar"})
 
 
 class AnswerCallTests(unittest.TestCase):
@@ -139,18 +183,35 @@ class AnswerCallTests(unittest.TestCase):
         req = recorder.requests[0]
         self.assertEqual(req.get_method(), "POST")
         self.assertEqual(req.full_url, perplexity.API_URL)
+        self.assertEqual(
+            req.full_url, "https://api.perplexity.ai/v1/agent"
+        )
         self.assertEqual(req.get_header("Authorization"), "Bearer test-key")
         body = json.loads(req.data.decode("utf-8"))
-        self.assertEqual(body["model"], "sonar")
+        self.assertEqual(body["model"], "perplexity/sonar")
+        self.assertEqual(body["input"], "问题")
+        self.assertEqual(body["tools"], [{"type": "web_search"}])
         self.assertEqual(answer.citations[0], "https://example.com/a")
 
     def test_model_override_reaches_request_body(self) -> None:
-        recorder = _Recorder(_success_payload(model="sonar-pro", choices=[{"message": {"content": "ok"}}]))
+        recorder = _Recorder(
+            _success_payload(
+                model="openai/gpt-6.2-sol",
+                output=[
+                    {
+                        "type": "message",
+                        "content": [{"type": "output_text", "text": "ok"}],
+                    }
+                ],
+            )
+        )
 
-        perplexity.answer("问题", model="sonar-pro", api_key="k", opener=recorder)
+        perplexity.answer(
+            "问题", model="openai/gpt-6.2-sol", api_key="k", opener=recorder
+        )
 
         body = json.loads(recorder.requests[0].data.decode("utf-8"))
-        self.assertEqual(body["model"], "sonar-pro")
+        self.assertEqual(body["model"], "openai/gpt-6.2-sol")
 
     def test_http_error_surfaces_status_for_error_classification(self) -> None:
         error = urllib.error.HTTPError(
@@ -181,7 +242,7 @@ class RegistryTests(unittest.TestCase):
 
         self.assertEqual(provider.domain, "perplexity.ai")
         self.assertEqual(provider.api_key_env, "PERPLEXITY_API_KEY")
-        self.assertEqual(provider.default_model, "sonar")
+        self.assertEqual(provider.default_model, "perplexity/sonar")
 
 
 class CliTests(unittest.TestCase):
@@ -192,6 +253,7 @@ class CliTests(unittest.TestCase):
 
         self.assertEqual(code, 0)
         self.assertIn("perplexity", buffer.getvalue())
+        self.assertIn("perplexity/sonar", buffer.getvalue())
         self.assertIn("PERPLEXITY_API_KEY", buffer.getvalue())
 
     def test_ask_without_key_reports_error_and_returns_nonzero(self) -> None:
