@@ -44,7 +44,8 @@ AI-Filmmaking-Researcher/
 │   ├── config.py                       # 统一路径配置与原子读写
 │   ├── cli.py                          # 统一 CLI 入口（映射为 ai-research 命令）
 │   ├── skills_manager.py               # 技能台账展示、一致性校验与一键安装
-│   ├── sources/                        # 信息源适配层（browser 懒加载 + higgsfield 适配器）
+│   ├── sources/                        # 信息源适配层（browser 懒加载 + higgsfield/civitai 适配器）
+│   ├── providers/                      # 回答供应商层（注册表 + perplexity 适配器，OpenAI 兼容）
 │   ├── storage/                        # SQLite 版本化归档 + 提示词/时间轴解析
 │   ├── reporting/                      # 知识库索引、单篇 notes.md 与周报生成
 │   └── ops/                            # 运维工具集（backfill / audit / recover / verify）
@@ -81,6 +82,11 @@ uv run ai-research report
 uv run ai-research audit
 uv run ai-research verify
 
+# 回答供应商（检索型问答，需在环境中配置对应 API 密钥）
+uv run ai-research providers
+uv run ai-research ask '可灵 4.5 与 Seedance 2.6 在镜头调度上的差异'
+uv run ai-research ask '问题' --provider perplexity.ai --model sonar-pro --json
+
 # 技能台账与安装到本机/其他项目
 uv run ai-research skills list
 uv run ai-research skills validate
@@ -94,6 +100,14 @@ uv run ai-research daily --pages 5 --limit 4
 uv run ai-research backfill --workers 4
 uv run ai-research recover-media --workers 3
 ```
+
+### 回答供应商层（perplexity）
+
+- 与 `sources/` 分层：`sources` 把公开页面归档为可复核证据，`providers` 向检索型模型提问并取回其自带来源，两者不互相替代。
+- 密钥只从环境变量读取（`PERPLEXITY_API_KEY`），缺失时立即报错且不发出请求，不会把空密钥送到远端。
+- 来源只取自响应自带的 `citations` 或 `search_results`；供应商未返回就留空，不在本地补造链接。
+- 供应商回答视为研究线索。入库或写入研究卡前，仍需按 `AGENTS.md` 核对原文、版本与证据等级。
+- 默认模型 `sonar`，可用 `--model sonar-pro` 覆盖；请求体为 OpenAI 兼容的 chat completions 格式。
 
 运行测试：
 
