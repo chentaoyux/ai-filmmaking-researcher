@@ -25,6 +25,23 @@
         "https://higgsfield.ai/@cicino1919/blogs/how-to-make-any-animation-with-higgsfield-kling-4-5",
         "research/methods.md"
       ]
+    },
+    {
+      "name": "vidu-q4-fu-architect",
+      "role": "distilled",
+      "status": "draft",
+      "version": "0.1.0",
+      "path": "skills/vidu-q4-fu-architect",
+      "target_models": [
+        "vidu_q4"
+      ],
+      "purpose": "产出技能（草案，待原创 A/B 实验实测）：面向 Vidu Q4 的 16:9 视觉规则符（单页视觉 SOP 看板）设计与诊断（四套版式蓝图、防人物污染槽位、负向禁忌红线与配套参考生视频调用模板）。",
+      "provenance": [
+        "https://shengshu.feishu.cn/wiki/HlBUwMI1kitJX4kWtjVcxOOAnIg",
+        "research/vidu-q4-fu-patterns.md",
+        "research/methods.md",
+        "experiments/vidu-q4-fu-protocols.md"
+      ]
     }
   ]
 }
