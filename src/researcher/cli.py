@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -14,6 +15,8 @@ from researcher.ops.recover import run_recover_media
 from researcher.ops.verify import verify_seed
 from researcher.ops.runtime import doctor, writer_run, retry_transient, error_kind
 from researcher.ops.research_validate import validate_research
+from researcher.providers.base import ProviderError
+from researcher.providers.registry import list_providers, resolve_provider
 from researcher.reporting.generator import generate_reports
 from researcher.skills_manager import (
     install_skills,
@@ -54,6 +57,18 @@ def build_parser() -> argparse.ArgumentParser:
     p_research.add_argument("action", choices=["validate"])
     p_doctor = sub.add_parser("doctor", help="检查运行环境与浏览器")
     p_doctor.add_argument("--require-browser", action="store_true", help="浏览器不可用时返回失败")
+    p_ask = sub.add_parser("ask", help="调用检索型模型回答研究问题（需供应商 API 密钥）")
+    p_ask.add_argument("question", help="研究问题")
+    p_ask.add_argument(
+        "--provider", default="perplexity", help="供应商名称，默认 perplexity"
+    )
+    p_ask.add_argument("--model", default=None, help="覆盖供应商默认模型")
+    p_ask.add_argument(
+        "--no-system", action="store_true", help="不发送默认研究系统提示词"
+    )
+    p_ask.add_argument("--json", action="store_true", help="以 JSON 输出回答与来源")
+    sub.add_parser("providers", help="列出已注册的回答供应商")
+
     sub.add_parser("report", help="刷新 library/index.md、weekly.md 与单篇 notes.md")
     sub.add_parser("seed", help="在空库导入基准列表与验收样本")
     sub.add_parser("verify", help="对照基准样本校验完整性")
@@ -121,6 +136,45 @@ def main(argv: list[str] | None = None) -> int:
 
 
 def _execute(args: argparse.Namespace) -> int:
+    if args.command == "providers":
+        for name in list_providers():
+            provider = resolve_provider(name)
+            print(f"{provider.name}\t{provider.domain}\t{provider.default_model}\t{provider.api_key_env}")
+        return 0
+
+    if args.command == "ask":
+        try:
+            provider = resolve_provider(args.provider)
+            options: dict[str, object] = {"model": args.model}
+            if args.no_system:
+                options["system"] = None
+            result = provider.answer(args.question, **options)
+        except ValueError as exc:
+            print("ERROR:", exc)
+            return 1
+        except ProviderError as exc:
+            print("ERROR:", exc)
+            return 1
+        if args.json:
+            print(
+                json.dumps(
+                    {
+                        "provider": result.provider,
+                        "model": result.model,
+                        "text": result.text,
+                        "citations": list(result.citations),
+                        "usage": result.usage,
+                    },
+                    ensure_ascii=False,
+                    indent=2,
+                )
+            )
+        else:
+            print(result.text)
+            for index, url in enumerate(result.citations, 1):
+                print(f"[{index}] {url}")
+        return 0
+
     if args.command == "skills":
         action = args.skills_action or "list"
         if action == "list":
