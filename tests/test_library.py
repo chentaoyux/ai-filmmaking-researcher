@@ -92,8 +92,9 @@ class TestResearcherLibrary(unittest.TestCase):
 
         target = self.lib_dir / "installed_skills"
         installed = install_skills(install_all=True, target_dir=target)
-        self.assertEqual(len(installed), 1)
+        self.assertEqual(len(installed), 2)
         self.assertTrue((target / "kling-4-5-animation-studio" / "SKILL.md").is_file())
+        self.assertTrue((target / "vidu-q4-fu-architect" / "SKILL.md").is_file())
         self.assertFalse((target / "ai-filmmaking-researcher").exists())
 
 
