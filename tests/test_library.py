@@ -92,9 +92,11 @@ class TestResearcherLibrary(unittest.TestCase):
 
         target = self.lib_dir / "installed_skills"
         installed = install_skills(install_all=True, target_dir=target)
-        self.assertEqual(len(installed), 2)
+        self.assertEqual(len(installed), 3)
         self.assertTrue((target / "kling-4-5-animation-studio" / "SKILL.md").is_file())
         self.assertTrue((target / "vidu-q4-fu-architect" / "SKILL.md").is_file())
+        for path in ("SKILL.md", "LICENSE", "references/SETUP.md", "scripts/pplx-setup.sh"):
+            self.assertTrue((target / "perplexity-research" / path).is_file(), path)
         self.assertFalse((target / "ai-filmmaking-researcher").exists())
 
 

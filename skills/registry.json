@@ -42,6 +42,21 @@
         "research/methods.md",
         "experiments/vidu-q4-fu-protocols.md"
       ]
+    },
+    {
+      "name": "perplexity-research",
+      "role": "distilled",
+      "status": "released",
+      "version": "c4ec354",
+      "path": "skills/perplexity-research",
+      "target_models": [
+        "perplexity_search"
+      ],
+      "purpose": "第三方检索工具（MIT），通过浏览器或 macOS 客户端使用 Perplexity Search，保留引用。版本为上游提交短号。",
+      "provenance": [
+        "https://github.com/TuckerLane6/perplexity-research-skill/tree/c4ec35430dcc39f0b308df66ad6f7c14bd1417a3",
+        "research/2027-sheep-gala-perplexity.md"
+      ]
     }
   ]
 }
